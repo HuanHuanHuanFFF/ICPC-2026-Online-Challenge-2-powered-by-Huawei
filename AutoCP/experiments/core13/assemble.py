@@ -44,6 +44,32 @@ def build(args):
         text=replace(text,'                sample(j, r, temp, penalty);',
             f'''                if (rnd(100)<{args.seam}) seam::draw(j, r+3, temp, penalty);
                 else sample(j, r, temp, penalty);''')
+    if args.twin:
+        twin=header('core13/twin.hpp')
+        twin=replace(twin,'if(abs(ref-cur.quality)>.009*max(1,cur.quality)) price();',
+                     'if(abs(ref-max(1,cur.quality))>.009*max(1,cur.quality)) price();')
+        if args.bridge:
+            twin=replace(twin,'void run(double until) {',header('core13/bridge.hpp')+'void run(double until) {')
+            twin=replace(twin,'            draw(j,r,v>=16 && rnd(2)?5:r);',f'''            if (rnd(100)<{args.bridge}) {{
+                int d=min(n,2+rnd(min(54,r+3)));
+                int l=rnd(n-d+1);
+                bridge::draw(l,l+d,min(33,r+2));
+            }} else draw(j,r,v>=16 && rnd(2)?5:r);''')
+        text=replace(text,'void optimizeRoute() {',twin+'void optimizeRoute() {')
+        text=replace(text,'    double end = until(0.69 - open * 0.11);',
+            f'''    if (best.cost <= .984 * budget && cheapest.cost <= .96 * budget) {{
+        twin::run(until({args.twin} - open * .075));
+        circuits::search(until({args.twin+.025} + open * .045));
+        {"relink::search" if args.plain else "slot13::tail"}(timeLimit);
+        return;
+    }}
+    double end = until(0.69 - open * 0.11);''')
+        if args.gate:
+            text=replace(text,'    if (best.cost <= .984 * budget && cheapest.cost <= .96 * budget) {',
+                '''    // Pure rotations cannot exchange jobs across pinned positions.
+    int pins=0;
+    for(int v=1;v<=n;++v) pins+=lo[v]==hi[v] && lo[v]>1 && lo[v]<n;
+    if (!pins && best.cost <= .984 * budget && cheapest.cost <= .96 * budget) {''')
     if args.fan is not None:
         text=replace(text,'void optimizeRoute() {',header('core13/fan.hpp')+'void optimizeRoute() {')
         text=replace(text,'    circuits::search(until(0.72 + open * 0.13));',
@@ -51,6 +77,8 @@ def build(args):
     if args.compete:
         text=replace(text,' - V5\n',' - '+args.name.upper()+'\n')
         text=replace(text,'// 标签：','// 费用救援：位置 SCC 与混合进制 DP；紧预算动态定价；稀疏槽联合换位。\n// 标签：')
+        if args.twin:
+            text=replace(text,'// 费用救援：','// 双侧旋转：给定接缝，按新端口分别优化左右臂，再连接；半径 R 的一步 O(R^2+m)。\n// 费用救援：')
     return text
 
 if __name__=='__main__':
@@ -60,6 +88,9 @@ if __name__=='__main__':
     p.add_argument('--plain',action='store_true')
     p.add_argument('--fan',type=float)
     p.add_argument('--seam',type=int,default=0)
+    p.add_argument('--twin',type=float)
+    p.add_argument('--bridge',type=int,default=0)
+    p.add_argument('--gate',action='store_true')
     p.add_argument('--mode',type=int,default=0)
     args=p.parse_args()
     data=build(args).encode('utf-8')
