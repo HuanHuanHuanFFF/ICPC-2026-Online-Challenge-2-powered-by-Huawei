@@ -48,3 +48,4 @@ python -B AutoCP/experiments/core13/stats.py NEW_TAGvsv7_1 NEW_TAGvsv5
 - `tail.py --src suffixtest.cpp --modes 511`：带参考后缀的前缀束，迭代完成的部分按真实新增弧记账，未完成的尾部按打开的切口打折；分支 7、8 为既有短攻、补全束。`certify.py NAME` 对已保存的四类强排列计算不相交旋转族的一次最优切线增量。放松硬预算只会扩大邻域，故这是当前解到该邻域任一可行解真实对数分差的数值上界。
 - `tail.py --src inverttest.cpp --modes 63` 测任意多块整块反序；各例先逐排列检查积分项与窗口，再从共同起点计时。`branch11.py v11 --compete` 将高开度且宽反链处的提案改为动态选择一条弧并扫描整条线，其余保持原树。`pack.py` 新增必要时才生成的标记别名，仍强制对照完整汇编。
 - `radialbuild.py TAG --skip`：独立 B3 接入 V10；`--skip` 让高开度、极低费用压力时直接做分格欠边树。`radialtest.py` 对应局部开度分组，用 `tail.py --modes 1023`。`tdlearn.py` 对未修复弧的估价做事后备份，分支 0～8 配一般树，9～17 配租金树。
+- `temporal.py TAG 3` 仅在启用临时边租时按混合备份修改欠边估值。`spare.py TAG` 尝试把 `spokes` 的第三切口限制到两端或由好接边选中的位置，合法性延后核实。`ablation11.py TAG skip` 是只在较宽松时跳过预热的单因素对照。
