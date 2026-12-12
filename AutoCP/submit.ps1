@@ -147,6 +147,7 @@ if ($file.DirectoryName -ne $PSScriptRoot -or $file.Name -notmatch '^CF2291A(_v\
 $hash = (Get-FileHash -LiteralPath $file.FullName -Algorithm SHA256).Hash
 $code = Normalize ([IO.File]::ReadAllText($file.FullName, [Text.UTF8Encoding]::new($false, $true)))
 if ([string]::IsNullOrWhiteSpace($code) -or $code.Contains([char]0)) { throw 'Invalid source.' }
+if ($code.Length -gt 65535) { throw 'Codeforces: source editor limit is 65535 characters.' }
 $window = [AutomationElement]::FromHandle([intptr]$target.window)
 if (!$window -or $window.Current.ProcessId -ne $target.process -or
     (Get-Process -Id $target.process).ProcessName -ne 'msedge') {

@@ -79,6 +79,31 @@ def build(args):
         text=replace(text,'// 标签：','// 费用救援：位置 SCC 与混合进制 DP；紧预算动态定价；稀疏槽联合换位。\n// 标签：')
         if args.twin:
             text=replace(text,'// 费用救援：','// 双侧旋转：给定接缝，按新端口分别优化左右臂，再连接；半径 R 的一步 O(R^2+m)。\n// 费用救援：')
+    if args.project:
+        assert args.twin and args.gate and not args.plain
+        text=replace(text,'void optimizeRoute() {',header('core13/project.hpp')+'void optimizeRoute() {')
+        text=replace(text,'    if (!pins && best.cost <= .984 * budget',
+                     '''    if (pins && best.cost <= .984*budget && cheapest.cost <= .96*budget) {
+        project::run(until(.72));
+        circuits::search(until(.76));
+        slot13::tail(timeLimit);
+        return;
+    }
+    if (!pins && best.cost <= .984 * budget''')
+    if args.completion:
+        assert args.twin and not args.plain
+        bsrc=raw.parent/'relay13'/'candidateB.cpp'
+        assert hashlib.sha256(bsrc.read_bytes()).hexdigest()=='b933433deebec77f9df1dc0b7f92367dc8622737db112dea5469f9226f09f042'
+        def block(s):
+            return s[s.index('namespace relink {'):s.index('} // namespace relink')]
+        text=replace(text,block(text),block(bsrc.read_text(encoding='utf-8')))
+        text=replace(text,'    relink::search(until-.045);','''    double now=elapsed();
+    if (now>=until) return;
+    double width=double(chainPath::chains.size())/n;
+    double frac=clamp(0.14+1.8*max(0.,width-0.32),0.14,1.);
+    double end=until-(probe(best).sparse()?.045:0.);
+    relink::search(now+frac*max(0.,end-now));
+    if (frac<1) relink::polish(end,width<.17);''')
     return text
 
 if __name__=='__main__':
@@ -91,6 +116,8 @@ if __name__=='__main__':
     p.add_argument('--twin',type=float)
     p.add_argument('--bridge',type=int,default=0)
     p.add_argument('--gate',action='store_true')
+    p.add_argument('--project',action='store_true')
+    p.add_argument('--completion',action='store_true')
     p.add_argument('--mode',type=int,default=0)
     args=p.parse_args()
     data=build(args).encode('utf-8')
