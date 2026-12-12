@@ -34,3 +34,10 @@ python -B AutoCP/experiments/core13/stats.py NEW_TAGvsv7_1 NEW_TAGvsv5
 - `checkproject.cpp`：在删除固定位置后的时间轴上做双臂转移，对照原排列重算。`benchtri.py`：根切口三角定价，比较固定种子零温动作、真实费用和时间。`debtprobe.py` 与 `testdebt.py` 生成的本地多输出程序要交给 `tail.py` 并传绝对路径 `--src`，前者 `--modes 1023`，后者 `--modes 63`。
 - `online.py`：读取专窗 `result.ps1` 保存的 25 点原始文件，先核实官方三位小数总和再写到 [逐点续表](../../CF2291A_online.csv)。它不提供网络和提交功能。
 - `treebuild.py v9 --compete`：V8.2 接入独立 B2 冻结件，删去仅供消融的算法；`pack.py v9 v9_1` 缩短代码并对照汇编。`treetail.py tprobe` 从独立 `v9` 提取测试器，配 `tail.py --modes 255`。模式 0 是正常树，1 关闭长薄，2 截断两步，3～7 按不同频率与宽度补充按端口排序的三切口。`chordbuild.py` 基于 V8.2 而非 V9，四切口使用 `chords.hpp`。
+
+## V9 之后的对照
+
+- `lens.py NAME --modes 051234 --extra 32` 默认开发集 bench0，按输入交替正反顺序，保存六个阶段的排列并用原评分器复核。`scope_stats.py NAME` 列出阶段分与费用变化。0 = V9；1、2、3、4 将热身分界分别改为剩余时长的 .08、.77、.35、.17，同时把主搜索结束推迟至 .982；5 延时。不能把几种分界当作单一因子的消融。
+- `tail.py NAME --src grovetest.cpp --modes 511 --duration .46` 比较路径森林（`GROVE_CHECK` 开启局部断言）。`--modes 32257` 比较禁止恢复原有边的选项。对照是 V9 末段搜索的 `campaign` 内核。相同 `tail.py` 协议可用 `doubletest.cpp` 或 `unshuffletest.cpp`，分别定义 `DOUBLE_CHECK` 与 `UNSHUFFLE_CHECK` 打开断言，均用 `--modes 255`。`checkgaps.cpp` 直接编译运行，枚举构造并检查无预算压力时的双块重插最优值。
+- `fronttest.py`、`cmargin.py` 生成活动边队列和局部定价探针，生成源码取绝对路径传给 `tail.py --modes 255`。`portbuild.py` 在高自由度区域启用 `arcpair.hpp`。
+- `leasebuild.py`：V9 接入 Flame A3，去掉独立的交错环精修，`--port` 只对足够宽的偏序加入双向端口提名。`lesstest.py` 从同样的冻结源码构造等时租金消融。`tail.py` 的 `--source-dir build/cf2291/core13/scope9 --route-suffix .0.2.out` 用于选择 V9 原始热身结束时的排列。分支 0 为原树，1/2 连续搜索有/无租，3/4 从最好解多次短攻有/无租，5 原树加短攻，6/7 连续加短攻有/无租，8 增加短攻占比。

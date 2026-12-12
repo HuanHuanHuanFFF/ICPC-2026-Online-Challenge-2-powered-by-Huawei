@@ -8,6 +8,7 @@ parser.add_argument('--modes',type=int,default=63)
 parser.add_argument('--duration',type=float,default=.67)
 parser.add_argument('--names',nargs='*')
 parser.add_argument('--source-dir',default=str(root))
+parser.add_argument('--route-suffix',default='.base.out')
 args=parser.parse_args()
 d=root/args.tag
 d.mkdir()
@@ -20,7 +21,7 @@ summary=[0.]*len(modes)
 with (d/'table.csv').open('w',newline='') as f:
     rows=csv.writer(f)
     rows.writerow(['case','mode','start','finish','gain','metrics'])
-    for ref in sorted(type(work)(args.source_dir).glob('*.base.out')):
+    for ref in sorted(type(work)(args.source_dir).glob('*'+args.route_suffix)):
         name=ref.name.split('.')[0]
         if args.names and name not in args.names:continue
         case=build/(name+'.in')
