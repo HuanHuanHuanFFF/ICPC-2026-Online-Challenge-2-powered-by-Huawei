@@ -1,0 +1,68 @@
+"""Generate versioned, independent competition candidates; refuse to overwrite."""
+import argparse, sys, hashlib
+from pathlib import Path
+
+here=Path(__file__).resolve().parent
+exper=here.parent
+auto=exper.parent
+raw=auto.parent/'build'/'cf2291'/'core13'
+sys.path.insert(0,str(exper/'budget13'))
+from build import solver, replace
+
+def header(part):
+    return (exper/part).read_text(encoding='utf-8').replace('#pragma once\n','')+'\n'
+
+def guard(text):
+    s=solver('E',text)
+    s=replace(s,'void optimizeRoute() {',header('rescue13/rescue13.inc')+
+              header('slot13/slot13.hpp').replace('throw logic_error("slot13 cost/seam mismatch");','return;')+
+              header('slot13/tail.hpp')+'void optimizeRoute() {')
+    s=replace(s,'    relink::search(timeLimit);','    slot13::tail(timeLimit);')
+    s=replace(s,'        if (best.cost > budget) bandDP(cheapest, 6, true);',
+              '''        if (best.cost > budget) bandDP(cheapest, 6, true);
+        if (best.cost > budget) rescue13::run(run, timeLimit);''')
+    # Even a nonbinding start can run over the cap by the hard phase.
+    s=replace(s,'        samples += 256;', '''        if (!active && penalty < 0 && cur.cost > budget) {
+            cur = best;
+            refresh(1, n);
+        }
+        samples += 256;''')
+    s=replace(s,'    optimizeRoute();', '''    Route fallback = best;
+    optimizeRoute();
+    best.measure();
+    if (best.cost > budget || !rescue13::valid(best) || best.value() < fallback.value())
+        best = fallback;''')
+    return s
+
+def build(args):
+    text=(auto/'CF2291A_v5.cpp').read_text(encoding='utf-8')
+    if not args.plain:text=guard(text)
+    if args.seam:
+        seam=header('core13/seam.hpp')
+        if args.plain:seam=seam.replace('softBudget','double(budget)')
+        text=replace(text,'namespace pivot {',seam+'\nnamespace pivot {')
+        text=replace(text,'                sample(j, r, temp, penalty);',
+            f'''                if (rnd(100)<{args.seam}) seam::draw(j, r+3, temp, penalty);
+                else sample(j, r, temp, penalty);''')
+    if args.fan is not None:
+        text=replace(text,'void optimizeRoute() {',header('core13/fan.hpp')+'void optimizeRoute() {')
+        text=replace(text,'    circuits::search(until(0.72 + open * 0.13));',
+                     f'    fan::run(until(0.81 + open * 0.08), {args.fan}, {args.mode});')
+    if args.compete:
+        text=replace(text,' - V5\n',' - '+args.name.upper()+'\n')
+        text=replace(text,'// 标签：','// 费用救援：位置 SCC 与混合进制 DP；紧预算动态定价；稀疏槽联合换位。\n// 标签：')
+    return text
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser()
+    p.add_argument('name')
+    p.add_argument('--compete',action='store_true')
+    p.add_argument('--plain',action='store_true')
+    p.add_argument('--fan',type=float)
+    p.add_argument('--seam',type=int,default=0)
+    p.add_argument('--mode',type=int,default=0)
+    args=p.parse_args()
+    data=build(args).encode('utf-8')
+    path=auto/('CF2291A_'+args.name+'.cpp') if args.compete else raw/(args.name+'.cpp')
+    with path.open('xb') as f:f.write(data)
+    print(path.name,len(data),hashlib.sha256(data).hexdigest())
