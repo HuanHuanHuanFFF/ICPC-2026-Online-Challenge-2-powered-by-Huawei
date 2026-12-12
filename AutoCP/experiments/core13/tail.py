@@ -9,6 +9,7 @@ parser.add_argument('--duration',type=float,default=.67)
 parser.add_argument('--names',nargs='*')
 parser.add_argument('--source-dir',default=str(root))
 parser.add_argument('--route-suffix',default='.base.out')
+parser.add_argument('--input-dir',default=str(build))
 args=parser.parse_args()
 d=root/args.tag
 d.mkdir()
@@ -24,7 +25,7 @@ with (d/'table.csv').open('w',newline='') as f:
     for ref in sorted(type(work)(args.source_dir).glob('*'+args.route_suffix)):
         name=ref.name.split('.')[0]
         if args.names and name not in args.names:continue
-        case=build/(name+'.in')
+        case=type(work)(args.input_dir)/(name+'.in')
         start=score(case,ref)
         with (d/(name+'.stderr')).open('wb') as err:
             lines=sp.check_output([exe,ref,str(args.duration),str(args.modes)],stdin=case.open('rb'),
