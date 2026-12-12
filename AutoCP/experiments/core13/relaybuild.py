@@ -29,6 +29,13 @@ def strong(s):
 
 def build(args):
     s=strong(relay())
+    if args.triangle:
+        s=replace(s,'constexpr int maxDepth=20;',header('core13/triangle.hpp')+'\nconstexpr int maxDepth=20;')
+        s=replace(s,'Select pick{discount,jitter,prefix,{},{}};', 'TriSelect pick(h,discount,jitter,prefix);')
+        # Remove the now-unused unspecialized rotation picker.
+        a=s.index('    inline void operator()(int p,int q,int r) {')
+        b=s.index('    inline void operator()(int p,int q,int r,int s) {',a)
+        s=s[:a]+s[b:]
     if args.hybrid:
         s=replace(s,'void optimizeRoute() {',header('core13/twin.hpp')+'void optimizeRoute() {')
         s=replace(s,'    pivot::run(until(0.49*mix), 0, start, end);',
@@ -55,6 +62,7 @@ if __name__=='__main__':
     p.add_argument('--ratio',type=float)
     p.add_argument('--hybrid',action='store_true')
     p.add_argument('--longer',action='store_true')
+    p.add_argument('--triangle',action='store_true')
     args=p.parse_args()
     s=build(args)
     dest=auto/('CF2291A_'+args.name+'.cpp') if args.compete else raw/(args.name+'.cpp')
