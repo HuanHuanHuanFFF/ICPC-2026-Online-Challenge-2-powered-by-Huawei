@@ -70,6 +70,12 @@ def build(args):
     int pins=0;
     for(int v=1;v<=n;++v) pins+=lo[v]==hi[v] && lo[v]>1 && lo[v]<n;
     if (!pins && best.cost <= .984 * budget && cheapest.cost <= .96 * budget) {''')
+        if args.worm:
+            assert not args.plain and 0<args.depth<=18
+            text=replace(text,'void optimizeRoute() {',header('core13/worm.hpp')+'void optimizeRoute() {')
+            text=replace(text,f'twin::run(until({args.twin} - open * .075));',
+                f'''twin::run(until({args.twin-args.worm} - open * .075));
+        worm::run(until({args.twin} - open * .075), {args.wh}f, {args.depth});''')
     if args.fan is not None:
         text=replace(text,'void optimizeRoute() {',header('core13/fan.hpp')+'void optimizeRoute() {')
         text=replace(text,'    circuits::search(until(0.72 + open * 0.13));',
@@ -104,6 +110,14 @@ def build(args):
     double end=until-(probe(best).sparse()?.045:0.);
     relink::search(now+frac*max(0.,end-now));
     if (frac<1) relink::polish(end,width<.17);''')
+    if args.stitch:
+        assert args.twin and not args.plain and not args.completion
+        s=header('soft13/stitch.inc').replace('int count,bool rev','int num,bool rev').replace(
+            'cuts,count,rev,0','cuts,num,rev,0')
+        tag='} // namespace relink\n'
+        text=replace(text,tag,tag+s)
+        text=replace(text,'    relink::search(until-.045);','''    double end=until-(probe(best).sparse()?.045:0.);
+    soft::stitch::run(end,true,true);''')
     return text
 
 if __name__=='__main__':
@@ -115,9 +129,13 @@ if __name__=='__main__':
     p.add_argument('--seam',type=int,default=0)
     p.add_argument('--twin',type=float)
     p.add_argument('--bridge',type=int,default=0)
+    p.add_argument('--worm',type=float)
+    p.add_argument('--depth',type=int,default=10)
+    p.add_argument('--wh',type=float,default=.21)
     p.add_argument('--gate',action='store_true')
     p.add_argument('--project',action='store_true')
     p.add_argument('--completion',action='store_true')
+    p.add_argument('--stitch',action='store_true')
     p.add_argument('--mode',type=int,default=0)
     args=p.parse_args()
     data=build(args).encode('utf-8')

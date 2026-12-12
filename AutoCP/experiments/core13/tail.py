@@ -12,7 +12,7 @@ args=parser.parse_args()
 d=root/args.tag
 d.mkdir()
 exe=d/'probe.exe'
-shutil.copyfile(work/args.src,d/args.src)
+shutil.copyfile(work/args.src,d/(work/args.src).name)
 for file in work.glob('*.hpp'):shutil.copyfile(file,d/file.name)
 sp.run(['g++','-std=gnu++23','-O2','-Wno-return-type',work/args.src,'-o',exe],check=True)
 modes=[i for i in range(30) if args.modes>>i&1]

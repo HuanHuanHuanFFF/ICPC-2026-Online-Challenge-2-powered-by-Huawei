@@ -14,7 +14,16 @@ def packed(data, version):
         if not line.startswith('#') and '"' not in line and "'" not in line:
             line=re.sub(r'(?<=[^\w.]) +| +(?=[^\w.])','',line)
         a.append(line)
-    return ('\n'.join(a)+'\n').encode()
+    data=('\n'.join(a)+'\n').encode()
+    if len(data)+len(a)>65535:
+        lines=[a[0]]
+        for line in a[1:]:
+            if (not line.startswith('#') and not lines[-1].startswith(('#','//'))
+                and lines[-1].endswith((';','{','}',',',':')) and len(lines[-1])+len(line)<480):
+                lines[-1]+=line
+            else:lines.append(line)
+        data=('\n'.join(lines)+'\n').encode()
+    return data
 
 def assembly(data,level):
     return sp.check_output(['g++','-x','c++','-std=gnu++23','-DNDEBUG',level,'-S','-o','-','-'],
