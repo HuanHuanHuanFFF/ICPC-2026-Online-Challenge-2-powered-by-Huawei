@@ -49,3 +49,7 @@ python -B AutoCP/experiments/core13/stats.py NEW_TAGvsv7_1 NEW_TAGvsv5
 - `tail.py --src inverttest.cpp --modes 63` 测任意多块整块反序；各例先逐排列检查积分项与窗口，再从共同起点计时。`branch11.py v11 --compete` 将高开度且宽反链处的提案改为动态选择一条弧并扫描整条线，其余保持原树。`pack.py` 新增必要时才生成的标记别名，仍强制对照完整汇编。
 - `radialbuild.py TAG --skip`：独立 B3 接入 V10；`--skip` 让高开度、极低费用压力时直接做分格欠边树。`radialtest.py` 对应局部开度分组，用 `tail.py --modes 1023`。`tdlearn.py` 对未修复弧的估价做事后备份，分支 0～8 配一般树，9～17 配租金树。
 - `temporal.py TAG 3` 仅在启用临时边租时按混合备份修改欠边估值。`spare.py TAG` 尝试把 `spokes` 的第三切口限制到两端或由好接边选中的位置，合法性延后核实。`ablation11.py TAG skip` 是只在较宽松时跳过预热的单因素对照。
+- `sparsebuild.py NAME 6` 开发候选，`branch12.py v12 --compete` 移除其他筛选方案。V12 依赖独立 B3 冻结件生成，但存档版可独立编译。`gate11.py` 用输入和哈希复算 V11 与 V12 的宽反链分流；未命中样本的正负是等时复跑波动与微小程序开销的对照。
+- `tail.py NAME --src loomtest.cpp --modes 31 --duration .32 --source-dir build/cf2291/core13/scope9 --route-suffix .0.3.out`：独立 B13 的缺口前沿（普通、加桶、加宽）、固定槽投影、双轨精修，均从 V9 分岔后的同一起点出发。
+- `tail.py NAME --src drtest.cpp --modes 231 --duration .43`：固定出根的有向双根驱逐链。0 原树，1 单步，2 桥头、退化宏，5 放宽到任一步，6、7 邻接优先的截断，只在 7 用混合后悔值。`-DDR_CHECK` 验证每个闭合和积分项；`drtrap.py BANK` 产生高阶环和双桥结构，9 用于高阶环正确种子验证。列为分支、链数、展开数、试闭合、合法闭合（可超支）、其中预算内相对根改变至少 10 条边的试闭合数、已选宏、接受跃迁数、其中至少 10 条、全程最大选中续链净变化。
+- `debtbudget.py NAME dual` 在紧预算组放开暂态超支，动态定价；可设 `hard` 比较硬约束。`pathprobe.py NAME` 生成逐链状态统计和搜索顺序消融，`water.py NAME` 在同组参照上探索纪录水位、滞后阈值等接受规则，两个探针将生成的单文件传入 `tail.py`。从相同热身终点筛选，不复用终局来晋级。

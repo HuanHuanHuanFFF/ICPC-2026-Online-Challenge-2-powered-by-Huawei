@@ -5,13 +5,13 @@ import csv,hashlib,subprocess as sp,json,sys,statistics as stat
 def rows(path,exe):
     manifest=json.loads((path/'run.json').read_text())
     hashes=json.loads((path/'hashes.json').read_text())
-    assert manifest['candidate']=='CF2291A_v11_1.cpp'
-    assert manifest['baseline']=='CF2291A_v10_1.cpp'
+    v={'CF2291A_v11_1.cpp':11,'CF2291A_v12_1.cpp':12}[manifest['candidate']]
+    assert manifest['baseline']==f'CF2291A_v{v-1}_1.cpp'
     cases=manifest['cases']
     with (path/'by_case.csv').open() as f:
         for i,r in enumerate(csv.DictReader(f)):
             assert cases[i]==r['case']
-            loc=next(f for f in (build/cases[i],root/'hold11'/cases[i],root/'open11'/cases[i]) if f.exists())
+            loc=next(f for f in (build/cases[i],root/f'hold{v}'/cases[i],root/f'open{v}'/cases[i]) if f.exists())
             assert hashlib.sha256(loc.read_bytes()).hexdigest()==hashes['cases'][i]
             with loc.open('rb')as inp:
                 actual,frac,w=sp.check_output([exe],stdin=inp).split()
