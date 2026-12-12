@@ -53,3 +53,6 @@ python -B AutoCP/experiments/core13/stats.py NEW_TAGvsv7_1 NEW_TAGvsv5
 - `tail.py NAME --src loomtest.cpp --modes 31 --duration .32 --source-dir build/cf2291/core13/scope9 --route-suffix .0.3.out`：独立 B13 的缺口前沿（普通、加桶、加宽）、固定槽投影、双轨精修，均从 V9 分岔后的同一起点出发。
 - `tail.py NAME --src drtest.cpp --modes 231 --duration .43`：固定出根的有向双根驱逐链。0 原树，1 单步，2 桥头、退化宏，5 放宽到任一步，6、7 邻接优先的截断，只在 7 用混合后悔值。`-DDR_CHECK` 验证每个闭合和积分项；`drtrap.py BANK` 产生高阶环和双桥结构，9 用于高阶环正确种子验证。列为分支、链数、展开数、试闭合、合法闭合（可超支）、其中预算内相对根改变至少 10 条边的试闭合数、已选宏、接受跃迁数、其中至少 10 条、全程最大选中续链净变化。
 - `debtbudget.py NAME dual` 在紧预算组放开暂态超支，动态定价；可设 `hard` 比较硬约束。`pathprobe.py NAME` 生成逐链状态统计和搜索顺序消融，`water.py NAME` 在同组参照上探索纪录水位、滞后阈值等接受规则，两个探针将生成的单文件传入 `tail.py`。从相同热身终点筛选，不复用终局来晋级。
+- `islands.py BANK SEED`：原本全开但有固定槽的自造图。`wall12.py NAME --compete`：集成版 V12.2，精简后为实交 V12.3。`horizon.py LOG v12 'core13/ridgeDev/*.in' --seconds 4.2 44 4.2 4.2`：保持构造常规时间，另给搜索一轮较长时间，`stability.py LOG` 查看跨解共边。
+- `five.py NAME 32`：枚举受限跨度全三、四、五切；`parsecert.py NAME 17`：区间内递归分裂及选择先后顺序的对数切线数值上界。独立编译 `checkparse.cpp`，用禁型 `2413`、`3142` 的全排列穷举作正确性核验。
+- `harvest.py`、`twostar.py`、`springs.py`、`memory.py` 接生成名，用 `tail.py` 作分叉。依次是同轨迹上局部纪录合并、双臂既可闭合也可继续欠边分岔、临时位置力、已走过的宏动作在未来路线上的重放。`macrostat.py LOG` 按净换边数统计匹配/合法/翻号/纪录。`liftwarm.py`、`hotmix.py` 只测热身，接 `tail.py` 时选择双向束之后的共同起点。`warmbuild.py NAME 48` 将追踪弱接缝的热身移入 V12.2。
