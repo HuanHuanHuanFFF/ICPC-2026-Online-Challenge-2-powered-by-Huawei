@@ -43,3 +43,6 @@ python -B AutoCP/experiments/core13/stats.py NEW_TAGvsv7_1 NEW_TAGvsv5
 - `leasebuild.py`：V9 接入 Flame A3，去掉独立的交错环精修，`--port` 只对足够宽的偏序加入双向端口提名。`lesstest.py` 从同样的冻结源码构造等时租金消融。`tail.py` 的 `--source-dir build/cf2291/core13/scope9 --route-suffix .0.2.out` 用于选择 V9 原始热身结束时的排列。分支 0 为原树，1/2 连续搜索有/无租，3/4 从最好解多次短攻有/无租，5 原树加短攻，6/7 连续加短攻有/无租，8 增加短攻占比。
 - `flowtest.py`：额外记录每个租期末相对起点净换边数，可用反馈调节租金和热度，实验性给少数新边补贴。`landscape.py NAME SEED` 生成第三类独立底图，`checkpoints.py LOG NAME` 记录 V10 阶段分。`spokeprobe.py TAG` 的输出用 `tail.py --modes 127 --source-dir build/cf2291/core13/LOG --route-suffix .1.out --input-dir build/cf2291/core13/NAME`。`checkspokes.cpp` 验证某一根切口端点排前六的固定优势弧的全部合法旋转。
 - `phase.py BANK` 生成四长链相位反转试验。`tail.py` 配 `--modes 15 --src reflecttest.cpp --source-dir build/cf2291/core13/BANK --input-dir build/cf2291/core13/BANK` 比较交替投影、反射、低初始权重反射、正常分岔树。路径代理门槛只供引导，输出仍需严格满足真实约束。
+- `rate.py NAME 'bench0-*.in'` 和 `efficiency.py NAME`：对 V10 分阶段记录不同邻域开销和即时提升，不能作因果归因。`transmit.py` 生成有向后继匹配交叉实验，`tail.py --modes 183` 从相同热身终点测试有无交叉与反馈。
+- `widen.py` 的 `pivot` 只让根多考虑几条优先弧，`joint` 在宽反链时整树引入优先弧、限制原长薄块。`portorder.py TAG --wide`、不带 `--wide` 时分别作各层、只在根的弧筛选实验，使用 `tail.py --modes 511`。
+- `tail.py --src suffixtest.cpp --modes 511`：带参考后缀的前缀束，迭代完成的部分按真实新增弧记账，未完成的尾部按打开的切口打折；分支 7、8 为既有短攻、补全束。`certify.py NAME` 对已保存的四类强排列计算不相交旋转族的一次最优切线增量。放松硬预算只会扩大邻域，故这是当前解到该邻域任一可行解真实对数分差的数值上界。
