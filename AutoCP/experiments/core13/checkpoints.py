@@ -21,7 +21,8 @@ void optimizeRoute() {''')
         s=replace(s,'    int width=policy.bridgeWidth;','    logStage(1);\n    int width=policy.bridgeWidth;')
     else:
         s=replace(s,'    bool broad=open>.85','    logStage(1);\n    bool broad=open>.85')
-    s=replace(s,'    if(!tight)defect::surge','    logStage(2);\n    if(!tight)defect::surge')
+    slot='    if(!tight)defect::'+('orbit' if 'if(!tight)defect::orbit' in s else 'surge')
+    s=replace(s,slot,'    logStage(2);\n'+slot)
     s=replace(s,'    slot13::tail(timeLimit);','    logStage(3);\n    slot13::tail(timeLimit);\n    logStage(4);')
     s=s[:s.index('    const auto &ans = best.cost <= budget ?')]+'''    return 0;
 }

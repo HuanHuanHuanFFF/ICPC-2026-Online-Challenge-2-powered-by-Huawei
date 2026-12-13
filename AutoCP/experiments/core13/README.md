@@ -63,3 +63,6 @@ python -B AutoCP/experiments/core13/stats.py NEW_TAGvsv7_1 NEW_TAGvsv5
 - `flowmeter.py LOG 'bench0-*.in' 'core13/ridgeDev/*.in'` 后用 `flowreport.py LOG` 查看 V13 各阶段动态统计。短攻每轮的时钟独立，只看累计贡献，不能用不同短攻的第一、最后一帧估计因果。
 - `shellbuild.py NAME --early --compete`：V14。允许交替热身时，热身后直接从纪录解开始受控距离短攻；其他非紧预算分支先保留完整分岔搜索。`pack.py v14 v14_1` 独立检查原文件与精简文件的汇编。
 - `coarse.py TAG` 在固定的一组切口尾任务坐标上搜索。生成的绝对路径传入 `tail.py`，`--modes 2047`，用 `ridgeStage13b` 的 `.2.out`。`dwelltest.cpp` 测滚动频率惩罚，`--modes 8191`。`rays.py TAG` 将付费两条弧连成定向三角形再试闭合，替换部分单欠边搜索；生成的文件同样用 `tail.py`，`--modes 1023`。后二者使用 `--source-dir build/cf2291/core13/ridgeStage13b --route-suffix .1.out --input-dir build/cf2291/core13/ridgeDev`。
+- 在同一组 `.1.out` 上，`basintest.cpp`（2047）用多支保留代表，`vactest.cpp`（4095）允许一个待修复空位持续在路线内传递。`shadow.py TAG` 生成 Q9 的双臂响应估值器（255）；模式 0 是一般分岔搜索，1/3/5 增加响应计算但不改变队列，2/4/6 成对使用新估值和新欠边决策，7 仅改根的估值。指标为树、展开、响应组数、候选数、响应优于原始数、响应新纪录数、事后换首选能改进数、且超过根响应数、留有新欠边数、换首选最大增量之和及同时超过根响应的增量之和。
+- `reactor.py NAME SEED` 新增潜在角色、成组奖励、稀有强弧、极端价格的自造压力图。`checkpoints.py LOG NAME --version v14` 记录阶段。`necktest.cpp` 测顶层边权断层的前缀搜索，`weldtest.cpp`（15）比较行列最少选择优先的收缩法。`microheat.py TAG`（1023）测使用残差尺度重标温度、价格和信用，输入可用上述热身终点。
+- `carry.py NAME 18`：整段跨步携带的精确切线上界，分别在 `scope9`、`ridgeStage13b`、`poolStage14` 的若干阶段做检查；`checkcarry.cpp` 从头完整重算每条可能块长序列，包括每步真实窗口和先后检查，用于核验。
