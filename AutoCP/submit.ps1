@@ -5,7 +5,8 @@ using namespace System.Windows.Automation
 [CmdletBinding()]
 param(
     [Parameter(Mandatory, Position=0)][string]$Source,
-    [switch]$Submit
+    [switch]$Submit,
+    [long]$ResumeVerifiedAfter
 )
 $ErrorActionPreference = 'Stop'
 Set-StrictMode -Version Latest
@@ -125,6 +126,15 @@ function LatestId($page) {
     }
     throw 'Cannot identify the most recent submission.'
 }
+function VerifyPrevious([long]$expected) {
+    if ($expected -le 0 -or $target.account -cne 'HuanF') { throw 'Unknown previous submission or account.' }
+    $history = Invoke-RestMethod 'https://codeforces.com/api/contest.status?contestId=2291&handle=HuanF&from=1&count=10' -TimeoutSec 15
+    if ($history.status -cne 'OK' -or $history.result[0].id -ne $expected -or
+        $history.result[0].contestId -ne 2291 -or $history.result[0].problem.index -cne 'A' -or
+        $history.result[0].author.members[0].handle -cne $target.account) {
+        throw 'Latest submission or account changed. Stopped.'
+    }
+}
 function CheckForm($page) {
     $boxes = $page.FindAll($desc, (Kind ComboBox))
     if ($boxes.Count -ne 2 -or (ValueOf $boxes[0]) -cne $problem -or (ValueOf $boxes[1]) -cne $language) {
@@ -167,15 +177,34 @@ if (!$window -or $window.Current.ProcessId -ne $target.process -or
 
 $lock = [IO.File]::Open("$state\submit.lock", 'OpenOrCreate', 'ReadWrite', 'None')
 try {
-    $tabs = @($window.FindAll($desc, (Kind TabItem)) | Where-Object {
-        $_.Current.Name.StartsWith("Status - $title - Codeforces")
-    })
-    if ($tabs.Count -ne 1) { throw "Keep one $base/my tab in the dedicated window." }
-    $tabs[0].GetCurrentPattern([SelectionItemPattern]::Pattern).Select()
-    $my = WaitPage "$base/my"
-    $previous = LatestId $my
-    Follow $my "$base/submit"
-    $page = WaitPage "$base/submit"
+    if ($ResumeVerifiedAfter) {
+        # After a human completes a challenge, preserve that exact submit page.
+        # Never interact with the verification widget. Require its success
+        # indicator both before filling and after the normal seven-second wait.
+        if (!$Submit) { throw 'For an already verified page, an explicit send is required.' }
+        $tabs = @($window.FindAll($desc, (Kind TabItem)) | Where-Object {
+            $_.Current.Name.StartsWith('Submit Code - Codeforces')
+        })
+        if ($tabs.Count -ne 1) { throw 'Need one verified contest submission tab.' }
+        $tabs[0].GetCurrentPattern([SelectionItemPattern]::Pattern).Select()
+        $page = WaitPage "$base/submit"
+        $text = $page.GetCurrentPattern([TextPattern]::Pattern).DocumentRange.GetText(-1)
+        if ($text -notmatch '(?m)^(Success!|\u6210\u529f[\uff01!])\s*$') {
+            throw 'Please finish manual verification first. No submission sent.'
+        }
+        $previous = $ResumeVerifiedAfter
+        VerifyPrevious $previous
+    } else {
+        $tabs = @($window.FindAll($desc, (Kind TabItem)) | Where-Object {
+            $_.Current.Name.StartsWith("Status - $title - Codeforces")
+        })
+        if ($tabs.Count -ne 1) { throw "Keep one $base/my tab in the dedicated window." }
+        $tabs[0].GetCurrentPattern([SelectionItemPattern]::Pattern).Select()
+        $my = WaitPage "$base/my"
+        $previous = LatestId $my
+        Follow $my "$base/submit"
+        $page = WaitPage "$base/submit"
+    }
     $null = CheckForm $page
     $toggle = (WaitEditorControl $page 'toggleEditorCheckbox').GetCurrentPattern([TogglePattern]::Pattern)
     $restore = $toggle.Current.ToggleState -eq [ToggleState]::Off

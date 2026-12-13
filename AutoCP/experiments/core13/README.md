@@ -70,3 +70,7 @@ python -B AutoCP/experiments/core13/stats.py NEW_TAGvsv7_1 NEW_TAGvsv5
 - `explore.py`、`remap.py`、`liquid.py` 各接一个输出名，生成的程序配合 `tail.py --modes 1023`。分别检验「已选有向弧的访问次数和正闭合回报」「按三条旧弧的尾或头记忆的两位搭档」「近期路线上计入位置变化的熵正则匹配价格」。`fields.py` 配 `--modes 16383` 测临时改变费用和风险方向、修改起始接缝的统一价格。全部对照为 V14 受控短攻。
 - `longring.py NAME`：固定强解，使用所有切口，要求五或七切的单个交替环里除一条外所有新弧均按某种指标入围。原图有向边的二维前缀和用来检查移动后相对顺序反转的区段之间是否有依赖。搜索仅是稀疏子集，不是全五切上界。
 - `flight.py TAG` 接入 `build/cf2291/relay13/candidateA5.cpp` 中的 `compass` 与 `wing`，先检查 SHA，再做共享热身起点的分时消融，`tail.py --modes 3583 --duration 2.34`。`wingbuild.py TAG` 将改动放在非宽反链且预算压力较低的 V12.2 分支上，另可用 `--base v14`。
+- `wingbuild.py v15 --compete` 后 `pack.py v15 v15_1` 冻结。`gate15.py hold15vsv12_3 ridgeDuel15` 核输入哈希后重放前处理，`checkwing.py NAME` 对照前四名并重算实际移动。`--base v14 --joint --ratio .78` 用于交替热身与受控短攻的开发变体。
+- `closelog.py TAG` 以最大流选可同时保留的动作（`tail.py --modes 2047`）；`surfprobe.py TAG`、`idealclock.py TAG` 在位置链上对历史切面定价（65535、61423）。前者在模式 1–3 记录相邻交换的三种展开顺序，4 记录整步，5–7 从起止路线产生可约化到终点的排序网络；加 8 为持续收租。后者把共享边界从相同事件数放宽为相同前缀集合，再允许没有记录过但相差一个任务的相邻前缀集衔接。`checksurface.cpp` 逐子集核实事件数条件和 DP 值；`checkslice.cpp` 比较端点归约的紧凑实现和显式表。
+- `waves.py TAG` 探索连续经过多个局部区域后取一致切面，`--modes 65535`；`shield.py TAG` 在同一短攻内多次取纪录与当前状态的切面，`--modes 728815`；`slicebuild.py TAG --base v15` 集成紧凑版，`--base vector` 对照独立 `vector13` 的内核。
+- `tail.py --src endtest.cpp --modes 4095` 双端点条件独立的固定缺口；`portable.py TAG`（511）允许一般图的欠边链以两块等长交换继续，`cascade.py TAG`（1023）为同一动作的另一个欠边或中段位置单独保留展开机会。均用 `ridgeStage13b` `.1.out` 开发起点。
