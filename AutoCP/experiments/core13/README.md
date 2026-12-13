@@ -82,3 +82,8 @@ python -B AutoCP/experiments/core13/stats.py NEW_TAGvsv7_1 NEW_TAGvsv5
 - `concert.py TAG`（`tail.py --modes 255`）在相同的 `.0.out` 上运行双层联合采样与后续主树、短攻。2 是同温度双层采样，3～5 让两层温度不同，6～7 减少内层随机性。`strain.py TAG`（4095）把保序投影的差额拆分出来，仅在热身阶段改变顺序费用与拉长依赖的相对价格。用 `hotstats.py LOG` 看热身和完整终点，注意这两项的末五个统计依次是采样次数、左右至少一臂活动次数、同时活动次数、热身累计增分与主树累计增分。
 - `carrier.py TAG`（4095）给当前有方向的某个任务施加持续价格，遇阻时推动相邻任务，`.1.out` 起点分叉。`cash.py TAG --cases mix cluster sparse chains --modes 0 1 2 3 5 6 8 9 10 11` 只比较极限预算命中，无正常分数优化阶段。0 为原始救援，1–6 在第一次未果后换纯费用双臂，8～11 加确定性 `smith.hpp`，其中 8、10 仍用原始费用退火。直接编译 `checksmith.cpp` 穷举小例验证扫描是否遗漏可降费旋转。
 - `forest.py NAME SEED` 生成 12 张独立自造底图，用角色间偏好、任务特征和可选的局部依赖、单链或定点来作跨分布检查。种子和输入哈希存档。`gate16.py` 也能按同一分支条件统计 V17 普通非极限成本场景。
+- `crossbuild.py TAG` 把翼计价和 V15 分时移回非开阔分支；`tributary.py TAG` 再把连续段换成 Flame A6 的滚动占用与局部出价。`crosscheck.py LOG` 从零恢复 38 张开发图的起点，对比两种枚举的首个闭合和四个最优延续，同时检查价格表清空。
+- `openshift.py TAG` 只移入宽图组的实测接受率反馈。`ripple.py TAG` 则直接从 V17 给非紧、非宽、无需桥的连续段换上 A6，`--warm` 合并宽图组；`ripple.py v18 --warm --compete` + `pack.py v18 v18_1` 可冻结。`gate18.py` 重新执行前处理，输出各报告中两个分支估计命中的图，受限时束搜噪声影响。宽图版实际反馈只看接受次数。
+- `portalbuild.py TAG`：F 的单稀疏核替换重连尾段。`finale.py TAG`（7）用于 `.3.out` 三路分叉。`pinshare.py TAG --base v17` 将内核特化到公共数据和记录器，限于存在内部固定位置的图，留出最末 45ms 给已有稀疏保护。`checkpins.py LOG` 比较指定正反向趟数上的逐排列结果。`headlands.py NAME SEED` 产生 12 图定向评估的输入清单（使用标准输出或 `selection.json`，不能直接传整个目录）。
+- `duet.py TAG`（4095）按三条新边中的第二或最小信用决定续接罚价；`livearc.py TAG`（4095）在树内再次拆掉刚刚付费的边时征收临时价格。`latch.py TAG` 和 `livebuild.py TAG` 分别将开发选项接入整程对照。`frost.py LOG mix cluster sparse` 在首次救援失败后尝试其他连续降温节奏，使用 `rescue13` 的自造极限预算。
+- `evidence.py` 接 `duel.py` 报告名，核对源码、输入和评分器哈希、运行次序、每次差值和各底图统计，`--rescore` 从头核对每一个保留排列，`--out FILENAME` 在 `AutoCP/` 新建便于携带的底图级证据。`ledger.py` 核对官方逐点、相邻版本和 V5 基线差及每份源码哈希，`--write` 生成[成绩表](../../CF2291A_RESULTS.md)。
