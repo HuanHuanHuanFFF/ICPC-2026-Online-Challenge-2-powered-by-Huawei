@@ -66,3 +66,7 @@ python -B AutoCP/experiments/core13/stats.py NEW_TAGvsv7_1 NEW_TAGvsv5
 - 在同一组 `.1.out` 上，`basintest.cpp`（2047）用多支保留代表，`vactest.cpp`（4095）允许一个待修复空位持续在路线内传递。`shadow.py TAG` 生成 Q9 的双臂响应估值器（255）；模式 0 是一般分岔搜索，1/3/5 增加响应计算但不改变队列，2/4/6 成对使用新估值和新欠边决策，7 仅改根的估值。指标为树、展开、响应组数、候选数、响应优于原始数、响应新纪录数、事后换首选能改进数、且超过根响应数、留有新欠边数、换首选最大增量之和及同时超过根响应的增量之和。
 - `reactor.py NAME SEED` 新增潜在角色、成组奖励、稀有强弧、极端价格的自造压力图。`checkpoints.py LOG NAME --version v14` 记录阶段。`necktest.cpp` 测顶层边权断层的前缀搜索，`weldtest.cpp`（15）比较行列最少选择优先的收缩法。`microheat.py TAG`（1023）测使用残差尺度重标温度、价格和信用，输入可用上述热身终点。
 - `carry.py NAME 18`：整段跨步携带的精确切线上界，分别在 `scope9`、`ridgeStage13b`、`poolStage14` 的若干阶段做检查；`checkcarry.cpp` 从头完整重算每条可能块长序列，包括每步真实窗口和先后检查，用于核验。
+- `clockduel.py LOG v14 v12_2 --time .33 .60`：按比例缩短两套原始源码的整个搜索预算，仍以原 `duel.py` 官方评分核对。处理器差异会影响迭代数量；没有从初测获取原始输入或处理器速度。
+- `explore.py`、`remap.py`、`liquid.py` 各接一个输出名，生成的程序配合 `tail.py --modes 1023`。分别检验「已选有向弧的访问次数和正闭合回报」「按三条旧弧的尾或头记忆的两位搭档」「近期路线上计入位置变化的熵正则匹配价格」。`fields.py` 配 `--modes 16383` 测临时改变费用和风险方向、修改起始接缝的统一价格。全部对照为 V14 受控短攻。
+- `longring.py NAME`：固定强解，使用所有切口，要求五或七切的单个交替环里除一条外所有新弧均按某种指标入围。原图有向边的二维前缀和用来检查移动后相对顺序反转的区段之间是否有依赖。搜索仅是稀疏子集，不是全五切上界。
+- `flight.py TAG` 接入 `build/cf2291/relay13/candidateA5.cpp` 中的 `compass` 与 `wing`，先检查 SHA，再做共享热身起点的分时消融，`tail.py --modes 3583 --duration 2.34`。`wingbuild.py TAG` 将改动放在非宽反链且预算压力较低的 V12.2 分支上，另可用 `--base v14`。
