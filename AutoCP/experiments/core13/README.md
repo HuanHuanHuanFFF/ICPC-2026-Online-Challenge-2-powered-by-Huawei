@@ -90,3 +90,5 @@ python -B AutoCP/experiments/core13/stats.py NEW_TAGvsv7_1 NEW_TAGvsv5
 - `directions.py NAME --base v19` 是 Flame B6 格点提名的历史整程消融；`estuary.py NAME migration SEED` 或 `interaction` 用三套生成器构造两种预定分层。`externale.py` 也支持 `--module blankF13`、`--module blankG13`。这些独立模块从同一条已完成路线起跑，测的是额外时间内的剩余收益。
 - **历史 V19/V20 仅用于复核实验，不提交。** `pinlimit.py LOG` 核验余集容量与同指纹不同状态的回归例；用 `checkpins.py LOG --anchors` 在实际命中门控的 10 图各走 3/5 趟，比较独立对象和精简特化版。修正 `blankF13/portals.hpp` 后，`pinshare.py v21 --base v18 --compete` 接 `pack.py v21 v21_1`。`headlands.py` 传给 `islands.py` 的种子另与间隔拼接，4 个间隔使用不同底图。
 - `jointprice.py NAME 600` 复现 Q15 两条付费弧的联合附加费：先小规模穷举对照，然后对 `seedEdge17` 中 12 个 `.1.out` 运行原树的受控短程采样。`jointstats.py NAME` 使用 NumPy，留一底图交叉评估根内二选一；单弧与双弧敏感度不进入真实求解器。
+- `decoy.py LOG` 枚举 43 个任务、3 组自由槽的同起点反例；`afford.py LOG` 加一条针对回到参考前缀时刻的费用判断。`arrears.py LOG mix cluster sparse chains` 在极限预算开发集上测试先求可行：0 保持原流程，1 至 4 在每轮原救援未果后加入以降费为目标的余集搜索。
+- `gate21.py REPORT...` 检查 V21 开局、连续、固定位置三类分支，有交叠时单列。`junction.py NAME SEED` 取四种非宽图并在生成过程中以 1.8% 概率固定位置。`quiet.py 21 SEED` 是冻结后的单工作线程 6 图×4，对 V17，附带记录每次程序执行和评分器验收期间的系统负载，保存在 `holdQuiet21/load.csv`。`finalaudit.py` 合并统计七组 V21 报告，`--merge` 还核对分批重评分表和输入独立性，可针对已合并的文件重新验证。
