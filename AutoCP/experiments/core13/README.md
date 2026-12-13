@@ -94,6 +94,7 @@ python -B AutoCP/experiments/core13/stats.py NEW_TAGvsv7_1 NEW_TAGvsv5
 - `gate21.py REPORT...` 检查 V21 开局、连续、固定位置三类分支，有交叠时单列。`junction.py NAME SEED` 取四种非宽图并在生成过程中以 1.8% 概率固定位置。`quiet.py 21 SEED` 是冻结后的单工作线程 6 图×4，对 V17，附带记录每次程序执行和评分器验收期间的系统负载，保存在 `holdQuiet21/load.csv`。`finalaudit.py` 合并统计七组 V21 报告，`--merge` 还核对分批重评分表和输入独立性，可针对已合并的文件重新验证。
 - `quiet.py 21L 1967939` 是主批结束后的较低负载复查。`prism.py NAME SEED` 为最后的交接 A7 构造六张高收益弧稀少的开阔图、两张均匀弧对照图。A7 的独立源码及消融报告在 `build/cf2291/relay13/`，不作为可直接提交版本。
 - `crossdual.py NAME` 使用 `crossdual.cpp`，每次投影 DP 只比原来多一位状态，用交叉任务相邻的必要条件在指派和投影之间传递非负价格。80 个小输入与全排列最优对照，再检查 `bufferDev17` 的 24 个开发终点。`tolltest.py NAME` 用 `seedEdge17` 热身后起点，给各分支相同 .61s，尝试只给欠边信用额外加价，不包括求解松弛的开销。
+- `tolltest.py NAME --charge` 对照时把非零模式的预处理计入原短攻预算，原 `mild` / `high` 列分别改为 7 轮、24 轮，两者使用同一强系数。`endpoints.py NEW_FILE.csv` 以原始输入与保存的每对输出独立复算约束并按对数平均分解终点质量、费用、风险差。`ledger.py` 另读旧档 `CF2291A_scores.csv`，交叉核实 V5/V6 两处重叠数据。
 
 ## 归档索引
 

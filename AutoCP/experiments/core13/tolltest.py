@@ -4,7 +4,7 @@ from assemble import replace,auto,raw
 from probe import work,score
 import csv,sys,subprocess as sp
 
-def code():
+def code(pay=False):
     src=(auto/'CF2291A_v21.cpp').read_text(encoding='utf8')
     src=src[:src.index('void optimizeRoute() {')]
     src=replace(src,'namespace defect {\nstruct Arc {',r'''namespace adjacent {
@@ -17,7 +17,7 @@ struct Arc {''')
         if(adjacent::rule)e.credit+=min(1.,adjacent::toll[x][y])*(adjacent::rule==1?.5:1.5);''')
     test=(work/'crossdual.cpp').read_text(encoding='utf8')
     test=test[test.index('namespace adjacent {'):test.index('int main(')]
-    return src+test+r'''
+    program=src+test+r'''
 int main(int,char**argv){
     readInput();prepare();Route initial;
     ifstream f(argv[1]);for(int i=1;i<=n;++i)f>>initial.a[i];
@@ -41,10 +41,21 @@ int main(int,char**argv){
     }
 }
 '''
+    if pay:
+        program=replace(program,'    adjacent::run(24,.18);','')
+        program=replace(program,'        defect::orbit(elapsed()+.61,width);',r'''        double end=elapsed()+.61;
+        if(mode){
+            memset(adjacent::toll,0,sizeof adjacent::toll);
+            adjacent::run(mode==1?7:24,.18);
+            adjacent::rule=2;
+        }
+        cout<<"spend "<<mode<<" "<<elapsed()-(end-.61)<<"\n";
+        defect::orbit(end,width);''')
+    return program
 if __name__=='__main__':
     dest=raw/sys.argv[1];dest.mkdir()
     src=dest/'test.cpp';exe=dest/'test.exe'
-    src.write_text(code(),encoding='utf8')
+    src.write_text(code('--charge' in sys.argv),encoding='utf8')
     sp.run(['g++','-std=gnu++23','-O2',src,'-o',exe],check=True)
     total=[0.]*3
     with (dest/'results.csv').open('x',newline='')as f:
