@@ -58,3 +58,6 @@ python -B AutoCP/experiments/core13/stats.py NEW_TAGvsv7_1 NEW_TAGvsv5
 - `harvest.py`、`twostar.py`、`springs.py`、`memory.py` 接生成名，用 `tail.py` 作分叉。依次是同轨迹上局部纪录合并、双臂既可闭合也可继续欠边分岔、临时位置力、已走过的宏动作在未来路线上的重放。`macrostat.py LOG` 按净换边数统计匹配/合法/翻号/纪录。`liftwarm.py`、`hotmix.py` 只测热身，接 `tail.py` 时选择双向束之后的共同起点。`warmbuild.py NAME 48` 将追踪弱接缝的热身移入 V12.2。
 - `braidbuild.py NAME --mode 5` 将热身时每 128 次的 8 棵欠边树直接嵌入 V12.2。`mixprobe.py TAG` 从同一双向束终点分叉，各支用同样时长完成热身、分岔、短攻。`hotstats.py LOG` 读取阶段指标，层间差用 `expm1` 转回分数。`slick.py TAG` 比较删去重复校验、先筛选再随机扰动；`-DSLICK_CHECK` 逐步验证跳过的前提。
 - `consensus.py NAME 16` 对 `far12`、`scope9` 中延时求出的可行路线估计全局上界。每个任务对的先后符号出现在两个任务的入弧和出弧中，共四次；可行解上四者必须一致。给不同副本不同价格，每次求一次最小费用指派，沿对偶次梯度更新；任一轮给出的界都有效。复杂度 `O(轮数·n³)`，仅用于离线观察。
+- `consensus.py NAME chain` 用双向链投影计算每个任务插入另一条链各个空位的最低损失。相邻两任务对任意第三条链的空位必须相同。`alignlab.py` 从独立构造开始测指派定价的效果，`alignbuild.py` 生成正式流程对照。`gate13.py` 在核验报告输入 SHA 后重算 V13 热身的必要条件。
+- `avalanche.cpp`、`umbrellatest.cpp` 是 `tail.py` 的入口，建议 `--modes 1023`、`--modes 8191`，从已确认的同一主搜索终点开始。前者禁复原已经拆掉的原接缝，后者反馈控制与短攻起点的后继差异数，再无偏地修补。`avabuild.py`、`shellbuild.py` 分别生成候选。`softgate.py` 试移掉一条先后关系或放开一个位置窗，暂态要付额外价格，记优仍须真实合法。
+- `flowmeter.py LOG 'bench0-*.in' 'core13/ridgeDev/*.in'` 后用 `flowreport.py LOG` 查看 V13 各阶段动态统计。短攻每轮的时钟独立，只看累计贡献，不能用不同短攻的第一、最后一帧估计因果。
