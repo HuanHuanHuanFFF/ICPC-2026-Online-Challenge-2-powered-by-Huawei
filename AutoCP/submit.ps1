@@ -56,6 +56,17 @@ function SwitchEditor($page, $toggle, $desired) {
     } while ($timer.Elapsed.TotalSeconds -lt 4)
     throw 'Timed out switching the Codeforces editor.'
 }
+function WaitEditorControl($page, $id) {
+    # The accessible document may appear before the editor controls.
+    $timer = [Diagnostics.Stopwatch]::StartNew()
+    do {
+        if ((ValueOf (GetPage)) -cne "$base/submit") { throw 'Submission page changed during initialization.' }
+        $item = ById $page $id
+        if ($item -and $item.Current.IsEnabled) { return $item }
+        Start-Sleep -Milliseconds 120
+    } while ($timer.Elapsed.TotalSeconds -lt 6)
+    throw "Editor control not ready: $id"
+}
 function GetPage {
     if ($window.Current.ProcessId -ne $target.process) { throw 'Dedicated window changed.' }
     $window.FindFirst($desc, (Kind Document))
@@ -166,13 +177,13 @@ try {
     Follow $my "$base/submit"
     $page = WaitPage "$base/submit"
     $null = CheckForm $page
-    $toggle = (ById $page 'toggleEditorCheckbox').GetCurrentPattern([TogglePattern]::Pattern)
+    $toggle = (WaitEditorControl $page 'toggleEditorCheckbox').GetCurrentPattern([TogglePattern]::Pattern)
     $restore = $toggle.Current.ToggleState -eq [ToggleState]::Off
     $written = $false
     $sent = $false
     try {
         if ($restore) { SwitchEditor $page $toggle ([ToggleState]::On) }
-        $field = ById $page 'sourceCodeTextarea'
+        $field = WaitEditorControl $page 'sourceCodeTextarea'
         if (!(EditorMatches $field '')) { throw 'Source editor not empty.' }
         WriteEditor $field $code
         $written = $true
