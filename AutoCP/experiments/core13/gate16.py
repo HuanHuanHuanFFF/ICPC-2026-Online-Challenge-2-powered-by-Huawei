@@ -29,7 +29,7 @@ def rows(d,exe):
             name=row['case']
             assert name==meta['cases'][i]
             paths=[build,build/'slot13',build/'rescue13',root/'pin123',root/'dev',root/'ridgeDev']
-            paths+=list(root.glob('hold*'))+list(root.glob('ridgeHold*'))+list(root.glob('forestHold*'))
+            paths+=list(root.glob('hold*'))+list(root.glob('ridgeHold*'))+list(root.glob('forestHold*'))+list(root.glob('pinHold*'))
             source=next(loc/name for loc in paths if (loc/name).is_file() and
                         hashlib.sha256((loc/name).read_bytes()).hexdigest()==hashes['cases'][i])
             with source.open('rb')as f:

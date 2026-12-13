@@ -1,12 +1,12 @@
 # CF2291A：Multi-Agent Collaboration Routing 研究复盘
 
-题目：[Multi-Agent Collaboration Routing](https://codeforces.com/contest/2291/problem/A)，ICPC 2026 Online Challenge 2 powered by Huawei。本文可以单独阅读。若另附源码，优先看 `CF2291A_v5.cpp` 与 `CF2291A_v6.cpp`。文末有逐点表、代码索引和可直接交给下一位 AI 的分析任务。
+题目：[Multi-Agent Collaboration Routing](https://codeforces.com/contest/2291/problem/A)，ICPC 2026 Online Challenge 2 powered by Huawei。当前正式成绩、逐点差及实交源码见[成绩核对表](CF2291A_RESULTS.md)，当前算法与回滚选择见[研究账本](CF2291A_STATE.md)。
 
 ## 0. 阅读入口
 
 **12 月 13 日研究已恢复。** 当前提交选择、榜单与时间见[研究账本](CF2291A_STATE.md)，V5 起的补充逐点成绩见[续表](CF2291A_online.csv)，本轮算法与验证见[第 14 节](#14-双侧接缝与按需防线)。下述 V1～V6 记录保留当时证据边界。
 
-- **当前目标：尽可能提高官方总分，冲击终测前 16 名。** 线上历史最高 V5，900.868 分；最近一次正分提交为 [V5 注释副本 401917634](https://codeforces.com/contest/2291/submission/401917634)，900.245 分。V5 是比较基线，不等于已证明终测期望最高的版本。原 1000 分是挑战目标，不是固定门槛。允许收益集中在少数场景。
+- **研究目标：最大化终测期望总分，争取夺冠，前 16 为阶段目标。** 本轮开始前线上历史最高 V5，900.868 分；当时最后正分为 [V5 注释副本 401917634](https://codeforces.com/contest/2291/submission/401917634)，900.245 分。V5 是固定比较基线。1000 分是挑战目标，允许收益集中在少数场景。
 - **审计后补记（不计入下文原八次对照）**：`CF2291A_v5_1.cpp` 仅将 V5 第 1451 行注释的“用”换成“按”。官方 API 核实 25 点通过，最高耗时 4171 ms。较 V6 高 1.039 分，较原 V5 低 0.623 分，属于相同算法的重跑记录。
 - V6 后曾暂停研究并做[独立审计](#12-独立审计与验证优先级)。当时的审计本身没有改动提交程序或产生新线上成绩。
 - V1 首次 883.184 → V5 900.868，净增 **17.684**。最大的一次跃升是 V3 → V4 的 **+9.633**，23 点涨、2 点平。它同时改了读入、退火邻域、重连和时间分配，不能把 9.633 全算在某一项上。

@@ -26,7 +26,7 @@ def packed(data, version):
         data=('\n'.join(lines)+'\n').encode()
     return data
 
-def shorten(data,limit=65200,compact=False):
+def shorten(data,limit=65200,compact=False,single=False):
     """Use preprocessor aliases only if needed. The original identifier,
     not a new mangled name, is emitted by the C++ preprocessor."""
     if len(data)+data.count(b'\n')<=limit:return data
@@ -43,8 +43,17 @@ def shorten(data,limit=65200,compact=False):
     names=iter(x for x in spare if x not in counts)
     aliases={}
     size=len(data)+data.count(b'\n')
+    if single:
+        # Only unused, ordinary letters. Never change a directive, a string
+        # or a character literal. Compile and compare full assembly as usual.
+        unused=[c for c in 'EFGJQRSTUVXYZ' if c not in counts]
+        for x,name in zip((x for x,_ in counts.most_common() if len(x)>width),unused):
+            if size<=limit:break
+            aliases[x]=name
+            size-=(len(x)-1)*counts[x]-(len(x)+12)
     for x in candidates:
         if size<=limit:break
+        if x in aliases:continue
         saving=(len(x)-width)*counts[x]-(len(x)+11+width)
         if saving<=0:continue
         aliases[x]=next(names)
@@ -65,6 +74,7 @@ if __name__=='__main__':
         data=result
         result=shorten(data)
         if len(result)+result.count(b'\n')>65535:result=shorten(data,compact=True)
+        if len(result)+result.count(b'\n')>65535:result=shorten(data,compact=True,single=True)
     print(len(result),'bytes',flush=True)
     assert len(result)+result.count(b'\n')<=65535
     for level in ('-O2',):
