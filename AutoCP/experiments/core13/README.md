@@ -61,3 +61,5 @@ python -B AutoCP/experiments/core13/stats.py NEW_TAGvsv7_1 NEW_TAGvsv5
 - `consensus.py NAME chain` 用双向链投影计算每个任务插入另一条链各个空位的最低损失。相邻两任务对任意第三条链的空位必须相同。`alignlab.py` 从独立构造开始测指派定价的效果，`alignbuild.py` 生成正式流程对照。`gate13.py` 在核验报告输入 SHA 后重算 V13 热身的必要条件。
 - `avalanche.cpp`、`umbrellatest.cpp` 是 `tail.py` 的入口，建议 `--modes 1023`、`--modes 8191`，从已确认的同一主搜索终点开始。前者禁复原已经拆掉的原接缝，后者反馈控制与短攻起点的后继差异数，再无偏地修补。`avabuild.py`、`shellbuild.py` 分别生成候选。`softgate.py` 试移掉一条先后关系或放开一个位置窗，暂态要付额外价格，记优仍须真实合法。
 - `flowmeter.py LOG 'bench0-*.in' 'core13/ridgeDev/*.in'` 后用 `flowreport.py LOG` 查看 V13 各阶段动态统计。短攻每轮的时钟独立，只看累计贡献，不能用不同短攻的第一、最后一帧估计因果。
+- `shellbuild.py NAME --early --compete`：V14。允许交替热身时，热身后直接从纪录解开始受控距离短攻；其他非紧预算分支先保留完整分岔搜索。`pack.py v14 v14_1` 独立检查原文件与精简文件的汇编。
+- `coarse.py TAG` 在固定的一组切口尾任务坐标上搜索。生成的绝对路径传入 `tail.py`，`--modes 2047`，用 `ridgeStage13b` 的 `.2.out`。`dwelltest.cpp` 测滚动频率惩罚，`--modes 8191`。`rays.py TAG` 将付费两条弧连成定向三角形再试闭合，替换部分单欠边搜索；生成的文件同样用 `tail.py`，`--modes 1023`。后二者使用 `--source-dir build/cf2291/core13/ridgeStage13b --route-suffix .1.out --input-dir build/cf2291/core13/ridgeDev`。

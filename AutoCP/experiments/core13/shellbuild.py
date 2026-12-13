@@ -3,7 +3,7 @@ from assemble import auto,replace,raw,header
 from pack import packed
 import argparse
 
-def build(s,goal,hot,hold,whole=False):
+def build(s,goal,hot,hold,whole=False,early=False):
     h=header('core13/umbrella.hpp')
     h=h[h.index('void run(double until,int width,int mode)'):h.index('        if(bestValue>first+1.e-13)')]
     h=replace(h,'void run(double until,int width,int mode)','void orbit(double until,int width)')
@@ -33,8 +33,13 @@ def build(s,goal,hot,hold,whole=False):
 '''+h+'\n'+s[b:]
     s=replace(s,'    if(!tight)defect::surge(until(width?.876:.948),width);',
               '    if(!tight)defect::orbit(until(width?.876:.948),width);')
-    if whole:
-        s=replace(s,'    if(tight){flex=true;','    if(!tight){}else if(tight){flex=true;')
+    if whole or early:
+        cond='false' if whole else 'pins || chainPath::chains.size()<=.15*n'
+        s=replace(s,'''    else if(broad || width)defect::campaign(until(routeEnd),width);
+    else defect::tide(until(routeEnd),width);''',f'''    else if({cond}){{
+        if(broad || width)defect::campaign(until(routeEnd),width);
+        else defect::tide(until(routeEnd),width);
+    }}''')
     return s
 
 if __name__=='__main__':
@@ -45,7 +50,12 @@ if __name__=='__main__':
     p.add_argument('--hold',type=float,default=.59)
     p.add_argument('--base',default='v13')
     p.add_argument('--whole',action='store_true')
+    p.add_argument('--early',action='store_true')
+    p.add_argument('--compete',action='store_true')
     a=p.parse_args()
-    s=build((auto/('CF2291A_'+a.base+'.cpp')).read_text(encoding='utf8'),a.goal,a.heat,a.hold,a.whole)
-    with (raw/(a.name+'.cpp')).open('x',encoding='utf8')as f:f.write(s)
+    s=build((auto/('CF2291A_'+a.base+'.cpp')).read_text(encoding='utf8'),a.goal,a.heat,a.hold,a.whole,a.early)
+    if a.compete:
+        s='// CF2291A - '+a.name.upper()+' - search at controlled successor distance\n'+s.split('\n',1)[1]
+    dest=auto/('CF2291A_'+a.name+'.cpp') if a.compete else raw/(a.name+'.cpp')
+    with dest.open('xb')as f:f.write(s.encode())
     print(len(packed(s,a.name)))
