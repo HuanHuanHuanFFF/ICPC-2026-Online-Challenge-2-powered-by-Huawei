@@ -10,6 +10,7 @@ def main():
     p.add_argument('--bank',default='liquidDev16')
     p.add_argument('--series',default='base')
     p.add_argument('--repeat',type=int,default=0)
+    p.add_argument('--module',choices=['blankE13','blankF13'],default='blankE13')
     a=p.parse_args()
     log=root/a.report
     log.mkdir()
@@ -18,7 +19,7 @@ def main():
     hashes=json.loads((bank/'hashes.json').read_text())['cases']
     e=log/'e13.exe'
     ref=log/'orb.exe'
-    for source,exe in [(work.parent/'blankE13/main.cpp',e),(work/'shuttletest.cpp',ref)]:
+    for source,exe in [(work.parent/a.module/'main.cpp',e),(work/'shuttletest.cpp',ref)]:
         sp.run(['g++','-std=gnu++23','-O2',source,'-o',exe],check=True)
     env={k:v for k,v in os.environ.items()if k not in
          'EP DEP TT KK WW PACK JOIN HAUL E13_RIBBON'.split()}
@@ -35,7 +36,9 @@ def main():
             vals=[0.]*2;dt=[0.]*2
             for j in [i%2,1-i%2]:
                 output=log/f'{i}-{j}.out'
-                cmd=[e,src,str(a.length)] if j else [ref,src,str(a.length),'1']
+                # F subtracts 56ms from the argument and starts its clock before
+                # reading; compensate the explicit reservation in this diagnostic.
+                cmd=[e,src,str(a.length+(.056 if a.module=='blankF13' else 0.))] if j else [ref,src,str(a.length),'1']
                 with inp.open('rb')as f,output.open('wb')as out,output.with_suffix('.err').open('wb')as err:
                     start=time.perf_counter()
                     sp.run(cmd,stdin=f,stdout=out,stderr=err,env=env,timeout=a.length+6,check=True)
@@ -44,5 +47,5 @@ def main():
                 totals[j]+=vals[j]
             w.writerow([case,b,*vals,vals[1]-vals[0],*dt]);fo.flush()
             print(case,*[round(t,5)for t in vals],flush=True)
-        print('orbit, E:',totals)
+        print('orbit,',a.module,totals)
 if __name__=='__main__':main()

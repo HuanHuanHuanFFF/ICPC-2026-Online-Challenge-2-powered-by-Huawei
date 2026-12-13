@@ -26,7 +26,7 @@ def packed(data, version):
         data=('\n'.join(lines)+'\n').encode()
     return data
 
-def shorten(data,limit=65200):
+def shorten(data,limit=65200,compact=False):
     """Use preprocessor aliases only if needed. The original identifier,
     not a new mangled name, is emitted by the C++ preprocessor."""
     if len(data)+data.count(b'\n')<=limit:return data
@@ -37,14 +37,15 @@ def shorten(data,limit=65200):
     # sources use ordinary literals. No stringification in generated code.
     pat=re.compile(r'''^#.*$|"(?:[^"\\]|\\.)*"|'(?:[^'\\]|\\.)*'|\b[a-zA-Z_]\w*\b''',re.M)
     counts=Counter(m.group() for m in pat.finditer(body) if m.group()[0].isalpha())
-    candidates=sorted(counts,key=lambda i:(-(len(i)-3)*(counts[i]-1),i))
-    spare=(f'z{c}{j}' for c in 'QJXZKWVUYP' for j in '0123456789abcdefghijklmnopqrstuvwxyz')
+    width=2 if compact else 3
+    candidates=sorted(counts,key=lambda i:(-(len(i)-width)*(counts[i]-1),i))
+    spare=((('' if compact else 'z')+c+j) for c in 'QJXZKWVUYPGNFTH' for j in '0123456789abcdefghijklmnopqrstuvwxyz')
     names=iter(x for x in spare if x not in counts)
     aliases={}
     size=len(data)+data.count(b'\n')
     for x in candidates:
         if size<=limit:break
-        saving=(len(x)-3)*counts[x]-(len(x)+14)
+        saving=(len(x)-width)*counts[x]-(len(x)+11+width)
         if saving<=0:continue
         aliases[x]=next(names)
         size-=saving
@@ -60,7 +61,10 @@ if __name__=='__main__':
     source=(auto/('CF2291A_'+sys.argv[1]+'.cpp')).read_text(encoding='utf-8')
     path=auto/('CF2291A_'+sys.argv[2]+'.cpp')
     result=packed(source,sys.argv[2])
-    if len(result)+result.count(b'\n')>65535:result=shorten(result)
+    if len(result)+result.count(b'\n')>65535:
+        data=result
+        result=shorten(data)
+        if len(result)+result.count(b'\n')>65535:result=shorten(data,compact=True)
     print(len(result),'bytes',flush=True)
     assert len(result)+result.count(b'\n')<=65535
     for level in ('-O2',):
