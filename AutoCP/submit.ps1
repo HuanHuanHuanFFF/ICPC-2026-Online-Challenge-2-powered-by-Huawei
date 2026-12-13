@@ -165,6 +165,9 @@ $file = Get-Item -LiteralPath $Source
 if ($file.DirectoryName -ne $PSScriptRoot -or $file.Name -notmatch '^CF2291A(_v\d+(_\d+)*)?\.cpp$') {
     throw 'Expected a versioned CF2291A C++ file directly under AutoCP.'
 }
+if ($file.Name -match '^CF2291A_v(19|20)(_1)?\.cpp$') {
+    throw 'Archived experiment: remainder grouping is unsafe. See CF2291A_REVIEW.md section 27.1.'
+}
 $hash = (Get-FileHash -LiteralPath $file.FullName -Algorithm SHA256).Hash
 $code = Normalize ([IO.File]::ReadAllText($file.FullName, [Text.UTF8Encoding]::new($false, $true)))
 if ([string]::IsNullOrWhiteSpace($code) -or $code.Contains([char]0)) { throw 'Invalid source.' }

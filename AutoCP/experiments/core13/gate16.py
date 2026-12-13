@@ -28,7 +28,7 @@ def rows(d,exe):
         for i,row in enumerate(csv.DictReader(f)):
             name=row['case']
             assert name==meta['cases'][i]
-            paths=[build,build/'slot13',build/'rescue13',root/'pin123',root/'dev',root/'ridgeDev']
+            paths=[build,build/'slot13',build/'rescue13',root/'pin123',root/'dev',root/'ridgeDev',root/'checkLimit21']
             paths+=list(root.glob('hold*'))+list(root.glob('ridgeHold*'))+list(root.glob('forestHold*'))+list(root.glob('pinHold*'))
             source=next(loc/name for loc in paths if (loc/name).is_file() and
                         hashlib.sha256((loc/name).read_bytes()).hexdigest()==hashes['cases'][i])

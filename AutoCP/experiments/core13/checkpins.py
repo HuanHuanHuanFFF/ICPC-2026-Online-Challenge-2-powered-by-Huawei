@@ -4,7 +4,7 @@ from assemble import raw,replace
 from pathprobe import prefix
 from portalbuild import layer
 from pinshare import slim
-import subprocess as sp,sys,csv
+import subprocess as sp,sys,csv,json
 from probe import score
 
 def code():
@@ -32,11 +32,21 @@ int main(int,char **argv){
 if __name__=='__main__':
     d=raw/sys.argv[1];d.mkdir()
     src=d/'verify.cpp';exe=d/'verify.exe'
-    src.write_text(code(),encoding='utf8')
+    text=code()
+    active='--anchors' in sys.argv
+    if active:
+        text=replace(text,'for(bound=1;bound<=2;++bound)','for(bound=3;bound<=5;bound+=2)')
+    src.write_text(text,encoding='utf8')
     sp.run(['g++','-std=gnu++23','-O2','-D_GLIBCXX_ASSERTIONS','-ftrapv',src,'-o',exe],check=True)
     items=[]
-    for loc,pat,inp in [('seedEdge17','*.0.out',raw/'ridgeDev'),('scope9','*.0.2.out',raw.parent)]:
-        for r in sorted((raw/loc).glob(pat)):items.append((r,inp/(r.name.split('.')[0]+'.in')))
+    if active:
+        log=raw/'pinProbeF'
+        for i,name in enumerate(json.loads((log/'run.json').read_text())['cases']):
+            inp=next(b/name for b in (raw/'pinBufferDev',raw.parent,raw/'pin123') if (b/name).exists())
+            items.append((log/f'{i}-0.base.out',inp))
+    else:
+        for loc,pat,inp in [('seedEdge17','*.0.out',raw/'ridgeDev'),('scope9','*.0.2.out',raw.parent)]:
+            for r in sorted((raw/loc).glob(pat)):items.append((r,inp/(r.name.split('.')[0]+'.in')))
     with (d/'runs.csv').open('x',newline='')as f:
         w=csv.writer(f)
         wins=0
@@ -50,6 +60,6 @@ if __name__=='__main__':
                 delta=score(inp,path)-v0
                 assert delta>=-1.e-8
                 wins+=delta>1.e-8
-                w.writerow([inp.stem,j+1,delta])
+                w.writerow([inp.stem,3+2*j if active else j+1,delta])
             f.flush()
     print(len(items),'two depths',wins,'strict gains')

@@ -14,7 +14,7 @@ def slim():
     a=a[:a.index('    vector<Fwd>')]+a[a.index('    vector<Mask>'):]
     a=a[:a.index('    Portals(const Problem')]+a[a.index('    void init()'):]
     a=a[:a.index('    // Sum signed inversions')]+a[a.index('    void propose'):]
-    a=a[:a.index('        if(bridge&&step>0)')]+a[a.index('        M hash=0;'):]
+    a=a[:a.index('        if(bridge&&step>0)')]+a[a.index('        Mask orig{};'):]
     a=a[:a.index('        ++stats.tried;')]+'''        if(!finish)return 0;
         Route candidate=::best;
         for(int t=finish;t>=1;--t){

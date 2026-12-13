@@ -1,5 +1,6 @@
 #pragma once
 #include "base.hpp"
+#include <cstring>
 
 namespace blankf13 {
 // Sparse out-of-order buffer. Limit the number of simultaneously delayed jobs
@@ -137,7 +138,7 @@ struct Portals {
         if(bridge&&step>0){ front.resize(size_t(width)*n);fill_n(counts,n+1,0); }
         int frontId=-1;
         pairs=0;
-        M hash=0;Mask orig{};
+        Mask orig{};
         for(int i=1;i<=n;++i) orig.flip(i);
         rem[0]=orig;
         cur[0]={0,0,0,0,0,0};
@@ -146,7 +147,6 @@ struct Portals {
         for(int t=1;t<=n;++t){
             if(Clock::now()>=until) break;
             int nc=0,keep=-1;
-            hash^=id[t];
             for(int j=t;j<=n;++j){
                 float price=shift[t][j];
                 bonus[j]=max(-12.f,price)*.8f+float(j-t)*.025f;
@@ -154,7 +154,10 @@ struct Portals {
             for(int i=0;i<live;++i) propose(cur[i].last,t);
             for(int start=0,end;start<live;start=end){
                 end=start+1;
-                while(end<live&&cur[start].hash==cur[end].hash) ++end;
+                // Sort by fingerprint, but choose a parent only from nodes
+                // with exactly the same remainder. The cap relies on this.
+                while(end<live&&cur[start].hash==cur[end].hash&&
+                      !memcmp(rem[start].a,rem[end].a,sizeof rem[start].a)) ++end;
                 ++stats.groups;
                 auto &r=rem[start];
                 int diff[2*H+1],so[2*H+1],sp[2*H+1],num=0,forced=0;
@@ -186,7 +189,7 @@ struct Portals {
                     while(diff[at]<j) ++at;
                     g+=shift[t][j]+float(mult*(I(o[j])*sp[at]-I(p[j])*so[at]));
                     M code=cur[start].hash^id[j];
-                    if(code==hash){
+                    if(h==0){
                         float f=g+edge[j][t+1];
                         if(f<best) best=f,finish=t,last=j,par=k,frontId=-1;
                         if(j==t) keep=nc;

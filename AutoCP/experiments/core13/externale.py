@@ -1,4 +1,4 @@
-"""Evaluate E on a different bank of finished, scored development routes."""
+"""Evaluate E/F/G on a different bank of finished, scored development routes."""
 from probe import build,root,work,score
 from pathlib import Path
 import argparse,csv,subprocess as sp,os,time,json,hashlib
@@ -10,7 +10,7 @@ def main():
     p.add_argument('--bank',default='liquidDev16')
     p.add_argument('--series',default='base')
     p.add_argument('--repeat',type=int,default=0)
-    p.add_argument('--module',choices=['blankE13','blankF13'],default='blankE13')
+    p.add_argument('--module',choices=['blankE13','blankF13','blankG13'],default='blankE13')
     a=p.parse_args()
     log=root/a.report
     log.mkdir()
@@ -19,10 +19,11 @@ def main():
     hashes=json.loads((bank/'hashes.json').read_text())['cases']
     e=log/'e13.exe'
     ref=log/'orb.exe'
-    for source,exe in [(work.parent/a.module/'main.cpp',e),(work/'shuttletest.cpp',ref)]:
+    mainfile='relay.cpp' if a.module=='blankG13' else 'main.cpp'
+    for source,exe in [(work.parent/a.module/mainfile,e),(work/'shuttletest.cpp',ref)]:
         sp.run(['g++','-std=gnu++23','-O2',source,'-o',exe],check=True)
     env={k:v for k,v in os.environ.items()if k not in
-         'EP DEP TT KK WW PACK JOIN HAUL E13_RIBBON'.split()}
+         'EP DEP TT KK WW PACK JOIN HAUL E13_RIBBON HEAT WIDTH AMP DEPTH BAL BS BEAM LEN ORPHAN JITTER'.split()}
     env['TRACE']='1'
     with (log/'results.csv').open('w',newline='')as fo:
         w=csv.writer(fo)

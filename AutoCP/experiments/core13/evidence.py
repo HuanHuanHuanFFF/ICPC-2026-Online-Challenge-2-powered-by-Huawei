@@ -23,7 +23,7 @@ def inspect(tag,rescore):
     assert len(cases)==summary['cases'] and reps in (2,4)
     assert len(pairs)==len(cases)*reps
     assert hashes['cases'] and len(hashes['cases'])==len(cases)
-    basefiles=[build,build/'rescue13',build/'slot13',root/'pin123']
+    basefiles=[build,build/'rescue13',build/'slot13',root/'pin123',root/'checkLimit21']
     for name in ('hold*','ridgeHold*','forestHold*','pin*','open*'):
         basefiles.extend(p for p in root.glob(name)if p.is_dir())
     for i,b in enumerate(cases):
