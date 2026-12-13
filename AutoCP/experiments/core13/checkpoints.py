@@ -17,7 +17,10 @@ void logStage(int step) {
 void optimizeRoute() {''')
     s=replace(s,'    // 用预处理后仍可能相邻的有向边比例分配各阶段时间。',
                  '    logStage(0);\n    // 用预处理后仍可能相邻的有向边比例分配各阶段时间。')
-    s=replace(s,'    bool broad=open>.85','    logStage(1);\n    bool broad=open>.85')
+    if s.index('    bool broad=open>.85')<s.index('    if(!tight && !pins) twin::run(end);'):
+        s=replace(s,'    int width=policy.bridgeWidth;','    logStage(1);\n    int width=policy.bridgeWidth;')
+    else:
+        s=replace(s,'    bool broad=open>.85','    logStage(1);\n    bool broad=open>.85')
     s=replace(s,'    if(!tight)defect::surge','    logStage(2);\n    if(!tight)defect::surge')
     s=replace(s,'    slot13::tail(timeLimit);','    logStage(3);\n    slot13::tail(timeLimit);\n    logStage(4);')
     s=s[:s.index('    const auto &ans = best.cost <= budget ?')]+'''    return 0;
