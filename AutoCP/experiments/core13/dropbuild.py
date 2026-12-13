@@ -27,7 +27,11 @@ if __name__=='__main__':
     p.add_argument('name')
     p.add_argument('--period',type=int,default=15)
     p.add_argument('--base',default='v16')
+    p.add_argument('--compete',action='store_true')
     a=p.parse_args()
     s=change((auto/f'CF2291A_{a.base}.cpp').read_text(encoding='utf8'),a.period)
-    with (raw/(a.name+'.cpp')).open('xb') as f:f.write(s.encode())
+    dst=auto/f'CF2291A_{a.name}.cpp' if a.compete else raw/(a.name+'.cpp')
+    if a.compete:
+        s='// CF2291A - '+a.name.upper()+' - transport-aware entropic endpoint credits\n'+s.split('\n',1)[1]
+    with dst.open('xb') as f:f.write(s.encode())
     d=shorten(packed(s,a.name));print(len(d)+d.count(b'\n'))
