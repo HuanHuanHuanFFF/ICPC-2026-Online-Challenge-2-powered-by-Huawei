@@ -1,4 +1,16 @@
-# CF2291A — 12 月 13 日研究账本
+# CF2291A 研究账本
+
+## 12 月 14 日终选交接
+
+初测最高为 [V44.3](CF2291A_v44_3.cpp) **910.301**（[提交 402052595](https://codeforces.com/contest/2291/submission/402052595)），最后正分为 [V54.1](CF2291A_v54_1.cpp) **910.144**（[提交 402054423](https://codeforces.com/contest/2291/submission/402054423)）。两者分别记录，终测分数未知。09:27 复核[官方榜](https://codeforces.com/contest/2291/standings)为第 267 名，第一 914.895，第 16 名 913.985。初测最高比启动时提高 0.110，还差 3.684 进入前 16。
+
+本轮从 05:23 的本地快照 56dbb11 启动。共 45 次新提交，均已终判，逐次回执对应 [实交表](experiments/round14/submissions.csv) 和 [逐点表](experiments/round14/online.csv)。旧表最后两项在新表中作为历史对照。周额度从 41% 到终选后 5%，未付费、未重置。记录时间为北京时间。
+
+[选版与反证](experiments/round14/README.md) · [官方 KDA 启动及轮次](experiments/round14/official/README.md) · [EvoX 接入](experiments/evox/README.md) · [共享资料](experiments/round14/knowledge.md) · [历次成绩](CF2291A_RESULTS.md)
+
+本轮已收尾，无在途实验、未决提交或待发队列。只提交本地 Git，未推送。下方旧窗口、权限和交接均是历史记录。
+
+## 12 月 13 日历史账本
 
 窗口（UTC+8）：2026-12-13 03:52:36.1093551 → 11:52:36.1093551。主控授权独立研究、合规单账号 HuanF 提交、本地限定路径 commit；禁止 push。其他会话只做离线研究。GPT-6.3 Astra Max，网页只用专用 Edge 的 6 Pro。历史暂停指令由本轮授权取代。
 

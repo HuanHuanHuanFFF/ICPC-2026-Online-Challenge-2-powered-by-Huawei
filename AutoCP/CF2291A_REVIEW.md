@@ -1,12 +1,36 @@
 # CF2291A 研究复盘
 
+<!-- round14 -->
+## 12 月 14 日重建结果
+
+初测最高 [V44.3](https://codeforces.com/contest/2291/submission/402052595) **910.301**，最后正分 [V54.1](https://codeforces.com/contest/2291/submission/402054423) **910.144**。终测采用最后一次正分程序。
+
+[本轮实验与失败证据](experiments/round14/README.md) · [共享研究笔记](experiments/round14/knowledge.md) · [详细成绩](CF2291A_RESULTS.md)
+
+**终选依据**　[实交 V54.1](CF2291A_v54_1.cpp)保留[最高分 V44.3](CF2291A_v44_3.cpp)的常规搜索。在无内部固定位置、路径覆盖不超过 n/5 且预算有余量的图上，才使用分界两侧联合旋转。单独留出的 24 张合成图上，V54.1 两轮平均分差合计 +1.172，主要来自交错链。它在官方初测低 0.157，选择它是对同族新种子的判断，存在误判风险。若继续研究，先读[末次选版与局限](experiments/round14/README.md#末次选版与局限)。
+
+本轮将历史意见、局部研发、官方运行和线上回执分开记账。切换后的 KDA 从 [Humanize 官方入口](experiments/round14/official/README.md) 启动。EvoX 仍用原控制器，候选按整程序演化。首轮独立研究各只跑一次，之后交叉采用成果，不能据最终版本给两个框架排座次。
+
+|关键问题|发现与证据|
+|---|---|
+|从零重建有效吗|[V29](CF2291A_v29.cpp) 约 700 行，初测 910.288，超过启动时最高 910.191。打破早期平台靠禁止原路撤销、联合切口提名和端口定价。|
+|什么改变了可行性|[预算救援](experiments/round14/budget/README.md)允许两条各自超支的路径在低宽度位置包络中合成预算内解。V33 的极端图通过 12/24，V37 通过 24/24。|
+|哪项结构改进有直接贡献|[V44](CF2291A_v44.cpp)搜索两亲本共同偏序的下闭集，104 次直接刷新中 17 次超出双队首。独立 24 图双轮对 V37.1 多 0.509。|
+|为什么保留原有算法作比较|[选版诊断](experiments/round14/README.md#选版诊断与双侧旋转)中 V44 胜过 V29，仍输给历史 V21。去掉 V21 的链束后，前段差距依然存在。V54 据此重写双侧旋转。|
+|吞吐提高能带来多少分|同属 [EvoX 第六批](experiments/round14/e55/evolution.md)的 V44.3、V55 实交 910.301、908.954。后者局部展开更快，但减少了较远的搜索机会。|
+|哪些想法不宜再直接加码|[多组最小割](experiments/round14/knowledge.md)在 866 次完整搜索中未直接刷新。早分流和整条重启也缺乏可重复收益。|
+|下一步优先看什么|[逐点差距](experiments/round14/deficits.csv)和[本轮对照](experiments/round14/README.md)提示，最大收益常由一类图贡献。先在多个新种子上确定能产生有效分歧的条件，再决定是否占用整程时间。|
+
+### 此前复盘
+<!-- round14:end -->
+
 [题面](https://codeforces.com/contest/2291/problem/A) · [数学模型](review/foundations.md#1-题目与统一数学模型) · [V22 可读源码](CF2291A_v22.cpp) · [历次成绩](CF2291A_RESULTS.md) · [实验账本](CF2291A_STATE.md) · [下一轮设计](review/breadth.md#下一轮怎样扩大搜索广度)
 
 **目标是最大化终测期望总分，争取夺冠。** 前 16 名是阶段目标，1000 分是挑战目标。初测每个点在终测有四个同族、同规模的新种子，因此值得保留能稳定改善一类图的算法。
 
 **最值得复用的经验是让搜索有办法走过暂时变差的中间状态。** 12 月 13 日八小时研究中，V5 到 V21 初测提高 9.307 分。其中 V7 到 V10 连续三次改写搜索方式，合计提高 **7.578 分，占 81.4%**。下一轮优先找出旧搜索反复失败的局面，再用不同的状态表示尝试解决。
 
-> **12 月 14 日核对快照**　34 次提交中，[最高初测](https://codeforces.com/contest/2291/submission/401982984)为 **910.191**，[最后正分](https://codeforces.com/contest/2291/submission/401983746)为 **909.695**。按题面，终测采用最后一次正分提交。两份程序的版本归属未核实。历史账本按各自截止时间保存，重新选版前查[官方记录](https://codeforces.com/api/contest.status?contestId=2291&handle=HuanF&from=1&count=50)。此前的长跑与提交授权已结束。
+> **12 月 14 日启动前快照**　34 次提交中，[最高初测](https://codeforces.com/contest/2291/submission/401982984)为 **910.191**，[最后正分](https://codeforces.com/contest/2291/submission/401983746)为 **909.695**。本轮核实两份源码均为 V22.1，编译器分别为 GCC 14、13。历史账本按各自截止时间保存，重新选版前查[官方记录](https://codeforces.com/api/contest.status?contestId=2291&handle=HuanF&from=1&count=50)。
 
 ## 三次突破改变了什么
 

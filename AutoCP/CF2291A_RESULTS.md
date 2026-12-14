@@ -1,6 +1,66 @@
 # CF2291A 官方初测成绩与逐点核对
 
-截至表内最后一份记录，最高 **V21，910.175**；最后正分 **V20.3，909.386**。初测榜展示最高；终测按最后正分程序。初测 25 点，每点先取官方三位小数再求和。来源：[初期逐点](CF2291A_scores.csv)、[V5 起原始分与源码哈希](CF2291A_online.csv)、[研究账本](CF2291A_STATE.md)。
+<!-- round14 -->
+## 12 月 14 日新一轮
+
+初测最高 [V44.3](https://codeforces.com/contest/2291/submission/402052595) **910.301**，最后正分 [V54.1](https://codeforces.com/contest/2291/submission/402054423) **910.144**。终测采用最后一次正分程序。
+
+[提交时间、语言和精确源码哈希](experiments/round14/submissions.csv) · [25 点原始结果](experiments/round14/online.csv) · [本地核验](experiments/round14/checks.csv) · [上轮六份性能分支](experiments/silicon13/online.csv)
+
+|版本|官方记录|初测|说明|
+|---|---|---:|---|
+|[V22.1](CF2291A_v22_1.cpp)|[401982984](https://codeforces.com/contest/2291/submission/401982984)|910.191|历史对照，GCC14|
+|[V22.1](CF2291A_v22_1.cpp)|[401983746](https://codeforces.com/contest/2291/submission/401983746)|909.695|历史对照，GCC13|
+|[V23](CF2291A_v23.cpp)|[402046776](https://codeforces.com/contest/2291/submission/402046776)|890.271|A2 混合短段退火|
+|[V25](CF2291A_v25.cpp)|[402046804](https://codeforces.com/contest/2291/submission/402046804)|898.428|A1 双端滑移与分岔|
+|[V25.1](CF2291A_v25_1.cpp)|[402047248](https://codeforces.com/contest/2291/submission/402047248)|904.682|A1 限制原路撤销|
+|[V26](CF2291A_v26.cpp)|[402047265](https://codeforces.com/contest/2291/submission/402047265)|905.577|B1 三切与四切联合|
+|[V28](CF2291A_v28.cpp)|[402047673](https://codeforces.com/contest/2291/submission/402047673)|896.904|B2 整程序演化第 5 代|
+|[V29](CF2291A_v29.cpp)|[402047690](https://codeforces.com/contest/2291/submission/402047690)|910.288|A1、B1 等跨架构融合|
+|[V30](CF2291A_v30.cpp)|[402048088](https://codeforces.com/contest/2291/submission/402048088)|909.812|V29 加窄偏序重排|
+|[V31](CF2291A_v31.cpp)|[402048099](https://codeforces.com/contest/2291/submission/402048099)|909.994|V30 加区间重组|
+|[V26.1](CF2291A_v26_1.cpp)|[402048471](https://codeforces.com/contest/2291/submission/402048471)|907.274|B1 EvoX 第 2 代|
+|[V30.1](CF2291A_v30_1.cpp)|[402048478](https://codeforces.com/contest/2291/submission/402048478)|909.770|链束扩展与截止日计数|
+|[V32](CF2291A_v32.cpp)|[402048823](https://codeforces.com/contest/2291/submission/402048823)|909.864|EvoX 第二批首代，不等长双块|
+|[V33](CF2291A_v33.cpp)|[402048831](https://codeforces.com/contest/2291/submission/402048831)|910.260|从两处取点并在第三处合并|
+|[V32.2](CF2291A_v32_2.cpp)|[402049222](https://codeforces.com/contest/2291/submission/402049222)|910.280|EvoX 第 7 代，局部双链交织|
+|[V34](CF2291A_v34.cpp)|[402049232](https://codeforces.com/contest/2291/submission/402049232)|909.748|单个阻挡者重定位|
+|[V35.1](CF2291A_v35_1.cpp)|[402049596](https://codeforces.com/contest/2291/submission/402049596)|909.886|强制邻接与区间二分束，含隔槽修复|
+|[V33.2](CF2291A_v33_2.cpp)|[402049610](https://codeforces.com/contest/2291/submission/402049610)|910.010|EvoX 三队交织，含隔槽修复|
+|[V38](CF2291A_v38.cpp)|[402049960](https://codeforces.com/contest/2291/submission/402049960)|910.151|多父前缀重组与预算融合|
+|[V37](CF2291A_v37.cpp)|[402049966](https://codeforces.com/contest/2291/submission/402049966)|910.083|V33 评分搜索与预算融合|
+|[V40](CF2291A_v40.cpp)|[402050314](https://codeforces.com/contest/2291/submission/402050314)|908.556|EvoX 四条常驻轨迹|
+|[V39](CF2291A_v39.cpp)|[402050462](https://codeforces.com/contest/2291/submission/402050462)|909.680|强制邻边稳定切口扫描|
+|[V42](CF2291A_v42.cpp)|[402050891](https://codeforces.com/contest/2291/submission/402050891)|910.053|前缀合成与等价定价加速|
+|[V29.4](CF2291A_v29_4.cpp)|[402051021](https://codeforces.com/contest/2291/submission/402051021)|909.641|V29 加预算救援|
+|[V43](CF2291A_v43.cpp)|[402051181](https://codeforces.com/contest/2291/submission/402051181)|909.244|局部加价与真实分差控温|
+|[V44](CF2291A_v44.cpp)|[402051288](https://codeforces.com/contest/2291/submission/402051288)|910.242|双亲共同偏序的下闭集重组|
+|[V45](CF2291A_v45.cpp)|[402051427](https://codeforces.com/contest/2291/submission/402051427)|909.509|EvoX 三轨迹与置换环前驱闭包|
+|[V46](CF2291A_v46.cpp)|[402051640](https://codeforces.com/contest/2291/submission/402051640)|910.098|官方 Flame Chase A2 全局变长切段|
+|[V47](CF2291A_v47.cpp)|[402051707](https://codeforces.com/contest/2291/submission/402051707)|909.723|V46 全局构造与 V44 共同偏序重组|
+|[V48](CF2291A_v48.cpp)|[402051887](https://codeforces.com/contest/2291/submission/402051887)|909.576|超大偏序的并交混合前缀|
+|[V49](CF2291A_v49.cpp)|[402052012](https://codeforces.com/contest/2291/submission/402052012)|909.927|EvoX 三亲共同偏序与精确次优路径|
+|[V50](CF2291A_v50.cpp)|[402052215](https://codeforces.com/contest/2291/submission/402052215)|909.212|EvoX 解除双块与骨架间的人工次序|
+|[V52](CF2291A_v52.cpp)|[402052321](https://codeforces.com/contest/2291/submission/402052321)|909.884|接边目标驱动的多次最小割|
+|[V53](CF2291A_v53.cpp)|[402052503](https://codeforces.com/contest/2291/submission/402052503)|910.246|官方 A1 交错双交换的变深搜索|
+|[V44.3](CF2291A_v44_3.cpp)|[402052595](https://codeforces.com/contest/2291/submission/402052595)|910.301|EvoX 依赖密度调节搜索范围|
+|[V55](CF2291A_v55.cpp)|[402052791](https://codeforces.com/contest/2291/submission/402052791)|908.954|EvoX 按逆序面积裁剪搜索树|
+|[V54](CF2291A_v54.cpp)|[402052894](https://codeforces.com/contest/2291/submission/402052894)|909.705|V44.3 加双侧联动热身|
+|[V56](CF2291A_v56.cpp)|[402053076](https://codeforces.com/contest/2291/submission/402053076)|909.820|双侧联动与变深搜索交替|
+|[V57](CF2291A_v57.cpp)|[402053188](https://codeforces.com/contest/2291/submission/402053188)|910.129|EvoX 不交区间旋转动态规划|
+|[V58](CF2291A_v58.cpp)|[402053348](https://codeforces.com/contest/2291/submission/402053348)|909.878|官方 A2 两链投影联合定价|
+|[V59](CF2291A_v59.cpp)|[402053447](https://codeforces.com/contest/2291/submission/402053447)|909.858|两链束后接双侧热身|
+|[V60](CF2291A_v60.cpp)|[402053646](https://codeforces.com/contest/2291/submission/402053646)|909.508|EvoX 多站换位双侧后缀 DP|
+|[V59.1](CF2291A_v59_1.cpp)|[402053754](https://codeforces.com/contest/2291/submission/402053754)|909.647|按路径覆盖分流两链束与双侧热身|
+|[V61](CF2291A_v61.cpp)|[402053940](https://codeforces.com/contest/2291/submission/402053940)|910.057|EvoX 按依赖逆传费用密度构造首解|
+|[V54.2](CF2291A_v54_2.cpp)|[402054072](https://codeforces.com/contest/2291/submission/402054072)|909.792|官方 A1 旋转分行批量检查|
+|[V54.3](CF2291A_v54_3.cpp)|[402054301](https://codeforces.com/contest/2291/submission/402054301)|909.532|官方 A1 等长交换窗口批量过滤与噪声对齐|
+|[V54.1](CF2291A_v54_1.cpp)|[402054423](https://codeforces.com/contest/2291/submission/402054423)|910.144|按最小路径覆盖启用双侧旋转|
+<!-- round14:end -->
+
+## 12 月 13 日早期 26 份提交
+
+本节截至 V20.3，最高 **V21，910.175**，当时最后正分 **V20.3，909.386**。初测榜展示最高，终测按最后正分程序。来源：[初期逐点](CF2291A_scores.csv)、[V5 起原始分与源码哈希](CF2291A_online.csv)、[研究账本](CF2291A_STATE.md)。
 
 ## 初期六次提交
 

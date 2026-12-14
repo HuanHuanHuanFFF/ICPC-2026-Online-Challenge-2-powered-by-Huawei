@@ -1,5 +1,19 @@
 # CF2291A 的 EvoX 本地接力
 
+## 12 月 14 日整程序入口
+
+两路新研究均使用 [whole.py](whole.py)，[实测记录](../round14/README.md)独立保存。旧版模块入口仅用于历史复现。新入口要求每路单独目录，包含独立 seed.cpp、problem.txt 和列出的合成输入。运行时冻结本路种子，前后拼接均为空。启动后核对每个新生成请求并审阅回复，再交付同目录下的 .reviewed 文件。
+
+```powershell
+$py = 'build/cf2291/sky14/upstream/.venv/Scripts/python.exe'
+& $py -X utf8 -B -u AutoCP/experiments/evox/whole.py --smoke
+& $py -X utf8 -B -u AutoCP/experiments/evox/whole.py build/cf2291/r14/B1 bench0-wide.in bench0-mix.in bench0-tight.in --iterations 5 --switch 2 --threshold .24
+```
+
+阈值以本批配对总分差为单位。B1 设置 .24，B2 设置 .05，均属探索值。每个进程只跑一路。B1 的第五次模型请求是 Python 策略，第六次才是第五个程序。检查上游控制器日志与下次提示后才能确认切换。
+
+## 历史模块实验
+
 使用 [SkyDiscover Optimize](https://github.com/skydiscover-ai/skydiscover/tree/0d932b690670a7e544388ad362e9876c8bd256a0/skydiscover/optimize) 的 [EvoX 控制器](https://github.com/skydiscover-ai/skydiscover/blob/0d932b690670a7e544388ad362e9876c8bd256a0/skydiscover/optimize/search/evox/controller.py)。[论文图 3 与第 6.3 节](https://arxiv.org/pdf/2602.23413#page=13)有 10 道 AtCoder 启发式题的私测结果，也记录了从强初解出发时的局限。
 
 适合用它决定每轮从哪些程序继续改、借鉴哪些失败分支、停滞后怎么重新选父代。保留 12-13 轮换中有效的做法，分开记录结构假设、配对实测和独立复评。上游 Optimize 通常调用模型 API。本目录用 `init_client` 把请求交给当前 Codex 会话，两个层次都走文件，不另开模型、不需要提供密钥。**启动脚本后需要有会话逐轮接手**。没有后台生成服务，也没有 Codeforces 提交操作。

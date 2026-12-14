@@ -1,0 +1,1 @@
+2000 cases, 12383 feasible assignments (duplicates counted), 6529 above budget, 503 strict gains

@@ -141,12 +141,17 @@ class Relay:
         return LLMResponse(text=f'```{lang}\n{code}\n```')
 
 
-def discover(score, client, block, iterations, interval):
+def discover(score, client, block, iterations, interval, *, prompt=None, threshold=None):
     root = score.root
     manifest = {'module': block, 'iterations': iterations, 'switch_interval': interval,
                 'repeat': score.repeats, 'wait_seconds': client.wait,
                 'inputs': [{'name': path.name, 'sha256': digest}
                            for path, digest in zip(score.inputs, score.hashes)]}
+    if threshold is not None:
+        from skydiscover.optimize.search.evox.controller import CoEvolutionController
+        # 每个搜索进程只跑一路。上游停滞和策略评分读同一个类属性。
+        CoEvolutionController.DEFAULT_IMPROVEMENT_THRESHOLD = threshold
+        manifest['improvement_threshold'] = threshold
     write(root / 'run.json', json.dumps(manifest, indent=2))
     initial = root / 'initial.cpp'
     write(initial, score.parts[1])
@@ -159,7 +164,7 @@ def discover(score, client, block, iterations, interval):
         'search': {'type': 'evox', 'share_llm': True, 'switch_interval': interval,
                    'num_context_programs': 2, 'output_dir': str(root / 'meta'),
                    'database': {'auto_generate_variation_operators': False}},
-        'prompt': {'system_message': f"""CF2291A, V22, module {block}. Return the entire replacement
+        'prompt': {'system_message': prompt or f"""CF2291A, V22, module {block}. Return the entire replacement
 module only. See base.cpp for all callers and contracts. Seek a structural change in how
 solutions are generated or recombined. Keep DAG, windows, integer budget, exact scoring,
 the 4.20s internal deadline and 256 MB. No I/O or changes to evaluation. Maximize combined_score

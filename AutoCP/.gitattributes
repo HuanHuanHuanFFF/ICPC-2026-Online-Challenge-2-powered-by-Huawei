@@ -1,0 +1,14 @@
+# 12 月 14 日候选按实交字节留存，便于复核评测表中的 SHA-256。
+CF2291A_v22_1.cpp text eol=lf
+CF2291A_v2[3-9]*.cpp text eol=lf
+CF2291A_v[3-6][0-9]*.cpp text eol=lf
+CF2291A_v23.cpp text eol=crlf
+CF2291A_v24.cpp text eol=crlf
+CF2291A_v27.cpp text eol=crlf
+CF2291A_v30.cpp text eol=crlf
+CF2291A_v30_1.cpp text eol=crlf
+# 三份混合换行原件无法由单一 eol 属性复原。
+CF2291A_v25.cpp -text !eol
+CF2291A_v26.cpp -text !eol
+CF2291A_v29.cpp -text !eol
+experiments/round14/** text eol=lf

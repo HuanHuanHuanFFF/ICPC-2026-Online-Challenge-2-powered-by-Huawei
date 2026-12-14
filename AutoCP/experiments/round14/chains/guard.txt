@@ -1,0 +1,47 @@
+chainmix ./guard.exe 4.5477 valid: yes
+cost: 4188822279630 / 5012586270402
+gain: 31064.707000
+risk: 66.758000
+points: 29.4645404601
+
+chainmix ../check30/solve.exe 4.4983 valid: yes
+cost: 4240237819312 / 5012586270402
+gain: 30804.951000
+risk: 63.709000
+points: 29.2088543460
+
+chainmix ../check30/solve.exe 4.4928 valid: yes
+cost: 4234849534484 / 5012586270402
+gain: 30900.807000
+risk: 63.790000
+points: 29.2848014214
+
+chainmix ./guard.exe 4.519 valid: yes
+cost: 4208950772804 / 5012586270402
+gain: 30710.755000
+risk: 61.731000
+points: 29.4593742907
+
+gates ./guard.exe 4.525 valid: yes
+cost: 2960943628285 / 4060407153365
+gain: 32297.548000
+risk: 62.692000
+points: 34.7724950037
+
+gates ../check30/solve.exe 4.4956 valid: yes
+cost: 2984507591351 / 4060407153365
+gain: 32279.750000
+risk: 59.839000
+points: 34.7581342748
+
+gates ../check30/solve.exe 4.492 valid: yes
+cost: 2986044711395 / 4060407153365
+gain: 32644.201000
+risk: 61.760000
+points: 34.8355501891
+
+gates ./guard.exe 4.5158 valid: yes
+cost: 2957684029641 / 4060407153365
+gain: 32437.255000
+risk: 63.043000
+points: 34.8621720082
