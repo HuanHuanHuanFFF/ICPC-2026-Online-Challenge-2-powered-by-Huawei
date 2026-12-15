@@ -1,0 +1,11 @@
+/build/
+/.idea/
+/.vscode/
+__pycache__/
+*.py[cod]
+*.exe
+*.o
+*.obj
+*.pdb
+.env
+.env.*
