@@ -1,0 +1,86 @@
+[
+  {
+    "name": "cloud-185751755882382.in",
+    "sha256": "8e0be2ed38476bdc636e266b34a508605ef1269553ca5fc56c600c528b0f55be",
+    "witness_cost": 3765442757561,
+    "n": 420,
+    "m": 850
+  },
+  {
+    "name": "tier-185751755882382.in",
+    "sha256": "9d3f46a4fe61348048cbf5f94f3b4dbe5c40e506a228e582071e2fcc991b6610",
+    "witness_cost": 1345244533002,
+    "n": 480,
+    "m": 3200
+  },
+  {
+    "name": "riskgrid-185751755882382.in",
+    "sha256": "63b1ee49e2a0ab98c5e8a0b7f1dd5c6260ec9b69be7a79bc76f3cb94e57e30ca",
+    "witness_cost": 5164120859070,
+    "n": 500,
+    "m": 1350
+  },
+  {
+    "name": "needles-185751755882382.in",
+    "sha256": "f9bfe51fd9460bf1eee9537d3e19c4a7a39430848e03cbb0c26512aed76ba72d",
+    "witness_cost": 3141667107785,
+    "n": 375,
+    "m": 500
+  },
+  {
+    "name": "corridor-185751755882382.in",
+    "sha256": "13666516536852177a75d2c065b6c4bc5c90aa9ea850172a2d9352fe20497f03",
+    "witness_cost": 2433888962433,
+    "n": 350,
+    "m": 1100
+  },
+  {
+    "name": "interlace-185751755882382.in",
+    "sha256": "dc7617fe14aab3e07abd787c03d11bd9c6465f63bb8e454efe06e42e05b25290",
+    "witness_cost": 4964792813235,
+    "n": 465,
+    "m": 450
+  },
+  {
+    "name": "chainmix-185751755882382.in",
+    "sha256": "4ba795f1c5e010ff3c953841ef94217ff4bb7d3bfcbf1f0ba0f32c7d03509d20",
+    "witness_cost": 4914488842350,
+    "n": 476,
+    "m": 533
+  },
+  {
+    "name": "wide-185751755882382.in",
+    "sha256": "0b4754f1d49cfa8ea47808227a96a4ab8cc788179510e541f1a6016366686e21",
+    "witness_cost": 2290379160993,
+    "n": 355,
+    "m": 92
+  },
+  {
+    "name": "nodag-185751755882382.in",
+    "sha256": "b59a037db5049e94de230046c4cea7def11eecb594236a5670d03eddb7cdd022",
+    "witness_cost": 210838751221,
+    "n": 310,
+    "m": 0
+  },
+  {
+    "name": "gates-185751755882382.in",
+    "sha256": "c67a5321ecbbd0394f301f4a639c700af4a53eef6febe5755710612faf7d80cc",
+    "witness_cost": 4159960393369,
+    "n": 450,
+    "m": 780
+  },
+  {
+    "name": "scatter-185751755882382.in",
+    "sha256": "3c5d433563068e8f6a07e438d785166711df512aa8bef073f50438ee60e00e61",
+    "witness_cost": 2838688094249,
+    "n": 361,
+    "m": 64
+  },
+  {
+    "name": "small-185751755882382.in",
+    "sha256": "6e09d181051471a63d37af18c3f79b2c05a987e2da7660ef4b6afaaefd9e433e",
+    "witness_cost": 215544135746,
+    "n": 83,
+    "m": 132
+  }
+]

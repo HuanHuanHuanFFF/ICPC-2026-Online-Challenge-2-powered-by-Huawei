@@ -1,0 +1,2 @@
+first hit 1 lost 2 excess after 512 100
+rescue kept first hit at seed 1598014111, c=B=2314299

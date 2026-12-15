@@ -1,0 +1,4 @@
+{"case": "bench0-cost.in", "status": "valid", "points": 40.8985320697, "seconds": 4.605407600000035, "peak_mib": 17.43, "sha": "4426625be8482f780c51759f89e6b9f6a13dceff51eb526e7b4c4eb7a3e4110d"}
+{"case": "bench0-cost.in", "status": "valid", "points": 40.8368759456, "seconds": 4.506647100002738, "peak_mib": 18.21, "sha": "4426625be8482f780c51759f89e6b9f6a13dceff51eb526e7b4c4eb7a3e4110d"}
+{"case": "bench0-cost.in", "status": "valid", "points": 40.8807467211, "seconds": 4.5055638999911025, "peak_mib": 17.89, "sha": "4426625be8482f780c51759f89e6b9f6a13dceff51eb526e7b4c4eb7a3e4110d"}
+{"case": "bench0-cost.in", "status": "valid", "points": 40.8956692614, "seconds": 4.506049399991753, "peak_mib": 17.34, "sha": "4426625be8482f780c51759f89e6b9f6a13dceff51eb526e7b4c4eb7a3e4110d"}

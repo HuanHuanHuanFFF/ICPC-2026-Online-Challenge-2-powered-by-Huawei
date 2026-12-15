@@ -1,0 +1,9 @@
+version,role,tests,valid,seconds_max,peak_mib,synthetic_sum12
+131,past peak,17,17,4.5192,13.88,474.32119
+166,round peak at freeze,17,17,4.4981,16.39,474.35158
+180,earlier trajectory merge,17,17,4.4957,16.97,473.98455
+174,delayed repairs,17,17,4.4852,16.43,473.40731
+181,Mosaic risk control,17,17,4.5974,14.99,473.38097
+166.1,budget repair,17,17,4.4859,16.4,473.70254
+166.2,bound sharing,17,17,4.5058,16.42,474.26114
+166.3,ancestor rescue,17,17,4.5214,16.41,473.82305

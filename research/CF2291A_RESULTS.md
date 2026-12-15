@@ -2,6 +2,15 @@
 
 [按框架、场景和实现者查找版本](CF2291A_VERSIONS.md) · [新旧文件名与指纹](CF2291A_versions.csv)
 
+<!-- r17 -->
+## R17 · 六路各 150 分钟
+
+截至 2026-12-15 第 17 轮结束，初测峰值为 [V166](solvers/CF2291A-KDA-FlameRepairValue-AstraC-V166.cpp) [实交 402246421](https://codeforces.com/contest/2291/submission/402246421)，**910.740**。最后正分为 [V166.3](solvers/CF2291A-Fusion-FanIn-Codex-V166.3.cpp) [实交 402281833](https://codeforces.com/contest/2291/submission/402281833)，**910.608**。终测尚无结果。下一轮提交前重新核对线上状态。
+
+本轮 44 份实交，1100 条逐点记录。[复盘与选版](experiments/r17/FINAL.md) · [看板](experiments/r17/dashboard.html) · [回执](experiments/r17/online.csv) · [逐点](experiments/r17/points.csv) · [源码谱系](experiments/r17/lineage.csv)
+
+## 较早轮次的记录
+
 <!-- evo15 -->
 **北京时间 12-15 03:20**　已核实本轮 41 份实交，历史共 141 份。初测纪录仍为 [EvoX-Relay55-Astra-V44.3 的 910.301](https://codeforces.com/contest/2291/submission/402052595)。本轮最高及最后正分均为 [Pro-Arc-Codex-V104 的 909.718](https://codeforces.com/contest/2291/submission/402199666)。终测未知。[回执与哈希](experiments/evo15/online.csv) · [逐点成绩](experiments/evo15/points.csv) · [研究记录](experiments/evo15/README.md)
 

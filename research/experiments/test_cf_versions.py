@@ -33,7 +33,7 @@ class Versions(unittest.TestCase):
         for file in ["CF2291A_online.csv", "experiments/round14/checks.csv",
                      "experiments/round14/submissions.csv", "experiments/round14/tiny-cross.csv",
                      "experiments/follow14/checks.csv", "experiments/follow14/queue.csv",
-                     "experiments/evo15/online.csv", "experiments/r16/online.csv"]:
+                     "experiments/evo15/online.csv", "experiments/r16/online.csv", "experiments/r17/online.csv"]:
             for row in records(ROOT / file):
                 name = row.get("source") or row["file"]
                 self.assertEqual(hashes[name], row.get("sha256") or row["local_sha256"], name)
@@ -48,10 +48,10 @@ class Versions(unittest.TestCase):
                     exact.add((row["sha"], row["lane"]))
         self.assertTrue(exact)
         rlar = {(row["sha"], "Astra" + row["lane"], "V" + row["version"])
-                for row in records(ROOT / "experiments/r16/trials.csv")
+                for rnd in ("r16", "r17") for row in records(ROOT / f"experiments/{rnd}/trials.csv")
                 if row["source"].startswith("candidate")}
         for version, frame, scene, author, _, _, sha in indexed():
-            if frame == "KDA" and scene.startswith("RLAR"):
+            if frame == "KDA" and (scene.startswith("RLAR") or (scene.startswith("Flame") and author == "AstraC")):
                 self.assertIn((sha, author, version), rlar, version)
             elif frame == "KDA":
                 self.assertIn((sha, author[-2:]), exact, version)

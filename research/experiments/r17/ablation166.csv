@@ -1,0 +1,11 @@
+set,contrast,runs,wins,ties,delta,worst,best
+R17TwoWay,both-cut,24,13,2,1.312598,-0.133258,0.294705
+R17TwoWay,both-learn,24,12,2,0.455506,-0.191057,0.178379
+R17TwoWay,both-plain,24,16,2,1.274151,-0.191226,0.538459
+R17TwoWay,learn-plain,24,13,2,0.818645,-0.236697,0.502224
+R17TwoWay,cut-plain,24,9,2,-0.038448,-0.208657,0.555556
+R17TwoFull,both-cut,12,6,0,-0.418343,-0.275614,0.10217
+R17TwoFull,both-learn,12,7,0,0.021946,-0.257337,0.211615
+R17TwoFull,both-plain,12,4,1,-0.500273,-0.442305,0.143547
+R17TwoFull,learn-plain,12,6,0,-0.522219,-0.653919,0.106866
+R17TwoFull,cut-plain,12,7,0,-0.081931,-0.179805,0.076284

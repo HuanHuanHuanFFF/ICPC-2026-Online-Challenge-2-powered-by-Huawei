@@ -1,0 +1,521 @@
+#include <bits/stdc++.h>
+using namespace std;
+using ll=long long;
+using V=vector<int>;
+using TM=chrono::steady_clock;
+double ms(TM::time_point t){return chrono::duration<double,milli>(TM::now()-t).count();}
+constexpr int N=510; constexpr double NEG=-1e85;
+int n,L[N],H[N]; ll O[N],P[N],C0,B;
+double S[N][N],R[N][N],Q;
+V out[N],in[N];
+mt19937 rng;
+int rd(int a,int b){return a+int(rng()%(b-a+1));}
+struct Val{ll c=0; double g=0,r=0;
+ double f()const{return log(Q+g)-double(c)/B-.002*r;}
+};
+Val eval(const V&v){
+ assert(int(v.size())==n); int pos[N];fill_n(pos,n,-1);
+ Val z{C0};ll o=0;
+ for(int i=0;i<n;i++){
+  int x=v[i]; assert(pos[x]<0 && L[x]<=i && i<=H[x]);pos[x]=i;
+  z.c+=o*P[x];o+=O[x];if(i)z.g+=S[v[i-1]][x],z.r+=R[v[i-1]][x];
+ }
+ for(int i=0;i<n;i++)for(int j:out[i])assert(pos[i]<pos[j]);
+ return z;
+}
+void arc(int i,int j){if(find(out[i].begin(),out[i].end(),j)==out[i].end())out[i].push_back(j),in[j].push_back(i);}
+V generate(int nn,int family,int seed){
+ n=nn; rng.seed(seed); Q=C0=0; ll l0=rd(1,200000);
+ V v(n);iota(v.begin(),v.end(),0);
+ int width=n<30?5:family==0?20:family==1?60:family==2?12:20;
+ V last(width,-1);
+ for(int i=0;i<n;i++)out[i].clear(),in[i].clear();
+ for(int i=0;i<n;i++){
+  O[i]=rd(0,50000);P[i]=rd(1,10000);C0+=l0*P[i]+O[i]*rd(1,10000); Q+=rd(15,85);
+  int w=n<30?rd(1,n):family==2?rd(18,60):family==1?rd(100,400):rd(60,175);
+  L[i]=max(0,i-w);H[i]=min(n-1,i+w);
+  if((family==2&&rd(0,18)==0)||(n<30&&rd(0,9)==0))L[i]=H[i]=i;
+  int h=rd(0,width-1);
+  if(last[h]>=0)arc(last[h],i);
+  last[h]=i;
+ }
+ for(int t=0;t<(n<30?n/3:family==1?n/2:n*2);t++){
+  int i=rd(0,n-2),j=rd(i+1,n-1);arc(i,j);
+ }
+ for(int i=0;i<n;i++)for(int j=0;j<n;j++)S[i][j]=rd(0,100),R[i][j]=rd(0,1000)*.001;
+ for(int i=0;i<=n;i++)S[i][n]=S[n][i]=R[i][n]=R[n][i]=0;
+ B=eval(v).c; return v;
+}
+// Exact descent on all consecutive block rotations plus arbitrary singleton swaps.
+int polish(V&v){
+ int steps=0;
+ for(;;){
+  int changes=0;V sweep(n-1);iota(sweep.begin(),sweep.end(),0);shuffle(sweep.begin(),sweep.end(),rng);
+  for(int i:sweep){
+   Val z=eval(v);ll o[N]={},p[N]={}; int pos[N],minp[N];
+   for(int a=0;a<n;a++)pos[v[a]]=a,o[a+1]=o[a]+O[v[a]],p[a+1]=p[a]+P[v[a]],minp[a]=n;
+   for(int a=i;a<n;a++)for(int b:out[v[a]])minp[pos[b]]=min(minp[pos[b]],a);
+   double best=1e-12;int x=-1,y=-1; int pre=i?v[i-1]:n,a=v[i];
+   auto test=[&](ll dc,double dg,double dr,int j,int k){
+    if(z.c+dc>B)return;
+    double d=log1p(dg/(Q+z.g))-double(dc)/B-.002*dr;
+    if(d>best)best=d,x=j,y=k;
+   };
+   int slack=n;
+   for(int j=i+1;j<n;j++){
+    slack=min(slack,H[v[j-1]]-(j-1));if(!slack)break;
+    int b=v[j-1],c=v[j];
+    for(int k=j+1;k<=n && k-j<=slack;k++){
+     int d=v[k-1],e=k==n?n:v[k];
+     if(minp[k-1]<j || k-1-L[d]<j-i)break;
+     ll dc=(o[k]-o[j])*(p[j]-p[i])-(o[j]-o[i])*(p[k]-p[j]);
+     auto gain=[&](double f[][N]){return f[pre][c]+f[d][a]+f[b][e]-f[pre][a]-f[b][c]-f[d][e];};
+     test(dc,gain(S),gain(R),j,k);
+    }
+   }
+   int bound=H[a]; for(int t:out[a])bound=min(bound,pos[t]-1);
+   for(int j=i+2;j<=bound;j++){
+    int b=v[j]; if(L[b]>i || minp[j]!=n)continue;
+    int u=v[i+1],w=v[j-1],h=j+1<n?v[j+1]:n;
+    ll dc=O[b]*P[a]-O[a]*P[b]+(O[b]-O[a])*(p[j]-p[i+1])+(P[a]-P[b])*(o[j]-o[i+1]);
+    auto gain=[&](double f[][N]){return f[pre][b]+f[b][u]+f[w][a]+f[a][h]-f[pre][a]-f[a][u]-f[w][b]-f[b][h];};
+    test(dc,gain(S),gain(R),j,-1);
+   }
+   if(x>=0){
+    if(y<0)swap(v[i],v[x]);else rotate(v.begin()+i,v.begin()+x,v.begin()+y);
+    Val after=eval(v); assert(after.c<=B && abs(after.f()-z.f()-best)<1e-9);
+    changes++;steps++;
+   }
+  }
+  if(!changes)return steps;
+ }
+}
+// Stronger baseline: additionally exhaust arbitrary two disjoint segment exchanges,
+// all 4 cuts, lengths unrestricted. Re-polish after each sweep.
+int harden(V&v){
+ int changes=0;
+ for(;;){
+  bool changed=false;
+  for(int i=0;i+2<n;i++){
+   Val z=eval(v);ll o[N]={},p[N]={}; int pos[N],minp[N],stop[N];
+   for(int a=0;a<n;a++)pos[v[a]]=a,o[a+1]=o[a]+O[v[a]],p[a+1]=p[a]+P[v[a]],minp[a]=n;
+   for(int a=i;a<n;a++)for(int b:out[v[a]])minp[pos[b]]=min(minp[pos[b]],a);
+   for(int j=i+1;j<n;j++){int h=j;while(h<n&&minp[h]>=j)h++;stop[j]=h;}
+   double best=1e-12;int x=-1,y=-1,zz=-1;
+   int pre=i?v[i-1]:n,a=v[i],right=n;
+   for(int j=i+1;j+1<n;j++){
+    right=min(right,H[v[j-1]]-j+1);if(right<2)break;
+    int b=v[j-1],c=v[j],lo=n,hi=n;
+    ll oa=o[j]-o[i],pa=p[j]-p[i];
+    for(int k=j+1;k<n && k<stop[j] && k-j<right;k++){
+     int d=v[k-1],e=v[k];
+     lo=min(lo,k-1-L[d]);hi=min(hi,H[d]-k+1);
+     ll om=o[k]-o[j],pm=p[k]-p[j];
+     int top=min({stop[j],stop[k],j+right,k+j-i+hi});
+     for(int l=k+1;l<=top;l++){
+      int f=v[l-1],g=l<n?v[l]:n;
+      if(l-1-L[f]<k-i)break;
+      if((l-k)-(j-i)<-lo)continue;
+      ll ob=o[l]-o[k],pb=p[l]-p[k];
+      ll dc=ob*(pm+pa)+om*pa-oa*(pm+pb)-om*pb;
+      if(z.c+dc>B)continue;
+      auto gain=[&](double w[][N]){return w[pre][e]+w[f][c]+w[d][a]+w[b][g]-w[pre][a]-w[b][c]-w[d][e]-w[f][g];};
+      double val=log1p(gain(S)/(Q+z.g))-double(dc)/B-.002*gain(R);
+      if(val>best)best=val,x=j,y=k,zz=l;
+     }
+    }
+   }
+   if(x>=0){
+    V t(v.begin(),v.begin()+i);
+    t.insert(t.end(),v.begin()+y,v.begin()+zz);t.insert(t.end(),v.begin()+x,v.begin()+y);
+    t.insert(t.end(),v.begin()+i,v.begin()+x);t.insert(t.end(),v.begin()+zz,v.end());
+    v.swap(t);Val w=eval(v);assert(w.c<=B && abs(w.f()-z.f()-best)<1e-9);
+    changed=true;changes++;
+   }
+  }
+  if(!changed)return changes;
+  changes+=polish(v);
+ }
+}
+struct Atom{int len=0,lo=-N,hi=N,head=-1,tail=-1;ll o=0,p=0;};
+struct Plan{array<int,7>a;int split,ab;};
+vector<Plan> plans;
+bool is_sorted_except_middle(const Plan&r){
+ int k=0;for(int x:r.a)if(x!=6 && x!=k++)return false;return true;
+}
+
+void init(){
+ array<int,6>w{0,1,2,3,4,5};
+ do{
+  if(w[0]>=3||w[5]<3)continue;
+  for(int t=1;t<6;t++){
+   Plan p{}; p.split=t;p.ab=w[0]*3+w[5]-3;
+   for(int i=0;i<7;i++)p.a[i]=i==t?6:w[i-(i>t)];
+   plans.push_back(p);
+  }
+ }while(next_permutation(w.begin(),w.end()));
+}
+struct Chart{
+ double f[9]; int mid[9]; short aux[9],extra[9];
+ Chart(){fill_n(f,9,NEG);}
+ void update(int ab,double s,int k,int x,int y){
+  if(s>f[ab])f[ab]=s,mid[ab]=k,aux[ab]=x,extra[ab]=y;
+ }
+};
+struct Result{V sol,one;int cnt=0,depth=0;double gain=0,oneGain=0;};
+struct Solver{
+ int m,D,W,q;V base,pos,off;vector<Atom>A;vector<V>dag;
+ ll o[N]={},p[N]={}; double edge[N][N],chain[N]={};double beta,lambda;bool pure;int ablate;
+ bool suppressFar;vector<vector<ll>>shortCost;
+ vector<Chart>table;Result res;
+ Chart&f(int l,int r,int d){return table[(l*m+r)*W+d+D];}
+ Solver(const V&v,const V&cuts,int dd,double b,double scale,bool cost=false,int ab=0):m((cuts.size()-1)/3),D(dd),W(dd*2+1),q(3*m),base(v),pos(n),off(cuts),A(q),dag(q,V(q)),beta(b),lambda(b*scale/B),pure(cost),ablate(ab),suppressFar(ab==2){
+  assert((int)off.size()==q+1 && off.front()==0 && off.back()==n);
+  for(int i=0;i<q;i++){
+   auto&t=A[i]; t.head=v[off[i]];t.tail=v[off[i+1]-1];t.len=off[i+1]-off[i];
+   for(int j=off[i];j<off[i+1];j++){
+    int x=v[j];t.lo=max(t.lo,L[x]-(j-off[i]));t.hi=min(t.hi,H[x]-(j-off[i]));pos[x]=i;t.o+=O[x];t.p+=P[x];
+   }
+   o[i+1]=o[i]+t.o;p[i+1]=p[i]+t.p;
+  }
+  for(int i=0;i<n;i++)for(int j:out[i])if(pos[i]!=pos[j])dag[pos[i]][pos[j]]=1;
+  for(int i=0;i<=q;i++)for(int j=0;j<=q;j++){
+   if(i==q||j==q||cost)edge[i][j]=0;
+   else {int x=A[i].tail,y=A[j].head; edge[i][j]=S[x][y]-.002*b*R[x][y];}
+  }
+  for(int i=0;i<q;i++)chain[i+1]=chain[i]+(i?edge[i-1][i]:0);
+  if(ablate==1)for(int i=0;i<q;i++)for(int j=i+1;j<q;j++)if(off[j+1]-1-off[i]>32)dag[i][j]=1;
+  if(suppressFar){
+   shortCost.assign(n+1,vector<ll>(n+1));
+   for(int i=0;i<n;i++)for(int j=0;j<n;j++){
+    int a=v[i],b=v[j];
+    shortCost[i+1][j+1]=shortCost[i][j+1]+shortCost[i+1][j]-shortCost[i][j]+
+     ((i<j && j-i<=32)?O[b]*P[a]-O[a]*P[b]:0);
+   }
+  }
+  table.resize(m*m*W);
+ }
+ double ref(int l,int h){return h==l?0:chain[h]-chain[l+1];} // [l,h)
+ void put(V&v,int a){v.insert(v.end(),base.begin()+off[a],base.begin()+off[a+1]);}
+ void trace(V&v,int i,int j,int d,int ab,int dep){
+  if(i==j){for(int a=3*i;a<3*i+3;a++)put(v,a);return;}
+  Chart &t=f(i,j,d);
+  int mid=t.mid[ab],x=t.aux[ab],y=t.extra[ab];
+  if(mid>=0){trace(v,i,mid,d,ab/3*3+x,dep);trace(v,mid+1,j,d,y*3+ab%3,dep);return;}
+  res.cnt++;res.depth=max(res.depth,dep+1);
+  auto plan=plans[-mid-1];int z=0;
+  for(int k:plan.a)if(k==6){
+   if(i+1<j){
+    if(ablate==3){for(int l=3*i+3;l<3*j;l++)put(v,l);}
+    else trace(v,i+1,j-1,d+z-(off[3*i+3]-off[3*i]),x,dep+1);
+   }
+  }else{int a=k<3?3*i+k:3*j+k-3;put(v,a);z+=A[a].len;}
+ }
+ Result run(){
+  res.one=base;
+  for(int gap=0;gap<m;gap++)for(int i=0,j=gap;j<m;i++,j++){
+   int l=3*i,h=3*j+3;
+   if(!gap){
+    int low=-D,high=D;
+    for(int x=l;x<h;x++)low=max(low,A[x].lo-off[x]),high=min(high,A[x].hi-off[x]);
+    for(int d=low;d<=high;d++)f(i,j,d).update(2,ref(l,h),0,0,0);
+    continue;
+   }
+   for(int d=-D;d<=D;d++){
+    Chart&t=f(i,j,d);
+    for(int k=i;k<j;k++){
+     auto&u=f(i,k,d);auto&v=f(k+1,j,d);
+     for(int a=0;a<3;a++)for(int b=0;b<3;b++){
+      double c=u.f[a*3+b]; if(c<NEG/2)continue;
+      for(int x=0;x<3;x++){
+       double w=c+edge[3*k+b][3*k+3+x];
+       for(int y=0;y<3;y++)if(v.f[3*x+y]>NEG/2)t.update(3*a+y,w+v.f[3*x+y],k,b,x);
+      }
+     }
+    }
+   }
+   // Seven objects are 3 left atoms, 3 right atoms, and 1 superjob.
+   int g[6]{l,l+1,l+2,h-3,h-2,h-1}; int len[7];ll os[7],ps[7];int pred[7]={};
+   int u=l+3,v=h-3; int loU=-D,hiU=D;
+   for(int x=u;x<v;x++)loU=max(loU,A[x].lo-off[x]),hiU=min(hiU,A[x].hi-off[x]);
+   for(int x=0;x<6;x++){
+    len[x]=A[g[x]].len;os[x]=A[g[x]].o;ps[x]=A[g[x]].p;
+    for(int y=0;y<6;y++)if(dag[g[y]][g[x]])pred[x]|=1<<y;
+    for(int y=u;y<v;y++){if(dag[y][g[x]])pred[x]|=64;if(dag[g[x]][y])pred[6]|=1<<x;}
+   }
+   len[6]=off[v]-off[u];os[6]=o[v]-o[u];ps[6]=p[v]-p[u];
+   ll c0=0,oo=0;for(int x:{0,1,2,6,3,4,5})c0+=oo*ps[x],oo+=os[x];
+   double dock[21][6][6];int opt[21][6][6];assert(D<=10);
+   if(gap>1)for(int d=-D;d<=D;d++){
+    auto&t=f(i+1,j-1,d);
+    for(int a=0;a<6;a++)for(int b=0;b<6;b++){
+     double best=NEG;int ix=-1;
+     for(int k=0;k<9;k++)if(t.f[k]>NEG/2){
+      double val=t.f[k]+edge[g[a]][u+k/3]+edge[v-3+k%3][g[b]];
+      if(val>best)best=val,ix=k;
+     }
+     dock[d+D][a][b]=best;opt[d+D][a][b]=ix;
+    }
+   }
+   ll penalty[7][7]={};
+    if(suppressFar){
+      int sa[7]={off[l],off[l+1],off[l+2],off[h-3],off[h-2],off[h-1],off[u]};
+      // Interval cost of all old-distance <=32 pairs, after reversing their order.
+      int ord[7]={0,1,2,4,5,6,3};
+      for(int x=0;x<7;x++)for(int y=0;y<7;y++)if(ord[x]<ord[y]){
+       int a0=sa[x],a1=a0+len[x],b0=sa[y],b1=b0+len[y];
+       penalty[x][y]=shortCost[a1][b1]-shortCost[a0][b1]-shortCost[a1][b0]+shortCost[a0][b0];
+      }
+    }
+   int ip=-1;
+   for(const Plan&r:plans){
+    ip++;
+    if(r.a==array<int,7>{0,1,2,6,3,4,5} || (gap==1 && is_sorted_except_middle(r)))continue;
+    int t=r.split,ab=r.ab,delta=-(off[u]-off[l]);
+    for(int k=0;k<t;k++)delta+=len[r.a[k]];
+    int low=max(-D,-D-delta),high=min(D,D-delta);if(low>high)continue;
+    int start=off[l],mask=0,last=-1;ll sum=0,c=0;double val=0;
+    for(int x:r.a){
+     if(pred[x]&~mask){low=1;high=0;break;}
+     mask|=1<<x;
+     if(x<6){
+      low=max(low,A[g[x]].lo-start);high=min(high,A[g[x]].hi-start);
+      if(low>high)break;
+      if(last>=0)val+=edge[g[last]][g[x]];
+     }
+     start+=len[x];c+=sum*ps[x];sum+=os[x];last=x==6?-1:x;
+    }
+    if(low>high)continue;
+    if(suppressFar){
+     c=c0;
+     for(int r1=1;r1<7;r1++)for(int r2=0;r2<r1;r2++)c+=penalty[r.a[r1]][r.a[r2]];
+    }
+    val-=lambda*(c-c0);
+    int a=r.a[t-1],b=r.a[t+1];
+    for(int d=low;d<=high;d++){
+     int nd=d+delta,ix=-1; double cur=val;
+     if(gap==1)cur+=edge[g[a]][g[b]];
+     else{
+      if(ablate==3){
+       if(nd<loU || nd>hiU)continue;
+       cur+=ref(u,v)+edge[g[a]][u]+edge[v-1][g[b]];
+      }else{
+      ix=opt[nd+D][a][b];
+      if(ix>=0)cur+=dock[nd+D][a][b];else cur=NEG;
+      }
+     }
+     if(cur>NEG/2)f(i,j,d).update(ab,cur,-ip-1,ix,0);
+     if(d==0 && (gap==1||(nd>=loU && nd<=hiU))){
+      double single=val+(gap==1?edge[g[a]][g[b]]:ref(u,v)+edge[g[a]][u]+edge[v-1][g[b]])-ref(l,h);
+      if(l)single+=edge[l-1][g[r.a[0]]]-edge[l-1][l];
+      if(h<q)single+=edge[g[r.a[6]]][h]-edge[h-1][h];
+      if(single>res.oneGain+1e-11){
+       res.oneGain=single;V ans;
+       for(int k=0;k<l;k++)put(ans,k);
+       for(int x:r.a){if(x<6)put(ans,g[x]);else for(int k=u;k<v;k++)put(ans,k);}
+       for(int k=h;k<q;k++)put(ans,k);
+       res.one=move(ans);
+      }
+     }
+    }
+   }
+  }
+  auto&root=f(0,m-1,0);int ab=max_element(root.f,root.f+9)-root.f;
+  res.gain=root.f[ab]-ref(0,q);
+  trace(res.sol,0,m-1,0,ab,0);
+  Val z=eval(base);
+  auto check=[&](const V&v,double predicted){
+   Val y=eval(v);double diff=0;
+   if(!pure)diff=y.g-z.g-.002*beta*(y.r-z.r);
+   if(suppressFar || ablate==1){
+    int rank[N];for(int i=0;i<n;i++)rank[v[i]]=i;
+    ll near=0;
+    for(int i=0;i<n;i++)for(int j=i+1;j<n;j++){
+     int a=base[i],b=base[j];
+     if(rank[a]>rank[b]){
+      if(j-i<=32)near+=O[b]*P[a]-O[a]*P[b];else assert(ablate!=1);
+     }
+    }
+    diff-=lambda*near;
+   }else diff-=lambda*(y.c-z.c);
+   assert(abs(diff-predicted)<1e-6);
+  };
+  check(res.sol,res.gain);check(res.one,res.oneGain);assert(res.gain+1e-7>=res.oneGain);
+  return res;
+ }
+};
+// Independent enumeration of all admissible words for tiny trees.
+struct Brute{
+ int m,D,total=0;V base,cuts,at;double best=-1e90,best1=-1e90,lam,beta;
+ struct Wd{V a;int count;};
+ vector<Wd> expand(int l,int r,int shift){
+  if(l>=r)return {{{},0}};
+  vector<Wd>w;
+  for(auto z:expand(l+1,r,shift)){
+   z.a.insert(z.a.begin(),{3*l,3*l+1,3*l+2});w.push_back(move(z));
+  }
+  for(int j=l+1;j<r;j++){
+   V word{3*l,3*l+1,3*l+2,3*j,3*j+1,3*j+2};
+   auto tail=expand(j+1,r,shift);
+   map<int,vector<Wd>> store;
+   do{
+    if(word.front()/3!=l||word.back()/3!=j)continue;
+    for(int x=1;x<6;x++){
+     int d=shift-(cuts[3*l+3]-cuts[3*l]);
+     for(int a=0;a<x;a++)d+=cuts[word[a]+1]-cuts[word[a]];
+     if(abs(d)>D)continue;
+     if(!store.count(d))store[d]=expand(l+1,j,d);
+     for(auto&s:store[d])for(auto&t:tail){
+      V a(word.begin(),word.begin()+x);
+      a.insert(a.end(),s.a.begin(),s.a.end());a.insert(a.end(),word.begin()+x,word.end());
+      a.insert(a.end(),t.a.begin(),t.a.end());w.push_back({move(a),1+s.count+t.count});
+     }
+    }
+   }while(next_permutation(word.begin(),word.end()));
+  }
+  return w;
+ }
+ int go(const V&src,V cut,int dd){
+  cuts=cut;base=src;m=(cut.size()-1)/3;D=dd;
+  Val root=eval(base);beta=Q+root.g;lam=beta/B;
+  auto words=expand(0,m,0);
+  V order(n),pos(n);
+  for(auto&wd:words){
+   int k=0;bool ok=true;
+   for(int a:wd.a){
+    for(int i=cut[a];i<cut[a+1];i++){
+     int x=src[i]; if(k<L[x]||k>H[x]){ok=false;break;}
+     order[k]=x;pos[x]=k++;
+    }
+    if(!ok)break;
+   }
+   if(!ok)continue;
+   for(int i=0;i<n;i++)for(int j:out[i])if(pos[i]>=pos[j])ok=false;
+   if(!ok)continue;
+   auto z=eval(order);double gain=z.g-root.g-.002*beta*(z.r-root.r)-lam*(z.c-root.c);
+   best=max(best,gain);if(wd.count<=1)best1=max(best1,gain);total++;
+  }
+  Solver solver(src,cut,dd,beta,1);
+  auto res=solver.run();
+  assert(abs(res.gain-best)<1e-7 && abs(res.oneGain-best1)<1e-7);return words.size();
+ }
+};
+V makeCuts(const V&v,int m,bool biased){
+ // Break a random subset of weak edges. All weights defined by the same base trajectory.
+ vector<pair<double,int>> ranks;double b=Q+eval(v).g;
+ for(int i=1;i<n;i++){
+  int x=v[i-1],y=v[i]; double w=S[x][y]-.002*b*R[x][y];
+  ranks.emplace_back(rd(0,1000000)*1e-6+(biased?w*.018:0.),i);
+ }
+ sort(ranks.begin(),ranks.end());V cut{0,n};
+ for(int i=0;i<m*3-1;i++)cut.push_back(ranks[i].second);
+ sort(cut.begin(),cut.end());return cut;
+}
+// Seed the chart with near-neutral elementary transports. No neighbors are forced.
+V focusCuts(const V&v,int m,int style){
+ struct Proposal{double merit;int i,j;};
+ vector<Proposal> props;
+ auto root=eval(v);double beta=Q+root.g;
+ int pos[N],low[N],high[N]; ll o[N]={},p[N]={};
+ for(int a=0;a<n;a++)pos[v[a]]=a,o[a+1]=o[a]+O[v[a]],p[a+1]=p[a]+P[v[a]];
+ for(int a=0;a<n;a++){
+  int x=v[a];low[a]=L[x];high[a]=H[x];
+  for(int t:in[x])low[a]=max(low[a],pos[t]+1);
+  for(int t:out[x])high[a]=min(high[a],pos[t]-1);
+ }
+ auto e=[&](int i,int j){return S[i][j]-.002*beta*R[i][j];};
+ for(int i=0;i<n;i++){
+  int a=v[i],u=i?v[i-1]:n,b=v[i+1<n?i+1:i];
+  bool left=true,right=true;
+  for(int j=i+1;j<n;j++){
+   right&=(L[v[j]]<j);left&=(H[v[j-1]]>j-1);
+   if(j-i<=32)continue;
+   int c=v[j],w=v[j-1],t=j+1<n?v[j+1]:n;
+   ll op=o[j]-o[i+1],pp=p[j]-p[i+1];
+   ll d=O[a]*P[c]-O[c]*P[a],da=O[a]*pp-op*P[a],dc=op*P[c]-O[c]*pp;
+   auto put=[&](ll save,double adj){
+    if(save<=0)return;
+    double score=adj+beta*save/B;
+    props.push_back({score+rd(0,100000)*.0009,i,j});
+   };
+   if(j<=high[i]&&low[j]<=i)put(d+da+dc,e(u,c)+e(c,b)+e(w,a)+e(a,t)-e(u,a)-e(a,b)-e(w,c)-e(c,t));
+   if(j<=high[i]&&right)put(d+da,e(u,b)+e(c,a)+e(a,t)-e(u,a)-e(a,b)-e(c,t));
+   if(low[j]<=i&&left)put(d+dc,e(u,c)+e(c,a)+e(w,t)-e(u,a)-e(w,c)-e(c,t));
+  }
+ }
+ sort(props.begin(),props.end(),[](Proposal a,Proposal b){return a.merit>b.merit;});
+ set<int> cuts{0,n};
+ for(auto z:props){
+  if(int(cuts.size())>=3*m*4/5)break;
+  int centers[]={z.i,z.j};
+  if(style==2){centers[0]=rd(0,n-1);centers[1]=rd(0,n-1);}
+  for(int i:centers)for(int d=-2;d<=3;d++)if(i+d>0 && i+d<n && int(cuts.size())<3*m+1)cuts.insert(i+d);
+ }
+ while(int(cuts.size())<3*m+1)cuts.insert(rd(1,n-1));
+ return V(cuts.begin(),cuts.end());
+}
+int taskrev(const V&v,const V&w,ll&save,ll&los){
+ int pos[N];for(int i=0;i<n;i++)pos[w[i]]=i;int count=0;
+ save=los=0;
+ for(int i=0;i<n;i++)for(int j=i+1;j<n;j++)if(pos[v[i]]>pos[v[j]]){
+  int x=v[i],y=v[j];ll benefit=O[x]*P[y]-O[y]*P[x];
+  if(j-i>32)save+=benefit,count++;else los+=benefit;
+ }
+ return count;
+}
+int main(int argc,char**argv){
+ init();
+ if(argc==1){
+  long long words=0,admissible=0;
+  for(int it=0;it<68;it++){
+   int m=(it<56)?(it%2+2):4;
+   V v=generate(m*3+it%4,0,57000+it);
+   V cut=makeCuts(v,m,false);
+   Brute br;words+=br.go(v,cut,it<56?it%3:(it%2));admissible+=br.total;
+  }
+  cout<<"OK 68 "<<words<<" derivations "<<admissible<<" admissible\n";return 0;
+ }
+ int instances=atoi(argv[1]), reps=atoi(argv[2]),m=atoi(argv[3]),dd=atoi(argv[4]);
+ int n0=argc>=6?atoi(argv[5]):500;int offset=argc>=7?atoi(argv[6]):0;
+ int hard=argc>=12?atoi(argv[11]):0;
+ int test=argc>=11?atoi(argv[10]):0;
+ int style=argc>=10?atoi(argv[9]):0;
+ int first=argc>=8?atoi(argv[7]):0,end=argc>=9?atoi(argv[8]):4;
+ cout<<"family,seed,rep,mode,m,D,polish_steps,polish_ms,dp_ms,Croot,B,Q,Groot,Rroot,feasible,raw_dF,dF,saveB,dA,dG,dR,far,farSaveB,nearSaveB,edges,paired,depth,lin\n";
+ for(int typ=first;typ<end;typ++)for(int it=0;it<instances;it++){
+  int seed=80000+1000*typ+it+offset;V v=generate(n0,typ,seed);auto st=TM::now();int steps=polish(v);if(hard)steps+=harden(v);
+  if(typ==3){
+   B=eval(v).c;steps+=polish(v);
+   // Set B to the actual resulting cost. Re-polish for the final ratio.
+   while(B>eval(v).c){B=eval(v).c;steps+=polish(v);}
+  }
+  double rootms=ms(st);auto z=eval(v);double beta=Q+z.g;
+  for(int rep=0;rep<reps;rep++){
+   auto splitTime=TM::now();
+   auto cuts=style?focusCuts(v,m,style):makeCuts(v,m,rep%2==0);
+   double splitms=ms(splitTime);
+   for(int mode=0;mode<(test?4:3+(typ==3));mode++){
+    st=TM::now();Solver solver(v,cuts,dd,beta,test?1:(mode==1?0:mode==3?1.5:1),!test&&mode==2,test?mode:0);
+    auto res=solver.run();double elapsed=ms(st)+splitms;
+    if(!mode && ((seed==81106&&rep==1)||hard==2)){
+     cerr<<"WITNESS seed="<<seed<<" rep="<<rep<<" hard="<<hard<<"\n";
+     int rank[N];for(int i=0;i<n;i++)rank[v[i]]=i;
+     for(int i=0;i<n;){int j=i;while(j+1<n&&rank[res.sol[j+1]]==rank[res.sol[j]]+1)j++;
+       cerr<<"["<<rank[res.sol[i]]+1<<","<<rank[res.sol[j]]+1<<"] ";i=j+1;}
+     cerr<<"\n";
+    }
+    auto emit=[&](string name,const V&w,int count,int depth,double gain){
+     auto y=eval(w);ll far,near;int rev=taskrev(v,w,far,near);
+     assert(far+near==z.c-y.c);
+     double dF=(y.f()-z.f())*1e6,save=(z.c-y.c)*1e6/B;
+     int old[N];for(int i=0;i<n;i++)old[v[i]]=i;
+     int edges=0;for(int i=1;i<n;i++)edges+=old[w[i-1]]+1!=old[w[i]];
+     cout<<setprecision(12)<<typ<<','<<seed<<','<<rep<<','<<name<<','<<m<<','<<dd<<','<<steps<<','<<rootms<<','<<elapsed<<','<<z.c<<','<<B<<','<<Q<<','<<z.g<<','<<z.r<<','<<(y.c<=B)<<','<<dF<<','<<(y.c<=B?max(0.,dF):0.)<<','<<save<<','<<dF-save<<','<<y.g-z.g<<','<<y.r-z.r<<','<<rev<<','<<far*1e6/B<<','<<near*1e6/B<<','<<edges<<','<<count<<','<<depth<<','<<gain<<'\n';
+    };
+    emit(test?array<string,4>{"joint","banFar","zeroFar","flat"}[mode]:array<string,4>{"joint","adj","cost","pen"}[mode],res.sol,res.cnt,res.depth,res.gain);
+    if(!mode)emit("single",res.one,res.one==v?0:1,res.one==v?0:1,res.oneGain);
+   }
+  }
+  cout.flush();cerr<<"f="<<typ<<" seed="<<seed<<" root="<<rootms<<"ms steps="<<steps<<"\n";
+ }
+}

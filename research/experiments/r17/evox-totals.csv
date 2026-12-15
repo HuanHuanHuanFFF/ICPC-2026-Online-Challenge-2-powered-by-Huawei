@@ -1,0 +1,9 @@
+lane,initial_evaluations,repeats,guard_loops_excluded,observed_code_requests,completed_sources,evaluated_children,retained,attempts,changes,restores,budget_stops,transport_failures
+E,3,0,24,7,7,7,7,2,1,0,1,0
+G,5,0,26,4,3,3,3,0,0,0,0,1
+E2,3,1,0,1,1,1,1,0,0,0,0,0
+G2,3,1,0,1,1,1,1,0,0,0,0,0
+G4,0,0,10,6,5,5,5,2,2,0,1,0
+E3,3,1,0,4,4,4,4,1,1,0,0,0
+G3,3,1,0,4,4,4,4,1,1,0,0,0
+E4,3,0,0,2,1,1,1,0,0,0,1,0

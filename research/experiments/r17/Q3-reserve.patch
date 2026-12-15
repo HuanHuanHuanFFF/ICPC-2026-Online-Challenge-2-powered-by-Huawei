@@ -1,0 +1,59 @@
+--- v131.cpp
++++ v131.cpp
+@@ -472,6 +472,7 @@
+     int low,high;
+     unsigned char ready[N];
+     short lo[N],hi[N];
++    bool onlyFeasible=false;
+     int count=0;
+     float base,threshold=neg,amp=.033f+.58f*heat;
+     unsigned mask;
+@@ -517,7 +518,7 @@
+         if(undo && (gain<=.00001f || close<=answer.key)) return;
+         Move m=h<i ? (i<j?Move{h,i,i,j}:Move{j,h,h,i}) : Move{i,j,j,h};
+         if(!checked && !m.ok(t)) return;
+-        if(close>answer.key) {
++        if(close>answer.key && (!onlyFeasible || t.c+m.charge(t)<=B)) {
+             winner=active; answer={m,close,gain,0};
+             threshold=-neg;
+         }
+@@ -543,7 +544,7 @@
+         bool undo=false;
+         m.arcs([&](int i,int j){undo|=bool(removed[t.a[i]][t.a[j+1]]&mask);});
+         if((undo && (gain<=.00001f || close<=answer.key)) || !m.ok(t)) return;
+-        if(close>answer.key) {
++        if(close>answer.key && (!onlyFeasible || t.c+m.charge(t)<=B)) {
+             winner=active; answer={m,close,gain,0};
+             threshold=-neg;
+         }
+@@ -686,8 +687,29 @@
+     for(active=0;active<cap;active++) {
+         Node& u=node[active];
+         Search s{u.t,u,u.t.pos[u.root]};
++        const auto noiseStart=indexNoise;
+         s.enumerate();
+-        if(answer.key>target || active+1==cap) break;
++        if(answer.key>target) {
++            // 仍走原来的收束。若从预算内走到超支，单独保存同轮的合法候选。
++            if(cur.c<=B && u.t.c+answer.m.charge(u.t)>B) {
++                const Arc walk=answer;
++                const auto noiseEnd=indexNoise;
++                answer.key=target;
++                indexNoise=noiseStart;
++                Search retry{u.t,u,u.t.pos[u.root]};
++                retry.onlyFeasible=true;
++                retry.enumerate();
++                if(answer.key>target) {
++                    Route alt=u.t;
++                    answer.m.play(alt);
++                    keep(alt);
++                }
++                indexNoise=noiseEnd;
++                answer=walk; // 两次枚举的 winner 都是 active，随后不再使用 next。
++            }
++            break;
++        }
++        if(active+1==cap) break;
+         float priority=neg;
+         int parent=-1;
+         for(int i=0;i<=active;i++) if(node[i].next[0].key>priority)

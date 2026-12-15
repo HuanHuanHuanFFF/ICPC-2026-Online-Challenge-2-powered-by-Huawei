@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-15T19:30:20.2459687+08:00",
+  "controllers_stopped": true,
+  "run": false,
+  "live_slots": 0,
+  "wait_entries": 0,
+  "matching_processes": 0,
+  "matching_startup_entries": 0,
+  "matching_scheduled_tasks": 0,
+  "running_wsl_distros": 0,
+  "exits_last_five": {
+    "monitor": 0,
+    "fair": 0,
+    "offline4_review": 0,
+    "collector": 0,
+    "G4_host": 0
+  }
+}

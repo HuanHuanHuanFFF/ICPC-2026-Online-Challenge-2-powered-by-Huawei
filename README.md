@@ -4,14 +4,14 @@
 
 ## 从这里继续
 
-截至 2026-12-15 第 16 轮结束，初测峰值为 [V131](research/solvers/CF2291A-EvoX-Counterfactual-AstraE-V131.cpp) 的 910.620。该轮最后一次正分提交是 [V131.2](research/solvers/CF2291A-Fusion-Deadline-Codex-V131.2.cpp)，得分 909.841。下一轮开始前核对线上状态。
+截至 2026-12-15 第 17 轮结束，初测峰值为 [V166](research/solvers/CF2291A-KDA-FlameRepairValue-AstraC-V166.cpp) [实交 402246421](https://codeforces.com/contest/2291/submission/402246421)，**910.740**。最后正分为 [V166.3](research/solvers/CF2291A-Fusion-FanIn-Codex-V166.3.cpp) [实交 402281833](https://codeforces.com/contest/2291/submission/402281833)，**910.608**。终测尚无结果。下一轮提交前重新核对线上状态。
 
 | 用途 | 入口 |
 | --- | --- |
-| 看结论与瓶颈 | [完整复盘](research/experiments/r16/FINAL.md) · [历轮复盘](research/CF2291A_DEEP_REVIEW.md) · [本地打开交互图](research/experiments/r16/dashboard.html) |
-| 选算法和父代 | [算法家族](research/experiments/r16/CATALOG.md) · [谱系](research/experiments/r16/lineage.csv) · [源码库](research/solvers/) |
-| 查线上证据 | [总分](research/experiments/r16/online.csv) · [逐点](research/experiments/r16/points.csv) · [前排轨迹及迁移复核](research/review/) |
-| 查框架与资源 | [各轮实验](research/experiments/) · [Pro 讨论](research/experiments/r16/pro.md) · [调用记录](research/experiments/r16/requests.csv) · [历史要求](docs/history.md) |
+| 看结论与瓶颈 | [R17 复盘](research/experiments/r17/FINAL.md) · [交互看板](research/experiments/r17/dashboard.html) · [R16 复盘](research/experiments/r16/FINAL.md) · [历轮记录](research/CF2291A_DEEP_REVIEW.md) |
+| 选算法和父代 | [R17 家族](research/experiments/r17/families.csv) · [谱系](research/experiments/r17/lineage.csv) · [历史目录](research/experiments/r16/CATALOG.md) · [源码库](research/solvers/) |
+| 查线上证据 | [总分](research/experiments/r17/online.csv) · [逐点](research/experiments/r17/points.csv) · [单点纪录](research/experiments/r17/coverage.csv) · [前排记录分析](research/experiments/r17/README.md) |
+| 查过程与资源 | [框架记录](research/experiments/r17/README.md) · [Pro 研究](research/experiments/r17/pro.md) · [计时](research/experiments/r17/allocation.csv) · [历史要求](docs/history.md) |
 
 ## 本地验证
 
@@ -20,7 +20,7 @@
 ~~~powershell
 python -B research/experiments/cf_versions.py
 python -B research/experiments/test_cf_versions.py
-python -B research/experiments/cf_versions.py V131 V131.2
+python -B research/experiments/cf_versions.py V166 V166.3
 ~~~
 
 新版本保存到 research/solvers，沿用题号、框架、场景、作者、版本号的命名。登记回执后运行 python -B research/experiments/cf_versions.py --write 更新索引。历史版本以原始字节和 SHA-256 为准。

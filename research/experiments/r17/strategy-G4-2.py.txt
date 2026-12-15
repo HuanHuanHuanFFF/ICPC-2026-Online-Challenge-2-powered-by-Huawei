@@ -1,0 +1,176 @@
+# EVOLVE-BLOCK-START
+import logging
+import math
+from collections import Counter
+from dataclasses import dataclass
+from typing import Any, Dict, List, Optional, Tuple
+
+from skydiscover.optimize.config import DatabaseConfig
+from skydiscover.optimize.search.base_database import Program, ProgramDatabase
+
+logger = logging.getLogger(__name__)
+
+
+@dataclass
+class EvolvedProgram(Program):
+    """Program for the evolved database."""
+
+
+class EvolvedProgramDatabase(ProgramDatabase):
+    """Adaptive elite sampling with stagnation-aware exploration."""
+
+    def __init__(self, name: str, config: DatabaseConfig):
+        super().__init__(name, config)
+        self.initial_program = None
+        self._stats = None
+
+    @staticmethod
+    def _score(program):
+        value = (program.metrics or {}).get("combined_score")
+        if isinstance(value, (int, float)) and math.isfinite(value):
+            return float(value)
+        return -math.inf
+
+    @staticmethod
+    def _improved(score, baseline):
+        if baseline == -math.inf:
+            return score > baseline
+        return (
+            score > baseline + 0.01
+            or (baseline != 0 and score > baseline + 0.01 * abs(baseline))
+        )
+
+    def _history(self):
+        best = -math.inf
+        stale = 0
+        gains = set()
+        trials = []
+
+        ordered = sorted(
+            self.programs.values(),
+            key=lambda p: (p.iteration_found or 0, p.timestamp or 0),
+        )
+
+        for p in ordered:
+            score = self._score(p)
+
+            if p.parent_id:
+                trials.append(p)
+                stale += 1
+                parent = self.get(p.parent_id)
+                if parent and self._improved(score, self._score(parent)):
+                    gains.add(p.id)
+
+            if self._improved(score, best):
+                best = score
+                stale = 0
+
+        recent = trials[-7:]
+        parents = [p.parent_id for p in recent]
+        contexts = Counter(
+            cid for p in recent for cid in (p.other_context_ids or [])
+        )
+        labels = {p.parent_info[0] for p in recent if p.parent_info}
+
+        return stale, gains, parents, contexts, labels
+
+    def add(
+        self, program: EvolvedProgram, iteration: Optional[int] = None,
+        **kwargs: Any
+    ) -> str:
+        if iteration == 0 or program.iteration_found == 0:
+            self.initial_program = program
+
+        self.programs[program.id] = program
+
+        if iteration is not None:
+            self.last_iteration = max(self.last_iteration, iteration)
+
+        if self.config.db_path:
+            self._save_program(program)
+
+        if self._score(program) != -math.inf or self.is_multiobjective_enabled():
+            self._update_best_program(program)
+
+        self._stats = self._history()
+        return program.id
+
+    def sample(
+        self, num_context_programs: Optional[int] = 4, **kwargs
+    ) -> Tuple[Dict[str, EvolvedProgram], Dict[str, List[EvolvedProgram]]]:
+        candidates = list(self.programs.values())
+        if not candidates:
+            raise ValueError("No candidates available for sampling")
+
+        stale, gains, parents, contexts, labels = (
+            self._stats or self._history()
+        )
+
+        self.rng.shuffle(candidates)
+        ranked = sorted(candidates, key=self._score, reverse=True)
+        valid = [p for p in ranked if self._score(p) != -math.inf]
+        ranked = [p for p in valid if self._score(p) > 0] or valid or ranked
+
+        # Concentrate the short search window on competitive solutions.
+        elite = ranked[:4]
+        if self.is_multiobjective_enabled():
+            front = {p.id for p in self.get_pareto_front()}
+            elite = [p for p in ranked if p.id in front][:4] or elite
+
+        # Rotate parents when repeated mutations fail to improve the best.
+        if stale >= 3:
+            fresh = [p for p in elite if p.id not in parents[-2:]]
+            elite = fresh or elite
+
+        weights = [
+            (2.0 if p.id in gains else 1.0)
+            / ((i + 1) * (1 + parents.count(p.id)) ** 2)
+            for i, p in enumerate(elite)
+        ]
+        parent = self.rng.choices(elite, weights=weights, k=1)[0]
+
+        label = ""
+
+        # Give successful new branches a chance to mature.
+        if (
+            stale >= 3
+            and parent.id in gains
+            and parent.id not in parents
+            and self.REFINE_LABEL not in labels
+        ):
+            label = self.REFINE_LABEL
+
+        # Break a persistent plateau with an independent attempt.
+        elif (
+            stale >= 6
+            and parent.id not in gains
+            and self.DIVERGE_LABEL not in labels
+        ):
+            return {self.DIVERGE_LABEL: parent}, {}
+
+        limit = max(0, num_context_programs or 0)
+        pool = [p for p in ranked if p.id != parent.id][:max(8, limit)]
+
+        # Anchor context with the strongest available alternative.
+        examples = [pool.pop(0)] if pool and limit else []
+
+        # Prefer competitive examples from less-used, distinct branches.
+        while pool and len(examples) < limit:
+            families = {p.parent_id or p.id for p in [parent] + examples}
+            weights = [
+                1.0 / (
+                    (i + 1)
+                    * (1 + contexts[p.id])
+                    * (4 if (p.parent_id or p.id) in families else 1)
+                )
+                for i, p in enumerate(pool)
+            ]
+            index = self.rng.choices(
+                range(len(pool)), weights=weights, k=1
+            )[0]
+            examples.append(pool.pop(index))
+
+        return {label: parent}, {"": examples}
+
+
+# EVOLVE-BLOCK-END

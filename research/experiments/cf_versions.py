@@ -86,6 +86,7 @@ def confirmed_scores():
         ("experiments/follow14/queue.csv", "points"),
         ("experiments/evo15/online.csv", "official"),
         ("experiments/r16/online.csv", "official"),
+        ("experiments/r17/online.csv", "official"),
     ]:
         with (ROOT / table).open(encoding="utf-8-sig") as f:
             for row in csv.DictReader(f):

@@ -2,13 +2,22 @@
 
 [按框架、场景和实现者查找版本](CF2291A_VERSIONS.md) · [新旧文件名与指纹](CF2291A_versions.csv)
 
+<!-- r17 -->
+## R17 · 六路各 150 分钟
+
+截至 2026-12-15 第 17 轮结束，初测峰值为 [V166](solvers/CF2291A-KDA-FlameRepairValue-AstraC-V166.cpp) [实交 402246421](https://codeforces.com/contest/2291/submission/402246421)，**910.740**。最后正分为 [V166.3](solvers/CF2291A-Fusion-FanIn-Codex-V166.3.cpp) [实交 402281833](https://codeforces.com/contest/2291/submission/402281833)，**910.608**。终测尚无结果。下一轮提交前重新核对线上状态。
+
+本轮 44 份实交，1100 条逐点记录。[复盘与选版](experiments/r17/FINAL.md) · [看板](experiments/r17/dashboard.html) · [回执](experiments/r17/online.csv) · [逐点](experiments/r17/points.csv) · [源码谱系](experiments/r17/lineage.csv)
+
+## 较早轮次的记录
+
 <!-- r16 -->
 **12 月 15 日六小时自主研究及补交**　[复盘](experiments/r16/FINAL.md) · [交互看板](experiments/r16/dashboard.html) · [源文件与回执](experiments/r16/CATALOG.md) · [逐点](experiments/r16/points.csv)
 
 |角色|程序、回执与 CF 初测分|
 |---|---|
 |初测最高|[V131](solvers/CF2291A-EvoX-Counterfactual-AstraE-V131.cpp) · [实交 402211404](https://codeforces.com/contest/2291/submission/402211404) · **910.620**|
-|最后正分，当前用于终测|[V131.2](solvers/CF2291A-Fusion-Deadline-Codex-V131.2.cpp) · [实交 402219388](https://codeforces.com/contest/2291/submission/402219388) · **909.841**|
+|R16 结束时最后正分|[V131.2](solvers/CF2291A-Fusion-Deadline-Codex-V131.2.cpp) · [实交 402219388](https://codeforces.com/contest/2291/submission/402219388) · **909.841**|
 
 北京时间 2026-12-15 04:20:48 至 10:20:48 为六小时研究时段。前 50 份来自研究段，另有 3 份收尾候选。共 **53 份实交、1325 个测试点**。滚动限制按原始提交时刻核实，含开跑前相邻提交，间隔一份的两次提交最短相距 617 秒。初测比旧高 910.301 多 0.319 分，收尾后逐点拼合为 912.453，超过旧历史单点的编号为 3, 5, 9, 16, 18。
 
