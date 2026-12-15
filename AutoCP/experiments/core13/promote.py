@@ -1,12 +1,15 @@
 """Serial two-baseline holdout evaluation using official scorer via duel.py."""
 from pathlib import Path
-import argparse, subprocess as sp, sys, json, hashlib, time
+import sys
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
+import argparse, subprocess as sp, json, hashlib, time
 
 here=Path(__file__).resolve().parent
 auto=here.parents[1]
 build=auto.parent/'build'/'cf2291'
 root=build/'core13'
-def candidate(version):return auto/('CF2291A_'+version+'.cpp')
+def candidate(version):return auto/(source_name(version))
 
 def main():
     p=argparse.ArgumentParser()

@@ -1,5 +1,5 @@
 #define main archived_entry
-#include "../../CF2291A_v8.cpp"
+#include "../../CF2291A-Relay-Search-Astra-V8.cpp"
 #undef main
 namespace defect {
 #include "triangle.hpp"

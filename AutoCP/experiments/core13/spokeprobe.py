@@ -2,7 +2,7 @@ from assemble import auto,raw,header,replace
 import sys
 
 def q():
-    s=(auto/'CF2291A_v10.cpp').read_text(encoding='utf8')
+    s=(auto/'CF2291A-Relay-Search-Astra-V10.cpp').read_text(encoding='utf8')
     s=replace(s,'bool reachPorts;',header('core13/spokes.hpp')+'''
 int policyMode;
 long long called,inspected;

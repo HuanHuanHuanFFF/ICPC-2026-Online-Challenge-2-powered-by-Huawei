@@ -143,7 +143,7 @@ def writer(name):
 if __name__ == "__main__":
     mode = sys.argv[1]
     if mode == "baseline":
-        compile_cpp(Path("AutoCP/CF2291A_v5.cpp"), "v5")
+        compile_cpp(Path("AutoCP/CF2291A-Legacy-Start-Unknown-V5.cpp"), "v5")
         generate()
         for label in ("ABC", "BCA"):
             print(label, score(OUT / "trap.in", OUT / (label+".out")))

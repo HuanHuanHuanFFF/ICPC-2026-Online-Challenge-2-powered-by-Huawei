@@ -1,7 +1,7 @@
 // Differential check: independently enumerate legal cycle subsets and small
 // assignments, recompute all costs using the actual order, verify chosen move.
 #define main ignored_entry
-#include "../../CF2291A_v5.cpp"
+#include "../../CF2291A-Legacy-Start-Unknown-V5.cpp"
 #undef main
 #include "slot13.hpp"
 #include "tail.hpp"

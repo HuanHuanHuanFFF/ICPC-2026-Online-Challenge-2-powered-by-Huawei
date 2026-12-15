@@ -1,6 +1,6 @@
 // Additional endpoint-only control. Takes A and B only, no target cut.
 #define main v14_entry
-#include "../../CF2291A_v14.cpp"
+#include "../../CF2291A-Relay-Search-Astra-V14.cpp"
 #undef main
 #include "cut.hpp"
 #include "active.hpp"

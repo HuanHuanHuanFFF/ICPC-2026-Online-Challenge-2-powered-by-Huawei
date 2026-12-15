@@ -6,7 +6,7 @@ import subprocess as sp,sys,csv
 
 def check():
     s=merge(build(),'sparse')
-    a=(auto/'CF2291A_v17.cpp').read_text(encoding='utf8')
+    a=(auto/'CF2291A-Relay-Search-Astra-V17.cpp').read_text(encoding='utf8')
     alt=a[a.index('// Outside arm h fixed.'):a.index('namespace lens {')]
     s=replace(s,'namespace lens {',alt+'namespace lens {')
     s=s[:s.index('void optimizeRoute() {')]

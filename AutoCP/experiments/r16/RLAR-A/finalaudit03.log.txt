@@ -1,0 +1,68 @@
+audit Counter({('chains', 'checkpoints'): 14174, ('wide', 'checkpoints'): 998, ('tight', 'checkpoints'): 946, ('chains', 'outputs'): 225, ('tight', 'outputs'): 24, ('wide', 'outputs'): 24}) max cost ratio Counter({'tight': 0.9439998705586755, 'chains': 0.8235904912982384, 'wide': 0.523340068326367})
+unchanged candidate01.cpp 6d27f8c9c14275b7499463a0a9b4b73448daf6a8a44581613c8e9bbe92a7daa9
+unchanged candidate01.md 59374b1fe753985984573c089f5f113b067dd12129bc19afb032b252c5f2efeb
+unchanged READY.txt 855d99efe8169f7e435d1c039fe37df7f6873f8aed72573d357e87a4b3e9cff5
+summary chains equal 18 score C/B S R costSmoothSaved costGapSaved treeSuffix elapsed | slowSeenOnly slowNever resetSeenOnly resetNever | each any record final earlyRetained
+arm 0 38.3904 0.81166 29402.7 36.7445 2.32356 2.29692 30000 0.99749 | 195 28 4 0 3 1 1 0 184 24 4 0 0 0 0 0
+arm 1 38.379 0.813314 29373.4 35.7534 1.83967 1.12675 29340 0.993019 | 198 24 2 1 8 3 2 0 172 24 6 1 2 0 0 0
+arm 2 38.6557 0.787756 28925.6 40.1154 17.2059 11.3193 29340 0.938934 | 288 106 29 12 109 46 16 0 270 114 34 7 181 78 39 6
+arm 6 38.6554 0.786655 28988.6 41.3495 17.7356 11.8899 29340 0.957778 | 292 114 36 9 69 36 13 0 286 131 38 12 188 95 36 1
+arm 9 38.3858 0.811845 29397.1 36.6563 2.11022 2.32535 29340 1.01705 | 190 25 6 0 3 0 0 0 169 29 12 0 0 0 0 0
+2 minus 0 avg median pairedSE wins 0.265313 0.229953 0.0402219 17
+2 minus 1 avg median pairedSE wins 0.276706 0.233954 0.0395663 17
+2 minus 6 avg median pairedSE wins 0.000275376 -0.0177736 0.0333239 8
+2 minus 9 avg median pairedSE wins 0.269949 0.30702 0.0453375 15
+summary chains hold03 12 score C/B S R costSmoothSaved costGapSaved treeSuffix elapsed | slowSeenOnly slowNever resetSeenOnly resetNever | each any record final earlyRetained
+arm 0 38.3851 0.811064 29381.1 36.8813 2.3517 2.11388 30000 0.999908 | 134 24 4 0 2 1 1 0 124 17 4 0 0 0 0 0
+arm 1 38.3776 0.812813 29332.2 35.5815 1.78648 0.929765 29340 0.998612 | 138 14 2 1 6 3 2 0 121 17 6 1 1 0 0 0
+arm 2 38.6481 0.786449 28895.9 40.5475 17.3826 11.6976 29340 0.940605 | 194 73 24 10 75 27 12 0 176 72 25 5 123 52 22 3
+arm 6 38.6984 0.785895 28980.9 41.0928 17.8783 11.7563 29340 0.971005 | 205 90 30 4 45 25 5 0 194 96 26 9 129 66 23 1
+arm 9 38.3831 0.811214 29395 36.9845 2.06288 2.25224 29340 0.998286 | 138 20 5 0 1 0 0 0 116 20 9 0 0 0 0 0
+2 minus 0 avg median pairedSE wins 0.262957 0.229953 0.0496556 11
+2 minus 1 avg median pairedSE wins 0.270498 0.233954 0.045186 12
+2 minus 6 avg median pairedSE wins -0.0503139 -0.0751326 0.0326132 3
+2 minus 9 avg median pairedSE wins 0.264988 0.29742 0.0590452 9
+summary chains wall03 6 score C/B S R costSmoothSaved costGapSaved treeSuffix elapsed | slowSeenOnly slowNever resetSeenOnly resetNever | each any record final earlyRetained
+arm 0 38.4326 0.811928 29407.6 36.1173 2.64444 3.21147 35884.2 1.21337 | 61 4 0 0 3 1 0 0 50 7 0 0 0 0 0 0
+arm 1 38.4182 0.813335 29445.7 36.0103 2.6857 1.76302 35878.8 1.21331 | 60 3 0 0 2 0 0 0 57 1 0 0 0 0 0 0
+arm 2 38.623 0.788516 28989.9 40.8505 17.7417 11.5261 37119.8 1.21378 | 110 47 9 2 42 20 3 0 101 42 14 1 66 30 13 1
+arm 3 38.4042 0.811985 29377.8 36.1418 2.81118 2.98785 34531.8 1.21368 | 67 6 1 1 2 1 0 0 58 8 2 1 0 0 0 0
+arm 6 38.6921 0.790267 29086.8 40.1315 16.5489 10.9679 37388.2 1.21361 | 108 37 11 3 30 13 7 0 107 41 18 7 65 33 9 1
+arm 9 38.3626 0.813159 29392.1 36.247 1.68046 2.94432 37154.2 1.21349 | 60 5 2 0 1 0 0 0 61 7 2 0 0 0 0 0
+2 minus 0 avg median pairedSE wins 0.190461 0.163275 0.0698784 5
+2 minus 1 avg median pairedSE wins 0.204848 0.227495 0.0850242 4
+2 minus 3 avg median pairedSE wins 0.218806 0.207852 0.0884831 5
+2 minus 6 avg median pairedSE wins -0.0690689 -0.0869126 0.0356416 2
+2 minus 9 avg median pairedSE wins 0.260382 0.22555 0.0817907 5
+summary wide fx03 3 score C/B S R costSmoothSaved costGapSaved treeSuffix elapsed | slowSeenOnly slowNever resetSeenOnly resetNever | each any record final earlyRetained
+arm 0 54.8567 0.522212 46972 19.5237 0.235857 0.0287545 4200 0.445954 | 22 2 0 0 0 0 0 0 15 0 0 0 0 0 0 0
+arm 1 54.8055 0.522045 46980.3 20.1307 0.574664 -0.142979 4200 0.476738 | 14 0 0 0 0 0 0 0 14 1 1 0 0 0 0 0
+arm 2 54.8253 0.522739 46940.5 19.331 -0.31908 0.0563727 4200 0.485251 | 19 1 1 0 0 0 0 0 12 0 0 0 0 0 0 0
+arm 3 54.7806 0.522543 46893 19.5123 -0.00677531 -0.0601082 4200 0.486397 | 15 1 0 0 0 0 0 0 15 0 0 0 0 0 0 0
+2 minus 0 avg median pairedSE wins -0.0313921 -0.0607465 0.0317004 1
+2 minus 1 avg median pairedSE wins 0.0198045 0.0196937 0.0165798 2
+2 minus 3 avg median pairedSE wins 0.0446467 0 0.0461595 1
+summary wide wall03 3 score C/B S R costSmoothSaved costGapSaved treeSuffix elapsed | slowSeenOnly slowNever resetSeenOnly resetNever | each any record final earlyRetained
+arm 0 54.914 0.52021 46903.7 19.5357 2.00159 0.264666 9432 0.873942 | 22 0 0 0 0 0 0 0 26 3 0 0 0 0 0 0
+arm 1 54.8429 0.521966 46881.2 19.1517 0.569674 -0.0592968 9657.67 0.873746 | 23 2 1 0 0 0 0 0 25 3 0 0 0 0 0 0
+arm 2 54.8876 0.521981 46974.8 19.377 0.507859 -0.0122688 9822 0.873419 | 26 5 0 0 0 0 0 0 23 3 2 0 0 0 0 0
+arm 3 54.9028 0.521558 46928.4 19.1327 0.850178 0.0681695 9464.67 0.874239 | 27 1 0 0 0 0 0 0 21 1 1 0 0 0 0 0
+2 minus 0 avg median pairedSE wins -0.0264785 -0.0161023 0.0428614 1
+2 minus 1 avg median pairedSE wins 0.0446342 0.0459826 0.0170983 3
+2 minus 3 avg median pairedSE wins -0.0152146 -0.00546142 0.0249824 1
+summary tight fx03 3 score C/B S R costSmoothSaved costGapSaved treeSuffix elapsed | slowSeenOnly slowNever resetSeenOnly resetNever | each any record final earlyRetained
+arm 0 33.138 0.942288 44153.8 41.6977 0.0744642 0.921829 10000 0.368304 | 13 0 0 0 0 0 0 0 10 0 0 0 0 0 0 0
+arm 1 33.1094 0.943148 44298.5 42.7287 -0.0416619 0.177309 10000 0.389839 | 18 0 0 0 0 0 0 0 8 2 1 0 0 0 0 0
+arm 2 33.1595 0.943319 44240.9 41.4767 0.110484 -0.145435 10000 0.386136 | 14 0 0 0 0 0 0 0 13 1 0 0 0 0 0 0
+arm 3 33.1406 0.942546 44125.4 41.3267 0.0763285 0.661797 10000 0.39994 | 16 2 0 0 0 0 0 0 10 3 0 0 0 0 0 0
+2 minus 0 avg median pairedSE wins 0.0215337 0.0211994 0.0250547 2
+2 minus 1 avg median pairedSE wins 0.0500734 0.0514297 0.004515 3
+2 minus 3 avg median pairedSE wins 0.0189101 0.0224558 0.0326047 2
+summary tight wall03 3 score C/B S R costSmoothSaved costGapSaved treeSuffix elapsed | slowSeenOnly slowNever resetSeenOnly resetNever | each any record final earlyRetained
+arm 0 33.2194 0.9423 44175.6 40.621 0.13565 0.848619 27156 0.873286 | 24 3 0 0 0 0 0 0 13 1 0 0 0 0 0 0
+arm 1 33.1821 0.941854 44118.7 40.9987 0.333391 1.09708 26486 0.87355 | 26 1 0 0 0 0 0 0 12 0 0 0 0 0 0 0
+arm 2 33.1835 0.94266 44306.8 41.9153 0.112044 0.511765 25967 0.873344 | 20 0 0 0 0 0 0 0 11 1 0 0 0 0 0 0
+arm 3 33.1795 0.941923 44201.3 41.5933 -0.167724 1.52931 26518.7 0.873027 | 26 0 0 0 0 0 0 0 16 0 0 0 0 0 0 0
+2 minus 0 avg median pairedSE wins -0.0358455 -0.059356 0.0327605 1
+2 minus 1 avg median pairedSE wins 0.00143762 -0.00305655 0.0109834 1
+2 minus 3 avg median pairedSE wins 0.00406474 0.0129947 0.0108387 2

@@ -18,9 +18,9 @@
 
 ### 29.1 整个程序怎样走
 
-[阅读版](../CF2291A_v21.cpp)与[精简版](../CF2291A_v21_1.cpp) GCC 13.1 的 `-O2 -DNDEBUG` 汇编逐字相同。两位独立评审分别复算了指纹修复、余集容量、反向增量和组合路径；预处理别名展开后 39966 个词法单元相同。精简版 LF 64755 字节，按 CRLF 65197。
+[阅读版](../CF2291A-Fusion-Slots-Astra-V21.cpp)与[精简版](../CF2291A-Fusion-Slots-Astra-V21.1.cpp) GCC 13.1 的 `-O2 -DNDEBUG` 汇编逐字相同。两位独立评审分别复算了指纹修复、余集容量、反向增量和组合路径；预处理别名展开后 39966 个词法单元相同。精简版 LF 64755 字节，按 CRLF 65197。
 
-**首解与记录契约。** [solve](../CF2291A_v21.cpp#L3495) 对 n≤10 枚举。其他规模做五种正反构造，若收紧后全固定则返回；尚无预算内解时，n≤20 先试最低费用 DP，再做带宽 5 的降费 DP，随后循环费用退火、带宽 6 和 SCC 救援。`cur` 是可撤销的搜索位置，`cheapest` 是最低费用见证，未必满足预算；`best` 只按 `C≤B` 与原目标更新。已有合法解才进 `optimizeRoute`，结束后复算并可恢复入口的 `fallback`。没有首解时 `main` 可能只能输出 `cheapest`。`record` 本身不查完所有结构条件，改算子仍须验证双射、窗、DAG 和增量。
+**首解与记录契约。** [solve](../CF2291A-Fusion-Slots-Astra-V21.cpp#L3495) 对 n≤10 枚举。其他规模做五种正反构造，若收紧后全固定则返回；尚无预算内解时，n≤20 先试最低费用 DP，再做带宽 5 的降费 DP，随后循环费用退火、带宽 6 和 SCC 救援。`cur` 是可撤销的搜索位置，`cheapest` 是最低费用见证，未必满足预算；`best` 只按 `C≤B` 与原目标更新。已有合法解才进 `optimizeRoute`，结束后复算并可恢复入口的 `fallback`。没有首解时 `main` 可能只能输出 `cheapest`。`record` 本身不查完所有结构条件，改算子仍须验证双射、窗、DAG 和增量。
 
 **读调度先分清两个时钟、两种“钉子”。** 目标总时限 `min(4.20, .40+.034n)` 秒，从进程静态起点计。优化入口余时不足 .12 秒即返回；否则从该入口计，后继定价及正反两个宽 76 的链束累计截止在余时的 .08、.16。刷新时钟后，以下小数均为**新剩余时间的累计截止位置**，不是各阶段占比。某调用来不及执行时，分支符合条件不等于确实花过时间。
 
@@ -44,9 +44,9 @@ r = .81 − .07o；m = r × (T ? .58 : policy.pivotShare)
 slot13::tail(1)                                     # P 时余集束，否则重连
 ```
 
-`policy.pivotShare` 在 [schedule](../CF2291A_v21.cpp#L1784) 用典型远移代价乘平均指派残差（都按单边尺度归一）映射到 .43～.77，有桥时至少 .73。`edgeScale` 是候选边切线值的标准差与 `4·costScale` 中较大者，并非纯标准差。`twin`、`campaign`、`streamSearch` 和 `orbit` 的变量不能互换：`orbit` 每次都从 `best` 刷新，`streamSearch` 用一条连续轨迹；V21 里 `tide` 仅由紧预算分支以 `flex=true` 调用，故其中的 `if(!flex) slice::join` 不会执行。实际切面见 1777、3437 行。`warm` 的温度反馈只看接受率；代码上方历史注释不能当作执行证据。
+`policy.pivotShare` 在 [schedule](../CF2291A-Fusion-Slots-Astra-V21.cpp#L1784) 用典型远移代价乘平均指派残差（都按单边尺度归一）映射到 .43～.77，有桥时至少 .73。`edgeScale` 是候选边切线值的标准差与 `4·costScale` 中较大者，并非纯标准差。`twin`、`campaign`、`streamSearch` 和 `orbit` 的变量不能互换：`orbit` 每次都从 `best` 刷新，`streamSearch` 用一条连续轨迹；V21 里 `tide` 仅由紧预算分支以 `flex=true` 调用，故其中的 `if(!flex) slice::join` 不会执行。实际切面见 1777、3437 行。`warm` 的温度反馈只看接受率；代码上方历史注释不能当作执行证据。
 
-**尾段。** [tail](../CF2291A_v21.cpp#L3219) 首次 `probe(best).sparse()` 为真时才预留 45ms，最后还会重测。余集束正反交替，宽度 W′ 每两趟加 512，至多 8000。每组 s 个余集相同的父项，至多 16 个拖欠、当前及后一任务、每父一个原序后继与十个短表选择，共 `18+11s≤29s`，分配 `30W′` 足够。父下标 16 位可容纳，新增逻辑存储约 26 MB。上述是结构界，不能中断的初始化和单层展开仍有超时尾部。
+**尾段。** [tail](../CF2291A-Fusion-Slots-Astra-V21.cpp#L3219) 首次 `probe(best).sparse()` 为真时才预留 45ms，最后还会重测。余集束正反交替，宽度 W′ 每两趟加 512，至多 8000。每组 s 个余集相同的父项，至多 16 个拖欠、当前及后一任务、每父一个原序后继与十个短表选择，共 `18+11s≤29s`，分配 `30W′` 足够。父下标 16 位可容纳，新增逻辑存储约 26 MB。上述是结构界，不能中断的初始化和单层展开仍有超时尾部。
 
 ### 29.2 首解和收尾是不同问题
 
@@ -187,13 +187,13 @@ F(A+后缀)−F(B+后缀)
 定位用 SHA-256（本轮本地文件原始字节，C++ 为 LF）。若克隆时自动转了 CRLF，先比较 `git show 63d08c5:AutoCP/<文件名>` 的原始字节，避免误报或改动旧档。
 
 ```text
-CF2291A_v21_1.cpp  56cde1ffe22339155ded5ca7df22781a8cf5b91a79048035d4fdf06bcfb9a1e5
-CF2291A_v17_1.cpp  3697b15b40fc4bba6e50df835d58e1aa24a6152afb17b17b074b90a599da74ca
+CF2291A-Fusion-Slots-Astra-V21.1.cpp  56cde1ffe22339155ded5ca7df22781a8cf5b91a79048035d4fdf06bcfb9a1e5
+CF2291A-Relay-Search-Astra-V17.1.cpp  3697b15b40fc4bba6e50df835d58e1aa24a6152afb17b17b074b90a599da74ca
 local_scorer.cpp  b667d71cbbe894311f16f688139922a632a0dd3aace1f9dc83758a8df46cd22e
 score.exe         ba0d3a745ab204981c91e259a59e0920af1aeaf31389d2a3aa2bcf72bb1c36a9
 ```
 
-**历史代码有版本依赖。** 直接编译独立 `CF2291A_v*.cpp` 不依赖实验目录。重新生成则不同：V8～V12 的若干生成器及 A5/A6 移植会读未跟踪的 `relay13/candidate*.cpp`；`pinshare.py` 现在读的是修复后的 `blankF13/portals.hpp`，不能据它还原旧缺陷。审查旧行为用存档源码和 `git diff b3c850d 42d237a -- AutoCP/experiments/blankF13/portals.hpp AutoCP/experiments/core13/pinshare.py`。精简版上限 65535 字符，用 `pack.py` 时必须使用新目标名。
+**历史代码有版本依赖。** 直接编译独立 `CF2291A-*-V*.cpp` 不依赖实验目录。重新生成则不同：V8～V12 的若干生成器及 A5/A6 移植会读未跟踪的 `relay13/candidate*.cpp`；`pinshare.py` 现在读的是修复后的 `blankF13/portals.hpp`，不能据它还原旧缺陷。审查旧行为用存档源码和 `git diff b3c850d 42d237a -- AutoCP/experiments/blankF13/portals.hpp AutoCP/experiments/core13/pinshare.py`。精简版上限 65535 字符，用 `pack.py` 时必须使用新目标名。
 
 ### 32.2 先复算，再考虑复跑
 
@@ -252,8 +252,8 @@ g++ -std=gnu++23 -O2 "$b/files/local_scorer.cpp" -o "$b/score-replay.exe"
 if ($LASTEXITCODE) { throw "scorer build" }
 python -B "$c/cases.py" holdReplay21 2110687
 if ($LASTEXITCODE) { throw "generator" }
-python -B AutoCP/experiments/duel.py AutoCP/CF2291A_v21_1.cpp `
-  --baseline AutoCP/CF2291A_v17_1.cpp --scorer "$b/score-replay.exe" `
+python -B AutoCP/experiments/duel.py AutoCP/CF2291A-Fusion-Slots-Astra-V21.1.cpp `
+  --baseline AutoCP/CF2291A-Relay-Search-Astra-V17.1.cpp --scorer "$b/score-replay.exe" `
   --cases "$root/holdReplay21" --report "$root/replay21" --repeat 4 --jobs 1
 if ($LASTEXITCODE) { throw "inspect replay21" }
 python -B "$c/stats.py" replay21

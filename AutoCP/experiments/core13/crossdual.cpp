@@ -2,7 +2,7 @@
 // toll in the assignment if a successor link crosses chains. Refund it for
 // the same link in the two-chain projection, even if another chain intervenes.
 #define main competition_main
-#include "../../CF2291A_v21.cpp"
+#include "../../CF2291A-Fusion-Slots-Astra-V21.cpp"
 #undef main
 
 namespace adjacent {

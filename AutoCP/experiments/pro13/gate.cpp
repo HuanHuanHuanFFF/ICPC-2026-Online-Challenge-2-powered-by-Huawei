@@ -1,7 +1,7 @@
 // Replay only the deterministic prefix, before any time-limited search.
 // When a budget-feasible route already exists, the new rescue is unreachable.
 #define main archived_entry
-#include "../../CF2291A_v22.cpp"
+#include "../../CF2291A-Direct-ProReview-Codex-V22.cpp"
 #undef main
 int main(){
     readInput();

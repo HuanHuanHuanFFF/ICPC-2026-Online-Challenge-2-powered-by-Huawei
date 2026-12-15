@@ -1,4 +1,8 @@
 """Freeze the protected sparse-port policy and conditional dual reopening."""
+import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
 from assemble import auto,raw,replace
 from debtbudget import make as guarded
 from pack import packed
@@ -20,7 +24,7 @@ if __name__=='__main__':
     a=p.parse_args()
     s=make()
     s='// CF2291A - '+a.name.upper()+' - dual reopening, sparse port search and bridges\n'+s.split('\n',1)[1]
-    dest=(auto/('CF2291A_'+a.name+'.cpp') if a.compete else raw/(a.name+'.cpp'))
+    dest=(auto/(source_name(a.name)) if a.compete else raw/(a.name+'.cpp'))
     with dest.open('xb') as f:f.write(s.encode())
     t=packed(s,a.name)
     print(dest.name,len(t)+t.count(b'\n'))

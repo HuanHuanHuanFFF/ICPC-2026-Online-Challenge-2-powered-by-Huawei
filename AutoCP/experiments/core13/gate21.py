@@ -1,12 +1,16 @@
 """Estimate combined policy activation from a fresh prefix replay.
 Keep direct independent generalization, pin stress and sanity tests separate."""
+import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
 from assemble import auto,raw
 from gate16 import rows
-import sys,statistics,random,subprocess as sp
+import statistics,random,subprocess as sp
 from collections import defaultdict
 
 def classify(tag):
-    s=(auto/f'CF2291A_{tag}.cpp').read_text(encoding='utf8')
+    s=(auto/source_name(tag)).read_text(encoding='utf8')
     a=s.index('    if(broad && chainPath::chains.size()>.75*n')
     test=s[a:s.index('{',a)].strip()[2:]
     s=s[:a]+'''    string g='''+test+r'''?"warm":

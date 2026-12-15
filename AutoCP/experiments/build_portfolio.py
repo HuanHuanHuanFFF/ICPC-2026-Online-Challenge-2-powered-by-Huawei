@@ -5,7 +5,7 @@ import sys
 
 def assemble():
     here = Path(__file__).resolve().parent
-    src = (here.parent/'CF2291A_v5.cpp').read_text(encoding='utf-8')
+    src = (here.parent/'CF2291A-Legacy-Start-Unknown-V5.cpp').read_text(encoding='utf-8')
     src = src.replace('Routing - V5', 'Routing - V6')
     src = src.replace('// 标签：', '// 标签：自适应预算定价、跨区间资源分配、')
     src = src.replace('int moved;\n', '''int moved;

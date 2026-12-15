@@ -25,7 +25,7 @@ def lift(s,rate=48):
     return s
 
 if __name__=='__main__':
-    s=(auto/'CF2291A_v12_2.cpp').read_text(encoding='utf8')
+    s=(auto/'CF2291A-Relay-Search-Astra-V12.2.cpp').read_text(encoding='utf8')
     text=lift(s,int(sys.argv[2]))
     with (raw/(sys.argv[1]+'.cpp')).open('x',encoding='utf8')as f:f.write(text)
     print(len(packed(text,sys.argv[1])))

@@ -1,7 +1,7 @@
 """Single-file V7 adapter. No modification outside the two order13 directories."""
 from run import *
 def merge(name, mode='wave', width=76):
-    text=Path('AutoCP/CF2291A_v7.cpp').read_text(encoding='utf8')
+    text=Path('AutoCP/CF2291A-Direct-Budget-Astra-V7.cpp').read_text(encoding='utf8')
     def edit(old,new):
         nonlocal text
         assert text.count(old)==1,old

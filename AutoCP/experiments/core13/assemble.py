@@ -1,6 +1,8 @@
 """Generate versioned, independent competition candidates; refuse to overwrite."""
 import argparse, sys, hashlib
 from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
 
 here=Path(__file__).resolve().parent
 exper=here.parent
@@ -35,7 +37,7 @@ def guard(text):
     return s
 
 def build(args):
-    text=(auto/'CF2291A_v5.cpp').read_text(encoding='utf-8')
+    text=(auto/'CF2291A-Legacy-Start-Unknown-V5.cpp').read_text(encoding='utf-8')
     if not args.plain:text=guard(text)
     if args.seam:
         seam=header('core13/seam.hpp')
@@ -139,6 +141,6 @@ if __name__=='__main__':
     p.add_argument('--mode',type=int,default=0)
     args=p.parse_args()
     data=build(args).encode('utf-8')
-    path=auto/('CF2291A_'+args.name+'.cpp') if args.compete else raw/(args.name+'.cpp')
+    path=auto/(source_name(args.name)) if args.compete else raw/(args.name+'.cpp')
     with path.open('xb') as f:f.write(data)
     print(path.name,len(data),hashlib.sha256(data).hexdigest())

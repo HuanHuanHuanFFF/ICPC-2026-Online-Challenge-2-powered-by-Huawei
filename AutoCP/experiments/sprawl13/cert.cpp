@@ -2,7 +2,7 @@
 // four signed incidences of the path. A Hungarian assignment uses the cheapest
 // common order of each third job seen from the two endpoints of every arc.
 #define main original
-#include "../../CF2291A_v16.cpp"
+#include "../../CF2291A-Relay-Search-Astra-V16.cpp"
 #undef main
 namespace cert {
 constexpr ll BIG=4000000000LL;

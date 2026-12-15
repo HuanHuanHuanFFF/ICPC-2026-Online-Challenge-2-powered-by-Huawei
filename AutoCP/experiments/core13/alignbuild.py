@@ -1,11 +1,15 @@
 """Price only the arcs on selected chains, then amortize over the whole run."""
+import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
 from assemble import auto,replace,raw
 from alignlab import price
 from pack import packed
 import argparse
 
 def build(mode=2,cover=.4,base='v13'):
-    s=price((auto/f'CF2291A_{base}.cpp').read_text(encoding='utf8'))
+    s=price((auto/source_name(base)).read_text(encoding='utf8'))
     s=replace(s,'int style=0;',f'constexpr int style={mode};\nextern int groups;')
     s=replace(s,'        int m=aligncost::style;',f'        if(aligncost::groups<={cover}*n){{\n        int m=aligncost::style;')
     s=replace(s,'            charge[x][y]+=adjust;loss[x][y]+=adjust;',

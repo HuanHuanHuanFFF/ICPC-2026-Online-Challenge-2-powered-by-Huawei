@@ -1,5 +1,5 @@
 #define main submission_main
-#include "../../CF2291A_v8_2.cpp"
+#include "../../CF2291A-Relay-Search-Astra-V8.2.cpp"
 #undef main
 namespace defect {
 #include "chords.hpp"

@@ -5,7 +5,7 @@ import sys
 
 def assemble():
     here = Path(__file__).resolve().parent
-    code = (here.parent/'CF2291A_v4_1.cpp').read_text(encoding='utf-8')
+    code = (here.parent/'CF2291A-Legacy-Start-Unknown-V4.1.cpp').read_text(encoding='utf-8')
     code = code.replace('Routing - V4 (1x, 0.45)', 'Routing - V5')
     start = code.index('// 标签')
     code = code[:start]+'''// 标签：偏序链覆盖、双链投影、全局束搜索、反馈退火、交错环

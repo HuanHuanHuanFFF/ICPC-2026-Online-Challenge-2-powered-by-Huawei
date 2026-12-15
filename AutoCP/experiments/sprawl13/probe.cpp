@@ -1,5 +1,5 @@
 #define main original
-#include "../../CF2291A_v16.cpp"
+#include "../../CF2291A-Relay-Search-Astra-V16.cpp"
 #undef main
 
 double points(const Route&s){return 100*exp(s.value())/(qsum+1e5*(n-1));}

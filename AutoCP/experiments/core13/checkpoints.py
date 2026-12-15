@@ -1,10 +1,14 @@
 """Record observational scores at phase boundaries on a development set."""
+import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
 from probe import root,score,work
 from assemble import auto,replace
 import argparse,csv,subprocess as sp
 
 def instrument(v):
-    s=(auto/f'CF2291A_{v}.cpp').read_text(encoding='utf8')
+    s=(auto/source_name(v)).read_text(encoding='utf8')
     s=replace(s,'void optimizeRoute() {',r'''
 void logStage(int step) {
     double f=0;

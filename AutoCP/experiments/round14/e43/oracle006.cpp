@@ -1,5 +1,5 @@
 #define main contest_main
-#include "../../../CF2291A_v45.cpp"
+#include "../../../CF2291A-EvoX-Relay43-Astra-V45.cpp"
 #undef main
 // n<=11 保证活动环个数不超过 5。独立逐位置取两份父本任一任务后查合法性。
 int main() {

@@ -48,7 +48,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('candidate', type=Path)
     parser.add_argument('--baseline', type=Path,
-                        default=Path(__file__).resolve().parents[1] / 'CF2291A_v5.cpp')
+                        default=Path(__file__).resolve().parents[1] / 'CF2291A-Legacy-Start-Unknown-V5.cpp')
     parser.add_argument('--scorer', type=Path, required=True)
     parser.add_argument('--cases', type=Path, nargs='+', required=True,
                         help='directories of *.in files or individual input files')

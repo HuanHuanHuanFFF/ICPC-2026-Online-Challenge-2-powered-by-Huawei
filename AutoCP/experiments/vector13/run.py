@@ -12,7 +12,7 @@ cp = src.parents[1]
 build = cp.parent / 'build' / 'cf2291'
 lab = build / 'vector13'
 lab.mkdir(exist_ok=True)
-base = cp / 'CF2291A_v14.cpp'
+base = cp / 'CF2291A-Relay-Search-Astra-V14.cpp'
 scope = build / 'core13' / 'scope9'
 os.environ.update(TMP=str(lab), TEMP=str(lab), TMPDIR=str(lab))
 if os.name == 'nt':

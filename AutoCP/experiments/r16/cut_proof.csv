@@ -1,0 +1,12 @@
+case,score,networks,exhaustive,positive_bound,installed,immediate
+bench0-chains.in,38.6746960237,95,53,9,7,0
+bench0-cluster.in,32.8589998108,0,0,0,0,0
+bench0-cost.in,40.9220803912,35,21,11,5,0
+bench0-fixed.in,33.8496821415,0,0,0,0,0
+bench0-mix.in,42.0526873351,45,26,14,2,0
+bench0-risk.in,33.3214574614,0,0,0,0,0
+bench0-sparse.in,31.6366758022,0,0,0,0,0
+bench0-tight.in,33.2831906101,0,0,0,0,0
+bench0-wide.in,54.9612923843,20,7,12,4,0
+bench1-chains.in,38.5680813021,100,45,13,8,0
+bench143-chains.in,37.5853896053,90,38,12,11,0

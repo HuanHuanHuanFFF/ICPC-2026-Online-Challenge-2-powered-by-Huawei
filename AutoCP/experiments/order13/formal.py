@@ -1,6 +1,6 @@
 from run import *
 def make(name,speed=False,tail=False,checkpoint=False):
-    text=Path('AutoCP/CF2291A_v7.cpp').read_text(encoding='utf8')
+    text=Path('AutoCP/CF2291A-Direct-Budget-Astra-V7.cpp').read_text(encoding='utf8')
     def sub1(old,new):
         nonlocal text
         assert text.count(old)==1,old

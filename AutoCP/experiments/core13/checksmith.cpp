@@ -1,5 +1,5 @@
 #define main oldmain
-#include "../../CF2291A_v17.cpp"
+#include "../../CF2291A-Relay-Search-Astra-V17.cpp"
 #undef main
 #include "smith.hpp"
 int main() {

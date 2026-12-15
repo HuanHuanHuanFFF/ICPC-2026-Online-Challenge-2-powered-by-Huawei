@@ -1,10 +1,14 @@
 """Compare a hard-cap seam search and dynamic dual reopening after tight warmup."""
+import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
 from assemble import auto,raw,replace
 from pack import packed
 import argparse
 
 def make(policy,base='v11'):
-    s=(auto/f'CF2291A_{base}.cpp').read_text(encoding='utf8')
+    s=(auto/source_name(base)).read_text(encoding='utf8')
     s=replace(s,'double softBudget;','double softBudget;\ndouble savedPressure=1.;\nbool flex;')
     s=replace(s,'                    softBudget = budget / pressure;',
               '                    savedPressure=pressure;\n                    softBudget = budget / pressure;')

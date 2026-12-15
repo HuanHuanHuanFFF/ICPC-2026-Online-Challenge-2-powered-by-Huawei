@@ -1,5 +1,9 @@
 """Explore whether at least one first-class paid seam is needed to
 carry a branch to a successful closure. Doesn't affect any legality rule."""
+import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
 from assemble import auto,raw,replace
 from pack import packed,shorten
 import argparse
@@ -27,6 +31,6 @@ if __name__=='__main__':
     p.add_argument('--base',default='v17')
     p.add_argument('--where',default='orbit')
     a=p.parse_args()
-    s=apply((auto/f'CF2291A_{a.base}.cpp').read_text(encoding='utf8'),a.where)
+    s=apply((auto/source_name(a.base)).read_text(encoding='utf8'),a.where)
     with (raw/f'{a.name}.cpp').open('xb')as f:f.write(s.encode())
     q=shorten(packed(s,a.name),0,True);print(len(q)+q.count(b'\n'))

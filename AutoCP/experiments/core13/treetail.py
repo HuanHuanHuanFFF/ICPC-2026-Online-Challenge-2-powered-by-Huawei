@@ -3,7 +3,7 @@ from assemble import raw,auto,replace,header
 import sys
 
 def ablate():
-    s=(auto/'CF2291A_v9.cpp').read_text(encoding='utf8')
+    s=(auto/'CF2291A-Relay-Search-Astra-V9.cpp').read_text(encoding='utf8')
     s=s[:s.index('void optimizeRoute() {')]
     s=replace(s,'constexpr int maxNodes=36;','''
 int mode,trees,stages,deep,accept,pairs,legal;

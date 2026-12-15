@@ -1,5 +1,5 @@
 #define main v5_main
-#include "../../CF2291A_v5.cpp"
+#include "../../CF2291A-Legacy-Start-Unknown-V5.cpp"
 #undef main
 #define TILE_VERIFY
 #include "tiles.hpp"

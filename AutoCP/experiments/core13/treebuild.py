@@ -1,7 +1,11 @@
 """Place a frozen B2 continuation tree inside the V8.2 prefix/guard shell."""
+import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
 from assemble import raw,auto,replace
 from pack import packed
-import hashlib,sys
+import hashlib
 
 def strip_probe(s):
     inside=0
@@ -17,7 +21,7 @@ def strip_probe(s):
     return ''.join(out)
 
 def make():
-    s=(auto/'CF2291A_v8_2.cpp').read_text(encoding='utf8')
+    s=(auto/'CF2291A-Relay-Search-Astra-V8.2.cpp').read_text(encoding='utf8')
     path=raw.parent/'relay13'/'candidateB2.cpp'
     assert hashlib.sha256(path.read_bytes()).hexdigest()=='dc1669828183d5b8bb467da6c9f04057f7dca430dffaaccf60d612e1f1568efa'
     def defect(src):
@@ -29,7 +33,7 @@ def make():
     return s
 
 def write(s,name,formal=False):
-    dest=(auto/('CF2291A_'+name+'.cpp') if formal else raw/(name+'.cpp'))
+    dest=(auto/(source_name(name)) if formal else raw/(name+'.cpp'))
     s='// CF2291A - '+name+' - branch-queue search with an unpaid edge\n'+s.split('\n',1)[1]
     with dest.open('xb') as f:f.write(s.encode())
     data=packed(s,name)

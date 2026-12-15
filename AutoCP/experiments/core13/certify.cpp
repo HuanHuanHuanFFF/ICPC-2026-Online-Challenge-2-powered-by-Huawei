@@ -2,7 +2,7 @@
 // has value 0. The true log improvement is bounded by the tangent; there
 // is deliberately no budget cutoff inside the DP.
 #define main old_main
-#include "../../CF2291A_v10.cpp"
+#include "../../CF2291A-Relay-Search-Astra-V10.cpp"
 #undef main
 namespace certify {
 struct Cell{double v;int prev;};

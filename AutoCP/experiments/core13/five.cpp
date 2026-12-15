@@ -2,7 +2,7 @@
 // The tangent to log is used only as a safe upper bound; improving covers
 // are evaluated with true integer costs, quality and risk incl. both anchors.
 #define main original_main
-#include "../../CF2291A_v12.cpp"
+#include "../../CF2291A-Relay-Search-Astra-V12.cpp"
 #undef main
 double w[N][N];
 long long total[10],wins[10];

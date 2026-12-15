@@ -93,7 +93,7 @@ def build(mode):
     src = solver(mode)
     OUT.mkdir(parents=True, exist_ok=True)
     patch = difflib.unified_diff(V5.read_text(encoding="utf-8").splitlines(True), src.splitlines(True),
-                                 "CF2291A_v5.cpp", f"b13_{mode}.cpp")
+                                 "CF2291A-Legacy-Start-Unknown-V5.cpp", f"b13_{mode}.cpp")
     (OUT / f"b13_{mode}.diff").write_text("".join(patch), encoding="utf-8")
     return compile_cpp(src, f"b13_{mode}")
 

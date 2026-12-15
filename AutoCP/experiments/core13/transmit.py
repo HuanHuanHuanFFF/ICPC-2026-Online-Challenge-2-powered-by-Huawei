@@ -2,7 +2,7 @@ from assemble import raw,auto,replace,header
 import sys
 
 def generate():
-    s=(auto/'CF2291A_v10.cpp').read_text(encoding='utf8')
+    s=(auto/'CF2291A-Relay-Search-Astra-V10.cpp').read_text(encoding='utf8')
     s=s[:s.index('void optimizeRoute() {')]
     s=replace(s,'struct Lease {',header('core13/transmit.hpp')+'struct Lease {')
     s=replace(s,'        for(int j=0;j<=n;++j)old[j].set(0);','''        for(int j=0;j<=n;++j)old[j].set(0);

@@ -1,6 +1,6 @@
 // Local experiment with paired starts; not a submission.
 #define main v9main
-#include "../../CF2291A_v9.cpp"
+#include "../../CF2291A-Relay-Search-Astra-V9.cpp"
 #undef main
 #define DEBT_VERIFY
 #include "debt.hpp"

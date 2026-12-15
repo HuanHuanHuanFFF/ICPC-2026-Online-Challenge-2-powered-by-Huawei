@@ -1,0 +1,4 @@
+case,opposite,positive,net,short_loo_median,short_loo_max,long_median,long_min
+chains,53,35,0.00039024114861107754,28.0,136,336,262
+wide,0,0,0,107.0,253,86,33
+tight,0,0,0,19.5,85,19,6

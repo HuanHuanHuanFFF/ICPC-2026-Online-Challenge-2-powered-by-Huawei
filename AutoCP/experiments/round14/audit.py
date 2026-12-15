@@ -4,6 +4,9 @@ import datetime as dt
 import hashlib
 import json
 from pathlib import Path
+import sys
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
 import re
 from urllib.request import urlopen
 
@@ -59,7 +62,7 @@ def main():
         suffix = log.parent.name[5:]
         if not re.fullmatch(r'[0-9_]+', suffix):
             continue
-        src = ROOT / ('CF2291A_v'+suffix+'.cpp')
+        src = ROOT / (source_name(suffix))
         if not src.exists():
             continue
         sig = digest(src.read_bytes())

@@ -1,0 +1,13 @@
+build,input,repeat,frame,exit,valid
+original,zeros.in,0,8896,0xc00000fd,False
+original,zeros.in,1,8896,0xc00000fd,False
+original,tied.in,0,8896,0xc00000fd,False
+original,tied.in,1,8896,0xc00000fd,False
+heapleaf,zeros.in,0,1328,0x0,True
+heapleaf,zeros.in,1,1328,0x0,True
+heapleaf,tied.in,0,1328,0x0,True
+heapleaf,tied.in,1,1328,0x0,True
+final,zeros.in,0,928,0x0,True
+final,zeros.in,1,928,0x0,True
+final,tied.in,0,928,0x0,True
+final,tied.in,1,928,0x0,True

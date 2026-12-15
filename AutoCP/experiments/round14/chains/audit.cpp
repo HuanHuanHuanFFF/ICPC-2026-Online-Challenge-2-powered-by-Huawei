@@ -1,5 +1,5 @@
 #define main contest_entry
-#include "../../../CF2291A_v30.cpp"
+#include "../../../CF2291A-Direct-Chains-Astra-V30.cpp"
 #undef main
 
 int main() {

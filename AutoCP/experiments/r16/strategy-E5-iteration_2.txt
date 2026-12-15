@@ -1,0 +1,187 @@
+# EVOLVE-BLOCK-START
+import logging
+import math
+from dataclasses import dataclass
+from typing import Any, Dict, List, Optional, Tuple
+
+from skydiscover.optimize.config import DatabaseConfig
+from skydiscover.optimize.search.base_database import Program, ProgramDatabase
+
+logger = logging.getLogger(__name__)
+
+
+@dataclass
+class EvolvedProgram(Program):
+    """Program for the evolved database."""
+
+
+class EvolvedProgramDatabase(ProgramDatabase):
+    """Rank-based search with adaptive parent rotation and focused context."""
+
+    def __init__(self, name: str, config: DatabaseConfig):
+        super().__init__(name, config)
+        self.initial_program = None
+        self._progress = None
+
+    @staticmethod
+    def _score(program):
+        value = (program.metrics or {}).get("combined_score")
+        if isinstance(value, (int, float)) and math.isfinite(value):
+            return float(value)
+        return -math.inf
+
+    @staticmethod
+    def _improved(score, previous):
+        threshold = min(0.01, abs(previous) * 0.01) if previous else 0.01
+        return score > previous + threshold
+
+    def _summarize(self):
+        """Reconstruct progress in chronological order, including on resume."""
+        history = sorted(
+            self.programs.values(),
+            key=lambda p: (p.iteration_found or 0, p.timestamp or 0),
+        )
+        best = -math.inf
+        stalled = 0
+
+        for program in history:
+            score = self._score(program)
+            if self._improved(score, best):
+                best = score
+                stalled = 0
+            else:
+                stalled += 1
+
+        return stalled, history[-4:]
+
+    def add(
+        self, program: EvolvedProgram, iteration: Optional[int] = None,
+        **kwargs: Any
+    ) -> str:
+        """Store every candidate and update search history."""
+        if iteration == 0 or program.iteration_found == 0:
+            self.initial_program = program
+
+        self.programs[program.id] = program
+
+        if iteration is not None:
+            self.last_iteration = max(self.last_iteration, iteration)
+
+        if self.config.db_path:
+            self._save_program(program)
+
+        if self._score(program) != -math.inf or self.is_multiobjective_enabled():
+            self._update_best_program(program)
+
+        self._progress = self._summarize()
+        logger.debug("Added program %s to the evolve database", program.id)
+        return program.id
+
+    def sample(
+        self, num_context_programs: Optional[int] = 4, **kwargs
+    ) -> Tuple[Dict[str, EvolvedProgram], Dict[str, List[EvolvedProgram]]]:
+        candidates = list(self.programs.values())
+        if not candidates:
+            raise ValueError("No candidates available for sampling")
+
+        limit = max(0, num_context_programs or 0)
+        ranked = sorted(
+            (p for p in candidates if self._score(p) != -math.inf),
+            key=self._score,
+            reverse=True,
+        )
+
+        # Preserve Pareto-front preference for multiobjective searches.
+        if self.is_multiobjective_enabled():
+            front = [
+                p for p in self.get_pareto_front()
+                if p.id in self.programs
+            ]
+            if front:
+                parent = self.rng.choice(front)
+                front_ids = {p.id for p in front}
+                pool = [p for p in front if p.id != parent.id]
+                extras = [p for p in candidates if p.id not in front_ids]
+                self.rng.shuffle(pool)
+                self.rng.shuffle(extras)
+                return {"": parent}, {"": (pool + extras)[:limit]}
+
+        if not ranked:
+            return {"": self.rng.choice(candidates)}, {"": []}
+
+        stalled, recent = self._progress or self._summarize()
+        parents = [p.parent_id for p in recent]
+        leader = ranked[0]
+
+        # Exploit the leading candidates while progress continues.
+        elite = ranked[:4 if stalled >= 4 else 3]
+
+        # Give repeatedly unsuccessful parents a chance to cool down.
+        if stalled >= 4:
+            rested = [
+                p for p in elite
+                if p.id not in parents[-2:] and parents.count(p.id) < 2
+            ]
+            elite = rested or elite
+
+        weights = [1.0 / (i + 1) ** 2 for i in range(len(elite))]
+        parent = self.rng.choices(elite, weights=weights, k=1)[0]
+
+        # Avoid consecutive instruction-heavy mutations.
+        recently_labeled = any(
+            p.parent_info and p.parent_info[0] for p in recent[-2:]
+        )
+
+        if stalled >= 4 and not recently_labeled and parent.id not in parents:
+            distinct_parents = {pid for pid in parents if pid}
+
+            if stalled >= 7 and len(distinct_parents) >= 3:
+                return {self.DIVERGE_LABEL: parent}, {}
+
+            # Revisit the approach that produced the current record.
+            if (
+                parent.id == leader.parent_id
+                and self._improved(self._score(leader), self._score(parent))
+            ):
+                return {self.REFINE_LABEL: parent}, {}
+
+        # Keep stalled searches focused on a small number of examples.
+        if stalled >= 4:
+            limit = min(limit, 2)
+
+        pool = [
+            p for p in ranked
+            if p.id != parent.id and p.solution != parent.solution
+        ]
+
+        if not pool or not limit:
+            return {"": parent}, {"": []}
+
+        # Anchor context with the strongest available alternative.
+        anchor = pool.pop(0)
+        examples = [anchor]
+
+        used_context = {
+            pid for p in recent for pid in (p.other_context_ids or [])
+        }
+
+        # Prefer fresh examples from different immediate branches.
+        pool.sort(
+            key=lambda p: (
+                p.id in used_context,
+                p.parent_id in (parent.parent_id, anchor.parent_id),
+            )
+        )
+
+        seen_solutions = {parent.solution, anchor.solution}
+        for program in pool:
+            if len(examples) >= limit:
+                break
+            if program.solution not in seen_solutions:
+                examples.append(program)
+                seen_solutions.add(program.solution)
+
+        return {"": parent}, {"": examples}
+
+
+# EVOLVE-BLOCK-END

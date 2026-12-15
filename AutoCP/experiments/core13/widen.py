@@ -4,7 +4,7 @@ from pack import packed
 import sys
 
 def build(kind):
-    s=(auto/'CF2291A_v10.cpp').read_text(encoding='utf8')
+    s=(auto/'CF2291A-Relay-Search-Astra-V10.cpp').read_text(encoding='utf8')
     s=s[:s.index('// Three cuts h,i,j')] + header('core13/spokes.hpp') + s[s.index('bool reachPorts;'):]
     a=s.index('        neighbors(node.h,extent,take);')
     b=s.index('        if(width) others',a)

@@ -5,7 +5,7 @@ import sys,subprocess as sp,statistics as st
 from collections import defaultdict
 
 def main():
-    s=(auto/'CF2291A_v18.cpp').read_text(encoding='utf8')
+    s=(auto/'CF2291A-Relay-Search-Astra-V18.cpp').read_text(encoding='utf8')
     a=s.index('    if(broad && chainPath::chains.size()>.75*n')
     b=s.index('{',a)
     test=s[a:b].strip()[2:]

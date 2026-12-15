@@ -1,9 +1,12 @@
 """Trace how first improvement truncates a branch. Ablate discrepancy rules."""
-from assemble import auto,raw,replace
 import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
+from assemble import auto,raw,replace
 
 def prefix(v='v12'):
-    s=(auto/f'CF2291A_{v}.cpp').read_text(encoding='utf8')
+    s=(auto/source_name(v)).read_text(encoding='utf8')
     s=s[:s.index('void optimizeRoute() {')]
     return s
 

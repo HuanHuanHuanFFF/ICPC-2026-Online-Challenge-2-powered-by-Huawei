@@ -49,6 +49,6 @@ def pair(src,weight):
     return src
 
 if __name__=='__main__':
-    s=(auto/'CF2291A_v8_2.cpp').read_text(encoding='utf-8')
+    s=(auto/'CF2291A-Relay-Search-Astra-V8.2.cpp').read_text(encoding='utf-8')
     result=pair(s,sys.argv[2])
     with (raw/(sys.argv[1]+'.cpp')).open('x',encoding='utf-8') as out:out.write(result)

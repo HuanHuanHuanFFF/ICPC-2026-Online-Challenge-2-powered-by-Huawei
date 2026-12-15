@@ -40,8 +40,8 @@ def append(name, id, total, filename):
 if __name__=='__main__':
     if sys.argv[1]=='start':
         assert not log.exists()
-        append('V5','401907685','900.868','CF2291A_v5.cpp')
-        append('V6','401909678','899.206','CF2291A_v6.cpp')
-        append('V5b','401917634','900.245','CF2291A_v5_1.cpp')
+        append('V5','401907685','900.868','CF2291A-Legacy-Start-Unknown-V5.cpp')
+        append('V6','401909678','899.206','CF2291A-Legacy-Start-Unknown-V6.cpp')
+        append('V5b','401917634','900.245','CF2291A-Legacy-Start-Unknown-V5.1.cpp')
     else:
         append(*sys.argv[1:])

@@ -12,5 +12,5 @@ if __name__=='__main__':
     base = Path(__file__).resolve().parents[2]
     path = base.parent/'build'/'cf2291'/'rescue13'
     path.mkdir(exist_ok=True)
-    src = merge((base/'CF2291A_v5.cpp').read_text(encoding='utf-8'))
+    src = merge((base/'CF2291A-Legacy-Start-Unknown-V5.cpp').read_text(encoding='utf-8'))
     (path/'CF2291A_v5_rescue.cpp').write_text(src,encoding='utf-8')

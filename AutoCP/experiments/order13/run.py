@@ -21,7 +21,7 @@ def run(tag,exe,glob='bench[01]-*.in',args=[],rerun=False):
         dst.with_suffix('.err').write_bytes(r.stderr)
 if __name__=='__main__':
     if sys.argv[1]=='baseline':
-        build('v7',Path('AutoCP/CF2291A_v7.cpp'))
+        build('v7',Path('AutoCP/CF2291A-Direct-Budget-Astra-V7.cpp'))
         run('v7','v7')
     else:
         name,exe,pattern,*args=sys.argv[1:]

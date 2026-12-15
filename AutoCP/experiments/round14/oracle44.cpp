@@ -1,6 +1,6 @@
 // V44 差分检验。独立枚举两个亲本共同偏序的全部线性扩展。
 #define main competition_main
-#include "../../CF2291A_v44.cpp"
+#include "../../CF2291A-Fusion-KDA-Codex-V44.cpp"
 #undef main
 
 int main() {

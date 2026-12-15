@@ -5,7 +5,7 @@ from pack import packed
 import sys
 
 def make(method):
-    s=inject((auto/'CF2291A_v11.cpp').read_text(encoding='utf8'))
+    s=inject((auto/'CF2291A-Relay-Search-Astra-V11.cpp').read_text(encoding='utf8'))
     s=replace(s,'int method;',f'constexpr int method={method};')
     s=replace(s,'long long examples,returned,hotCounts;\ndouble changeSum;\n','')
     s=replace(s,'if(method){\n            int x=cur.a[node.h]', 'if constexpr(tilted){\n            int x=cur.a[node.h]')

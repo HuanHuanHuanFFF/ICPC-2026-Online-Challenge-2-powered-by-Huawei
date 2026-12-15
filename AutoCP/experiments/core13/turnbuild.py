@@ -1,5 +1,9 @@
 """In a burst, a physical route is reachable as a search state even if
 previous closures to it are ineligible for a second payment."""
+import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
 from assemble import raw,auto,replace
 from pack import packed,shorten
 from concert import edit
@@ -62,10 +66,10 @@ if __name__=='__main__':
     p.add_argument('--gibbs',action='store_true')
     p.add_argument('--compete',action='store_true')
     a=p.parse_args()
-    s=(auto/f'CF2291A_{a.base}.cpp').read_text(encoding='utf8')
+    s=(auto/source_name(a.base)).read_text(encoding='utf8')
     if a.turn:s=turn(s,a.turn)
     if a.gibbs:s=gibbs(s)
     s='// CF2291A - '+a.name.upper()+' - search dynamics\n'+s.split('\n',1)[1]
-    dest=auto/f'CF2291A_{a.name}.cpp' if a.compete else raw/(a.name+'.cpp')
+    dest=auto/source_name(a.name) if a.compete else raw/(a.name+'.cpp')
     with dest.open('xb')as f:f.write(s.encode())
     data=shorten(packed(s,a.name));print(len(data)+data.count(b'\n'))

@@ -2,7 +2,7 @@
 // A relaxation: tangent log, ignore the hard resource cap. All precedence edges
 // and position windows hold exactly. No approximations on ports or tree depth.
 #define main original_main
-#include "../../CF2291A_v12.cpp"
+#include "../../CF2291A-Relay-Search-Astra-V12.cpp"
 #undef main
 namespace gram {
 constexpr int M=25;

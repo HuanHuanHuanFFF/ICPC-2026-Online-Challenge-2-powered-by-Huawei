@@ -26,7 +26,7 @@
 
 ## 代码与接入
 
-- `patch.hpp` 是单线程 C++23 模块，接在 `CF2291A_v17.cpp` 中 `namespace twin` 后。V17 已经构造出合法解并完成双向束后，可调用 `auto st=patch13::run(until,1,48);`。`until` 是 `elapsed()` 的绝对截止时刻，计入热身预算。它从 `best` 出发，只对真改善调用 `record`，接回 `pivot` 前需 `cur=best`。正式路径只用这一个头文件。
+- `patch.hpp` 是单线程 C++23 模块，接在 `CF2291A-Relay-Search-Astra-V17.cpp` 中 `namespace twin` 后。V17 已经构造出合法解并完成双向束后，可调用 `auto st=patch13::run(until,1,48);`。`until` 是 `elapsed()` 的绝对截止时刻，计入热身预算。它从 `best` 出发，只对真改善调用 `record`，接回 `pivot` 前需 `cur=best`。正式路径只用这一个头文件。
 - `probe.cpp` 读同一份 V17 源码并替换入口；`run.py` 单工作进程顺序生成结果，再用 `build/cf2291/score.exe` 逐输入外评各阶段不同的排列。`results.csv` 中的 `patch/warm/final` 都是外评分数。`summary.py` 统计各分支和阶段。负 `--span` 表示只跑热身。
 - `oracle.cpp`/`oracle.py`：小集合精确切线 DP、赠送目标、Hall 穷举及费用复核。`bound.cpp`/`bound.py`：大集合离线松弛上限，非提交代码。产物在 `build/cf2291/patch13/<tag>/`。
 

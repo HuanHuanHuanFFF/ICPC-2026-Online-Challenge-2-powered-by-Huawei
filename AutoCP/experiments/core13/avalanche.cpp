@@ -1,5 +1,5 @@
 #define main original_main
-#include "../../CF2291A_v13.cpp"
+#include "../../CF2291A-Relay-Search-Astra-V13.cpp"
 #undef main
 #include "avalanche.hpp"
 int main(int,char**argv){

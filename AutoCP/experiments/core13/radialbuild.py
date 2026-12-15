@@ -5,7 +5,7 @@ import hashlib,sys
 from pack import packed
 
 def build(skip,allStages):
-    s=(auto/'CF2291A_v10.cpp').read_text(encoding='utf8')
+    s=(auto/'CF2291A-Relay-Search-Astra-V10.cpp').read_text(encoding='utf8')
     f=raw.parent/'relay13'/'candidateB3.cpp'
     assert hashlib.sha256(f.read_bytes()).hexdigest()=='39df3bd37bc94a1457af4eceb558004ae4c692df93b3517863d8c35fffec893f'
     def defect(x):

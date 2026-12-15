@@ -8,8 +8,8 @@ import csv,hashlib,subprocess as sp,json,sys,statistics as st
 def audit(d,exe):
     meta=json.loads((d/'run.json').read_text())
     hashes=json.loads((d/'hashes.json').read_text())
-    assert meta['baseline'] in ('CF2291A_v12_2.cpp','CF2291A_v12_3.cpp')
-    assert meta['candidate'] in ('CF2291A_v15_1.cpp','spear12.cpp')
+    assert meta['baseline'] in ('CF2291A-Relay-Search-Astra-V12.2.cpp','CF2291A-Relay-Search-Astra-V12.3.cpp')
+    assert meta['candidate'] in ('CF2291A-Relay-Search-Astra-V15.1.cpp','spear12.cpp')
     with (d/'by_case.csv').open() as f:
         for i,row in enumerate(csv.DictReader(f)):
             name=row['case']
@@ -24,7 +24,7 @@ def audit(d,exe):
 
 if __name__=='__main__':
     path=root/'meter15.cpp'
-    s=(auto/'CF2291A_v15.cpp').read_text(encoding='utf8')
+    s=(auto/'CF2291A-Relay-Search-Astra-V15.cpp').read_text(encoding='utf8')
     s=replace(s,'    if(fly){','    cerr<<fly<<" "<<open<<" "<<tight<<"\\n";return;\n    if(fly){')
     path.write_text(s,encoding='utf8')
     exe=path.with_suffix('.exe')

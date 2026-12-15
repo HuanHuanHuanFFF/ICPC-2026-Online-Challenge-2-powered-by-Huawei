@@ -13,6 +13,6 @@ def chord(s,probability):
         }}''')
 
 if __name__=='__main__':
-    data=(auto/'CF2291A_v8_2.cpp').read_text(encoding='utf-8')
+    data=(auto/'CF2291A-Relay-Search-Astra-V8.2.cpp').read_text(encoding='utf-8')
     with (raw/(sys.argv[1]+'.cpp')).open('x',encoding='utf-8') as f:
         f.write(chord(data,int(sys.argv[2])))

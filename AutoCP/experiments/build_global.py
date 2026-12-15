@@ -5,7 +5,7 @@ import sys
 
 def assemble():
     here = Path(__file__).resolve().parent
-    v1 = (here.parent / 'CF2291A.cpp').read_text(encoding='utf-8')
+    v1 = (here.parent / 'CF2291A-Legacy-Start-Unknown-V1.cpp').read_text(encoding='utf-8')
     matching = (here / 'assignment.hpp').read_text(encoding='utf-8')
     search = (here / 'global.hpp').read_text(encoding='utf-8')
     pre, solve = v1.split('void solve() {')

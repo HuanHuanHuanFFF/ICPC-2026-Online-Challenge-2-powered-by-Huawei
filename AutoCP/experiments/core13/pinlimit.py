@@ -1,8 +1,12 @@
 """Regression for the remainder-identity invariant. Old code stops *before*
 the first invalid access. Fresh code is also tried with all hashes zero."""
+import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
 from assemble import raw,auto,replace
 from probe import score
-import subprocess as sp,sys
+import subprocess as sp
 
 def case(path):
     early=[2,3,4,5,6,7,8,10,13,14,16,23,24,25,26,27]
@@ -20,7 +24,7 @@ def case(path):
     path.write_text(''.join(' '.join(map(str,r))+'\n' for r in data))
 
 def instrument(version):
-    src=(auto/f'CF2291A_{version}.cpp').read_text(encoding='utf8')
+    src=(auto/source_name(version)).read_text(encoding='utf8')
     src=src[:src.index('namespace slot13 {',src.index('namespace pinDP {'))]
     src=replace(src,'namespace pinDP {','int maxdiff=0, collisions=0, bits;\nnamespace pinDP {')
     src=replace(src,'            id[j]=rnd();','            id[j]=bits==64?rnd():rnd()&((1ULL<<bits)-1);')

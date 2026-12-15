@@ -1,6 +1,9 @@
 """Shorten trusted CF2291A C++ files and compare optimized assembly before saving."""
 from pathlib import Path
-import sys, re, subprocess as sp, hashlib
+import sys
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
+import re, subprocess as sp, hashlib
 from collections import Counter
 
 auto=Path(__file__).resolve().parents[2]
@@ -67,8 +70,8 @@ def assembly(data,level):
                            input=data,timeout=120)
 
 if __name__=='__main__':
-    source=(auto/('CF2291A_'+sys.argv[1]+'.cpp')).read_text(encoding='utf-8')
-    path=auto/('CF2291A_'+sys.argv[2]+'.cpp')
+    source=(auto/(source_name(sys.argv[1]))).read_text(encoding='utf-8')
+    path=auto/(source_name(sys.argv[2]))
     result=packed(source,sys.argv[2])
     if len(result)+result.count(b'\n')>65535:
         data=result

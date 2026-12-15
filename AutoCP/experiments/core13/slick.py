@@ -55,7 +55,7 @@ def speed(s):
     return s
 
 if __name__=='__main__':
-    s=(auto/'CF2291A_v12.cpp').read_text(encoding='utf8')
+    s=(auto/'CF2291A-Relay-Search-Astra-V12.cpp').read_text(encoding='utf8')
     s=s[:s.index('void optimizeRoute() {')]
     s=test(add_meter(speed(s)))
     s=replace(s,'        profile=m;meter={};','        profile=acceleration=m;meter={};')

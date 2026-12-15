@@ -1,5 +1,5 @@
 #define main original_main
-#include "../../CF2291A_v12.cpp"
+#include "../../CF2291A-Relay-Search-Astra-V12.cpp"
 #undef main
 #include "doubleroot.hpp"
 int main(int,char**argv){

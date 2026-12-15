@@ -4,7 +4,7 @@ from assemble import replace,auto,raw
 import csv,sys,subprocess as sp
 
 def make():
-    s=(auto/'CF2291A_v21.cpp').read_text(encoding='utf8')
+    s=(auto/'CF2291A-Fusion-Slots-Astra-V21.cpp').read_text(encoding='utf8')
     a=s.index('namespace pinDP {')
     b=s.index('namespace slot13 {',a)
     core=s[a:b]

@@ -4,7 +4,7 @@ from probe import score,build
 import argparse, subprocess as sp, csv
 
 def lens():
-    s=(auto/'CF2291A_v9.cpp').read_text(encoding='utf8')
+    s=(auto/'CF2291A-Relay-Search-Astra-V9.cpp').read_text(encoding='utf8')
     s=replace(s,'void optimizeRoute() {',r'''
 double logbudget;
 int mode;

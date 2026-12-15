@@ -95,7 +95,7 @@ def data():
     return sorted(DEV.glob('bench0-*.in')) + sorted(DEV.glob('bind0-*.in'))
 
 def build(target, patched=False, trace=False, fast=False, check=False):
-    orig = BASE/'CF2291A_v5.cpp'
+    orig = BASE/'CF2291A-Legacy-Start-Unknown-V5.cpp'
     src = orig.read_text(encoding='utf-8')
     def edit(a,b):
         nonlocal src

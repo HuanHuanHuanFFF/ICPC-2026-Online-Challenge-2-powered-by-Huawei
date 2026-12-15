@@ -33,7 +33,7 @@ def instance(p):
         print(ok[i][:2],score(p,out))
 
 def code():
-    s=(auto/'CF2291A_v21.cpp').read_text(encoding='utf8')
+    s=(auto/'CF2291A-Fusion-Slots-Astra-V21.cpp').read_text(encoding='utf8')
     return s[:s.index('void optimizeRoute() {')]+r'''
 int main(int,char**argv){
     readInput();prepare();

@@ -1,12 +1,16 @@
 """Break down V11 comparisons by its predeclared, input-only branch."""
+import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
 from probe import root,work,build
-import csv,hashlib,subprocess as sp,json,sys,statistics as stat
+import csv,hashlib,subprocess as sp,json,statistics as stat
 
 def rows(path,exe):
     manifest=json.loads((path/'run.json').read_text())
     hashes=json.loads((path/'hashes.json').read_text())
-    v={'CF2291A_v11_1.cpp':11,'CF2291A_v12_1.cpp':12,'CF2291A_v12_3.cpp':123}[manifest['candidate']]
-    assert manifest['baseline']==f'CF2291A_v{10 if v==11 else 11}_1.cpp'
+    v={'CF2291A-Relay-Search-Astra-V11.1.cpp':11,'CF2291A-Relay-Search-Astra-V12.1.cpp':12,'CF2291A-Relay-Search-Astra-V12.3.cpp':123}[source_name(manifest['candidate'])]
+    assert source_name(manifest['baseline'])==source_name(f'{10 if v==11 else 11}_1')
     cases=manifest['cases']
     with (path/'by_case.csv').open() as f:
         for i,r in enumerate(csv.DictReader(f)):

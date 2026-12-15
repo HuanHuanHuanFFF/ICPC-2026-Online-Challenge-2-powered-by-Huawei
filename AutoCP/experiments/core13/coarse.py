@@ -2,7 +2,7 @@ from assemble import replace,raw,auto,header
 import sys
 
 def build():
-    s=(auto/'CF2291A_v13.cpp').read_text(encoding='utf8')
+    s=(auto/'CF2291A-Relay-Search-Astra-V13.cpp').read_text(encoding='utf8')
     s=replace(s,'constexpr int maxNodes=36;',header('core13/coarse.hpp')+'\nconstexpr int maxNodes=36;')
     s=replace(s,'        if(style==1){','''        if(coarseMode&&markAt[cur.a[node.h]]==markTime){
             sparseCuts(node.h,extent,take);

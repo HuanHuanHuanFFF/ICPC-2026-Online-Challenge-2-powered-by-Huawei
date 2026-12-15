@@ -4,7 +4,7 @@ import sys
 
 
 def assemble():
-    src = (Path(__file__).resolve().parents[1] / 'CF2291A_v4.cpp').read_text(encoding='utf-8')
+    src = (Path(__file__).resolve().parents[1] / 'CF2291A-Legacy-Start-Unknown-V4.cpp').read_text(encoding='utf-8')
     start = src.index('void run(double until, int phase) {')
     end = src.index('} // namespace pivot', start)
     run = src[start:end]

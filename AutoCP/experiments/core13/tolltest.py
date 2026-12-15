@@ -5,7 +5,7 @@ from probe import work,score
 import csv,sys,subprocess as sp
 
 def code(pay=False):
-    src=(auto/'CF2291A_v21.cpp').read_text(encoding='utf8')
+    src=(auto/'CF2291A-Fusion-Slots-Astra-V21.cpp').read_text(encoding='utf8')
     src=src[:src.index('void optimizeRoute() {')]
     src=replace(src,'namespace defect {\nstruct Arc {',r'''namespace adjacent {
 extern double toll[N][N];

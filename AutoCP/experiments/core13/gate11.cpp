@@ -1,5 +1,5 @@
 #define main old_main
-#include "../../CF2291A_v11.cpp"
+#include "../../CF2291A-Relay-Search-Astra-V11.cpp"
 #undef main
 int main(){
     readInput();prepare();

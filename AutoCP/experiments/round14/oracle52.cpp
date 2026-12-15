@@ -1,6 +1,6 @@
 // 小图逐项核验传递性、硬边和最小释放权。位置窗与评分另由整程序检验。
 #define main contest_main
-#include "../../CF2291A_v52.cpp"
+#include "../../CF2291A-Direct-Order-Codex-V52.cpp"
 #undef main
 
 int main(){

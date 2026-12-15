@@ -16,7 +16,7 @@ from skydiscover.optimize.llm.base import LLMResponse
 
 EXPERIMENTS = Path(__file__).resolve().parents[1]
 BUILD = EXPERIMENTS.parents[1] / 'build/cf2291'
-BASE = EXPERIMENTS.parent / 'CF2291A_v22.cpp'
+BASE = EXPERIMENTS.parent / 'CF2291A-Direct-ProReview-Codex-V22.cpp'
 SCORER = BUILD / 'score.exe'
 
 # 一次只替换一段。两个标志之间的空行也要保留，原样拼回时须与基线相同。

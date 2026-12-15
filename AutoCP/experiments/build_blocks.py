@@ -5,7 +5,7 @@ import argparse
 
 def assemble(mode):
     root = Path(__file__).resolve().parent
-    base = (root.parent / 'CF2291A.cpp').read_text(encoding='utf-8')
+    base = (root.parent / 'CF2291A-Legacy-Start-Unknown-V1.cpp').read_text(encoding='utf-8')
     blocks = (root / 'blocks.hpp').read_text(encoding='utf-8')
     if mode == 'adaptive':
         phase = '''

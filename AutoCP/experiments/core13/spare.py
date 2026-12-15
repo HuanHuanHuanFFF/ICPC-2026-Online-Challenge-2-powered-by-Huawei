@@ -4,7 +4,7 @@ import sys
 
 def mix():
     s=build(False,True)
-    v=(auto/'CF2291A_v11.cpp').read_text(encoding='utf8')
+    v=(auto/'CF2291A-Relay-Search-Astra-V11.cpp').read_text(encoding='utf8')
     ports=v[v.index('template<bool rev>\ninline int selectPorts'):v.index('bool reachPorts;')]
     s=replace(s,'constexpr int maxNodes=36;',ports+header('core13/spare.hpp')+'constexpr int maxNodes=36;')
     s=replace(s,'if(style==1&&rnd(6)==0)style=0,radius=11;','''if(style==1&&dispatch<=1&&rnd(6)==0)style=0,radius=11;''')

@@ -1,10 +1,14 @@
 """Fused chains and arm updates, without the shared-start test driver."""
+import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
 from assemble import auto,replace,raw
 from pack import packed
 import argparse
 
 def build(mode=5,ratio=None,scope='all',reheat=False):
-    s=(auto/'CF2291A_v12_2.cpp').read_text(encoding='utf8')
+    s=(auto/'CF2291A-Relay-Search-Astra-V12.2.cpp').read_text(encoding='utf8')
     gate='''    bool broad=open>.85 && chainPath::chains.size()>.55*n;
     // Keep the cross-island bridges live if many positions are pinned.
     defect::lens::style=broad&&!policy.bridgeWidth;
@@ -64,7 +68,7 @@ if __name__=='__main__':
     a=p.parse_args()
     s=build(a.mode,a.ratio,a.scope,a.reheat)
     s='// CF2291A - '+a.name.upper()+' - alternating hot seam chains and arm rotations\n'+s.split('\n',1)[1]
-    dest=(auto/('CF2291A_'+a.name+'.cpp') if a.compete else raw/(a.name+'.cpp'))
+    dest=(auto/(source_name(a.name)) if a.compete else raw/(a.name+'.cpp'))
     with dest.open('xb') as f:f.write(s.encode())
     t=packed(s,a.name)
     print(dest.name,len(t)+t.count(b'\n'))

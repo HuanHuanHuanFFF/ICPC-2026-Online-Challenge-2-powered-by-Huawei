@@ -1,6 +1,6 @@
 #define main solver_main
 #define TWIN_VERIFY
-#include "../../CF2291A_v7.cpp"
+#include "../../CF2291A-Direct-Budget-Astra-V7.cpp"
 #undef main
 #include "project.hpp"
 int main(){

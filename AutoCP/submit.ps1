@@ -1,6 +1,6 @@
 using namespace System.Windows.Automation
 
-# From the repo root: .\AutoCP\submit.ps1 .\AutoCP\CF2291A_v5.cpp
+# From the repo root: .\AutoCP\submit.ps1 .\AutoCP\CF2291A-Legacy-Start-Unknown-V5.cpp
 # Default: verify a full round trip through the form and clear it. -Submit sends once.
 [CmdletBinding()]
 param(
@@ -162,10 +162,10 @@ function Record($event, $id) {
 }
 
 $file = Get-Item -LiteralPath $Source
-if ($file.DirectoryName -ne $PSScriptRoot -or $file.Name -notmatch '^CF2291A(_v\d+(_\d+)*)?\.cpp$') {
+if ($file.DirectoryName -ne $PSScriptRoot -or $file.Name -notmatch '^CF2291A-(?:[a-zA-Z0-9]+-){3}V\d+(?:\.\d+)*(?:-[a-zA-Z0-9]+)?\.cpp$') {
     throw 'Expected a versioned CF2291A C++ file directly under AutoCP.'
 }
-if ($file.Name -match '^CF2291A_v(19|20)(_1)?\.cpp$') {
+if ($file.Name -match '^CF2291A-(?:[a-zA-Z0-9]+-){3}V(19|20)(\.1)?\.cpp$') {
     throw 'Archived experiment: remainder grouping is unsafe. See CF2291A_REVIEW.md section 27.1.'
 }
 $hash = (Get-FileHash -LiteralPath $file.FullName -Algorithm SHA256).Hash

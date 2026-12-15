@@ -1,0 +1,24 @@
+A100d6x1 0 4.518 1 valid: no reason: token-cost budget exceeded points: 0.0000000000
+A100d7x1 0 4.496 1 valid: no reason: token-cost budget exceeded points: 0.0000000000
+A100d8x1 0 4.495 1 valid: no reason: token-cost budget exceeded points: 0.0000000000
+A23d7x1 0 1.630 0 valid: yes cost: 2180 / 2180 gain: 2200.000000 risk: 0.000000 points: 36.7879441171
+A410d12x12dag 0 4.498 0 valid: yes cost: 3520574 / 3520574 gain: 40900.000000 risk: 0.000000 points: 36.7879441171
+A500d100x1 0 4.497 0 valid: yes cost: 870719 / 870719 gain: 49900.000000 risk: 0.000000 points: 36.7879441171
+A500d7x1 0 4.496 1 valid: no reason: token-cost budget exceeded points: 0.0000000000
+A500d7x30 0 4.509 0 valid: yes cost: 7946960 / 7946960 gain: 49900.000000 risk: 0.000000 points: 36.7879441171
+fixed 0 0.031 0 valid: yes cost: 63625000000000 / 63625000000000 gain: 0.000000 risk: 499.000000 points: 0.000000000
+singleton 0 0.018 0 valid: yes cost: 1 / 1 gain: 0.000000 risk: 0.000000 points: 36.7879441171
+ten 0 0.335 0 valid: yes cost: 10 / 10 gain: 0.000000 risk: 0.000000 points: 0.0000000000
+tight-bench0-chains 0 4.494 0 valid: yes cost: 3058574347112 / 3058575588729 gain: 16338.271000 risk: 81.688000 points: 20.9355456
+tight-bench0-cluster 0 4.496 1 valid: no reason: token-cost budget exceeded points: 0.0000000000
+tight-bench0-cost 0 4.497 1 valid: no reason: token-cost budget exceeded points: 0.0000000000
+tight-bench0-dense 0 4.513 0 valid: yes cost: 5061608221930 / 5061608569822 gain: 22221.412000 risk: 168.230000 points: 18.615067
+tight-bench0-fixed 0 4.496 0 valid: yes cost: 2927548453749 / 2927548985806 gain: 15307.786000 risk: 78.203000 points: 21.3299377
+tight-bench0-mix 0 4.500 1 valid: no reason: token-cost budget exceeded points: 0.0000000000
+tight-bench0-risk 0 4.498 1 valid: no reason: token-cost budget exceeded points: 0.0000000000
+tight-bench0-small 0 4.497 0 valid: yes cost: 620127339346 / 620127339346 gain: 7003.214000 risk: 38.487000 points: 22.8083518243
+tight-bench0-sparse 0 4.498 1 valid: no reason: token-cost budget exceeded points: 0.0000000000
+tight-bench0-tight 0 4.502 1 valid: no reason: token-cost budget exceeded points: 0.0000000000
+tight-bind0-chains-20 0 4.509 0 valid: yes cost: 3288690438150 / 3288690962980 gain: 17626.640000 risk: 85.504000 points: 21.6429974
+tiny 0 3.519 0 valid: yes cost: 64 / 1000000000000000 gain: 0.063000 risk: 62.937000 points: 0.0008817259
+zeros 0 4.502 0 valid: yes cost: 500 / 500 gain: 0.000000 risk: 0.000000 points: 0.0000000000

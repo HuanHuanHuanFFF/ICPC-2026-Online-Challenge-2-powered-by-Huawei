@@ -37,7 +37,7 @@
 
 ## 同图复评
 
-07:45:42 第 9 代结束，010 元策略得分为零。012 配对 +.028528、去最佳后 −.000841。控制器提名 [006](../../../CF2291A_v45.cpp)。[summary.csv](summary.csv) 的请求父本和参考程序由 summarize.py (`summarize.py`) 提取自原始请求中的完整程序，按规范化源码 SHA-256 反查，另校验交付件、candidate.cpp、duels.jsonl 一致。每个配对的原始计时和成绩都在对应的 `evo-wyhj4hp1/pairNNN/report/pairs.csv`。下表为实际分差，绝对分是候选自身四图之和。
+07:45:42 第 9 代结束，010 元策略得分为零。012 配对 +.028528、去最佳后 −.000841。控制器提名 [006](../../../CF2291A-EvoX-Relay43-Astra-V45.cpp)。[summary.csv](summary.csv) 的请求父本和参考程序由 summarize.py (`summarize.py`) 提取自原始请求中的完整程序，按规范化源码 SHA-256 反查，另校验交付件、candidate.cpp、duels.jsonl 一致。每个配对的原始计时和成绩都在对应的 `evo-wyhj4hp1/pairNNN/report/pairs.csv`。下表为实际分差，绝对分是候选自身四图之和。
 
 | 请求 | 配对 | 父本 | 参考 | chainmix | gates | wide | scatter | 绝对分 | 配对差 | 去最佳后 | 最长秒 |
 |---|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -55,4 +55,4 @@
 
 控制器进程正常结束。复评 (`evo-wyhj4hp1/result.json`) 与初评 pair005 (`evo-wyhj4hp1/pair005/report/by_case.csv`) 方向相反。pair010 (`evo-wyhj4hp1/pair010/report/by_case.csv`) 合计 −.239761，两次配对均值 −.061313。11 个基线加 pair000 的同版试验合计 12 次 V37.1 四图总分均值 159.564461，样本标准差 .104493，最低 159.361003，最高 159.706715，复评恰好遇到最高一次基线。006 没有稳定胜出的证据，不能仅据初评推荐上线。复评仍用同一批开发输入，没有独立留出结论。
 
-最终核对 (`verify_result.py`)确认九份完整源码均少于 60,000 字节，三个策略文件与交付件相同，[提名程序](../../../CF2291A_v45.cpp) 与 006、最终复评的 SHA-256 一致，为 `277f4c8a7e6ce358fcac43cf736a90381511b213daa4fa2d311ce00d57157c84`。
+最终核对 (`verify_result.py`)确认九份完整源码均少于 60,000 字节，三个策略文件与交付件相同，[提名程序](../../../CF2291A-EvoX-Relay43-Astra-V45.cpp) 与 006、最终复评的 SHA-256 一致，为 `277f4c8a7e6ce358fcac43cf736a90381511b213daa4fa2d311ce00d57157c84`。

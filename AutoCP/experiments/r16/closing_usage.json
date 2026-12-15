@@ -1,0 +1,10 @@
+{
+  "measured": "2026-12-15T10:35:20.2386302+08:00",
+  "start": 16,
+  "old_peak": 22,
+  "uncertainty": 2,
+  "observed": 25,
+  "accounted": 49,
+  "period_minutes": 10080,
+  "source": "Codex Desktop weekly usage after close"
+}

@@ -1,6 +1,9 @@
 """Fixed-work experiments plus timed comparisons scored by the contest scorer."""
 from pathlib import Path
-import sys, os, subprocess as sp, csv, random, hashlib, time, concurrent.futures as cf
+import sys
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
+import os, subprocess as sp, csv, random, hashlib, time, concurrent.futures as cf
 from statistics import median, geometric_mean
 here=Path(__file__).resolve().parent
 auto=here.parents[1]
@@ -13,7 +16,7 @@ sys.path.insert(0,str(here.parent/'core13'))
 from pack import packed,shorten
 from collections import defaultdict
 def base():
-    s=(auto/'CF2291A_v21.cpp').read_text(encoding='utf8')
+    s=(auto/'CF2291A-Fusion-Slots-Astra-V21.cpp').read_text(encoding='utf8')
     assert hashlib.sha256(s.encode()).hexdigest()=='f3fcf294dafd8429bc2b599c6af242ee62c443797e1816e19ba1d17bcb0a16d9'
     return one(s,'int j=64*k+first(x);diff[num]=j;', 'if(num>=2*H)return 0;\n                    int j=64*k+first(x);diff[num]=j;')
 def one(s,a,b):
@@ -44,7 +47,7 @@ def pack(src,name,cc):
         if len(a)+a.count(b'\n')<=65535:break
     print(name,len(data),len(a),len(a)+a.count(b'\n'),flush=True)
     assert len(a)+a.count(b'\n')<=65535
-    file=auto/('CF2291A_v21_'+name+'.cpp')
+    file=auto/source_name('21_'+name)
     assert not file.exists() or file.read_bytes()==a
     with cf.ThreadPoolExecutor(3) as pool:
         jobs=[pool.submit(build,t,name+suffix,cc,[],asm) for t,suffix,asm in [(src,'_read',True),(a,'_pack',True),(a,'',False)]]

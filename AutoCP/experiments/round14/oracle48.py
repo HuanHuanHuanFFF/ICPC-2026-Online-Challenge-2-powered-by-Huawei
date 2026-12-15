@@ -4,11 +4,11 @@ import subprocess
 
 here = Path(__file__).resolve().parent
 work = here.parents[2]/'build/cf2291/r14'
-code = (here.parents[1]/'CF2291A_v48.cpp').read_text(encoding='utf8')
+code = (here.parents[1]/'CF2291A-Direct-Order-Codex-V48.cpp').read_text(encoding='utf8')
 assert code.count('sparse=false;')==1
 (work/'force48.cpp').write_text(code.replace('sparse=false;', 'sparse=true;'),encoding='utf8')
 test = (here/'oracle44.cpp').read_text(encoding='utf8')
-test = test.replace('../../CF2291A_v44.cpp','force48.cpp').replace('++leaves;', '''
+test = test.replace('../../CF2291A-Fusion-KDA-Codex-V44.cpp','force48.cpp').replace('++leaves;', '''
                 // 各个块边界的已用集可写成双前缀的并或交。独立构造所有并和交。
                 for(int stop=1;stop<n;stop++) {
                     int last=r.a[stop];

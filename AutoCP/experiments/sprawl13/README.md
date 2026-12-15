@@ -15,7 +15,7 @@
 
 精简版另独立编译，`bench0-wide` 输出 `compactSmoke.out`，`score.exe` 返回 valid、55.0562285068。合并定位：`sprawl75.cpp:2960` 为 `defect::warm`，`:3022` 是唯一调用门控。要求 V16 的 `broad`、最小链覆盖数超过 `.75n`、原始窗全开、非紧、无内部钉子、`n>=96`、`n*costScale<=11.5*edgeScale`。若主控已有抢占这段热身预算的其它轨迹，建议将两者放在同一对照中比较。
 
-所有实验只使用 `bench{0,1,2}-{wide,cost}.in`、`core13/{ridgeDev,dev}` 开发输入，基于 `AutoCP/CF2291A_v16.cpp`。源码在本目录，数据在 `build/cf2291/sprawl13/`（以下表名相对这个目录）。以输入结构门控；文件名只用于复现实验。
+所有实验只使用 `bench{0,1,2}-{wide,cost}.in`、`core13/{ridgeDev,dev}` 开发输入，基于 `AutoCP/CF2291A-Relay-Search-Astra-V16.cpp`。源码在本目录，数据在 `build/cf2291/sprawl13/`（以下表名相对这个目录）。以输入结构门控；文件名只用于复现实验。
 
 ## 样本与计时
 
@@ -87,4 +87,4 @@ python AutoCP/experiments/sprawl13/validate.py cone
 
 `freeze` 会生成新计时轨迹；复核已存同起点实验可直接跳过。`lab.py` 还支持 `baseline thin ticket surge strand rays`。各 `replay_*.cpp` 为该脚本生成的离线对照源码，不作提交。独立候选只取 `candidate.py` 生成的 `sprawl*.cpp`。
 
-若合入其它阅读版，用 `candidate.py` 的 `graft(text)`，含两个唯一位置断言，仅向内存中的源码字符串插入新分支。`python AutoCP/experiments/sprawl13/candidate.py graft` 校验对原始 V16 恰好得到 75。`compact.py` 另从 `CF2291A_v16_1.cpp` 对应变换，使用可逆的标识符宏别名。
+若合入其它阅读版，用 `candidate.py` 的 `graft(text)`，含两个唯一位置断言，仅向内存中的源码字符串插入新分支。`python AutoCP/experiments/sprawl13/candidate.py graft` 校验对原始 V16 恰好得到 75。`compact.py` 另从 `CF2291A-Relay-Search-Astra-V16.1.cpp` 对应变换，使用可逆的标识符宏别名。

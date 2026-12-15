@@ -6,7 +6,7 @@ import candidate
 import lab
 def generate():
     plain=candidate.candidate(75)
-    base=(lab.v16.parent/'CF2291A_v16_1.cpp').read_text(encoding='utf-8')
+    base=(lab.v16.parent/'CF2291A-Relay-Search-Astra-V16.1.cpp').read_text(encoding='utf-8')
     pilot=plain[plain.index('// Early annealing'):plain.index('void optimizeRoute() {')]
     gate=plain[plain.index('    if(broad && chainPath::chains.size()>.75*n'):plain.index('    if(!tight && !pins) twin::run(end);')]
     def squash(code):

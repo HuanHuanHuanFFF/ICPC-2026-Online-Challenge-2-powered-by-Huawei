@@ -1,4 +1,8 @@
 """Independent exact-integer replay plus official submission accounting."""
+import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
 from lab import *
 from decimal import Decimal,ROUND_HALF_UP
 import math
@@ -75,7 +79,7 @@ def official():
     groups=defaultdict(list)
     for r in readrows(here/'online.csv'):groups[r['build']].append(r)
     for name,rs in groups.items():
-        f=auto/('CF2291A_v21_'+name+('.rs' if name=='perfrs' else '.cpp'))
+        f=auto/source_name('21_'+name)
         blob=f.read_bytes()
         assert len(blob)+blob.count(b'\n')<=65535
         assert [int(r['test'])for r in rs]==list(range(1,26))

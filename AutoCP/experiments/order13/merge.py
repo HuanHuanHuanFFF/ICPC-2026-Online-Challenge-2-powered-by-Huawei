@@ -1,6 +1,6 @@
 from run import *
 def integrate(name,header='ribbon.hpp',replacement='ribbon13::run(until(0.79 - open * .075));',patch=None,flags=()):
-    code=Path('AutoCP/CF2291A_v7.cpp').read_text(encoding='utf8')
+    code=Path('AutoCP/CF2291A-Direct-Budget-Astra-V7.cpp').read_text(encoding='utf8')
     kernel=(src/header).read_text(encoding='utf8')
     code=code.replace('void optimizeRoute() {',kernel+'\nvoid optimizeRoute() {')
     original='twin::run(until(0.79 - open * .075));'

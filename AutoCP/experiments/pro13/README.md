@@ -1,6 +1,6 @@
 # CF2291A V22 · 6 Pro 建议的离线应用，2026-12-13
 
-[正式题面](https://codeforces.com/contest/2291/problem/A) · [V20.3 原始实交](../../CF2291A_v20_3.cpp) · [V20.2 可读基线](../../CF2291A_v20_2.cpp) · [历史复盘](../../CF2291A_REVIEW.md)
+[正式题面](https://codeforces.com/contest/2291/problem/A) · [V20.3 原始实交](../../CF2291A-Fusion-Slots-Astra-V20.3.cpp) · [V20.2 可读基线](../../CF2291A-Fusion-Slots-Astra-V20.2.cpp) · [历史复盘](../../CF2291A_REVIEW.md)
 
 ## 实验范围
 
@@ -8,9 +8,9 @@
 
 ## 候选与配对结果
 
-本轮主版本为 **V22**。阅读、修改和派生后续版本时，从[主源码](../../CF2291A_v22.cpp)开始。保留正常的 C++ 命名、缩进和必要的中文注释。压缩宏只放在单独的[提交文件](../../CF2291A_v22_1.cpp)里。沿用 V21 的约定，`_1` 表示本版的精简文件。主版本递增，微调用后缀或小版本号。
+本轮主版本为 **V22**。阅读、修改和派生后续版本时，从[主源码](../../CF2291A-Direct-ProReview-Codex-V22.cpp)开始。保留正常的 C++ 命名、缩进和必要的中文注释。压缩宏只放在单独的[提交文件](../../CF2291A-Direct-ProReview-Codex-V22.1.cpp)里。沿用 V21 的约定，`_1` 表示本版的精简文件。主版本递增，微调用后缀或小版本号。
 
-先读 [solve()](../../CF2291A_v22.cpp#L3958)，看首解和重启时如何保留最低费用。只看 V22 的改动时，接着读 [front13::rescue()](../../CF2291A_v22.cpp#L3884) 和 [front13::solve()](../../CF2291A_v22.cpp#L3740)。研究预算内的分数优化时，转到 [optimizeRoute()](../../CF2291A_v22.cpp#L3895)。
+先读 [solve()](../../CF2291A-Direct-ProReview-Codex-V22.cpp#L3958)，看首解和重启时如何保留最低费用。只看 V22 的改动时，接着读 [front13::rescue()](../../CF2291A-Direct-ProReview-Codex-V22.cpp#L3884) 和 [front13::solve()](../../CF2291A-Direct-ProReview-Codex-V22.cpp#L3740)。研究预算内的分数优化时，转到 [optimizeRoute()](../../CF2291A-Direct-ProReview-Codex-V22.cpp#L3895)。
 
 Pro13 和精简文件首行的 P13 是原实验标识。[apply.py](apply.py) 保留了从 V20.2 复现实验的拼装方式。主源码之后整理过排版和注释，移除了默认关闭的实验分支。旧的 `VERIFY_13`、`TWIN_ONE` 和 `TWIN_VERIFY` 开关仍可在实验生成稿上使用。对拍直接编译当前主源码，提交文件保留实测时的原始字节。
 
@@ -107,7 +107,7 @@ python -B "$c/pack_local.py" replay-restart.cpp replay-restart-small.cpp
 python -B "$c/apply.py" replay-hall.cpp --hall-only
 ~~~
 
-复现旧数据时，基线用 `AutoCP/CF2291A_v20_3.cpp`。常规图由 [cases.py](../core13/cases.py) 生成。压力集先用 [forest.py](../core13/forest.py) 生成，再用 [challenge.py](challenge.py) 运行 6 秒旧版纯费用搜索，以见证费用为新上限。6 秒只用于生成压力数据，参赛程序对照均设 5 秒独立上限。每个见证均用官方评分器和独立脚本核验。相同种子复跑不保证相同见证，优先复用现有输入及哈希。新建报告须使用不同名称。
+复现旧数据时，基线用 `AutoCP/CF2291A-Fusion-Slots-Astra-V20.3.cpp`。常规图由 [cases.py](../core13/cases.py) 生成。压力集先用 [forest.py](../core13/forest.py) 生成，再用 [challenge.py](challenge.py) 运行 6 秒旧版纯费用搜索，以见证费用为新上限。6 秒只用于生成压力数据，参赛程序对照均设 5 秒独立上限。每个见证均用官方评分器和独立脚本核验。相同种子复跑不保证相同见证，优先复用现有输入及哈希。新建报告须使用不同名称。
 
 | 用途 | 生成器参数（相对本目录） | 配对报告名 |
 | --- | --- | --- |
@@ -121,7 +121,7 @@ python -B "$c/apply.py" replay-hall.cpp --hall-only
 独立候选精简文件的 LF 和 CRLF 大小分别为 64,800 和 65,187 字节。精简规则只保留竞赛默认关闭调试宏时的行为。GCC 本地汇编 SHA-256 为 `1577d6bf6ee91abbe2a8027d9fef3670377b803a7356bae6709669c231632668`。
 
 ~~~powershell
-python -B AutoCP/experiments/duel.py "$b/replay-cost-small.cpp" --baseline AutoCP/CF2291A_v20_3.cpp --scorer build/cf2291/score.exe --cases build/cf2291/core13/pro13general --report "$b/replay-general" --repeat 2 --jobs 1
+python -B AutoCP/experiments/duel.py "$b/replay-cost-small.cpp" --baseline AutoCP/CF2291A-Fusion-Slots-Astra-V20.3.cpp --scorer build/cf2291/score.exe --cases build/cf2291/core13/pro13general --report "$b/replay-general" --repeat 2 --jobs 1
 ~~~
 
 `duel.py` 在任一版本有非法输出时返回 1。压力组需要读完整逐例报告，分别判定超支、超时与程序错误。以下命令对本轮保留的原始目录执行独立复核，核对源码与输入哈希、配对顺序、结构、原分和费用。

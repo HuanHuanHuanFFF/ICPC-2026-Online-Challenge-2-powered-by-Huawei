@@ -3,7 +3,7 @@
 #pragma GCC diagnostic push
 #pragma GCC diagnostic ignored "-Wreturn-type"
 #define main v5_unused
-#include "../../CF2291A_v5.cpp"
+#include "../../CF2291A-Legacy-Start-Unknown-V5.cpp"
 #undef main
 #pragma GCC diagnostic pop
 

@@ -5,7 +5,7 @@ import re,sys
 def pack(conflict=False):
     src=Path('AutoCP/experiments/soft13')
     build=Path('build/cf2291/soft13')
-    baseline=Path('AutoCP/CF2291A_v5.cpp').read_text(encoding='utf8')
+    baseline=Path('AutoCP/CF2291A-Legacy-Start-Unknown-V5.cpp').read_text(encoding='utf8')
     stitch=(src/'stitch.inc').read_text(encoding='utf8')
     stitch=re.sub(r'#ifdef (LOCAL|AUDIT)\n.*?#endif\n','',stitch,flags=re.S)
     marker='void optimizeRoute() {'

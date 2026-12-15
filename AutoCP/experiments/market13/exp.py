@@ -3,7 +3,7 @@ from pathlib import Path
 import csv, os, random, sys, subprocess as sp, time, hashlib
 
 src = Path(__file__).resolve().parent
-base = src.parents[1] / 'CF2291A_v11.cpp'
+base = src.parents[1] / 'CF2291A-Relay-Search-Astra-V11.cpp'
 b = src.parents[2] / 'build' / 'cf2291'
 out = b / 'market13'
 out.mkdir(exist_ok=True)

@@ -1,5 +1,5 @@
 #define main old_main
-#include "../../CF2291A_v10.cpp"
+#include "../../CF2291A-Relay-Search-Astra-V10.cpp"
 #undef main
 #include "inverted.hpp"
 int main(int,char**argv){

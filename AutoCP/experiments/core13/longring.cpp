@@ -2,7 +2,7 @@
 // other arcs must be shortlisted by their respective tails. The path
 // follows successor assignments, not physical adjacency, until closure.
 #define main original_main
-#include "../../CF2291A_v14.cpp"
+#include "../../CF2291A-Relay-Search-Astra-V14.cpp"
 #undef main
 namespace ring {
 int mat[N][N],lSlack[N][N],rSlack[N][N];

@@ -1,10 +1,14 @@
+import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
 from assemble import replace,raw,auto
 from pack import packed,shorten
 from flight import wings
 import argparse
 
 def build(version,ratio,cap,retro,joint=False):
-    s=wings((auto/f'CF2291A_{version}.cpp').read_text(encoding='utf8'))
+    s=wings((auto/source_name(version)).read_text(encoding='utf8'))
     s=replace(s,'    double end = until(mix);','''    bool fly=!tight && n>=80 && !policy.bridgeWidth
              && !(open>.85&&chainPath::chains.size()>.55*n)
              && double(budget-best.cost)/budget>max(5*edgeScale,n*costScale);
@@ -41,7 +45,7 @@ if __name__=='__main__':
     a=p.parse_args()
     s=build(a.base,a.ratio,not a.full,a.retro,a.joint)
     s='// CF2291A - '+a.name.upper()+' - anchored determinant and dynamic debt search\n'+s.split('\n',1)[1]
-    dest=auto/f'CF2291A_{a.name}.cpp' if a.compete else raw/(a.name+'.cpp')
+    dest=auto/source_name(a.name) if a.compete else raw/(a.name+'.cpp')
     with dest.open('xb')as f:f.write(s.encode())
     data=shorten(packed(s,a.name))
     print(len(data)+data.count(b'\n'))

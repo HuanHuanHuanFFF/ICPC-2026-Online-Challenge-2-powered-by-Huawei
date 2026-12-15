@@ -1,5 +1,9 @@
 """Try F's sparse out-of-order buffer *instead of* the old relinking tail.
 The main controller still measures and records the exact candidate itself."""
+import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
 from assemble import auto,raw,replace,header
 from pack import packed,shorten
 import argparse
@@ -56,8 +60,8 @@ if __name__=='__main__':
     p.add_argument('--base',default='v17')
     p.add_argument('--compete',action='store_true')
     a=p.parse_args()
-    s=graft((auto/f'CF2291A_{a.base}.cpp').read_text(encoding='utf8'))
+    s=graft((auto/source_name(a.base)).read_text(encoding='utf8'))
     s='// CF2291A - '+a.name.upper()+' - buffer-based reconstruction\n'+s.split('\n',1)[1]
-    file=auto/f'CF2291A_{a.name}.cpp' if a.compete else raw/(a.name+'.cpp')
+    file=auto/source_name(a.name) if a.compete else raw/(a.name+'.cpp')
     with file.open('xb')as f:f.write(s.encode())
     q=shorten(packed(s,a.name),0,True);print(len(q)+q.count(b'\n'))

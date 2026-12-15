@@ -4,7 +4,7 @@ from pathlib import Path
 
 
 def assemble(heat, rounds):
-    path = Path(__file__).resolve().parents[1] / 'CF2291A_v4.cpp'
+    path = Path(__file__).resolve().parents[1] / 'CF2291A-Legacy-Start-Unknown-V4.cpp'
     src = path.read_text(encoding='utf-8')
     if rounds == 3 and heat == 0.34:
         return src

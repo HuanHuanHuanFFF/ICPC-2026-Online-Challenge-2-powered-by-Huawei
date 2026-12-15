@@ -8,8 +8,8 @@ cp = Path(__file__).resolve().parents[2]
 build = cp.parent/'build/cf2291'
 p = build/'r14'/'ablation21'
 p.mkdir(exist_ok=True)
-old = (cp/'CF2291A_v21.cpp').read_text(encoding='utf8')
-new = (cp/'CF2291A_v44_3.cpp').read_text(encoding='utf8')
+old = (cp/'CF2291A-Fusion-Slots-Astra-V21.cpp').read_text(encoding='utf8')
+new = (cp/'CF2291A-EvoX-Relay55-Astra-V44.3.cpp').read_text(encoding='utf8')
 
 def probe(clock):
     return r'''

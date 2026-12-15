@@ -22,13 +22,13 @@ else:os.sched_setaffinity(0,{min(os.sched_getaffinity(0))})
 code,tag,ids,*families=sys.argv[1:]
 for s in [code,tag]+families:assert re.fullmatch(r'[a-zA-Z0-9_]+',s)
 assert ids in ('0','1','01','-')
-if code=='base': cpp=Path('AutoCP/CF2291A_v5.cpp')
+if code=='base': cpp=Path('AutoCP/CF2291A-Legacy-Start-Unknown-V5.cpp')
 elif code=='packed':
     from pack import pack
     cpp=pack()
 else: cpp=src/'soft13.cpp'
 exe=build/(code+'.exe')
-deps=[cpp,Path('AutoCP/CF2291A_v5.cpp')]
+deps=[cpp,Path('AutoCP/CF2291A-Legacy-Start-Unknown-V5.cpp')]
 if code!='base':
     deps.extend(src.glob('*.h'))
     deps.extend(src.glob('*.inc'))

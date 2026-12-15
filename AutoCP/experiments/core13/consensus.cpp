@@ -3,7 +3,7 @@
 // in/out arc (incl. the dummy's two links). Split a signed price among
 // those copies and take a subgradient step towards agreement.
 #define main oldmain
-#include "../../CF2291A_v12_2.cpp"
+#include "../../CF2291A-Relay-Search-Astra-V12.2.cpp"
 #undef main
 namespace relax {
 struct Prices {

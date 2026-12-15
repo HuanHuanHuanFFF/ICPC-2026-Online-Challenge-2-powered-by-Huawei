@@ -3,6 +3,9 @@ streamed cut-line primitives. Preserve the price and acceptance controller."""
 from assemble import replace,auto,raw
 from pack import shorten,packed
 from pathlib import Path
+import sys
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
 import argparse,hashlib
 
 def graft(s,scheme):
@@ -30,8 +33,8 @@ if __name__=='__main__':
     p.add_argument('--base',default='v17')
     p.add_argument('--compete',action='store_true')
     a=p.parse_args()
-    s=graft((auto/f'CF2291A_{a.base}.cpp').read_text(encoding='utf8'),a.mode)
+    s=graft((auto/source_name(a.base)).read_text(encoding='utf8'),a.mode)
     s='// CF2291A - '+a.name.upper()+' - directional arc competition\n'+s.split('\n',1)[1]
-    dst=auto/f'CF2291A_{a.name}.cpp' if a.compete else raw/(a.name+'.cpp')
+    dst=auto/source_name(a.name) if a.compete else raw/(a.name+'.cpp')
     with dst.open('xb')as f:f.write(s.encode())
     q=shorten(packed(s,a.name),0,True,True);print(len(q)+q.count(b'\n'))

@@ -2,7 +2,7 @@ from assemble import replace,header,auto,raw
 import sys
 
 def make():
-    s=(auto/'CF2291A_v14.cpp').read_text(encoding='utf8')
+    s=(auto/'CF2291A-Relay-Search-Astra-V14.cpp').read_text(encoding='utf8')
     s=replace(s,'constexpr int maxNodes=36;',header('core13/rays.hpp')+'\nconstexpr int maxNodes=36;')
     s=replace(s,'        if(style==1){','''        ++raySeen;
         if(ray&&((style==1&&ray!=7)||extent<0||ray==8||ray==9)){

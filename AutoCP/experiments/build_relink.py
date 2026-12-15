@@ -8,7 +8,7 @@ def read(path):
 
 
 def assemble():
-    v3 = read('../CF2291A_v3.cpp')
+    v3 = read('../CF2291A-Legacy-Start-Unknown-V3.cpp')
     code = v3[v3.index('#include <bits/stdc++.h>'):]
     body, tail = code.split('void solve() {')
     prefix, rest = body.split('void readInput() {')

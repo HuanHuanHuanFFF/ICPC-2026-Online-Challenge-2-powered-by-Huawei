@@ -41,6 +41,6 @@ def thermal(s,mode):
     return s
 
 if __name__=='__main__':
-    s=thermal((auto/'CF2291A_v7.cpp').read_text(encoding='utf-8'),sys.argv[1])
+    s=thermal((auto/'CF2291A-Direct-Budget-Astra-V7.cpp').read_text(encoding='utf-8'),sys.argv[1])
     dest=raw/(sys.argv[2]+'.cpp')
     with dest.open('x',encoding='utf-8') as f:f.write(s)

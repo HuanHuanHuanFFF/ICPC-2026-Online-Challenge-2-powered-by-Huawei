@@ -41,7 +41,7 @@ def main():
     d=BUILD/'r14'/'boundary'
     d.mkdir(exist_ok=True)
     exe=BUILD/'r14'/'check54_1'/'solve.exe'
-    raw=(Path(__file__).resolve().parents[2]/'CF2291A_v54_1.cpp').read_bytes()
+    raw=(Path(__file__).resolve().parents[2]/'CF2291A-Fusion-DualArm-Codex-V54.1.cpp').read_bytes()
     assert hashlib.sha256(raw).hexdigest()==json.loads((exe.parent/'checks.jsonl').read_text().splitlines()[0])['sha256']
     with (d/'audit.jsonl').open('w') as log:
         for i in range(7):

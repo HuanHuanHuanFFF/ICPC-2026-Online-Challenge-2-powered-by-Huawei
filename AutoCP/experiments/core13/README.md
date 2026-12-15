@@ -14,7 +14,7 @@ python -B AutoCP/experiments/core13/pack.py demo82 demo83
 ```
 
 - [assemble.py](assemble.py)：V5 加上 `budget13`、`rescue13`、`slot13`，`--plain` 用于去掉这些改动的消融。`--twin` 指定双臂阶段的基本时间份额。`--gate` 开启内部固定位置分流。`--compete` 写到 `AutoCP/CF2291A_<标签>.cpp`，否则写实验目录。
-- [relaybuild.py](relaybuild.py)：接收 Flame A2 冻结件 `build/cf2291/relay13/candidateA2.cpp`，先核 SHA-256。A2 本身由工作区 `base.cpp`、B 阶段和新欠边实现构成，整程序版本已直接归档，无须生成器即可重交。[V8](../../CF2291A_v8.cpp) 保留 A2 时间分界，加高压力和稀疏分支。[V8.2](../../CF2291A_v8_2.cpp) 把高温阶段替成双臂，延长欠边时间。
+- [relaybuild.py](relaybuild.py)：接收 Flame A2 冻结件 `build/cf2291/relay13/candidateA2.cpp`，先核 SHA-256。A2 本身由工作区 `base.cpp`、B 阶段和新欠边实现构成，整程序版本已直接归档，无须生成器即可重交。[V8](../../CF2291A-Relay-Search-Astra-V8.cpp) 保留 A2 时间分界，加高压力和稀疏分支。[V8.2](../../CF2291A-Relay-Search-Astra-V8.2.cpp) 把高温阶段替成双臂，延长欠边时间。
 - [pack.py](pack.py)：仅适用于本题这一批代码，非通用 C++ 压缩器。简化后必须编译并对照本地 GCC 13.1 `-O2 -DNDEBUG` 汇编的内容；若结果不一致会中止。Codeforces 实测 65535 字符限制，另为换行转码留空间。提交版 `v7_1`、`v8_1`、`v8_3` 分别对应 `v7`、`v8`、`v8_2` 阅读版。
 
 ## 评估

@@ -1,3 +1,7 @@
+import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
 from assemble import auto,raw,replace
 from pack import packed
 from portorder import candidate
@@ -33,7 +37,7 @@ if __name__=='__main__':
     s=make(not a.all)
     name=a.name
     s='// CF2291A - '+name.upper()+' - auction-priced line search on seams\n'+s.split('\n',1)[1]
-    dest=(auto/('CF2291A_'+name+'.cpp') if a.compete else raw/(name+'.cpp'))
+    dest=(auto/(source_name(name)) if a.compete else raw/(name+'.cpp'))
     with dest.open('xb') as f:f.write(s.encode())
     t=packed(s,name)
     print(dest.name,len(t)+t.count(b'\n'))

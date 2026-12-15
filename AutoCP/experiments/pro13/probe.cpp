@@ -1,6 +1,6 @@
 // Replay a single frozen solution. The caller also runs the official scorer.
 #define main archive_main
-#include "../../CF2291A_v20_2.cpp"
+#include "../../CF2291A-Fusion-Slots-Astra-V20.2.cpp"
 #undef main
 #include "cut.hpp"
 #include "clip.hpp"

@@ -5,7 +5,7 @@ import sys
 
 def assemble():
     here = Path(__file__).resolve().parent
-    main = (here.parent / 'CF2291A_v4_1.cpp').read_text(encoding='utf-8')
+    main = (here.parent / 'CF2291A-Legacy-Start-Unknown-V4.1.cpp').read_text(encoding='utf-8')
     main = main.replace('bool exchangeBlocks(int l,', 'int moveCounter;\nbool exchangeBlocks(int l,')
     main = main.replace('    cur.cost = newCost;', '    ++moveCounter;\n    cur.cost = newCost;')
     code = (here / 'replicas.hpp').read_text(encoding='utf-8')

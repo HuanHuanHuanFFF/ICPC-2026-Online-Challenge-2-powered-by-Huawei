@@ -38,7 +38,7 @@ BODY = """
 
 
 def make():
-    cpp = (HERE.parent.parent / "CF2291A_v5.cpp").read_text(encoding="utf8")
+    cpp = (HERE.parent.parent / "CF2291A-Legacy-Start-Unknown-V5.cpp").read_text(encoding="utf8")
     header=(HERE / "slot13.hpp").read_text(encoding="utf8").replace("#pragma once","")
     cpp=cpp.replace("void optimizeRoute() {",header+"\nstring prefix; int offset0;\nvoid optimizeRoute() {")
     cpp=cpp.replace("    relink::search(timeLimit);",BODY)

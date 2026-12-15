@@ -1,7 +1,7 @@
 // Read the shared intermediate route. Reconstruct the gate and check the
 // independently scored endpoints without rerunning the preceding V5 trajectory.
 #define main ignored_entry
-#include "../../CF2291A_v5.cpp"
+#include "../../CF2291A-Legacy-Start-Unknown-V5.cpp"
 #undef main
 #include "slot13.hpp"
 #include "tail.hpp"

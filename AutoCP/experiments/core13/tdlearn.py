@@ -3,8 +3,11 @@
 The target concerns the defective arc (not the added edge as in VSR-LKH).
 No offline model or data are used. Regret is the prior for an unseen state.
 """
-from assemble import auto,raw,replace
 import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
+from assemble import auto,raw,replace
 
 def inject(s):
     s=replace(s,'double unitCost;', '''double unitCost;
@@ -64,7 +67,7 @@ double changeSum;
     return s
 
 def driver(v):
-    s=(auto/f'CF2291A_{v}.cpp').read_text(encoding='utf8')
+    s=(auto/source_name(v)).read_text(encoding='utf8')
     s=inject(s[:s.index('void optimizeRoute() {')])
     return s+r'''
 int main(int,char**argv){

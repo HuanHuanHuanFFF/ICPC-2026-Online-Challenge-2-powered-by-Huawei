@@ -4,7 +4,7 @@ import sys
 
 
 def assemble(wide=False):
-    src = (Path(__file__).resolve().parents[1] / 'CF2291A_v4_1.cpp').read_text(encoding='utf-8')
+    src = (Path(__file__).resolve().parents[1] / 'CF2291A-Legacy-Start-Unknown-V4.1.cpp').read_text(encoding='utf-8')
     # Zero temperature alone isn't enough: sample() and relocate() rank with
     # tangents and use INF to accept the selected move. Check its true delta.
     src = src.replace('bool exchangeBlocks(int l,', 'bool climbing;\nbool exchangeBlocks(int l,')

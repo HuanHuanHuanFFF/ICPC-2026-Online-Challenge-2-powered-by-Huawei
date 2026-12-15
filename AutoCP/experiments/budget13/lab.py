@@ -11,8 +11,8 @@ HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 DATA = ROOT / "build/cf2291"
 OUT = DATA / "budget13"
-V5 = ROOT / "AutoCP/CF2291A_v5.cpp"
-V6 = ROOT / "AutoCP/CF2291A_v6.cpp"
+V5 = ROOT / "AutoCP/CF2291A-Legacy-Start-Unknown-V5.cpp"
+V6 = ROOT / "AutoCP/CF2291A-Legacy-Start-Unknown-V6.cpp"
 
 
 def compile_cpp(src, name):

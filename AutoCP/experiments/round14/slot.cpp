@@ -1,5 +1,5 @@
 #define main original_main
-#include "../../CF2291A_v29.cpp"
+#include "../../CF2291A-Fusion-FourWay-Astra-V29.cpp"
 #undef main
 // 在互不紧邻的槽中联合换人。两侧固定边及与固定任务的全部费用都只算一次。
 // 选完同一任务集合后，后续费用只依赖它的输出总量，与此前排列无关。

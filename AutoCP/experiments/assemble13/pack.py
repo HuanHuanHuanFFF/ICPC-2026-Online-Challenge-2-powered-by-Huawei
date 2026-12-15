@@ -4,7 +4,7 @@ here=Path(__file__).resolve().parent
 base=here.parents[1]
 out=base.parent/'build/cf2291/assemble13'
 out.mkdir(exist_ok=True)
-src=(base/'CF2291A_v7.cpp').read_text(encoding='utf-8-sig')
+src=(base/'CF2291A-Direct-Budget-Astra-V7.cpp').read_text(encoding='utf-8-sig')
 extra='\n'.join((here/h).read_text(encoding='utf-8').replace('#pragma once','') for h in ['coupled.hpp','tail.hpp'])
 assert src.count('slot13::tail(timeLimit);')==2
 src=src.replace('slot13::tail(timeLimit);','assemble13::finish(timeLimit,open);')

@@ -21,4 +21,4 @@ def shift(s,mode):
 
 if __name__=='__main__':
     with (raw/(sys.argv[1]+'.cpp')).open('x',encoding='utf8') as f:
-        f.write(shift((auto/'CF2291A_v11.cpp').read_text(encoding='utf8'),sys.argv[2]))
+        f.write(shift((auto/'CF2291A-Relay-Search-Astra-V11.cpp').read_text(encoding='utf8'),sys.argv[2]))

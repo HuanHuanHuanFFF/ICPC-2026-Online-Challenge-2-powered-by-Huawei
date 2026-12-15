@@ -1,5 +1,5 @@
 #define main old_main
-#include "../../CF2291A_v7.cpp"
+#include "../../CF2291A-Direct-Budget-Astra-V7.cpp"
 #undef main
 #include "iso.hpp"
 #define ORDER13_VERIFY

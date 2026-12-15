@@ -5,7 +5,7 @@ import sys
 
 base=relay()
 part=base[base.index('namespace defect {'):base.index('} // namespace defect')+len('} // namespace defect')]
-src=(auto/'CF2291A_v7.cpp').read_text(encoding='utf-8')
+src=(auto/'CF2291A-Direct-Budget-Astra-V7.cpp').read_text(encoding='utf-8')
 src='#define DEFECT_PROBE\n#define FAN_CHECK\n'+src[:src.index('void optimizeRoute()')]+part+'\n'+header('core13/worm.hpp')+r'''
 int main(int argc,char **argv) {
     readInput();

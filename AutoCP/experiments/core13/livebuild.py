@@ -1,5 +1,9 @@
 """Protect previously purchased arcs inside the current open branch.
 Keep temporary score changes scoped to a single expansion."""
+import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
 from assemble import auto,raw,replace
 from pack import packed,shorten
 from pinshare import graft
@@ -43,9 +47,9 @@ if __name__=='__main__':
     p.add_argument('--pins',action='store_true')
     p.add_argument('--compete',action='store_true')
     a=p.parse_args()
-    s=apply((auto/f'CF2291A_{a.base}.cpp').read_text(encoding='utf8'))
+    s=apply((auto/source_name(a.base)).read_text(encoding='utf8'))
     if a.pins:s=graft(s)
     s='// CF2291A - '+a.name.upper()+' - live arc premiums\n'+s.split('\n',1)[1]
-    file=auto/f'CF2291A_{a.name}.cpp' if a.compete else raw/(a.name+'.cpp')
+    file=auto/source_name(a.name) if a.compete else raw/(a.name+'.cpp')
     with file.open('xb')as f:f.write(s.encode())
     q=shorten(packed(s,a.name),0,True);print(len(q)+q.count(b'\n'))

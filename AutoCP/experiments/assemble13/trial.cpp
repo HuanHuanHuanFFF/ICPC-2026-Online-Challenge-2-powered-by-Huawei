@@ -1,6 +1,6 @@
 // Local runner. Inclusion makes initial route and scorer identical to V7.
 #define main unused_entry_v7
-#include "../../CF2291A_v7.cpp"
+#include "../../CF2291A-Direct-Budget-Astra-V7.cpp"
 #undef main
 #include "tiling.hpp"
 #include "braid.hpp"

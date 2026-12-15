@@ -1,0 +1,9 @@
+Frozen sources, READY and inbox attachment unchanged. Parent solve function retained.
+Traceback (most recent call last):
+  File "[local]", line 91, in <module>
+    if __name__=='__main__':validate()
+                            ~~~~~~~~^^
+  File "[local]", line 56, in validate
+    assert all(x['final']==1 and x['used']and x['t1']<=.7 and x['t0']<=.6 for x in vs)
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -11,7 +11,7 @@ d=Path("AutoCP/experiments/infeas13")
 families="chains dense fixed tight sparse small corr risk mix cluster cost wide".split()
 
 def compile(exe):
-    src=Path("AutoCP/CF2291A_v9.cpp") if exe=="v9" else d/"test.cpp"
+    src=Path("AutoCP/CF2291A-Relay-Search-Astra-V9.cpp") if exe=="v9" else d/"test.cpp"
     env={**os.environ, "TEMP":str(b.resolve()), "TMP":str(b.resolve())}
     run(["g++","-std=c++23","-O3","-DNDEBUG",*(["-DWAIVER_VERIFY"] if exe.startswith("check") else []),str(src),"-o",str(b/(exe+".exe"))],check=True,env=env)
 

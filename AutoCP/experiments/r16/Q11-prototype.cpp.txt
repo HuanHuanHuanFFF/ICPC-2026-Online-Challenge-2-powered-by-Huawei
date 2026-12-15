@@ -1,0 +1,320 @@
+// R16-Q11: dense global position relaxation. C++23, no external dependencies.
+// Stable v2: numerical contract <=1e-5 row/column errors for every accepted X.
+// Research prototype, not a proven competitive solver. No heuristic top-K pruning.
+#include <algorithm>
+#include <bitset>
+#include <chrono>
+#include <cmath>
+#include <cstdint>
+#include <cstdio>
+#include <cstdlib>
+#include <fstream>
+#include <iomanip>
+#include <iostream>
+#include <limits>
+#include <numeric>
+#include <random>
+#include <string>
+#include <utility>
+#include <vector>
+using namespace std;
+using i64=long long;
+using Clock=chrono::steady_clock;
+struct Config {
+    double ms=4800; int iterations=80, seed=1729, sinkhorn=24;
+    string incumbent, trace, mode="joint", start="incumbent";
+    bool selftest=false, dag=true;
+};
+struct Problem {
+    int n=0; i64 B=0,c0=0; double Q=0;
+    vector<int> O,P,L,H,topo; vector<float> S,R;
+    vector<vector<int>> in,out; vector<pair<int,int>> edges;
+    bool read(istream& f) {
+        i64 l0; if(!(f>>n>>l0>>B)||n<1||n>500||B<=0)return false;
+        O.resize(n);P.resize(n);L.resize(n);H.resize(n);S.resize(n*n);R.resize(n*n);
+        in.resize(n);out.resize(n);
+        for(int i=0;i<n;i++){double q;int fee;if(!(f>>q>>O[i]>>P[i]>>fee))return false;Q+=q;c0+=l0*P[i]+1LL*fee*O[i];}
+        for(auto &v:S)if(!(f>>v))return false;
+        for(auto &v:R)if(!(f>>v))return false;
+        int m;if(!(f>>m))return false;
+        for(int e=0;e<m;e++){int u,v;f>>u>>v;--u;--v;if(u<0||v<0||u>=n||v>=n)return false;edges.emplace_back(u,v);out[u].push_back(v);in[v].push_back(u);}
+        for(int i=0;i<n;i++){f>>L[i]>>H[i];--L[i];--H[i];if(L[i]<0||H[i]>=n||L[i]>H[i])return false;}
+        vector<int>d(n);for(int i=0;i<n;i++){d[i]=in[i].size();if(!d[i])topo.push_back(i);}
+        for(int q=0;q<(int)topo.size();q++)for(int v:out[topo[q]])if(!--d[v])topo.push_back(v);
+        return !f.fail()&&(int)topo.size()==n;
+    }
+};
+struct Measure {bool legal=false; i64 cost=0; double gain=0,risk=0,value=-1e100,score=-1;};
+Measure measure(const Problem&p,const vector<int>&a) {
+    Measure r;if((int)a.size()!=p.n)return r;
+    vector<int>pos(p.n,-1);i64 pref=0;r.cost=p.c0;r.gain=p.Q;
+    for(int k=0;k<p.n;k++){
+        int i=a[k];if(i<0||i>=p.n||pos[i]>=0||k<p.L[i]||k>p.H[i])return r;
+        pos[i]=k;r.cost+=pref*p.P[i];pref+=p.O[i];
+        if(k){r.gain+=p.S[a[k-1]*p.n+i];r.risk+=p.R[a[k-1]*p.n+i];}
+    }
+    for(auto [u,v]:p.edges)if(pos[u]>=pos[v])return r;
+    if(r.cost>p.B)return r;
+    r.legal=true;double U=p.Q+100.*(p.n-1);
+    r.score=100.*(U>0?r.gain/U:1.)*exp(-double(r.cost)/p.B-.002*r.risk);
+    r.value=(r.gain>0?log(r.gain):-1e90)-double(r.cost)/p.B-.002*r.risk;
+    if(U==0)r.value=-double(r.cost)/p.B-.002*r.risk;
+    return r;
+}
+struct SoftValue {double gain=0,risk=0,cost=0,value=0,violation=0,penalty=0;};
+// Pure extension evaluator, also used independently by the small-size oracle.
+SoftValue evaluate(const Problem&p,const vector<double>&X) {
+    int n=p.n;SoftValue z;z.gain=p.Q;z.cost=p.c0;
+    for(int i=0;i<n;i++)for(int j=0;j<n;j++){
+        double pair=0;for(int t=0;t+1<n;t++)pair+=X[i*n+t]*X[j*n+t+1];
+        z.gain+=p.S[i*n+j]*pair;z.risk+=p.R[i*n+j]*pair;
+    }
+    double o=0;for(int t=0;t<n;t++){double a=0,b=0;for(int i=0;i<n;i++){a+=p.O[i]*X[i*n+t];b+=p.P[i]*X[i*n+t];}z.cost+=o*b;o+=a;}
+    z.value=(p.Q+100.*(n-1)==0?0.:log(max(z.gain,1e-30)))-z.cost/p.B-.002*z.risk;return z;
+}
+struct Solver {
+    const Problem&p;Config c;int n;Clock::time_point begin;mt19937 rng;
+    vector<int> best;Measure bm;vector<float>X,grad,W;vector<int> lo,hi;vector<unsigned char>mask;vector<int> window_matching;
+    int projection_rejections=0,initial_projection_fallback=0,supported_positions=0;
+    static constexpr double projection_tolerance=1e-5,max_log_step=.25;
+    int done=0,proposals=0,legal_proposals=0,improvements=0,last_legal=0;Measure last_best;ofstream tracefile;
+    bool timeup(double reserve=0)const{return elapsed()*1000>=c.ms-reserve;}
+    double elapsed()const{return chrono::duration<double>(Clock::now()-begin).count();}
+    Solver(const Problem&pp,Config cc,Clock::time_point b):p(pp),c(cc),n(p.n),begin(b),rng(c.seed),X(n*n),grad(n*n),W(n*n),lo(p.L),hi(p.H),mask(n*n,0) {
+        for(int u:p.topo)for(int v:p.out[u])lo[v]=max(lo[v],lo[u]+1);
+        for(auto it=p.topo.rbegin();it!=p.topo.rend();it++)for(int v:p.out[*it])hi[*it]=min(hi[*it],hi[v]-1);
+        for(int i=0;i<n;i++)for(int t=lo[i];t<=hi[i];t++)mask[i*n+t]=1;
+        if(!c.trace.empty()){tracefile.open(c.trace);tracefile<<"iteration,elapsed_s,relaxed_value,relaxed_gain,relaxed_cost,relaxed_risk,cdf_violation,cdf_penalty,penalised_value,mean_entropy,row_error,column_error,best_score,legal_proposals,improvements,last_legal,last_score,last_gain,last_cost,last_risk,soft_minus_decoded,projection_rejections,initial_projection_fallback,supported_positions\n";}
+    }
+    bool consider(const vector<int>&a){
+        ++proposals;auto v=measure(p,a);if(!v.legal)return false;++legal_proposals;++last_legal;if(!last_best.legal||v.score>last_best.score)last_best=v;
+        if(!bm.legal||v.score>bm.score+1e-11){best=a;bm=v;++improvements;return true;}return false;
+    }
+    // This is a heuristic feasible decoder, not a completeness claim for DAG+windows.
+    vector<int> decode(const vector<int>&rank,bool probability) {
+        vector<int>d(n),count(n),used(n);for(int i=0;i<n;i++){d[i]=p.in[i].size();if(hi[i]<0||hi[i]>=n||lo[i]>hi[i])return {};count[hi[i]]++;}
+        vector<int>a;
+        for(int t=0;t<n;t++){
+            int end=t,space=1;while(end+1<n&&(space-=count[end])>0){++end;++space;}
+            if(space<0)return {};
+            int chosen=-1;double high=-1e300;
+            for(int i=0;i<n;i++)if(!used[i]&&!d[i]&&lo[i]<=t&&hi[i]>=t&&hi[i]<=end){
+                double key=probability?log2(max(X[i*n+t],1e-30f)):-double(rank[i]);
+                if(key>high){high=key;chosen=i;}
+            }
+            if(chosen<0)return {};
+            a.push_back(chosen);used[chosen]=1;count[hi[chosen]]--;
+            for(int v:p.out[chosen])--d[v];
+        }
+        return a;
+    }
+    pair<double,double> errors(const vector<float>&Y)const {
+        double re=0,ce=0;vector<double>col(n);
+        for(int i=0;i<n;i++){double row=0;for(int t=0;t<n;t++){row+=Y[i*n+t];col[t]+=Y[i*n+t];}re=max(re,abs(row-1));}
+        for(double x:col)ce=max(ce,abs(x-1));
+        return {re,ce};
+    }
+    bool project(vector<float>&Y,int sweeps) {
+        for(int round=0;round<sweeps;round++){
+            if((round&7)==0&&timeup(20))return false;
+            for(int i=0;i<n;i++){double z=0;for(int t=lo[i];t<=hi[i];t++)if(mask[i*n+t])z+=Y[i*n+t];if(z<=0)return false;float inv=1.f/z;for(int t=lo[i];t<=hi[i];t++)if(mask[i*n+t])Y[i*n+t]*=inv;}
+            vector<double>cs(n,0);for(int i=0;i<n;i++)for(int t=lo[i];t<=hi[i];t++)if(mask[i*n+t])cs[t]+=Y[i*n+t];
+            for(int i=0;i<n;i++)for(int t=lo[i];t<=hi[i];t++)if(mask[i*n+t])Y[i*n+t]/=max(cs[t],1e-30);
+            if((round&3)==3){auto [a,b]=errors(Y);if(max(a,b)<=projection_tolerance)return true;}
+        }
+        auto [a,b]=errors(Y);return max(a,b)<=projection_tolerance;
+    }
+    // Exact window-support pruning: an edge can occur in a perfect matching
+    // iff it lies in an alternating SCC relative to one known matching.
+    void prune_window_support(){
+        window_matching=bm.legal?best:assignment();
+        if((int)window_matching.size()!=n)return;
+        vector<bitset<500>>reach(n);
+        for(int i=0;i<n;i++)for(int t=lo[i];t<=hi[i];t++)if(mask[i*n+t])reach[i].set(window_matching[t]);
+        for(int k=0;k<n;k++)for(int i=0;i<n;i++)if(reach[i][k])reach[i]|=reach[k];
+        supported_positions=0;
+        for(int i=0;i<n;i++)for(int t=lo[i];t<=hi[i];t++){
+            if(!reach[window_matching[t]][i])mask[i*n+t]=0;
+            if(mask[i*n+t])supported_positions++;else X[i*n+t]=0;
+        }
+    }
+    // All n^2 possible task-position edges remain represented if their windows allow them.
+    void initialise(){
+        if(!c.incumbent.empty()){
+            ifstream f(c.incumbent);vector<int>a(n);bool ok=true;for(auto&v:a){if(!(f>>v)){ok=false;break;}--v;}int extra;if(f>>extra)ok=false;
+            if(!ok||!measure(p,a).legal){cerr<<"ERROR: incumbent is missing or fails exact verification\n";exit(3);}consider(a);
+        }
+        vector<int>rank(n);iota(rank.begin(),rank.end(),0);
+        if(!bm.legal){consider(decode(rank,false));for(int i=0;i<n;i++)rank[i]=hi[i]*n+i;consider(decode(rank,false));}
+        uniform_real_distribution<float>noise(.95f,1.05f);
+        for(int i=0;i<n;i++)for(int t=lo[i];t<=hi[i];t++)X[i*n+t]=noise(rng);
+        prune_window_support();
+        if(!project(X,512)){
+            initial_projection_fallback++;
+            const auto&a=bm.legal?best:window_matching;
+            if((int)a.size()!=n){cerr<<"INITIAL_PROJECTION_FAILED_WITHOUT_MATCHING\n";exit(2);}
+            fill(X.begin(),X.end(),0);for(int t=0;t<n;t++)X[a[t]*n+t]=1;
+        }
+        if(bm.legal&&c.start=="incumbent"){
+            for(float&v:X)v*=.45f;
+            for(int t=0;t<n;t++)X[best[t]*n+t]+=.55f;
+            // A convex combination of verified matrices already satisfies the contract.
+            auto [a,b]=errors(X);if(max(a,b)>projection_tolerance){
+                initial_projection_fallback++;fill(X.begin(),X.end(),0);for(int t=0;t<n;t++)X[best[t]*n+t]=1;
+            }
+        }
+    }
+    // Compute exact gradient of the selected continuous extension in O(n^3).
+    bool gradient(int iter,SoftValue&v){
+        v.gain=p.Q;v.cost=p.c0;v.risk=0;v.violation=0;v.penalty=0;
+        for(int i=0;i<n;i++){
+            if((i&7)==0&&timeup(15))return false;
+            const float*xi=&X[i*n];
+            for(int j=0;j<n;j++){
+                const float*xj=&X[j*n];float z=0;
+                for(int t=0;t+1<n;t++)z+=xi[t]*xj[t+1];
+                v.gain+=p.S[i*n+j]*z;v.risk+=p.R[i*n+j]*z;
+            }
+        }
+        double invgain=1./max(v.gain,1e-12);
+        for(int i=0;i<n*n;i++)W[i]=c.mode=="cost"?0.f:float(p.S[i]*invgain-.002*p.R[i]);
+        fill(grad.begin(),grad.end(),0);
+        if(c.mode!="cost")for(int i=0;i<n;i++){
+            if((i&7)==0&&timeup(15))return false;
+            float*gi=&grad[i*n];
+            for(int j=0;j<n;j++){
+                const float*xj=&X[j*n];float a=W[i*n+j],b=W[j*n+i];
+                if(n>1){gi[0]+=a*xj[1];gi[n-1]+=b*xj[n-2];}
+                for(int t=1;t+1<n;t++)gi[t]+=a*xj[t+1]+b*xj[t-1];
+            }
+        }
+        vector<double>A(n),D(n),pre(n+1),suf(n+1);
+        for(int i=0;i<n;i++)for(int t=0;t<n;t++){A[t]+=p.O[i]*X[i*n+t];D[t]+=p.P[i]*X[i*n+t];}
+        for(int t=0;t<n;t++){pre[t+1]=pre[t]+A[t];v.cost+=pre[t]*D[t];}
+        for(int t=n-1;t>=0;t--)suf[t]=suf[t+1]+D[t];
+        if(c.mode!="edges")for(int i=0;i<n;i++)for(int t=0;t<n;t++)grad[i*n+t]-=(p.O[i]*suf[t+1]+p.P[i]*pre[t])/p.B;
+        if(c.dag&&!p.edges.empty()){
+            vector<double>cdf(n*(n+1)),diff(n*(n+1));
+            for(int i=0;i<n;i++)for(int t=0;t<n;t++)cdf[i*(n+1)+t+1]=cdf[i*(n+1)+t]+X[i*n+t];
+            double lambda=min(4.,.25+.12*iter)/p.edges.size();
+            for(auto [u,w]:p.edges)for(int t=0;t<n;t++){
+                double a=cdf[w*(n+1)+t+1]-cdf[u*(n+1)+t];
+                if(a<=0)continue;
+                v.violation+=a*a;
+                double g=2*lambda*a;
+                // -penalty gradient: +g on u positions [0,t), -g on w positions [0,t].
+                diff[u*(n+1)]+=g;diff[u*(n+1)+t]-=g;
+                diff[w*(n+1)]-=g;diff[w*(n+1)+t+1]+=g;
+            }
+            v.penalty=lambda*v.violation;
+            for(int i=0;i<n;i++){double a=0;for(int t=0;t<n;t++){a+=diff[i*(n+1)+t];grad[i*n+t]+=a;}}
+        }
+        v.value=(p.Q+100.*(n-1)==0?0.:log(max(v.gain,1e-30)))-v.cost/p.B-.002*v.risk;return true;
+    }
+    bool advance(int iter){
+        double base_eta=n*(.8+.025*min(iter,24));double temperature=(.035*exp(-.075*iter)+.002)/n;
+        double largest_range=0;
+        for(int i=0;i<n;i++){
+            double mn=1e300,mx=-1e300;
+            for(int t=lo[i];t<=hi[i];t++)if(mask[i*n+t]){
+                double h=grad[i*n+t]-temperature*log(max(X[i*n+t],1e-30f));W[i*n+t]=h;mn=min(mn,h);mx=max(mx,h);
+            }
+            largest_range=max(largest_range,mx-mn);
+        }
+        double eta=min(base_eta,max_log_step/max(largest_range,1e-30));
+        vector<float>Y(n*n,0);
+        for(int attempt=0;attempt<8&&!timeup(25);attempt++,eta*=.5){
+            for(int i=0;i<n;i++){
+                double top=-1e300;
+                for(int t=lo[i];t<=hi[i];t++)if(mask[i*n+t])top=max(top,log(max(X[i*n+t],1e-30f))+eta*W[i*n+t]);
+                for(int t=lo[i];t<=hi[i];t++)if(mask[i*n+t])Y[i*n+t]=exp(max(-69.,log(max(X[i*n+t],1e-30f))+eta*W[i*n+t]-top));
+            }
+            if(project(Y,max(64,c.sinkhorn*8))){X.swap(Y);return true;}
+            projection_rejections++;
+        }
+        // No invalid marginal matrix is accepted. Stop with the previous X.
+        return false;
+    }
+    // Dense minimum-cost assignment to positions, no edge/position shortlist.
+    vector<int> assignment(){
+        vector<double>u(n+1),v(n+1),minv(n+1);vector<int>match(n+1),way(n+1);vector<char>used(n+1);
+        for(int i=1;i<=n;i++){
+            if((i&15)==0&&timeup(15))return {};
+            match[0]=i;int j0=0;fill(minv.begin(),minv.end(),1e100);fill(used.begin(),used.end(),0);
+            do{
+                used[j0]=1;int i0=match[j0],j1=0;double delta=1e100;
+                for(int j=1;j<=n;j++)if(!used[j]){
+                    double cost=!mask[(i0-1)*n+j-1]?1e20:-log(max(X[(i0-1)*n+j-1],1e-30f));
+                    double cur=cost-u[i0]-v[j];if(cur<minv[j]){minv[j]=cur;way[j]=j0;}if(minv[j]<delta){delta=minv[j];j1=j;}
+                }
+                for(int j=0;j<=n;j++)if(used[j]){u[match[j]]+=delta;v[j]-=delta;}else minv[j]-=delta;
+                j0=j1;
+            }while(match[j0]);
+            do{int j1=way[j0];match[j0]=match[j1];j0=j1;}while(j0);
+        }
+        vector<int>a(n);for(int j=1;j<=n;j++)a[j-1]=match[j]-1;return a;
+    }
+    void round_and_check(){
+        last_legal=0;last_best=Measure{};vector<int>a=assignment();if(a.empty())return;consider(a);vector<int>rank(n);for(int t=0;t<n;t++)rank[a[t]]=t;
+        consider(decode(rank,false));consider(decode(rank,true));
+    }
+    void trace(int iter,const SoftValue&v){
+        if(!tracefile)return;
+        double entropy=0,re=0,ce=0;vector<double>cs(n);
+        for(int i=0;i<n;i++){double rs=0;for(int t=0;t<n;t++){float z=X[i*n+t];rs+=z;cs[t]+=z;if(z>0)entropy-=z*log2(z);}re=max(re,abs(rs-1));}
+        for(double z:cs)ce=max(ce,abs(z-1));
+        tracefile<<setprecision(12)<<iter<<','<<elapsed()<<','<<v.value<<','<<v.gain<<','<<v.cost<<','<<v.risk<<','<<v.violation<<','<<v.penalty<<','<<v.value-v.penalty<<','<<entropy/n<<','<<re<<','<<ce<<','<<bm.score<<','<<legal_proposals<<','<<improvements<<','<<last_legal<<','<<last_best.score<<','<<last_best.gain<<','<<last_best.cost<<','<<last_best.risk<<','<<(last_best.legal?v.value-last_best.value:numeric_limits<double>::quiet_NaN())<<','<<projection_rejections<<','<<initial_projection_fallback<<','<<supported_positions<<'\n';
+    }
+    int run(){
+        initialise();if(!timeup(30))round_and_check();
+        for(int it=0;it<c.iterations&&!timeup(25);it++){
+            SoftValue z;if(!gradient(it,z))break;trace(it,z);if(!advance(it))break;if(!timeup(30))round_and_check();done++;
+        }
+        cerr<<setprecision(12)<<"{\"iterations\":"<<done<<",\"seconds\":"<<elapsed()<<",\"proposals\":"<<proposals<<",\"legal_proposals\":"<<legal_proposals<<",\"improvements\":"<<improvements<<",\"score\":"<<bm.score<<",\"projection_rejections\":"<<projection_rejections<<",\"initial_projection_fallback\":"<<initial_projection_fallback<<",\"supported_positions\":"<<supported_positions<<",\"mode\":\""<<c.mode<<"\"}\n";
+        if(!bm.legal){cerr<<"NO_FEASIBLE_CANDIDATE: supply --incumbent with a verified feasible order\n";return 2;}
+        for(int i=0;i<n;i++)cout<<best[i]+1<<(i+1==n?'\n':' ');
+        return 0;
+    }
+};
+int selftest(){
+    mt19937 gen(8791);double max_integral=0,max_grad=0,max_float_grad=0,max_penalty_grad=0;int integral=0,finite=0;
+    for(int trial=0;trial<30;trial++){
+        Problem p;p.n=2+trial%6;p.B=100000;p.Q=10;p.c0=13;int n=p.n;p.O.resize(n);p.P.resize(n);p.L.assign(n,0);p.H.assign(n,n-1);p.S.resize(n*n);p.R.resize(n*n);p.in.resize(n);p.out.resize(n);p.topo.resize(n);iota(p.topo.begin(),p.topo.end(),0);
+        for(int i=0;i<n;i++){p.O[i]=1+gen()%10;p.P[i]=1+gen()%10;for(int j=0;j<n;j++){p.S[i*n+j]=i==j?0:gen()%101;p.R[i*n+j]=i==j?0:(gen()%1001)*.001f;}}
+        vector<int>a(n);iota(a.begin(),a.end(),0);shuffle(a.begin(),a.end(),gen);vector<double>X(n*n);
+        for(int t=0;t<n;t++)X[a[t]*n+t]=1;
+        auto exact=measure(p,a);auto soft=evaluate(p,X);max_integral=max(max_integral,abs(exact.value-soft.value));integral++;
+        fill(X.begin(),X.end(),0);for(int r=0;r<7;r++){shuffle(a.begin(),a.end(),gen);for(int t=0;t<n;t++)X[a[t]*n+t]+=1./7;}
+        Config cfg;cfg.dag=false;cfg.ms=1e9;Solver production(p,cfg,Clock::now());
+        for(int k=0;k<n*n;k++){production.X[k]=float(X[k]);X[k]=production.X[k];}
+        SoftValue production_value;production.gradient(0,production_value);
+        auto z=evaluate(p,X);vector<double>grad(n*n),A(n),D(n),pre(n+1),suf(n+1);
+        for(int i=0;i<n;i++)for(int t=0;t<n;t++){A[t]+=p.O[i]*X[i*n+t];D[t]+=p.P[i]*X[i*n+t];}
+        for(int t=0;t<n;t++)pre[t+1]=pre[t]+A[t];
+        for(int t=n-1;t>=0;t--)suf[t]=suf[t+1]+D[t];
+        for(int i=0;i<n;i++)for(int t=0;t<n;t++){
+            double d=-(p.O[i]*suf[t+1]+p.P[i]*pre[t])/p.B;
+            for(int j=0;j<n;j++){
+                if(t+1<n)d+=(p.S[i*n+j]/z.gain-.002*p.R[i*n+j])*X[j*n+t+1];
+                if(t>0)d+=(p.S[j*n+i]/z.gain-.002*p.R[j*n+i])*X[j*n+t-1];
+            }
+            double eps=1e-5;X[i*n+t]+=eps;double plus=evaluate(p,X).value;X[i*n+t]-=2*eps;double minus=evaluate(p,X).value;X[i*n+t]+=eps;
+            max_grad=max(max_grad,abs(d-(plus-minus)/(2*eps)));max_float_grad=max(max_float_grad,abs(d-production.grad[i*n+t]));finite++;
+        }
+        p.edges={{0,1}};cfg.dag=true;Solver penalised(p,cfg,Clock::now());for(int k=0;k<n*n;k++)penalised.X[k]=X[k];SoftValue pval;penalised.gradient(0,pval);
+        auto penalised_value=[&](const vector<double>&Y){double result=evaluate(p,Y).value,fu=0,fv=0;for(int t=0;t<n;t++){fv+=Y[n+t];double d=max(0.,fv-fu);result-=.25*d*d;fu+=Y[t];}return result;};
+        for(int k=0;k<n*n;k++){double eps=1e-5;X[k]+=eps;double plus=penalised_value(X);X[k]-=2*eps;double minus=penalised_value(X);X[k]+=eps;max_penalty_grad=max(max_penalty_grad,abs(penalised.grad[k]-(plus-minus)/(2*eps)));}
+    }
+    cout<<setprecision(12)<<"{\"integral_cases\":"<<integral<<",\"finite_difference_coordinates\":"<<finite<<",\"max_integral_error\":"<<max_integral<<",\"max_gradient_error\":"<<max_grad<<",\"max_production_float_gradient_error\":"<<max_float_grad<<",\"max_cdf_penalty_gradient_error\":"<<max_penalty_grad<<"}\n";
+    return max_integral<1e-9&&max_grad<1e-7&&max_float_grad<2e-5&&max_penalty_grad<2e-5?0:1;
+}
+int main(int argc,char**argv){
+    auto begin=Clock::now();ios::sync_with_stdio(false);cin.tie(nullptr);Config c;
+    for(int i=1;i<argc;i++){
+        string s=argv[i];auto arg=[&](){if(i+1>=argc){cerr<<"missing argument\n";exit(1);}return string(argv[++i]);};
+        if(s=="--ms")c.ms=stod(arg());else if(s=="--iters")c.iterations=stoi(arg());else if(s=="--seed")c.seed=stoi(arg());else if(s=="--incumbent")c.incumbent=arg();else if(s=="--trace")c.trace=arg();else if(s=="--mode")c.mode=arg();else if(s=="--start")c.start=arg();else if(s=="--sinkhorn")c.sinkhorn=stoi(arg());else if(s=="--no-dag-penalty")c.dag=false;else if(s=="--self-test")c.selftest=true;else{cerr<<"unknown option: "<<s<<'\n';return 1;}
+    }
+    if(c.selftest)return selftest();
+    if(c.mode!="joint"&&c.mode!="cost"&&c.mode!="edges"){cerr<<"invalid mode\n";return 1;}if(c.start!="incumbent"&&c.start!="uniform"){cerr<<"invalid start\n";return 1;}
+    Problem p;if(!p.read(cin)){cerr<<"invalid input\n";return 1;}Solver s(p,c,begin);return s.run();
+}

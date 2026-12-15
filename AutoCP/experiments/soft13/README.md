@@ -1,6 +1,6 @@
 # CF2291A / soft13 交接（2026-12-13）
 
-题面：https://codeforces.com/contest/2291/problem/A 。先读题面和指定 `files/local_scorer.cpp`，再读开发输入统计与 `AutoCP/CF2291A_v5.cpp`。均为离线本机实验，未提交。只在 `build/cf2291/bench[0-1]-*.in` 上开发；分数为 `score.exe` 读回的 points，不是隐藏评测估计。
+题面：https://codeforces.com/contest/2291/problem/A 。先读题面和指定 `files/local_scorer.cpp`，再读开发输入统计与 `AutoCP/CF2291A-Legacy-Start-Unknown-V5.cpp`。均为离线本机实验，未提交。只在 `build/cf2291/bench[0-1]-*.in` 上开发；分数为 `score.exe` 读回的 points，不是隐藏评测估计。
 
 **先看结论**：整程验证版 `build/cf2291/soft13/CF2291A_soft13.cpp`，即 v5 前缀 + 模式 4。24 例各自从 stdin 跑完整 4.20s 内部时限，v5 `base` 为 884.29745989，单文件 `release` 为 885.03455299，净 +0.73709311（16 胜 8 负，bench0/1 分别 +0.03057912 / +0.70651399）。全部合法，原型进程最长 4.2337s，峰值工作集 21340 KiB。预算初解失败的理论风险沿用 v5；没有对隐藏数据的保证。同一前缀独立比较 +0.68562737，见数据（二）。直接软罚有成功反例，但不应把 v5 整个尾段等量替换成它。
 

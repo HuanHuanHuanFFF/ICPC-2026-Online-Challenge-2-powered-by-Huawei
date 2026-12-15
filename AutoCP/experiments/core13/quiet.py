@@ -23,8 +23,8 @@ if __name__=='__main__':
         if make==forest.gen:make(p,kind,int(seed)+i)
         else:make(kind,int(seed)+i,p)
     prefix='quiet'+tag
-    sys.argv=[str(work.parent/'duel.py'),str(auto/'CF2291A_v21_1.cpp'),
-              '--baseline',str(auto/'CF2291A_v17_1.cpp'),'--scorer',str(build/'score.exe'),
+    sys.argv=[str(work.parent/'duel.py'),str(auto/'CF2291A-Fusion-Slots-Astra-V21.1.cpp'),
+              '--baseline',str(auto/'CF2291A-Relay-Search-Astra-V17.1.cpp'),'--scorer',str(build/'score.exe'),
               '--cases',str(p),'--report',str(root/prefix),'--repeat','4','--jobs','1']
     original=duel.evaluate
     with (p/'load.csv').open('x',newline='')as f:

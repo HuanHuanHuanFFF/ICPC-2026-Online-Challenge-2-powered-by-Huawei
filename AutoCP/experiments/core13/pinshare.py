@@ -1,5 +1,9 @@
 """Specialize F to the common price arrays and exact incumbent.
 Keep the old relinking tail when no internal fixed slot is present."""
+import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
 from assemble import auto,raw,replace
 from portalbuild import layer
 from pack import packed,shorten
@@ -102,8 +106,8 @@ if __name__=='__main__':
     p.add_argument('--compete',action='store_true')
     p.add_argument('--early',action='store_true')
     a=p.parse_args()
-    s=graft((auto/f'CF2291A_{a.base}.cpp').read_text(encoding='utf8'),a.early)
+    s=graft((auto/source_name(a.base)).read_text(encoding='utf8'),a.early)
     s='// CF2291A - '+a.name.upper()+' - sparse buffer across fixed positions\n'+s.split('\n',1)[1]
-    file=auto/f'CF2291A_{a.name}.cpp' if a.compete else raw/(a.name+'.cpp')
+    file=auto/source_name(a.name) if a.compete else raw/(a.name+'.cpp')
     with file.open('xb')as f:f.write(s.encode())
     q=shorten(packed(s,a.name),0,True);print(len(q)+q.count(b'\n'))

@@ -53,5 +53,5 @@ int main(int,char**argv){
 }
 '''
 if __name__=='__main__':
-    s=test(price((auto/'CF2291A_v12_2.cpp').read_text(encoding='utf8')))
+    s=test(price((auto/'CF2291A-Relay-Search-Astra-V12.2.cpp').read_text(encoding='utf8')))
     with (raw/(sys.argv[1]+'.cpp')).open('x',encoding='utf8')as f:f.write(s)

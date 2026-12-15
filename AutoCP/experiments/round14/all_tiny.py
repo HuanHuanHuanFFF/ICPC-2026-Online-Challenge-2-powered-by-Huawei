@@ -3,6 +3,9 @@ import csv
 import hashlib
 import json
 from pathlib import Path
+import sys
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
 import re
 import subprocess
 
@@ -21,7 +24,7 @@ def main():
         best = None
         for v in ('44_3','53','54','54_1','56','57','58','59','59_1','60','61','54_2','54_3'):
             path = BUILD/'r14'/('check'+v)
-            src = 'CF2291A_v'+v+'.cpp'
+            src = source_name(v)
             sig = hashlib.sha256((cp/src).read_bytes()).hexdigest()
             assert sig == json.loads((path/'checks.jsonl').read_text().splitlines()[0])['sha256']
             proc = subprocess.run([path/'solve.exe'],input=text.encode(),check=True,capture_output=True,timeout=5)

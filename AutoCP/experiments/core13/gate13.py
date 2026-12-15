@@ -1,14 +1,18 @@
 """Structural eligibility for mixed warm search. Excludes no cases on score.
 Actual activation can additionally be disabled by a tight post-beam budget.
 """
+import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
 from probe import root,work,build
-import csv,hashlib,subprocess as sp,json,sys,statistics as stat
+import csv,hashlib,subprocess as sp,json,statistics as stat
 
 def rows(path,exe):
     manifest=json.loads((path/'run.json').read_text())
     hashes=json.loads((path/'hashes.json').read_text())
-    assert manifest['candidate']=='CF2291A_v13_1.cpp'
-    assert manifest['baseline']=='CF2291A_v12_3.cpp'
+    assert source_name(manifest['candidate'])=='CF2291A-Relay-Search-Astra-V13.1.cpp'
+    assert source_name(manifest['baseline'])=='CF2291A-Relay-Search-Astra-V12.3.cpp'
     cases=manifest['cases']
     with (path/'by_case.csv').open() as f:
         for i,r in enumerate(csv.DictReader(f)):

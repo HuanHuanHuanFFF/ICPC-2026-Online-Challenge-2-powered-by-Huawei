@@ -4,7 +4,7 @@ from assemble import auto,raw,replace
 import sys,subprocess as sp,csv
 
 def make():
-    s=(auto/'CF2291A_v17.cpp').read_text(encoding='utf8')
+    s=(auto/'CF2291A-Relay-Search-Astra-V17.cpp').read_text(encoding='utf8')
     s=replace(s,'void anneal(Route s, double until, double heat, double penalty, bool costOnly) {',
               'int cold;\ndouble decay=3.7;\nvoid anneal(Route s, double until, double heat, double penalty, bool costOnly) {')
     s=replace(s,'        double temp = heat * exp(-3.7 * progress);','        double temp = heat * exp(-decay * progress);')

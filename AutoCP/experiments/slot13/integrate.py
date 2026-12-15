@@ -1,7 +1,7 @@
 """Build a paste-equivalent single-file V5; only write into build/cf2291/slot13."""
 from trial import HERE, OUT, compile_cpp, run, writer, sys
 
-src=(HERE.parent.parent / "CF2291A_v5.cpp").read_text(encoding="utf8")
+src=(HERE.parent.parent / "CF2291A-Legacy-Start-Unknown-V5.cpp").read_text(encoding="utf8")
 module="\n".join((HERE/f).read_text(encoding="utf8").replace("#pragma once","")
                  for f in ("slot13.hpp","tail.hpp"))
 hook="    relink::search(timeLimit);"

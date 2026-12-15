@@ -1,4 +1,8 @@
 """Separate non-broad, mobile trajectories. Preserve the rest of V16."""
+import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
 from assemble import auto,raw,replace
 from pack import packed,shorten
 import argparse
@@ -30,8 +34,8 @@ if __name__=='__main__':
     p.add_argument('--mode',type=int,default=1)
     p.add_argument('--compete',action='store_true')
     a=p.parse_args()
-    s=main((auto/'CF2291A_v16.cpp').read_text(encoding='utf8'),a.mode)
+    s=main((auto/'CF2291A-Relay-Search-Astra-V16.cpp').read_text(encoding='utf8'),a.mode)
     s='// CF2291A - '+a.name.upper()+' - conditioned mixed annealing\n'+s.split('\n',1)[1]
-    dest=auto/f'CF2291A_{a.name}.cpp' if a.compete else raw/(a.name+'.cpp')
+    dest=auto/source_name(a.name) if a.compete else raw/(a.name+'.cpp')
     with dest.open('xb')as f:f.write(s.encode())
     data=shorten(packed(s,a.name));print(len(data)+data.count(b'\n'))

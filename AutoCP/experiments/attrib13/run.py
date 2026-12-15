@@ -38,7 +38,7 @@ def pin():
 
 def build(wall):
     # Non-invasive source instrumentation; fail on drift.
-    src = (BASE / 'CF2291A_v5.cpp').read_text(encoding='utf-8')
+    src = (BASE / 'CF2291A-Legacy-Start-Unknown-V5.cpp').read_text(encoding='utf-8')
     def sub(old, new):
         nonlocal src
         assert src.count(old) == 1, old
@@ -153,7 +153,7 @@ def run(args):
     print(args, flush=True)
     with (d/'manifest.txt').open('w') as man:
         print(args, file=man)
-        for f in [HERE/'audit.cpp', HERE/'run.py', BASE/'CF2291A_v5.cpp',
+        for f in [HERE/'audit.cpp', HERE/'run.py', BASE/'CF2291A-Legacy-Start-Unknown-V5.cpp',
                   OUT/'v5.inc', exe, DATA/'score.exe', *cases]:
             print(digest(f), f.name, file=man)
     with (d/'raw.csv').open('w', newline='') as csvout:

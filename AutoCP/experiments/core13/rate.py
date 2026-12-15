@@ -4,7 +4,7 @@ import argparse,subprocess as sp,csv
 from probe import score
 
 def instrument():
-    s=(auto/'CF2291A_v10.cpp').read_text(encoding='utf8')
+    s=(auto/'CF2291A-Relay-Search-Astra-V10.cpp').read_text(encoding='utf8')
     p=s.index('template<bool tilted=false>')
     s=s[:p]+'''
 struct Meter{

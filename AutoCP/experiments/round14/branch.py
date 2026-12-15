@@ -6,7 +6,7 @@ root = Path(__file__).resolve().parents[3]
 p = root/'build/cf2291'
 d = p/'r14'/'probe'
 d.mkdir(exist_ok=True)
-code = (root/'AutoCP/CF2291A_v42.cpp').read_text(encoding='utf8')
+code = (root/'AutoCP/CF2291A-Fusion-Prefix-Codex-V42.cpp').read_text(encoding='utf8')
 code = code.replace('void solve(double end) {','''int lane;
 void solve(double end) {
     double t0=seconds();

@@ -1,6 +1,9 @@
 """Build the guarded defect walk. Historical inputs are frozen by SHA-256."""
 from assemble import auto, raw, replace, guard, header
 from pathlib import Path
+import sys
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
 import argparse, hashlib
 from pack import packed
 
@@ -65,7 +68,7 @@ if __name__=='__main__':
     p.add_argument('--triangle',action='store_true')
     args=p.parse_args()
     s=build(args)
-    dest=auto/('CF2291A_'+args.name+'.cpp') if args.compete else raw/(args.name+'.cpp')
+    dest=auto/(source_name(args.name)) if args.compete else raw/(args.name+'.cpp')
     with dest.open('xb') as f:f.write(s.encode())
     small=packed(s,args.name)
     print(dest.name,len(s.encode()),len(small),len(small)+small.count(b'\n'),hashlib.sha256(s.encode()).hexdigest())

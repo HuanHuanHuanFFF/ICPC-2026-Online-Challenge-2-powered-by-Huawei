@@ -1,5 +1,5 @@
 #define main unused_entry_v7
-#include "../../CF2291A_v7.cpp"
+#include "../../CF2291A-Direct-Budget-Astra-V7.cpp"
 #undef main
 #define ASSEMBLE_VERIFY
 #include "coupled.hpp"

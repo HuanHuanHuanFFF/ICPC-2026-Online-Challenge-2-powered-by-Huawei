@@ -1,4 +1,8 @@
 """Freeze a chosen successor-distance controller without its probe counters."""
+import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
 from assemble import auto,replace,raw,header
 from pack import packed
 import argparse
@@ -53,9 +57,9 @@ if __name__=='__main__':
     p.add_argument('--early',action='store_true')
     p.add_argument('--compete',action='store_true')
     a=p.parse_args()
-    s=build((auto/('CF2291A_'+a.base+'.cpp')).read_text(encoding='utf8'),a.goal,a.heat,a.hold,a.whole,a.early)
+    s=build((auto/(source_name(a.base))).read_text(encoding='utf8'),a.goal,a.heat,a.hold,a.whole,a.early)
     if a.compete:
         s='// CF2291A - '+a.name.upper()+' - search at controlled successor distance\n'+s.split('\n',1)[1]
-    dest=auto/('CF2291A_'+a.name+'.cpp') if a.compete else raw/(a.name+'.cpp')
+    dest=auto/(source_name(a.name)) if a.compete else raw/(a.name+'.cpp')
     with dest.open('xb')as f:f.write(s.encode())
     print(len(packed(s,a.name)))

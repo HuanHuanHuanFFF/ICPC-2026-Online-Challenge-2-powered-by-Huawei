@@ -1,5 +1,5 @@
 #define main oldmain
-#include "../../CF2291A_v12_2.cpp"
+#include "../../CF2291A-Relay-Search-Astra-V12.2.cpp"
 #undef main
 #include "aligncost.hpp"
 int main(int,char**argv){

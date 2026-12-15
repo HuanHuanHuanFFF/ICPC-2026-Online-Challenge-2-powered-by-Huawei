@@ -3,7 +3,7 @@ from pathlib import Path
 import subprocess
 src = Path(__file__).resolve().parents[2]
 p = src.parent/'build/cf2291/r14'
-s = (src/'CF2291A_v54_3.cpp').read_text(encoding='utf8')
+s = (src/'CF2291A-KDA-FlameChase-AstraA1-V54.3.cpp').read_text(encoding='utf8')
 anchor='if(bits) pairCuts(i,bits,z,start);'
 assert s.count(anchor)==1
 s=s.replace('struct Search {','vector<pair<int,int>> got;\nstruct Search {')

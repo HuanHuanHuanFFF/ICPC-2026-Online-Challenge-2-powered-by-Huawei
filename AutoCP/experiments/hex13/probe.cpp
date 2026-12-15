@@ -6,7 +6,7 @@
 #undef near
 #endif
 #define main v14_entry
-#include "../../CF2291A_v14.cpp"
+#include "../../CF2291A-Relay-Search-Astra-V14.cpp"
 #undef main
 #include "cut.hpp"
 #include "active.hpp"

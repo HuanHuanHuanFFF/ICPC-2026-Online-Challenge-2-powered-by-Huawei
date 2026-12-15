@@ -1,5 +1,25 @@
 # CF2291A 研究复盘
 
+[按框架、场景和实现者查找版本](CF2291A_VERSIONS.md) · [新旧文件名与指纹](CF2291A_versions.csv)
+
+<!-- evo15 -->
+**北京时间 12-15 03:20**　已核实本轮 41 份实交，历史共 141 份。初测纪录仍为 [EvoX-Relay55-Astra-V44.3 的 910.301](https://codeforces.com/contest/2291/submission/402052595)。本轮最高及最后正分均为 [Pro-Arc-Codex-V104 的 909.718](https://codeforces.com/contest/2291/submission/402199666)。终测未知。[回执与哈希](experiments/evo15/online.csv) · [逐点成绩](experiments/evo15/points.csv) · [研究记录](experiments/evo15/README.md)
+
+**本批已暂停**　[收尾结果与停机记录](experiments/evo15/pause.md) · [程序来源](experiments/evo15/lineage.csv) · [逐点覆盖](experiments/evo15/coverage.csv)。五条控制器均已退出，无待判、无自动重启。下文保留各时点的原始进度。
+
+与 V44.3 单次纪录相比，V62 为 0 胜 1 平 24 负，V63 为 7 胜 1 平 17 负。V63 在第 23、10 点合计落后约 0.837。A1 停在初版，A2 接替独立全预算对照。第一批原生轻量与短时程序已做到 1.45 MiB 或 2.265 秒，分数仍落后对应榜单记录 19 分以上。资源相近不能推出搜索能力相近。
+
+[独立前缀构造](experiments/evo15/knowledge.md)加入对未来连接的估值后，V84 相比 V81 初测高 8.409 分，去最佳点仍有约 7.197 分。这一观察只适用于两个较弱的构造器。对强起点，V78 让搜索一度换出更多前缀成员，保存的最好解却完全没变。后续需分别测量初始构造与强起点的收益。
+
+**12 月 14 日 22:55 启动**　[前 20 名的新快照](review/top20_20261214_2255.md)中，两个新入榜账号在跨越 910 的阶段都出现过近似耗时、内存明显增加的纪录跃升。另有六人在资源变化很小时跃升。完整预算与低内存路线都保留，先用独立的完整时限路线测量初始差距。
+
+[开发与计时对照](experiments/evo15/README.md)中，V44.3 首跑 443.720，重跑 444.162，V29 为 444.143。第一份从零生成的 V62 只有 435.278，费用贡献约占总差的一半。新种子 24 图各两轮的 V44.3 自身配对总差为 −0.053，单图仍可偏差约 0.1。前期不以一次开发总分的微幅变动替代复评。
+<!-- evo15:end -->
+
+<!-- follow14 -->
+**12 月 14 日 17:37 更新**　累计 100 次实交，无待判。初测最高 [V44.3](https://codeforces.com/contest/2291/submission/402052595) **910.301**。最后正分 [V44.3-O3-only](https://codeforces.com/contest/2291/submission/402086850) **909.626**（[终测源码](CF2291A-Direct-EvoXFlags-Codex-V44.3-O3Only.cpp)），保留 O3 并取消强制展开。[21 份实交](experiments/follow14/README.md) · [深度复盘](CF2291A_DEEP_REVIEW.md)。下文保留凌晨快照。
+<!-- follow14:end -->
+
 <!-- round14 -->
 ## 12 月 14 日重建结果
 
@@ -7,15 +27,15 @@
 
 [本轮实验与失败证据](experiments/round14/README.md) · [共享研究笔记](experiments/round14/knowledge.md) · [详细成绩](CF2291A_RESULTS.md)
 
-**终选依据**　[实交 V54.1](CF2291A_v54_1.cpp)保留[最高分 V44.3](CF2291A_v44_3.cpp)的常规搜索。在无内部固定位置、路径覆盖不超过 n/5 且预算有余量的图上，才使用分界两侧联合旋转。单独留出的 24 张合成图上，V54.1 两轮平均分差合计 +1.172，主要来自交错链。它在官方初测低 0.157，选择它是对同族新种子的判断，存在误判风险。若继续研究，先读[末次选版与局限](experiments/round14/README.md#末次选版与局限)。
+**终选依据**　[实交 V54.1](CF2291A-Fusion-DualArm-Codex-V54.1.cpp)保留[最高分 V44.3](CF2291A-EvoX-Relay55-Astra-V44.3.cpp)的常规搜索。在无内部固定位置、路径覆盖不超过 n/5 且预算有余量的图上，才使用分界两侧联合旋转。单独留出的 24 张合成图上，V54.1 两轮平均分差合计 +1.172，主要来自交错链。它在官方初测低 0.157，选择它是对同族新种子的判断，存在误判风险。若继续研究，先读[末次选版与局限](experiments/round14/README.md#末次选版与局限)。
 
 本轮将历史意见、局部研发、官方运行和线上回执分开记账。切换后的 KDA 从 [Humanize 官方入口](experiments/round14/official/README.md) 启动。EvoX 仍用原控制器，候选按整程序演化。首轮独立研究各只跑一次，之后交叉采用成果，不能据最终版本给两个框架排座次。
 
 |关键问题|发现与证据|
 |---|---|
-|从零重建有效吗|[V29](CF2291A_v29.cpp) 约 700 行，初测 910.288，超过启动时最高 910.191。打破早期平台靠禁止原路撤销、联合切口提名和端口定价。|
+|从零重建有效吗|[V29](CF2291A-Fusion-FourWay-Astra-V29.cpp) 约 700 行，初测 910.288，超过启动时最高 910.191。打破早期平台靠禁止原路撤销、联合切口提名和端口定价。|
 |什么改变了可行性|[预算救援](experiments/round14/budget/README.md)允许两条各自超支的路径在低宽度位置包络中合成预算内解。V33 的极端图通过 12/24，V37 通过 24/24。|
-|哪项结构改进有直接贡献|[V44](CF2291A_v44.cpp)搜索两亲本共同偏序的下闭集，104 次直接刷新中 17 次超出双队首。独立 24 图双轮对 V37.1 多 0.509。|
+|哪项结构改进有直接贡献|[V44](CF2291A-Fusion-KDA-Codex-V44.cpp)搜索两亲本共同偏序的下闭集，104 次直接刷新中 17 次超出双队首。独立 24 图双轮对 V37.1 多 0.509。|
 |为什么保留原有算法作比较|[选版诊断](experiments/round14/README.md#选版诊断与双侧旋转)中 V44 胜过 V29，仍输给历史 V21。去掉 V21 的链束后，前段差距依然存在。V54 据此重写双侧旋转。|
 |吞吐提高能带来多少分|同属 [EvoX 第六批](experiments/round14/e55/evolution.md)的 V44.3、V55 实交 910.301、908.954。后者局部展开更快，但减少了较远的搜索机会。|
 |哪些想法不宜再直接加码|[多组最小割](experiments/round14/knowledge.md)在 866 次完整搜索中未直接刷新。早分流和整条重启也缺乏可重复收益。|
@@ -24,7 +44,7 @@
 ### 此前复盘
 <!-- round14:end -->
 
-[题面](https://codeforces.com/contest/2291/problem/A) · [数学模型](review/foundations.md#1-题目与统一数学模型) · [V22 可读源码](CF2291A_v22.cpp) · [历次成绩](CF2291A_RESULTS.md) · [实验账本](CF2291A_STATE.md) · [下一轮设计](review/breadth.md#下一轮怎样扩大搜索广度)
+[题面](https://codeforces.com/contest/2291/problem/A) · [数学模型](review/foundations.md#1-题目与统一数学模型) · [V22 可读源码](CF2291A-Direct-ProReview-Codex-V22.cpp) · [历次成绩](CF2291A_RESULTS.md) · [实验账本](CF2291A_STATE.md) · [下一轮设计](review/breadth.md#下一轮怎样扩大搜索广度)
 
 **目标是最大化终测期望总分，争取夺冠。** 前 16 名是阶段目标，1000 分是挑战目标。初测每个点在终测有四个同族、同规模的新种子，因此值得保留能稳定改善一类图的算法。
 
@@ -63,8 +83,8 @@
 | 如何把问题写成调度费用与有向路径收益？ | [§1～12　模型、V1～V6 与独立审计](review/foundations.md) |
 | 某个版本继承了谁，为什么晋级或回退？ | [§13　版本谱系、逐点差与决策时间线](review/decisions.md) |
 | 想重试旧思路，什么证据能改变原结论？ | [§13.5　失败索引与重开条件](review/decisions.md#135-失败索引与重开条件) · [§32.4　尚未解决的问题](review/validation.md#324-当前认知边界) |
-| 怎样实现分岔、临时定价、预算松弛和短攻？ | [§14～21　搜索机制演进](review/search.md) · [V22 的 descend](CF2291A_v22.cpp#L1403) |
+| 怎样实现分岔、临时定价、预算松弛和短攻？ | [§14～21　搜索机制演进](review/search.md) · [V22 的 descend](CF2291A-Direct-ProReview-Codex-V22.cpp#L1403) |
 | 固定位置、局部历史和指派定价怎么处理？ | [§22～28　约束专项](review/extensions.md) · [§27.1　旧 V19、V20 原件的越界反例](review/extensions.md#271-余集的指纹不能替代集合本身)，这两份原件仅供审计。 |
-| 从哪段源码接手？ | [solve 找首解](CF2291A_v22.cpp#L3958) → [optimizeRoute 分配时间](CF2291A_v22.cpp#L3895) → [orbit 多步重排](CF2291A_v22.cpp#L1838) → [tail 收尾](CF2291A_v22.cpp#L3506)。主版本采用 V 编号，压缩宏留给单独的提交文件。 |
+| 从哪段源码接手？ | [solve 找首解](CF2291A-Direct-ProReview-Codex-V22.cpp#L3958) → [optimizeRoute 分配时间](CF2291A-Direct-ProReview-Codex-V22.cpp#L3895) → [orbit 多步重排](CF2291A-Direct-ProReview-Codex-V22.cpp#L1838) → [tail 收尾](CF2291A-Direct-ProReview-Codex-V22.cpp#L3506)。主版本采用 V 编号，压缩宏留给单独的提交文件。 |
 | 如何复算、复跑或检查一个可疑结果？ | [§29～32　V21、对偶界与复现](review/validation.md) · [实验索引](experiments/core13/README.md#归档索引) |
 | 下一轮如何选择研究路线？ | [上届选手的做法](review/breadth.md#上届选手的做法) · [分工与晋级标准](review/breadth.md#下一轮怎样扩大搜索广度) · [EvoX 本地入口](experiments/evox/README.md) |

@@ -1,6 +1,6 @@
 // CF2291A: independent exhaustive checks for offline move generators.
 #define main frozen_main
-#include "../../CF2291A_v22.cpp"
+#include "../../CF2291A-Direct-ProReview-Codex-V22.cpp"
 #undef main
 #include "cut.hpp"
 #include "star.hpp"

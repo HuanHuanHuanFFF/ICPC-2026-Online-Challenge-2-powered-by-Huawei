@@ -15,7 +15,7 @@ def with_hall(src):
         '    if(pins||internalHall()){\n        pinDP::retry(end);')
 
 def make(restart=False):
-    src=read(AUTO/'CF2291A_v20_2.cpp')
+    src=read(AUTO/'CF2291A-Fusion-Slots-Astra-V20.2.cpp')
     code=read(HERE/'front.hpp')
     dice=read(HERE/'dice.hpp').rstrip()+'\n'
     code+='\nnamespace front13 {\n'+dice+"""
@@ -46,6 +46,6 @@ void rescue(){
 
 if __name__=='__main__':
     BUILD.mkdir(parents=True,exist_ok=True)
-    src=read(AUTO/'CF2291A_v20_2.cpp') if '--hall-only' in sys.argv else make('--restart' in sys.argv)
+    src=read(AUTO/'CF2291A-Fusion-Slots-Astra-V20.2.cpp') if '--hall-only' in sys.argv else make('--restart' in sys.argv)
     if '--hall-only' in sys.argv or '--hall' in sys.argv:src=with_hall(src)
     with (BUILD/sys.argv[1]).open('xb') as out:out.write(src.encode('utf-8'))

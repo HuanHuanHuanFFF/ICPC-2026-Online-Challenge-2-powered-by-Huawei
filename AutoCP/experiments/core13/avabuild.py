@@ -1,4 +1,8 @@
 """Remove diagnostic branches of the two-pass chain kick and patch the tail."""
+import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
 from assemble import auto,header,replace,raw
 from pack import packed
 import argparse
@@ -34,7 +38,7 @@ if __name__=='__main__':
     p.add_argument('--allow',action='store_true')
     p.add_argument('--base',default='v13')
     a=p.parse_args()
-    s=(auto/('CF2291A_'+a.base+'.cpp')).read_text(encoding='utf8')
+    s=(auto/(source_name(a.base))).read_text(encoding='utf8')
     t=inject(s,a.goal,not a.allow)
     with (raw/(a.name+'.cpp')).open('x',encoding='utf8') as f:f.write(t)
     print(len(packed(t,a.name)))

@@ -54,7 +54,7 @@ def run():
     a=p.parse_args()
     d=raw/a.tag;d.mkdir()
     b=raw.parent
-    s=inject((auto/'CF2291A_v17.cpp').read_text(encoding='utf8'))
+    s=inject((auto/'CF2291A-Relay-Search-Astra-V17.cpp').read_text(encoding='utf8'))
     s=replace(s,'int main() {\n    readInput();','int main(int,char**argv) {\n    money=atoi(argv[1]);readInput();')
     s=replace(s,'    optimizeRoute();','    return;')
     s=replace(s,'    const auto &ans = best.cost <= budget ?',r'''    cerr<<elapsed()<<" "<<cheapest.cost<<" "<<budget<<"\n";

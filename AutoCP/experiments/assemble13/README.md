@@ -2,7 +2,7 @@
 
 题目：[CF2291A](https://codeforces.com/contest/2291/problem/A)。本轮完全离线，未下载网页；题意据 `AutoCP/CF2291A_REVIEW.md` §1、`build/cf2291/files/local_scorer.cpp` 及允许的开发输入。只在 `bench[01]-*.in` 上观测。**下文分数指开发集 `score.exe` 的原始分数和，不与 901.013 比大小。** 同一代码在时钟驱动下会改变轨迹。
 
-最便于接入的文件为 `coupled.hpp`、`tail.hpp` 和 `pack.py`。后者以 `AutoCP/CF2291A_v7.cpp` 为底生成 `build/cf2291/assemble13/candidate.cpp`，编译不需要其它本地头文件。新增逻辑不调整 V7 的温度、二维交换或可行性构造。开发输入不进入源码。
+最便于接入的文件为 `coupled.hpp`、`tail.hpp` 和 `pack.py`。后者以 `AutoCP/CF2291A-Direct-Budget-Astra-V7.cpp` 为底生成 `build/cf2291/assemble13/candidate.cpp`，编译不需要其它本地头文件。新增逻辑不调整 V7 的温度、二维交换或可行性构造。开发输入不进入源码。
 
 ## 模型和独立尝试
 

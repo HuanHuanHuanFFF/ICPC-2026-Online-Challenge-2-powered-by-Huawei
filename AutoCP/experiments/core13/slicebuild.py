@@ -1,3 +1,7 @@
+import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
 from assemble import replace,raw,auto,header
 from pack import packed,shorten
 import argparse
@@ -27,9 +31,9 @@ if __name__=='__main__':
     p.add_argument('--compete',action='store_true')
     a=p.parse_args()
     if a.base=='vector':path=auto/'experiments/vector13/candidate.cpp'
-    else:path=auto/f'CF2291A_{a.base}.cpp'
+    else:path=auto/source_name(a.base)
     s=splice(path.read_text(encoding='utf8'),a.where)
     s='// CF2291A - '+a.name.upper()+' - optimize a space-time section of the search\n'+s.split('\n',1)[1]
-    dest=auto/f'CF2291A_{a.name}.cpp' if a.compete else raw/(a.name+'.cpp')
+    dest=auto/source_name(a.name) if a.compete else raw/(a.name+'.cpp')
     with dest.open('xb')as f:f.write(s.encode())
     data=shorten(packed(s,a.name));print(len(data)+data.count(b'\n'))

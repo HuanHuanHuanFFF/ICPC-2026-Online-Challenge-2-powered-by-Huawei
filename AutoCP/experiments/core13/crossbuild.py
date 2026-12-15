@@ -1,13 +1,17 @@
 """Match the full-temperature protocol to the input's chain width.
 Only the broad path enters the sparse port engine and burst-only tail.
 All other free-budget paths use the continuous phase before the bursts."""
+import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
 from assemble import auto,raw,replace
 from pack import packed,shorten
 import argparse
 
 def build(short=False,control=False):
-    s=(auto/'CF2291A_v17.cpp').read_text(encoding='utf8')
-    b=(auto/'CF2291A_v15.cpp').read_text(encoding='utf8')
+    s=(auto/'CF2291A-Relay-Search-Astra-V17.cpp').read_text(encoding='utf8')
+    b=(auto/'CF2291A-Relay-Search-Astra-V15.cpp').read_text(encoding='utf8')
     lo=s.index('    bool combine=chainPath::chains.size()>.15*n;')
     s=s[:lo]+replace(s[lo:],'    bool combine=chainPath::chains.size()>.15*n;',
                               '    bool combine=defect::lens::style;')
@@ -62,6 +66,6 @@ if __name__=='__main__':
     a=p.parse_args()
     s=build(a.short,a.control)
     s='// CF2291A - '+a.name.upper()+' - width-sensitive route dynamics\n'+s.split('\n',1)[1]
-    dst=auto/f'CF2291A_{a.name}.cpp' if a.compete else raw/(a.name+'.cpp')
+    dst=auto/source_name(a.name) if a.compete else raw/(a.name+'.cpp')
     with dst.open('xb')as f:f.write(s.encode())
     data=shorten(packed(s,a.name),0);print(len(data)+data.count(b'\n'))

@@ -1,0 +1,62 @@
+build audit02 audit02.cpp 3d4af04fa56275add617fd61acc39d61a6e05d26e765e8d19da9cd7a553ef932 []
+all 230 calls 49.999ms gain 1.2879984 vsOld 0.8721766 up/down 75 1 violating endpoint consensus 65 max flips,span,newArcs 1720 143 7
+before39 50 calls 21.596ms gain 0.6284275 vsOld 0.6284275 up/down 37 0 violating endpoint consensus 29 max flips,span,newArcs 1720 143 2
+after39 180 calls 28.403ms gain 0.6595709 vsOld 0.2437491 up/down 38 1 violating endpoint consensus 36 max flips,span,newArcs 1189 87 7
+flipped 65 calls 18.023ms gain 0.8952132 vsOld 0.7462366 up/down 64 1 violating endpoint consensus 65 max flips,span,newArcs 1720 143 2
+newArc 68 calls 19.813ms gain 0.9310593 vsOld 0.7820827 up/down 67 1 violating endpoint consensus 64 max flips,span,newArcs 1720 143 7
+newAll 19 calls 6.774ms gain 0.4192444 vsOld 0.3528055 up/down 19 0 violating endpoint consensus 16 max flips,span,newArcs 1464 88 7
+bench0-mix 19 calls 5.269ms gain 0.1561792 vsOld 0.0877000 up/down 7 0 violating endpoint consensus 6 max flips,span,newArcs 688 143 1
+bench0-wide 9 calls 6.038ms gain 0.0112477 vsOld 0.0112477 up/down 3 0 violating endpoint consensus 3 max flips,span,newArcs 1189 87 1
+bench0-fixed 52 calls 5.913ms gain 0.4467331 vsOld 0.3653892 up/down 18 1 violating endpoint consensus 17 max flips,span,newArcs 120 29 1
+bench0-sparse 34 calls 2.907ms gain 0.1306613 vsOld 0.0455454 up/down 8 0 violating endpoint consensus 5 max flips,span,newArcs 529 87 2
+bench0-chains 33 calls 5.034ms gain 0.1629489 vsOld 0.0657466 up/down 6 0 violating endpoint consensus 5 max flips,span,newArcs 48 56 7
+bench0-tight 25 calls 6.026ms gain 0.2114862 vsOld 0.1344464 up/down 10 0 violating endpoint consensus 8 max flips,span,newArcs 825 42 1
+bench0-cluster 20 calls 3.096ms gain 0.1090260 vsOld 0.1023852 up/down 11 0 violating endpoint consensus 11 max flips,span,newArcs 1464 88 2
+bench0-risk 23 calls 9.337ms gain 0.0559083 vsOld 0.0559083 up/down 10 0 violating endpoint consensus 8 max flips,span,newArcs 1720 93 1
+bench0-cost 15 calls 6.380ms gain 0.0038077 vsOld 0.0038077 up/down 2 0 violating endpoint consensus 2 max flips,span,newArcs 297 52 0
+max difference to mode6 0.0
+total 337
+0 all 337 ms 17.1072 gain 0.62690712 hits 60.000 late 0.00 pts/ms 0.036646 budget20ms 0.6268164
+pass 0 0 20.3139 0.6269071 60 0 0.6253655
+pass 0 1 18.1288 0.6269071 60 0 0.6269071
+pass 0 2 17.1706 0.6269071 60 0 0.6269071
+pass 0 3 17.3664 0.6269071 60 0 0.6269071
+pass 0 4 17.2202 0.6269071 60 0 0.6269071
+pass 0 5 16.8245 0.6269071 60 0 0.6269071
+pass 0 6 16.5995 0.6269071 60 0 0.6269071
+pass 0 7 16.7054 0.6269071 60 0 0.6269071
+pass 0 8 16.9449 0.6269071 60 0 0.6269071
+pass 0 9 17.0535 0.6269071 60 0 0.6269071
+pass 0 10 16.7702 0.6269071 60 0 0.6269071
+pass 0 11 16.7517 0.6269071 60 0 0.6269071
+pass 0 12 16.3378 0.6269071 60 0 0.6269071
+pass 0 13 16.4708 0.6269071 60 0 0.6269071
+pass 0 14 16.6826 0.6269071 60 0 0.6269071
+pass 0 15 16.925 0.6269071 60 0 0.6269071
+pass 0 16 16.5569 0.6269071 60 0 0.6269071
+0 below 306 ms 16.9118 gain 0.62690712 hits 60.000 late 0.00 pts/ms 0.037069 budget20ms 0.6269071
+0 cap 31 ms 0.1954 gain 0.00000000 hits 0.000 late 0.00 pts/ms 0.000000 budget20ms 0.0000000
+0 cap02 157 ms 4.9488 gain 0.21108528 hits 29.000 late 0.00 pts/ms 0.042654 budget20ms 0.2110853
+0 v44cap02 180 ms 12.1584 gain 0.41582184 hits 31.000 late 0.00 pts/ms 0.034200 budget20ms 0.4158218
+8 all 337 ms 9.6334 gain 0.72148625 hits 65.000 late 0.00 pts/ms 0.074894 budget20ms 0.7214862
+pass 8 0 13.7999 0.7214862 65 0 0.7214862
+pass 8 1 10.4103 0.7214862 65 0 0.7214862
+pass 8 2 9.8497 0.7214862 65 0 0.7214862
+pass 8 3 9.493 0.7214862 65 0 0.7214862
+pass 8 4 9.6401 0.7214862 65 0 0.7214862
+pass 8 5 9.283 0.7214862 65 0 0.7214862
+pass 8 6 9.381 0.7214862 65 0 0.7214862
+pass 8 7 9.1316 0.7214862 65 0 0.7214862
+pass 8 8 9.2833 0.7214862 65 0 0.7214862
+pass 8 9 9.2185 0.7214862 65 0 0.7214862
+pass 8 10 9.3354 0.7214862 65 0 0.7214862
+pass 8 11 9.134 0.7214862 65 0 0.7214862
+pass 8 12 9.1681 0.7214862 65 0 0.7214862
+pass 8 13 9.1066 0.7214862 65 0 0.7214862
+pass 8 14 9.1094 0.7214862 65 0 0.7214862
+pass 8 15 8.98 0.7214862 65 0 0.7214862
+pass 8 16 9.4447 0.7214862 65 0 0.7214862
+8 below 306 ms 3.9709 gain 0.62520023 hits 59.000 late 0.00 pts/ms 0.157444 budget20ms 0.6252002
+8 cap 31 ms 5.6625 gain 0.09628602 hits 6.000 late 0.00 pts/ms 0.017004 budget20ms 0.0962860
+8 cap02 157 ms 4.5029 gain 0.24409893 hits 30.000 late 0.00 pts/ms 0.054210 budget20ms 0.2440989
+8 v44cap02 180 ms 5.1306 gain 0.47738731 hits 35.000 late 0.00 pts/ms 0.093047 budget20ms 0.4773873

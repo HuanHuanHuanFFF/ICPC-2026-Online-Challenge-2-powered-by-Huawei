@@ -1,4 +1,8 @@
 """Move the route-conditioned dual credits into the fast full solver."""
+import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
 from assemble import auto,raw,header,replace
 from pack import packed,shorten
 import argparse
@@ -29,8 +33,8 @@ if __name__=='__main__':
     p.add_argument('--base',default='v16')
     p.add_argument('--compete',action='store_true')
     a=p.parse_args()
-    s=change((auto/f'CF2291A_{a.base}.cpp').read_text(encoding='utf8'),a.period)
-    dst=auto/f'CF2291A_{a.name}.cpp' if a.compete else raw/(a.name+'.cpp')
+    s=change((auto/source_name(a.base)).read_text(encoding='utf8'),a.period)
+    dst=auto/source_name(a.name) if a.compete else raw/(a.name+'.cpp')
     if a.compete:
         s='// CF2291A - '+a.name.upper()+' - transport-aware entropic endpoint credits\n'+s.split('\n',1)[1]
     with dst.open('xb') as f:f.write(s.encode())

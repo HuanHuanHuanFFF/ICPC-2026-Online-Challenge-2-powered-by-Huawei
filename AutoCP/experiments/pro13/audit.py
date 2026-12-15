@@ -51,7 +51,7 @@ def audit(tag):
     report=BUILD/tag
     cfg=json.loads((report/'run.json').read_text())
     hashes=json.loads((report/'hashes.json').read_text())
-    assert sha(report/'base.cpp')==hashes['base']==sha(AUTO/'CF2291A_v20_3.cpp')
+    assert sha(report/'base.cpp')==hashes['base']==sha(AUTO/'CF2291A-Fusion-Slots-Astra-V20.3.cpp')
     assert sha(report/'trial.cpp')==hashes['trial']==sha(BUILD/cfg['candidate'])
     assert hashes['scorer']==sha(BUILD.parent/'score.exe')
     with (report/'pairs.csv').open() as f:data=list(csv.DictReader(f))

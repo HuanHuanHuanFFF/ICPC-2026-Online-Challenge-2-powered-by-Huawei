@@ -32,8 +32,8 @@ def run():
         group[label]=[]
         for key in flags:
             part=list(inspect(key,False))
-            assert all(x[1]=='CF2291A_v21_1.cpp' and
-                       x[2]==('CF2291A_v5.cpp' if label=='legacy' else 'CF2291A_v17_1.cpp')for x in part)
+            assert all(x[1]=='CF2291A-Fusion-Slots-Astra-V21.1.cpp' and
+                       x[2]==('CF2291A-Legacy-Start-Unknown-V5.cpp' if label=='legacy' else 'CF2291A-Relay-Search-Astra-V17.1.cpp')for x in part)
             group[label]+=part
         summarize(label,group[label])
         allrows+=group[label]

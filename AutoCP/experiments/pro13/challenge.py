@@ -10,7 +10,7 @@ def main():
     bank,label=sys.argv[1:]
     d=BUILD/label
     d.mkdir()
-    raw=read(AUTO/'CF2291A_v20_2.cpp')
+    raw=read(AUTO/'CF2291A-Fusion-Slots-Astra-V20.2.cpp')
     k='    bool fixed = true;'
     assert raw.count(k)==1
     # Keep softBudget for cost-only moves. Never use this diagnostic as a solver.

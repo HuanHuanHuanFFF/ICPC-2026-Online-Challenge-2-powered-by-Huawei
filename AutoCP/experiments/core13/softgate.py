@@ -3,7 +3,7 @@ from assemble import auto,raw,header,replace
 import sys
 
 def make():
-    s=(auto/'CF2291A_v13.cpp').read_text(encoding='utf8')
+    s=(auto/'CF2291A-Relay-Search-Astra-V13.cpp').read_text(encoding='utf8')
     s=s[:s.index('void optimizeRoute() {')]
     s=replace(s,'void record(const Route &s) {','''namespace gate { bool denied(); }
 void record(const Route &s) {

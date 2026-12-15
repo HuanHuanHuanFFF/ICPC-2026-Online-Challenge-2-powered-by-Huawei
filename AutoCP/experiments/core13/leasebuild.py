@@ -1,4 +1,8 @@
 """Isolate temporary displacement pricing from construction changes."""
+import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
 from assemble import raw,auto,replace
 from treebuild import strip_probe
 from pack import packed
@@ -11,7 +15,7 @@ def a3():
     return orig.read_text(encoding='utf8')
 
 def base():
-    s=(auto/'CF2291A_v9.cpp').read_text(encoding='utf8')
+    s=(auto/'CF2291A-Relay-Search-Astra-V9.cpp').read_text(encoding='utf8')
     def part(text):
         return text[text.index('namespace defect {'):text.index('} // namespace defect')]
     s=replace(s,part(s),strip_probe(part(a3())))
@@ -54,7 +58,7 @@ if __name__=='__main__':
     a=parser.parse_args()
     s=build(a)
     s='// CF2291A - '+a.name.upper()+' - edge leases, seam tree and local recovery\n'+s.split('\n',1)[1]
-    dest=(auto/('CF2291A_'+a.name+'.cpp') if a.compete else raw/(a.name+'.cpp'))
+    dest=(auto/(source_name(a.name)) if a.compete else raw/(a.name+'.cpp'))
     data=packed(s,a.name)
     print(dest.name,'bytes',len(s.encode()),'packed+CR',len(data)+data.count(b'\n'))
     with dest.open('xb') as f:f.write(s.encode())

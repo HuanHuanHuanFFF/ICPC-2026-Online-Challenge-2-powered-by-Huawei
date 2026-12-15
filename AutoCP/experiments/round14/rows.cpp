@@ -1,6 +1,6 @@
 // 独立按旋转后的位置公式检查每个切口，覆盖首尾哨兵和随机长依赖。
 #define main contest_main
-#include "../../CF2291A_v54_2.cpp"
+#include "../../CF2291A-KDA-FlameChase-AstraA1-V54.2.cpp"
 #undef main
 int main(){
     mt19937 gen(3381571);

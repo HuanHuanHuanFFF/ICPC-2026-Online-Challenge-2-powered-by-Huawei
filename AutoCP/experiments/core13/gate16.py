@@ -8,7 +8,7 @@ import csv,json,hashlib,sys,subprocess as sp,statistics as stat
 from collections import defaultdict
 
 def prep(name):
-    s=(auto/'CF2291A_v16.cpp').read_text(encoding='utf8')
+    s=(auto/'CF2291A-Relay-Search-Astra-V16.cpp').read_text(encoding='utf8')
     s=replace(s,'    if(!tight && !pins) twin::run(end);',r'''    cerr<<(tight?"budget":pins?"pins":broad?"broad":chainPath::chains.size()<=.15*n?"chains":"mobile")
         <<" "<<pins<<" "<<freedom<<" "<<double(chainPath::chains.size())/n<<" "<<double(best.cost)/budget<<"\n";
     return;

@@ -4,7 +4,7 @@ from subprocess import run
 import os
 b=Path("build/cf2291/infeas13")
 d=Path("AutoCP/experiments/infeas13")
-base=Path("AutoCP/CF2291A_v9.cpp").read_text(encoding="utf8")
+base=Path("AutoCP/CF2291A-Relay-Search-Astra-V9.cpp").read_text(encoding="utf8")
 kernel=(d/"infeas13.hpp").read_text(encoding="utf8")
 assert base.count("    slot13::tail(timeLimit);")==1
 assert base.count("void optimizeRoute() {")==1

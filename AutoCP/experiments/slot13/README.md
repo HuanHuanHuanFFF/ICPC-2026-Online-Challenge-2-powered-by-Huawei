@@ -1,6 +1,6 @@
 # slot13：分散、双端口、等长槽联合指派
 
-离线研究，以原版 `AutoCP/CF2291A_v5.cpp` 为宿主。约束与单位取自仓库中公开题面摘要（复盘 §1）和 `build/cf2291/files/local_scorer.cpp`。只用新建样本和 `bench0-*.in`、`bench1-*.in`。本实验不推断官方测试组成。
+离线研究，以原版 `AutoCP/CF2291A-Legacy-Start-Unknown-V5.cpp` 为宿主。约束与单位取自仓库中公开题面摘要（复盘 §1）和 `build/cf2291/files/local_scorer.cpp`。只用新建样本和 `bench0-*.in`、`bench1-*.in`。本实验不推断官方测试组成。
 
 ## 接口
 

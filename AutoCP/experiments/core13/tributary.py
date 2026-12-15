@@ -1,5 +1,9 @@
 """Compare the stream of recent arc occupations against a single lease,
 in the packet with a separate broad branch. Never use learning at tight B."""
+import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
 from assemble import auto,raw,replace
 from pack import packed,shorten
 from crossbuild import build
@@ -31,6 +35,6 @@ if __name__=='__main__':
     a=p.parse_args()
     s=merge(build(short=a.short),a.mode)
     s='// CF2291A - '+a.name.upper()+' - recent occupancy, local auction and wide search\n'+s.split('\n',1)[1]
-    dst=auto/f'CF2291A_{a.name}.cpp' if a.compete else raw/(a.name+'.cpp')
+    dst=auto/source_name(a.name) if a.compete else raw/(a.name+'.cpp')
     with dst.open('xb')as f:f.write(s.encode())
     data=shorten(packed(s,a.name),0,True);print('minimum compressed length',len(data)+data.count(b'\n'))

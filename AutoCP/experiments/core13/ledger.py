@@ -99,9 +99,15 @@ def render():
 if __name__=='__main__':
     text=render()
     path=auto/'CF2291A_RESULTS.md'
+    summary=text.splitlines()[2]
+    if path.exists():
+        # Later experiments prepend independent sections to the historical report.
+        saved=path.read_text(encoding='utf8')
+        marker='## 初期六次提交'
+        if saved.count(marker)!=1 or not saved.startswith('# CF2291A 官方初测成绩与逐点核对\n'):
+            raise ValueError('Missing or ambiguous historical ledger boundary')
+        text=saved.partition(marker)[0]+marker+text.partition(marker)[2]
     if '--write' in sys.argv:
-        if path.exists():
-            assert path.read_text(encoding='utf8').startswith('# CF2291A 官方初测成绩与逐点核对\n')
         path.write_bytes(text.encode())
     if path.exists():assert path.read_text(encoding='utf8')==text
-    print(text.splitlines()[2])
+    print(summary)

@@ -1,6 +1,6 @@
 # V5 可行性防线（离线）
 
-题目：[CF2291A](https://codeforces.com/contest/2291/problem/A)。离线目录没有公开题面原文；约束按 `AutoCP/CF2291A_REVIEW.md` §1，计费与输出按 `build/cf2291/files/local_scorer.cpp`，复核对象是 §12 和 `AutoCP/CF2291A_v5.cpp`。本文不把人工压力数据映射成官方分布。
+题目：[CF2291A](https://codeforces.com/contest/2291/problem/A)。离线目录没有公开题面原文；约束按 `AutoCP/CF2291A_REVIEW.md` §1，计费与输出按 `build/cf2291/files/local_scorer.cpp`，复核对象是 §12 和 `AutoCP/CF2291A-Legacy-Start-Unknown-V5.cpp`。本文不把人工压力数据映射成官方分布。
 
 ## 为什么固定位置不能只删掉
 

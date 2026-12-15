@@ -6,7 +6,7 @@ import csv, subprocess as sp, time, sys
 duration=float(sys.argv[1])
 folder=root/sys.argv[2]
 folder.mkdir()
-src=(work.parents[1]/'CF2291A_v5.cpp').read_text(encoding='utf-8')
+src=(work.parents[1]/'CF2291A-Legacy-Start-Unknown-V5.cpp').read_text(encoding='utf-8')
 src=src.replace('    // 用预处理后仍可能',f'    timeLimit = {duration};\n    // 用预处理后仍可能')
 assert f'timeLimit = {duration};' in src
 source=folder/'slow.cpp'

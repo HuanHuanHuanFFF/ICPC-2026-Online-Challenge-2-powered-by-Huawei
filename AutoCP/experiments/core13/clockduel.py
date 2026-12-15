@@ -2,11 +2,15 @@
 diagnostic, not a claim about the judge processor. Shorten the entire
 process budget for fresh paired runs, without changing stage fractions.
 """
-import argparse,subprocess as sp,sys,hashlib,json
+import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from cf_versions import source_name
+import argparse,subprocess as sp,hashlib,json
 from assemble import auto,raw,replace,here
 
 def budget(folder,v,f):
-    text=(auto/f'CF2291A_{v}.cpp').read_text(encoding='utf8')
+    text=(auto/source_name(v)).read_text(encoding='utf8')
     text=replace(text,'timeLimit = min(4.20, 0.40 + 0.034 * n);',
                     f'timeLimit = ({f:.8f}) * min(4.20, 0.40 + 0.034 * n);')
     path=folder/f'{v}.cpp'

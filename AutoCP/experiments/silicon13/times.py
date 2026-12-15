@@ -3,7 +3,7 @@ from lab import *
 import re,math
 def cpp(name):
     cc='13' if name=='perf20' else '14'
-    if name=='v21':s=(auto/'CF2291A_v21.cpp').read_text(encoding='utf8')
+    if name=='v21':s=(auto/'CF2291A-Fusion-Slots-Astra-V21.cpp').read_text(encoding='utf8')
     elif name=='perf20':s=base()
     else:s=variant(name)
     # Locally expose runtime and seed as inputs to equivalent search kernels.

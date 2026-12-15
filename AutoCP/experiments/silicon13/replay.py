@@ -31,8 +31,8 @@ def binaries():
     source=root/'files'/'local_scorer.cpp'
     assert hashlib.sha256(source.read_bytes()).hexdigest()=='b667d71cbbe894311f16f688139922a632a0dd3aace1f9dc83758a8df46cd22e'
     sp.run(['g++','-O2','-std=c++17',source,'-o',d/'scorer.exe'],check=True)
-    build((auto/'CF2291A_v21_1.cpp').read_bytes(),'v21')
-    build((auto/'CF2291A_v21_perf20.cpp').read_bytes(),'perf20','13')
+    build((auto/'CF2291A-Fusion-Slots-Astra-V21.1.cpp').read_bytes(),'v21')
+    build((auto/'CF2291A-Direct-Perf-Codex-V21-Perf20.cpp').read_bytes(),'perf20','13')
     for tag in ['perfisa','perftune','perfcore','perfcpu']:
         pack(variant(tag),tag,'14')
     sp.run([sys.executable,'rustbuild.py','ship'],check=True)

@@ -4,7 +4,7 @@ from probe import score
 import argparse,csv,subprocess as sp
 
 def inject():
-    s=(auto/'CF2291A_v13.cpp').read_text(encoding='utf8')
+    s=(auto/'CF2291A-Relay-Search-Astra-V13.cpp').read_text(encoding='utf8')
     s=replace(s,'namespace defect {',r'''
 namespace meter13 {
 struct Bucket{
