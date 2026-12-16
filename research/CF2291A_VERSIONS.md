@@ -194,6 +194,9 @@
 |[V205](solvers/CF2291A-Offline-TwinQuay-Codex-V205.cpp)|Offline|TwinQuay|Codex|—|
 |[V206](solvers/CF2291A-Offline-LatticeQuay-Codex-V206.cpp)|Offline|LatticeQuay|Codex|—|
 |[V207](solvers/CF2291A-Offline-HallQuay-Codex-V207.cpp)|Offline|HallQuay|Codex|—|
+|[V208](solvers/CF2291A-Offline-PortCurrent-Codex-V208.cpp)|Offline|PortCurrent|Codex|—|
+|[V209](solvers/CF2291A-Offline-PrefixCurrent-Codex-V209.cpp)|Offline|PrefixCurrent|Codex|—|
+|[V210](solvers/CF2291A-Offline-CalendarCurrent-Codex-V210.cpp)|Offline|CalendarCurrent|Codex|—|
 
 ## 四路研究 · V23 至 V61
 

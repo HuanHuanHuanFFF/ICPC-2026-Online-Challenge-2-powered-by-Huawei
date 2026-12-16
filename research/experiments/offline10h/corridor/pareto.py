@@ -1,7 +1,7 @@
 from scan import *
 from fractions import Fraction
 def checker():
-    path=out/'pareto.csv'
+    path=out/(sys.argv[1] if len(sys.argv)>1 else 'pareto.csv')
     rows=read(path)
     assert len(rows)==2*(3*64+116)
     unresolved=collections.Counter();mx=0
@@ -28,5 +28,5 @@ def checker():
         val=lambda key:np.array([float(r[key]) for r in items])
         info=dict(mode=m,total=len(items),complete=int(val('ok').sum()),improved=sum(t>1.e-8 for t in best.values()),sum=sum(best.values()),maxlabel=int(val('largest').max()),mean=val('labels').mean(),maxStored=int(val('labels').max()),dominated=int(val('dominated').sum()),price=int(val('price').sum()),us=val('ns').mean()/1000)
         print(info);ans.append(info)
-    save(out/'pareto-summary.csv',ans)
+    save(out/(path.stem+'-summary.csv'),ans)
 if __name__=='__main__':checker()

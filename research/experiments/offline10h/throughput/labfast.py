@@ -117,7 +117,7 @@ def cost():
 def run(cmd,stdin,env,kind,timeout=28,paid=False):
     if (WORK/'pause').exists() or memory()<2560 or shutil.disk_usage(WORK).free<4*1024**3:
         raise RuntimeError('pause: check resources')
-    if cost()+timeout>2490:raise RuntimeError('CPU ceiling')
+    if cost()+timeout>5450:raise RuntimeError('CPU ceiling')
     t0=time.perf_counter();p=subprocess.Popen(cmd,stdin=stdin,stdout=subprocess.PIPE,stderr=subprocess.PIPE,cwd=WORK,
                         env=dict(os.environ,**env),creationflags=FLAGS)
     timed=False

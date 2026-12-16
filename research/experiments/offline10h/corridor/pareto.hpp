@@ -9,7 +9,7 @@ struct State{
     int count,degree;
     Alternate go[2];
     int last[2],low[2],high[2],start[2],end[2];
-    ll output,tail;
+    ll output,tail,worst;
 };
 struct Partial{ll c;int g,e,from,x;};
 bool certify(const Partial&a,const Partial&b,int lo,int hi){
@@ -49,14 +49,15 @@ struct Archive{
                 }
             }
         }
-        auto&last=states[n][0];last.tail=0;
+        auto&last=states[n][0];last.tail=last.worst=0;
         for(int j=0;j<last.count;j++)last.low[j]=last.high[j]=0;
         for(int t=n-1;t>=0;t--)for(int i=0;i<cols[t];i++){
-            auto&u=states[t][i];u.tail=INF;
+            auto&u=states[t][i];u.tail=INF;u.worst=0;
             for(int h=0;h<u.count;h++){u.low[h]=1000000000;u.high[h]=0;}
             for(int k=0;k<u.degree;k++){
                 auto [d,x,j]=u.go[k];auto&v=states[t+1][d];
                 u.tail=min(u.tail,v.tail+u.output*V[x].p);
+                u.worst=max(u.worst,v.worst+u.output*V[x].p);
                 for(int h=0;h<u.count;h++){
                     int e=E[u.last[h]][x].g;
                     u.low[h]=min(u.low[h],e+v.low[j]);
@@ -65,6 +66,7 @@ struct Archive{
             }
         }
     }
+    bool expand=false;
     bool solve(const Plan&p,const Plan&q,Plan&answer,int maximum=250000,ll tests=6000000){
         generate(p,q);
         path.clear();list.clear();tested=priceCut=dominated=0;largest=leaves=uncertain=0;
@@ -85,7 +87,18 @@ struct Archive{
                         list.push_back({l.c+fee,l.g+e.g,l.e+e.e,b,x});
                     }
                 }
-                sort(list.begin(),list.end(),[](const Partial&a,const Partial&b){
+                if(expand){
+                    double x=.5*(v.low[j]+v.high[j]);
+                    auto rank=[&](const Partial&a){
+                        return log(max(1.e-10,a.g+x))-a.c*invB-a.e*.000002;
+                    };
+                    sort(list.begin(),list.end(),[&](const Partial&a,const Partial&b){
+                        bool first=a.c+v.worst<=B,second=b.c+v.worst<=B;
+                        if(first!=second)return first;
+                        if(first)return rank(a)>rank(b);
+                        return a.c!=b.c?a.c<b.c:a.e!=b.e?a.e<b.e:a.g>b.g;
+                    });
+                }else sort(list.begin(),list.end(),[](const Partial&a,const Partial&b){
                     return a.c!=b.c?a.c<b.c:a.e!=b.e?a.e<b.e:a.g>b.g;
                 });
                 int from=path.size();v.start[j]=from;
@@ -93,6 +106,7 @@ struct Archive{
                     bool skip=false;
                     for(int l=int(path.size())-1;l>=from;l--){
                         if(++tested>tests)return false;
+                        assert(path[l].c<=y.c||path[l].c+v.worst<=B);
                         if(certify(path[l],y,v.low[j],v.high[j])){skip=true;break;}
                     }
                     if(skip){++dominated;continue;}

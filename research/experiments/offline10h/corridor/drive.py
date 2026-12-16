@@ -15,7 +15,7 @@ def usage():
 def run(args,limit,stdin=None,dest=None):
     start=datetime.datetime.now(datetime.timezone.utc)
     t=time.perf_counter()
-    if usage()+limit>4140: raise ValueError('shared CPU budget reserve')
+    if usage()+limit>4500: raise ValueError('shared CPU budget reserve')
     if (out/'PAUSE').exists():raise RuntimeError('paused by coordinator')
     if os.name=='nt':
         class Memory(ctypes.Structure):

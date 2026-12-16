@@ -1,0 +1,25 @@
+from mkprobe import *
+def compile_runs():
+    s=(here/'gaps.cpp').read_text()
+    s=first(s,'#include "gaps.hpp"','#include "gaps.hpp"\n#include "runs.hpp"')
+    s=first(s,'Gap::Oracle sil;','Gap::Runs sil;')
+    s=first(s,'for(int burst:{1,2})','for(int burst:{10})')
+    s=first(s,'for(bool dense:{false,true})','for(bool dense:{false})')
+    s=first(s,'sil.solve(p,k,left,right,burst,dense,z)','sil.solve(p,k,left,right,z)')
+    s=first(s,'sil.solve(p,k,a,b,mode?2:1,dense,z)','sil.solve(p,k,a,b,z)')
+    s=first(s,'for(int mode=0;mode<5;mode++)','for(int mode=1;mode<5;mode++)')
+    s=first(s,'sil.record,sil.examined,sil.before,sil.combinations','sil.values,sil.visited,sil.values+sil.visited,0LL')
+    p=out/'runs.cpp';p.write_text(s)
+    assert not run(['g++','-O3','-std=gnu++23','-I.',str(p),'-o',str(out/'runs.exe')],40)
+    assert not run([str(out/'runs.exe'),'10000'],90)
+def measure(split,k):
+    seq=sorted((out/'AL262-after').glob(f'dev{split}-*.bin'))
+    assert not run([str(out/'runs.exe'),str(k),'0',str(out/f'gaprun{split}.csv'),*map(str,seq)],160)
+if __name__=='__main__':
+    p=argparse.ArgumentParser()
+    p.add_argument('--build',action='store_true')
+    p.add_argument('--split',default='0')
+    p.add_argument('--k',type=int,default=8)
+    a=p.parse_args()
+    if a.build:compile_runs()
+    measure(a.split,a.k)

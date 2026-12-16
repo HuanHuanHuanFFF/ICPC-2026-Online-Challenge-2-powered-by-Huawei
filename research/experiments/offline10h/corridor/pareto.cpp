@@ -81,4 +81,7 @@ void paired(string filename,string output){
     fclose(f);
 }
 }
-int main(int argc,char**argv){if(argc==2)C::smalltest(atoi(argv[1]));else C::paired(argv[1],argv[2]);}
+int main(int argc,char**argv){
+    if(argc>=2&&string(argv[1])=="wide"){C::opt.expand=true;--argc;++argv;}
+    if(argc==2)C::smalltest(atoi(argv[1]));else C::paired(argv[1],argv[2]);
+}

@@ -4,7 +4,7 @@ import re,release,lattice_release,grid_release,argparse
 SOL=ROOT/'research'/'solvers'
 V206='1d51b54f4067052f32baebcbf13ddc1bf1ce739c0059b7adf67252b09dce077b'
 HALL='3eecbaf05c2cf12368e306d0f96df9d93e82933de92e5c02ca4fe8af579966d7'
-NAMES={'V207':'HallQuay'}
+NAMES={'V207':'HallQuay','V208':'PortCurrent','V209':'PrefixCurrent','V210':'CalendarCurrent'}
 def file(v):return SOL/f'CF2291A-Offline-{NAMES[v]}-Codex-{v}.cpp'
 def parent():
     assert sha(release.filename('V206'))==V206
@@ -17,6 +17,18 @@ def hall(s):
     return one(s,'reset();initW();Learn::init();','reset();initW();fluxCredit();Learn::init();')
 def full(v):
     if v=='V207':return hall(parent()).encode()
+    if v=='V208':
+        from throughput.narrow import integrate
+        assert sha(file('V207'))=='7d0fdba3b2b8c421a5b996f6c190bc4cffda348fd18b6e0065d59786f681e719'
+        return integrate(hall(parent())).encode()
+    if v=='V209':
+        from corridor.tail import integrate
+        assert sha(file('V208'))=='646c12a9f2d234679edda457382c32cb820996274be2479d721e1545f1060487'
+        assert sha(HERE/'corridor/tail.hpp')=='ea9c4b6a6e529438a5fc98ee4cd6491c9aa2d1826b3e69de53f08f4842ac96fd'
+        return integrate(full('V208').decode()).encode()
+    if v=='V210':
+        import splice
+        return splice.full()
     raise ValueError(v)
 # All dictionary entries are ordinary C++ identifier paths or balanced expressions.
 COMMON=['Qh.a','[i]','[j]','[x]','[k]','[t]','[p[i]]','sizeof','constexpr','Qh.g','Qh.c','Qh.e','[i+1]','[t+1]','[x][y]','[n+1]','(G i=1;i<=n;','(G i=0;i<=n;','[i-1]']
@@ -78,7 +90,11 @@ def pack(raw):
     s=release.pack.shorten(s,limit=1,compact=True,single=True)
     return tighter(s)
 def make(v,writefile,asm):
-    raw=full(v);st=pack(raw)
+    raw=full(v)
+    if v=='V210':
+        from atlas import atlas
+        st=atlas(raw)
+    else:st=pack(raw)
     print(v,'raw',len(raw),'LF',len(st),'CRLF',size(st),'sha',build.sha(st),flush=True)
     assert size(st)<=65535 and st.isascii() and all(w not in st for w in [b'getenv(',b'fopen(',b'cuda',b'system('])
     a,b=(hash_tokens(release.expanded(t)) for t in [raw,st])
@@ -94,7 +110,9 @@ def make(v,writefile,asm):
         assert asm
         with p.open('xb') as f:f.write(st)
     if p.exists():
-        compile_cpp(v+'-raw',p.read_bytes(),('V206',V206))
+        if v=='V208':assert sha(p)=='646c12a9f2d234679edda457382c32cb820996274be2479d721e1545f1060487'
+        previous={'V207':'V206','V208':'V207','V209':'V208','V210':'V209'}[v]
+        compile_cpp(v+'-raw',p.read_bytes(),(previous,V206 if previous=='V206' else sha(file(previous))))
         print('exact',sha(p),flush=True)
 if __name__=='__main__':
     a=argparse.ArgumentParser();a.add_argument('version');a.add_argument('--write',action='store_true');a.add_argument('--asm',action='store_true')

@@ -63,3 +63,123 @@ python -B "$d/bench10.py" pressure207 --hard
 ~~~
 
 运行批次首次入库时曾因同名模块优先级与两个压力文件短名在建立清单前停止，已修正为本轮模块优先和完整文件名。合法零分样本单列，失败汇总按状态和外部限制。所有既有实测回执保留。
+
+## H3 已冻结的单文件
+
+[构造脚本](publish.py)从上一轮字节核对过的父本开始，V207 → V208 → V209 → V210。V210 另用 [atlas.py](atlas.py) 合并重复词法片段，仍由普通 C++ 预处理器展开。版本号与字节清单见[全库索引](../../CF2291A_VERSIONS.md)。逐个重生成并与存件比较，--asm 会比对 GCC -O2 生成的汇编；现有源码只允许同字节。最后一次主编译用 -O2 -std=gnu++23，原始文件内还有父版优化指令。
+
+~~~powershell
+foreach ($v in 'V208','V209','V210') {
+    python -B "$d/publish.py" $v --asm
+    python -B "$d/check.py" --versions $v --suite smoke --label ("smoke"+$v.Substring(1)) --judge
+    python -B "$d/check.py" --versions $v --suite pressure --label ("pressure"+$v.Substring(1)) --judge
+    python -B "$d/check.py" --versions $v --suite boundary --label ("edge"+$v.Substring(1)) --judge
+}
+~~~
+
+## 独立计时 E1
+
+输入清单、二进制源指纹和 900 个有序工作见 [输入](evidence/e1-inputs.csv)、[源码](evidence/e1-binaries.csv)、[运行顺序](evidence/e1-plan.csv)。初次在本机建立后锁定清单。GCC 重编译可能受 PE 时间戳、工具链影响而改变二进制指纹。在异机复算时，另开临时输出目录，用相同数据和脚本核对**源码**、编译参数与输入 SHA，保存该机器自己的过程指纹。原证据文件不可被新观测覆盖。先在重载退出后单独运行计时，待其完整结束再批量核查，不与计时并行。
+
+~~~powershell
+python -B "$d/formal.py" --inputs --build --plan
+python -B "$d/formal.py" --run
+python -B "$d/formal_report.py" e1 --judge
+python -B "$d/formal.py" --report
+~~~
+
+## 合法根上的直接恢复
+
+[52.573 秒复现](windows.md)包含最短命令。大规模重放另依赖上轮真实 runs/ref。先运行 junction.py、slope.py 与 slope_end.py，再做区间宽度、历史交叠和实装。以下行按需选择，只有 --run 或无开关的专用脚本会启动相应批次。
+
+~~~powershell
+python -B "$d/novelty.py"
+python -B "$d/memory_edges.py"
+python -B "$d/living.py" --make
+python -B "$d/life_report.py"
+python -B "$d/livegraph.py" --make
+python -B "$d/geodesic.py" --test --profile
+python -B "$d/async_order.py" --make --test --replay
+python -B "$d/async_end.py"
+python -B "$d/arms.py" --make --test --replay
+python -B "$d/arm_confirm.py"
+python -B "$d/arm_confirm.py" --terminal --label t34c
+python -B "$d/sparse_cut.py" --make
+python -B "$d/sparse_cut.py" --limit 90000 --label t35b
+python -B "$d/overlap.py"
+~~~
+
+## T22 两个供体的无桥与一桥
+
+最慢的独立无剪枝对照是 bridge_free.py 1。本机这一步约六分钟。快速版只依赖旧终局、原图和 fenchel.py 写出的逐对核验值。每一轮都把最优分与固定头完整搜索逐对比较，并在 Python 端复核实际输出。--real 可按需缩减复测次数。
+
+~~~powershell
+python -B "$d/seam.py" --make --limit 0
+python -B "$d/strand.py" --make --small --mode all --label t22a
+python -B "$d/strand.py" --mode front --label t22f
+python -B "$d/allbridge.py"
+python -B "$d/bridge_free.py" 1
+python -B "$d/fenchel.py" --make --test --count 4
+python -B "$d/bracket.py" --make --test --real 2
+python -B "$d/bound.py" --k 8 --make --test --real 1
+python -B "$d/prefix_bound_check.py"
+python -B "$d/shrink.py" --make --test --real 3
+~~~
+
+## T15 整数价格
+
+只需 CPU 时可直接运行 cert_sample.py。完整优化在本机 CUDA 12.6 环境用 NVRTC，若试图跨机器重复浮点优化，不要求价表逐比特相同。判据是所有允许边和有理方向差通过独立的整数复算。
+
+~~~powershell
+python -B "$d/cert_sample.py"
+python -B "$d/port_model.py" --make --compare --limit 4 --steps 0
+python -B "$d/port_layer.py" --make --limit 0
+python -B "$d/portfolio_gpu.py"
+python -B "$d/port_check.py" --tiny --verify priced64
+~~~
+
+## 支撑与离线参考
+
+本机用 uv 选 Python 3.12.13，依赖只装在忽略目录。模型单工人，UNKNOWN 按未解处理。原始报价编号保留。新参考需 [C 路线](corridor/REPRODUCE.md)、[P 路线](throughput/README.md)及本轮 T22 的已验表。先用第一份聚合的 64 个根运行 slope_end.py，后再用 t30b 的增量表加入第二份聚合，避免循环。
+
+~~~powershell
+uv venv --python 3.12.13 "$w/cp"
+$solverPython="$w/cp/Scripts/python.exe"
+uv pip install --python $solverPython ortools==9.15.6755
+& $solverPython -B "$d/support_small.py"
+& $solverPython -B "$d/support.py" --improve --secs 4
+& $solverPython -B "$d/support.py" --improve --secs 5 --dev 1,2,3 --limit 48 --k 2,3 --label t18b
+& $solverPython -B "$d/cp_front.py"
+python -B "$d/cp_verify.py"
+python -B "$d/elite.py" --make --run
+python -B "$d/elite.py" --run --time 25 --variants 2,3 --dev 1,2,3 --label t20b --seed 443105208211
+python -B "$d/frontier.py"
+python -B "$d/slope_end.py"
+python -B "$d/frontier.py" --label front2 --extra c48-verified,c50-verified,near,t30b-winners
+~~~
+
+## T12–32 其他干预
+
+~~~powershell
+python -B "$d/bridge_confirm.py"
+python -B "$d/woods.py" --test --dev 0,1
+python -B "$d/shade.py" --make --table --run
+python -B "$d/shade.py" --table --run --dev 1,2 --label t13c --variants 0,1,3,7,10
+python -B "$d/odds.py" --make --run
+python -B "$d/odds.py" --run --dev 0,1 --label t16b --variants 0,2,4,7,8
+python -B "$d/valence.py" --make --run
+python -B "$d/remember.py" --make --run
+python -B "$d/pocket.py" --make --run
+python -B "$d/drift.py" --make --run
+python -B "$d/drift.py" --run --dev 2,3 --label t25b --seconds 4.52 --variants 0,1,6,10,13
+python -B "$d/radius.py" --make --run
+python -B "$d/stream.py" --make --run
+python -B "$d/confirm_stream.py"
+python -B "$d/contact_check.py"
+python -B "$d/contact.py" --make --prep --run
+python -B "$d/audit_time.py"
+~~~
+
+以上复现入口均不接触正式提交页面。固定时钟重放、外部老师、同一条路径末尾的即时抬分、异种子全程序计时四种证据分开解释。[完整干预记录](interventions.md)。
+
+H3 收尾增加[最小宽度的复查](windows.md)与跨四个候选的验证。执行 python -B "$d/frozen.py" --asm 核对已登记的源哈希、展开标记、汇编及 15+164+6 个回执。这些开发批次和 E1 的配置不同，只有 E1 要在所有本轮重任务退出之后单工人顺序执行。

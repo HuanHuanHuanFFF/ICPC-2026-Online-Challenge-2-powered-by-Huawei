@@ -1,4 +1,5 @@
 // C19. For each cut, combine either parent ranking of X with either ranking of Y.
+#include <cstring>
 namespace Panels {
 using U=uint64_t;
 constexpr int H=Tide::H,C=H*4;

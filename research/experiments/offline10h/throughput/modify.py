@@ -43,6 +43,13 @@ def modify(s,name):
     if name=='Q':return middle(entry(modify(s,'C')))
     if name=='U':return fuse(modify(s,'C'))
     if name=='W':return hashset(modify(s,'R'))
+    if name in ('1','2','3'):return chainmask(modify(s,'C'),int(name))
+    if name=='4':return slotbid(slotbase(modify(s,'C')))
+    if name=='5':return spanbid(spanbase(modify(s,'C')))
+    if name=='6':return preguard(modify(s,'C'))
+    if name=='7':return separated(modify(s,'C'))
+    if name=='8':return relabel(modify(s,'C'))
+    if name=='9':return chord(modify(s,'C'))
     if name=='R':return tighter(modify(s,'M'))
     if name=='S':return sharpen(modify(s,'M'))
     if name=='T':return little(modify(s,'M'))
@@ -148,6 +155,9 @@ def paired(s,v,blocks=False):
         calls.append('case '+str(i)+':call<Repair'+name+'>(r);break;')
     code=code.replace('VARIANT_COUNT',str(len(v)+1)).replace('VARIANT_CALLS','\n'.join(calls))
     if any('uint64_t fin[N]' in modify(s,x) for x in v):s=hashset_init(s)
+    if any(x in '123' for x in v):s=chainbase(s)
+    if '4' in v:s=slotbase(s)
+    if '5' in v:s=spanbase(s)
     s='#include <chrono>\n'+s.replace('pick(span(','pick(::span(')
     s=one(s,'int widthChord=',('\n'.join(structs)+'\n'+code+'\nint widthChord='))
     s=one(s,'r.prepare(wait,k+2<depth,k);r.scan();','r.prepare(wait,k+2<depth,k);Twin::compare(r);')
@@ -192,3 +202,118 @@ if(block[t+1]<t)''','''if(side>0){f.next[t]=next;if(f.ok[t])next=t;}int prev=tak
 if(block[t+1]<t)''')
     s=one(s,'}}return count;}\ninline void filtered(', '}}if(side>0)f.next[0]=next;return count;}\ninline void filtered(')
     return s.replace('for(int u=follow[t];u<=end;', 'for(int u=prev;u<=end;')
+
+def chainbase(s):
+    s=one(s,'struct Repair {','uint64_t sameLane[N],allLanes;struct Repair {')
+    return one(s,'initW();Learn::init();',r'''initW();Learn::init();
+Cup::cover(false);
+if(Cup::q<=64){
+ uint64_t bit=1;
+ for(int j=1;j<=n;j++)if(!Cup::owner[j]){
+     allLanes|=bit;
+     for(int k=j;k;k=Cup::nxt[k])sameLane[cur.a[k]]=bit;
+     bit<<=1;
+ }
+}else allLanes=1;
+''')
+def chainmask(s,mode):
+    s=chainbase(s)
+    s=one(s,'uint64_t mask=0;for(int b=x+1;', 'uint64_t mask=0,lanes=0;for(int b=x+1;')
+    s=one(s,'mask=0;for(int b=x-1;', 'mask=lanes=0;for(int b=x-1;')
+    for slot in ['b','b+1']:
+        anchor='mask|=1ull<<(p['+slot+']&63);'
+        s=one(s,anchor,anchor+'lanes|=sameLane[p['+slot+']];if(lanes==allLanes)break;')
+    if mode>=2:
+        s=one(s,'if(le(p[b+1])>x+1)continue;', 'if((lanes&sameLane[p[b+1]])||le(p[b+1])>x+1)continue;')
+        s=one(s,'if(ri(p[b])<x)continue;', 'if((lanes&sameLane[p[b]])||ri(p[b])<x)continue;')
+    if mode==3:
+        s=one(s,'if(sl[d]<b-x)break;','if(sl[d]<b-x||(lanes&sameLane[p[d]]))break;')
+        s=one(s,'if(sr[a+1]<x-b)break;','if(sr[a+1]<x-b||(lanes&sameLane[p[a+1]]))break;')
+    return s
+
+
+def slotbase(s):
+    raw='alignas(64) int W[N][N],oldW[N];'
+    s=one(s,raw,'')
+    s=one(s,'int ix[N],po[N]',raw+'int posW[N];int ix[N],po[N]')
+    s=one(s,'ix[x]=i;po[i]=','ix[x]=i;posW[i]=oldW[x];po[i]=')
+    assert s.count('oldW[cur.a[i]]=')==5
+    s=s.replace('oldW[cur.a[i]]=','posW[i]=oldW[cur.a[i]]=')
+    s=one(s,'oldW[p[i]]=W[p[i]][p[i+1]];','posW[i]=oldW[p[i]]=W[p[i]][p[i+1]];')
+    return s
+def slotbid(s):
+    a=s.index('struct Repair {');b=s.index('int widthChord=',a)
+    import re
+    z=s[a:b].replace('oldW[p[a]]','posW[a]')
+    z=re.sub(r'Ck\(([a-z](?:-1)?)\)',r'posW[\1]',z)
+    assert 'Ck(' not in z
+    return s[:a]+z+s[b:]
+def spanbase(s):
+    return one(s,'int wk[N][N];void initW(){',r'''int minpos[N],maxpos[N];
+int wk[N][N];void initW(){
+fill_n(minpos,n+1,n);
+for(int j=1;j<=n;j++)for(int i=V[j].l;i<=V[j].r;i++){
+  minpos[i]=min(minpos[i],V[j].l);maxpos[i]=max(maxpos[i],V[j].r);
+}
+''')
+def spanbid(s):
+    s=one(s,'for(int b=x+1;b<n;++b){mask','for(int b=x+1;b<maxpos[x+1];++b){mask')
+    s=one(s,'for(int b=x-1;b>0;--b){mask','for(int b=x-1;b>=minpos[x];--b){mask')
+    return middle(s)
+def preguard(s):
+    s=one(s,'void scan(){second=highest=-1e100;', 'inline static double cutoff0;void scan(){second=highest=-1e100;cutoff0=second-extra;')
+    s=one(s,'alternate=nx;}}','alternate=nx;}cutoff0=second-extra;}')
+    return s.replace('if(h>second-extra)audit','if(h>cutoff0)audit')
+def separated(s):
+    a=s.index('for(int j=l;j<=r;++j){\nif(j<i-1){')
+    b=s.index('if(arcMode==2||',a)
+    return s[:a]+'''for(int j=l;j<i-1;++j)if(ri(p[j])>=i)doSwap<true>(j,i);
+for(int j=i+2;j<=r;++j)if(le(p[j])<=i)doSwap<false>(i,j);}}
+'''+s[b:]
+
+
+def relabel(s):
+    # The original successor/predecessor lists and all active matrix entries move together.
+    s=one(s,'void chained(double end){',r'''int originSlot[N];
+void regroup(){
+ int inv[N]={};for(int i=1;i<=n;i++){originSlot[i]=cur.a[i];inv[cur.a[i]]=i;}
+ for(int i=1;i<=n;i++){
+   int j=cur.a[i];if(j==i)continue;
+   int m=ix[i];swap(cur.a[i],cur.a[m]);ix[i]=i;ix[j]=m;
+   swap(V[i],V[j]);swap(W[i],W[j]);swap(E[i],E[j]);swap(desc[i],desc[j]);
+ }
+ for(int i=0;i<=n;i++){
+    int a[N];Edge b[N];auto r=desc[i];
+    for(int j=0;j<=n;j++){
+       int x=originSlot[j];a[j]=W[i][x];b[j]=E[i][x];desc[i][j]=r[x];
+    }
+    copy_n(a,n+1,W[i]);copy_n(b,n+1,E[i]);
+    for(int& x:V[i].pre)x=inv[x];
+    for(int& x:V[i].suc)x=inv[x];
+    fin[i]=fout[i]=0;
+ }
+ for(int i=1;i<=n;i++)for(int j:V[i].suc){fin[j]|=1ull<<(i&63);fout[i]|=1ull<<(j&63);}
+ best=cur;reset();
+}
+void chained(double end){''')
+    s=one(s,'reset();initW();Learn::init();','reset();initW();regroup();Learn::init();')
+    return one(s,'auto& res=feasible?best:cheap;','auto& res=feasible?best:cheap;if(originSlot[1])for(int i=1;i<=n;i++)res.a[i]=originSlot[res.a[i]];')
+
+
+def chord(s):
+    a=s.index('template<int D>bool cross(');b=s.index('namespace Learn {',a)
+    q=s[a:b]
+    q=one(q,'auto rm=[](int i){','auto diag=[&](int i){return oldW[p[D>0?i:n-i]];};auto rm=[](int i){')
+    for x in 'abcd':q=q.replace('price('+x+','+x+')','diag('+x+')')
+    q=one(q,'int len=c-a,umax=a,hi=c;for(int d=c+1;d<=min(n,c+widthChord);++d){',
+          '''int len=c-a,umax=a,hi=c,up=min(c-1,a+widthChord),bound=c+1-up;
+if(rm(a+1)<bound)continue;
+for(int d=c+1;d<=min({n,c+widthChord,up+rm(a+1)});++d){''')
+    q=one(q,'ml[c]=mr[c]=n;', 'ml[c]=mr[c]=n;int low=a;')
+    q=one(q,'mr[i]=min(mr[i+1],rm(i+1));}','mr[i]=min(mr[i+1],rm(i+1));if(!(ml[i]|mr[i])){low=i;break;}}')
+    q=one(q,'for(int b=a+1;b<=min(c-1,a+widthChord);++b){lim=min(lim,rm(b));if(!lim)break;',
+          'for(int b=a+1;b<=up;++b){lim=min(lim,rm(b));if(lim<bound)break;')
+    q=one(q,'if(umax>b)continue;','if(umax>up)break;if(umax>b)continue;')
+    q=q.replace('ml[b]','ml[max(low,b)]').replace('mr[b]','mr[max(low,b)]')
+    q=one(q,'if(f.active&&z>f.highest-f.extra)','if(f.active&&z>f.highest-f.extra&&z>f.highest-f.beta*(max(0,f.g[0]-clamp(-weak,0,250000))+f.discount*f.cap)-.01)')
+    return s[:a]+q+s[b:]

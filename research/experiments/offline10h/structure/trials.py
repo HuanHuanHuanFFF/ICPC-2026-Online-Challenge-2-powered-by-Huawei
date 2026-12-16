@@ -15,6 +15,24 @@ def offline(s,header):
     s=one(s,'auto& res=feasible?best:cheap;',r'fprintf(stderr,"%.4f %.3f %.3f %d %lld %lld %lld\n",cpu(),Port::oldScale,Port::delta,Port::counts,chains,steps,scanned);auto& res=feasible?best:cheap;')
     return s
 def source(kind):
+    if kind=='s34':
+        import salvage
+        return salvage.build()
+    if kind=='s31':
+        import pair_confirm
+        return pair_confirm.build()
+    if kind=='s30':
+        import freepeek
+        return freepeek.build()
+    if kind=='s28':
+        import second_hold
+        return second_hold.build()
+    if kind=='s26':
+        import preview
+        return preview.build()
+    if kind=='s18':
+        import flow_insert
+        return flow_insert.build()
     if kind=='s15':
         import entropic
         return entropic.build()
@@ -135,6 +153,25 @@ def basic(label):
         trials('s13',label,sorted(r['case'] for r in readcsv(HERE/'palette.csv') if r['case'].startswith('dev1-')),2.2,[13194461,88271091],list(range(4)))
     if label=='entropy2':
         trials('s15',label,sorted(r['case'] for r in readcsv(HERE/'palette.csv') if r['case'].startswith('dev2-')),2.05,[88741173],list(range(7)))
+    if label=='edge2':
+        trials('s18',label,sorted(r['case'] for r in readcsv(HERE/'palette.csv') if r['case'].startswith('dev3-')),2.35,[58151119],list(range(8)))
+    if label=='edge4':
+        trials('s18',label,sorted(r['case'] for r in readcsv(HERE/'palette.csv') if r['case'].startswith(('dev0-','dev1-'))),4.52,[99176171,63191093],[0,4,6],limit=5.)
+    if label=='second2':
+        trials('s26',label,sorted(r['case'] for r in readcsv(HERE/'palette.csv') if r['case'].startswith('dev0-')),2.1,[691705],list(range(6)))
+    if label=='second4':
+        trials('s28',label,sorted(r['case'] for r in readcsv(HERE/'palette.csv') if r['case'].startswith(('dev1-','dev2-'))),4.52,[664912197,418115341],[0,3,6,7],limit=5.)
+    if label=='free2':
+        trials('s30',label,sorted(r['case'] for r in readcsv(HERE/'palette.csv') if r['case'].startswith('dev3-')),2.1,[2212907],list(range(5)))
+    if label=='salvage2':
+        trials('s34',label,sorted(r['case'] for r in readcsv(HERE/'palette.csv') if r['case'].startswith('dev0-')),2.1,[273914511],list(range(5)))
+    if label=='confirm4':
+        import pair_confirm
+        trials('s31',label,[r['case'] for r in pair_confirm.sampling()],4.52,[271614311,238179112],[0,1,2],limit=5.)
+    if label=='focus4':
+        selected=sorted(set(r['case'] for r in readcsv(HERE/'fresh4-gate.csv') if r['active']==r['control_would']=='1'))
+        assert len(selected)==9
+        trials('s31',label,selected,4.52,[67102821,73123811],[0,1,2],limit=5.)
     report(label)
 if __name__=='__main__':
     basic(sys.argv[1])
