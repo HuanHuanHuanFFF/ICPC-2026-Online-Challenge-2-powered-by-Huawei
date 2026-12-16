@@ -204,3 +204,22 @@ python -B "$r/lattice_trial.py" --run manyNew --slots 2
 python -B "$r/twins.py" --make --scan 2 --small 300
 python -B "$r/lattice.py" --make --scan 24 --seconds 4 --small 200
 ~~~
+
+## 最终复核
+
+使用 [H5](H5.md) 的最终表时，先按上文重建相关输入。上界复核无需重新优化，单独执行 `check_ceiling.py`。若要复核 M 的具体见证、全部后续参考解与端点子问题，按以下顺序运行。复核既有结果可省略重新跑比赛程序的步骤。
+
+~~~powershell
+python -B "$r/long_archive.py"
+python -B "$r/check_ceiling.py"
+python -B "$r/stars.py" --small
+python -B "$r/late_m.py"
+g++ -std=gnu++23 -O2 "$r/endface.cpp" -o "$w/bin/endface.exe"
+python -B "$r/face_check.py"
+python -B "$r/publish.py" --name exchanges
+python -B "$r/publish.py" --name afterM
+~~~
+
+追加的 44 图使用独立种子。只看归档可运行 `python -B "$r/cold.py" --generate` 与 `python -B "$r/publish.py" --name cold-results`。重新计时时须已生成 AL262、A299、V203、V203.1、V204、V205、V206 原件。之后执行 `python -B "$r/cold.py" --run --slots 2`。如果新运行也有超时，再以 `python -B "$r/serial.py" --run` 串行补测整图。入口判据单独运行 `python -B "$r/activation.py" --make`，它从上述归档表读取分组，需先有普通图、压力和 M 输入。
+
+时间异常原记录保留，不把串行复测覆盖进原标签。原始负载和诊断记录不随源码分发。带 `--save`、`--freeze`、`--write` 的导出步骤只在有意生成新记录时使用，正常复核不需要重写已归档文件。

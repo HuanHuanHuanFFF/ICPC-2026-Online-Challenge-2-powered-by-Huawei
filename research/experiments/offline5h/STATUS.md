@@ -2,7 +2,11 @@
 
 研究窗口为北京时间 2026-12-16 14:33:47–19:33:47，检查点 16:33:47、18:33:47 和 19:33:47。私人分支 `local/cf2291a-offline-5h` 从 `a2f73a6` 开出。本轮只做离线实验，不向 CF 提交。
 
-## 执行中
+## 最终交付
+
+**先读[五小时复盘](H5.md)。** 本轮已完成本地研究与复核，没有向 Codeforces 提交。已知最高初测 911.834，未验证 915。优先复测 [V206 的结构保护](findings/lattice.md)。[V204 的普通提分信号](findings/generalization.md)尚未跨分布成立。另有[专用端点精确模块](findings/wheel.md)、[64 份参考排列](findings/reference/frontier.jsonl)、[官方本地评分汇总](findings/release/all-judges.csv)和[复现步骤](REPRODUCE.md)。
+
+## 历史检查点
 
 **19:20 优先取件**　新的[V206 及整数证书](findings/lattice.md)覆盖双异常到六异常，164/164 份已测压力及边界通过，七到八异常仍有四张超支。普通提分与可行性分别看待。[全部 64 图的最终参考解](findings/horizon.md)已独立核对。[M 新交接的三张大图](findings/stars.md)和[64 份原分上界](findings/ceiling.md)也已完成。最终追加的七程序普通回归还在复核。
 
