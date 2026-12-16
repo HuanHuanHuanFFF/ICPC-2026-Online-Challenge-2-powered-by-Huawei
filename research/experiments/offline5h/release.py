@@ -4,7 +4,9 @@ from affine import case_specs,certify,AFF
 import difflib
 sys.path.insert(0,str(HERE.parent/'core13'))
 import pack
-RELEASES={'V200':('AL262','AffineQuay'),'V200.1':('A299','AffineCalendar')}
+RELEASES={'V200':('AL262','AffineQuay'),'V200.1':('A299','AffineCalendar'),
+          'V201':('AL262','MovingQuay'),'V201.1':('A299','MovingCalendar'),
+          'V202':('AL262','MovingQuay'),'V202.1':('A299','MovingCalendar')}
 SOLVERS=HERE.parents[1]/'solvers'
 def filename(version):
     return SOLVERS/f'CF2291A-Offline-{RELEASES[version][1]}-Codex-{version}.cpp'
@@ -14,7 +16,15 @@ def add_affine(s):
                  'if(!feasible)Affine::solve(LIMIT*.32);if(!feasible){cur=cheap;tiled(LIMIT*.8);}')
 def production(version):
     s=build.original(RELEASES[version][0]).read_text()
-    s=add_affine(s)
+    if version in ('V201','V201.1','V202','V202.1'):
+        from sweep import sweep_code
+        z=sweep_code()
+        if version.startswith('V201'):
+            z=z[:z.index('            // Gauge normalization')]+z[z.index('            int j=t-1,free=at[j];'):]
+        s=one(s,'int main(){','\n'+z+'\nint main(){')
+        s=one(s,'if(!feasible){cur=cheap;tiled(LIMIT*.8);}',
+                 'if(!feasible)Sweep::run(LIMIT*.32);if(!feasible){cur=cheap;tiled(LIMIT*.8);}')
+    else:s=add_affine(s)
     # Keep all system includes outside of the short aliases.
     s=one(s,'#include <memory>','')
     s=one(s,'#include <cassert>','#include <cassert>\n#include <memory>')
@@ -46,7 +56,11 @@ def materialize(version,write=False,asm=False):
 def release_cases(count=2):
     return ['n48']+[name for name,*_ in case_specs(count)]+[name for name,*_ in spec('smoke')]
 def validate(label,versions,count,slots,until,mode,start):
-    cases=release_cases(count) if mode=='qa' else [f for f,*_ in list(spec(mode))[start:start+count]]
+    if mode=='compound':
+        from regress import CPP,PY
+        cases=[case.replace('aff','one') for case,*_ in case_specs(count)]+release_cases(count)+list(CPP)+list(PY)
+    elif mode=='qa':cases=release_cases(count)
+    else:cases=[f for f,*_ in list(spec(mode))[start:start+count]]
     tasks=[]
     rr=random.Random(728316)
     for case in cases:

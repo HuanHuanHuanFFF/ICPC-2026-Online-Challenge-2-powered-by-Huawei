@@ -184,6 +184,10 @@
 |[V199](solvers/CF2291A-EvoX-UnionLabels-AstraG-V199.cpp)|EvoX|UnionLabels|AstraG|[909.939](https://codeforces.com/contest/2291/submission/402280955)|
 |[V200](solvers/CF2291A-Offline-AffineQuay-Codex-V200.cpp)|Offline|AffineQuay|Codex|—|
 |[V200.1](solvers/CF2291A-Offline-AffineCalendar-Codex-V200.1.cpp)|Offline|AffineCalendar|Codex|—|
+|[V201](solvers/CF2291A-Offline-MovingQuay-Codex-V201.cpp)|Offline|MovingQuay|Codex|—|
+|[V201.1](solvers/CF2291A-Offline-MovingCalendar-Codex-V201.1.cpp)|Offline|MovingCalendar|Codex|—|
+|[V202](solvers/CF2291A-Offline-MovingQuay-Codex-V202.cpp)|Offline|MovingQuay|Codex|—|
+|[V202.1](solvers/CF2291A-Offline-MovingCalendar-Codex-V202.1.cpp)|Offline|MovingCalendar|Codex|—|
 
 ## 四路研究 · V23 至 V61
 

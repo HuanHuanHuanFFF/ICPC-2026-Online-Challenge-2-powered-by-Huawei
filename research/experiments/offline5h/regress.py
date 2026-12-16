@@ -53,7 +53,7 @@ def generate():
 def run(versions,label,slots,until):
     rr=random.Random(40771);jobs=[]
     for name in list(CPP)+list(PY):
-        a=[(v+'-raw',name,4.52,0) for v in versions]
+        a=[(v+'-raw',name,4.43 if v in ('Area','Probe','Star') else 4.52,0) for v in versions]
         rr.shuffle(a);jobs+=a
     execute(label,jobs,slots,until,False,timeout=5.)
     for r in load(label):print(r['case'],r['version'],r['status'],r.get('cost',0)-r.get('B',0),round(r['wall'],4))

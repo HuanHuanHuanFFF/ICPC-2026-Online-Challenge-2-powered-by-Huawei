@@ -35,6 +35,20 @@ def query_body(s):
     return one(s,'initW();Learn::init();','initW();Learn::init();Query::threshold=int(-.38*edgeScale);if(Query::mode==6){arcGate=260;arcMin=.06;arcMax=.26;}')
 def r4():
     return add_mode(query_body(al()),'Query','fprintf(stderr,"Query %lld %lld %d\\n",Query::swaps,Query::seals,Query::rate);')
+def r6():
+    s=one(al(),'void chained(double end){','\n'+(HERE/'r6.hpp').read_text()+'\nvoid chained(double end){')
+    s=one(s,'if(r.highest< -1e10)break;double before=', 'if(r.highest< -1e10)break;Option::revise(r,progress,k,depth-k);double before=')
+    return add_mode(s,'Option','fprintf(stderr,"Fork %lld %lld\\n",Option::cnt,Option::flipped);')
+def r8():
+    import shadow
+    return add_mode(shadow.body(al(),False),'Close','fprintf(stderr,"Close %lld %lld %lld %lld %lld\\n",Close::calls,Close::checks,Close::copies,Close::updates,Close::used);')
+def r9():
+    import shadow
+    s=shadow.body(al(),False)
+    s=one(s,'void chained(double end){','\n'+(HERE/'r6.hpp').read_text()+'\nnamespace Pairing{int mode;}\nvoid chained(double end){')
+    s=one(s,'initW();Learn::init();','initW();Learn::init();Option::mode=(Pairing::mode&1)?3:0;Close::mode=(Pairing::mode&2)?5:0;')
+    s=one(s,'if(r.highest< -1e10)break;double before=', 'if(r.highest< -1e10)break;Option::revise(r,progress,k,depth-k);double before=')
+    return add_mode(s,'Pairing','fprintf(stderr,"Joint %lld %lld %lld %lld\\n",Option::cnt,Option::flipped,Close::updates,Close::used);')
 def aliases(name,s,modes,parent='AL262',flags=None):
     p=build.SRC/(name+'.cpp');p.write_bytes(s.encode())
     build.compile_solver(name,p,build.PARENTS[parent],flags)
@@ -46,6 +60,9 @@ def make(name):
     if name=='R1':aliases(name,r1(),range(5));return
     if name=='R2':aliases(name,r2(),range(6));return
     if name=='R4':aliases(name,r4(),range(7));return
+    if name=='R6':aliases(name,r6(),range(7));return
+    if name=='R8':aliases(name,r8(),range(6));return
+    if name=='R9':aliases(name,r9(),range(4));return
     raise ValueError(name)
 def design(names,split='dev',start=0,count=16,seconds=1.6,seed_indices=(0,1),rng=349005):
     cases=[x[0] for x in spec(split)][start:start+count]

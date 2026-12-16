@@ -270,3 +270,7 @@ V198,EvoX,ProbeTournament,AstraE,CF2291A-EvoX-ProbeTournament-AstraE-V198.cpp,CF
 V199,EvoX,UnionLabels,AstraG,CF2291A-EvoX-UnionLabels-AstraG-V199.cpp,CF2291A_v199.cpp,cc0e5951fae672b61e3f4cb7d522a610ea6bcfc103168ed3ca881b0f19e93650
 V200,Offline,AffineQuay,Codex,CF2291A-Offline-AffineQuay-Codex-V200.cpp,CF2291A_v200.cpp,e7162794915de1cb5d2683d5df61a7244dc2b21c9602d8b8c5d08fefb87943f7
 V200.1,Offline,AffineCalendar,Codex,CF2291A-Offline-AffineCalendar-Codex-V200.1.cpp,CF2291A_v200_1.cpp,52fe06c1a606df89e00ed594980dec109ee3c85040c0ea05ced190c568ac94e6
+V201,Offline,MovingQuay,Codex,CF2291A-Offline-MovingQuay-Codex-V201.cpp,CF2291A_v201.cpp,3a9a11479e88bd4c8577b20cd13e1e05b5b1020cc2265d6aceace3ac4c1fea86
+V201.1,Offline,MovingCalendar,Codex,CF2291A-Offline-MovingCalendar-Codex-V201.1.cpp,CF2291A_v201_1.cpp,bc9c3861ecc4638084cbc634bec70f826848af6260c52e28bb008529c3486ed4
+V202,Offline,MovingQuay,Codex,CF2291A-Offline-MovingQuay-Codex-V202.cpp,CF2291A_v202.cpp,7e2672250f1fca3eaeccc2588048ed17bf17210ff1fc4cac202a79e08516a673
+V202.1,Offline,MovingCalendar,Codex,CF2291A-Offline-MovingCalendar-Codex-V202.1.cpp,CF2291A_v202_1.cpp,6eaa3976b661b429d4dde8ae1a9bb4a7635700819d2f6689acce6419f51c739a

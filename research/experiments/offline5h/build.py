@@ -10,6 +10,7 @@ B='ca30aaf829291835e4a5cc46ca524703c915b7ee'
 PA=A+':research/experiments/dot-48h/A/H14-before/'
 PB=B+':research/experiments/dot-48h/B/H00-handoff/research/experiments/dot-b48/'
 PARENTS={
+'Star':('3043998dcaaf6e11ba5efcc288f434955f199285:research/experiments/dot-48h/B/H14-before/research/experiments/dot-b48/candidates/B48-D175AreaStarLate-Compact.cpp','25b059a73f58402fcebb52db7ddfa883584d74043beedf4e75934d270a84862d'),
 'AL262':(PA+'A-lead/scripts/circuit/AL262-Quay.cpp','00ad059878bb101454ce964fa96c20f69fb4e0d2784632093285e34c1c7be94b'),
 'A299':(PA+'A-blank/a299.cpp','f70313eb6a2ccdeae7fd979482cd846f8ee7589beed742a62cf04a0a36251390'),
 'AL255':(PA+'A-lead/scripts/circuit/AL255-Pontoon.cpp','eb58297a9de89d1ce344f309dd065283e9424fe911d9c7820810ce2a5661f9e0'),
@@ -86,6 +87,7 @@ def compile_solver(name,source,parent,flags=None):
 def build(name,raw):
     p=original(name)
     if name=='n48':return
+    if name=='Star' and not raw:raise ValueError('frozen source only, use --raw')
     label=name+'-raw' if raw else name
     if not raw:
         s=instrument(p.read_text(),name)
