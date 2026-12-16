@@ -1,0 +1,9 @@
+strict4 status=5 H=340000 fee=14 paid=3 lower=10.641554815901 true=11.736700896592
+guards=6 cumulative_fail=0
+pivots6=32768 cyclic=32048 lower=32048 cumulative_fail=0
+parents4=552 x2 linked=420 base0=139 zeroP=132 zeroPQ=144 borrow=278 cumulative_fail=0
+sparse500 nFree=250 edges=3989 nodes=1997 scans=227693 fee=63625000000000
+blend=1106 strict=54 cyclic=0 paid=11 fine=2 tight=1106 rssKiB=68276 FAILURES=0
+==17==LeakSanitizer has encountered a fatal error.
+==17==HINT: For debugging, try setting environment variable LSAN_OPTIONS=verbosity=1:log_threads=1
+==17==HINT: LeakSanitizer does not work under ptrace (strace, gdb, etc)
