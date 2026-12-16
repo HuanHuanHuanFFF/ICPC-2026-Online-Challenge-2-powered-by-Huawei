@@ -1,0 +1,121 @@
+version,parent,bytes,sha256,submitted_by_root_utc,id,points,ms,memory_bytes,notes
+A03-CrossSlots,D184,59380,9482babfad55e6c9f7d3051bc103d6c81477a8eaf71e52798042ef905a3b9769,2026-12-15T17:26:00Z,402365068,910.811,4375,19881984,pinned carrier on asymmetric move geometry
+AR011c,AR005,59288,7695c5ce70a204ad32fe858e0bd07a5821d3e722db599f9cf2c1b3d86017816b,2026-12-15T17:39:31Z,402366724,909.507,4375,,V155 revival
+A11-DualPacked,A03-CrossSlots,59868,97ea4a30563b8c5e042410b2168ee45d85828c14ec46a6c288469b56769b70fb,2026-12-15T17:47:37Z,402367733,910.681,4421,19890176,dense frontier sparse rank AVX2 screen
+A13-OpenHinge,D184+A12,51722,d93d8b4fe52533ae45ae33585742779284d1628c3fd076f40aabec7691765db0,2026-12-15T18:10:51Z,402370392,910.569,4453,18874368,dual sided open hinge
+A25,A24,20664,8bc45b8e320157d8f4bf993224d62104019df363c5dd2ce1b1efa95d9925b0b3,2026-12-15T17:53:56Z,402368441,909.903,4484,19914752,independent white-paper
+A29,A25,24243,cc5322b3db0cd6e7520f802c1d73625abbc2831e136cfff4a09ddc4db9604da3,2026-12-15T18:01:39Z,402369361,909.426,4453,18874368,independent white-paper
+A38,A36,29587,9f9ccb9a6b086c4d1437f8c0a272ea06be67bab2584e8d92e1e0f5535048272e,,,,,,independent omission value calibration
+A22-LiveGate,D184,51269,b4f28b8b0d0b5399de6a84e8256105ee45ceb1fe44f464adefb051a1653ef20a,,,,,,interleaved fixed gate and moving carrier
+A17-Zones,A15-incumbent,62073,b7977455bd97972d24c05972dfbe3c10b22bf686346878b03aaa27a7cd1a527b,2026-12-15T18:37:01Z,402373183,910.326,4453,48381952,opposite sign chain band wedge distortions
+A18-Chords,V166.3,62602,417a3f99b72bb284b488cc2f2afb167d7e1d578eb1efd7267f3e5baef2c1c6aa,2026-12-15T18:46:12Z,402373962,910.344,4406,48594944,unequal chord exchange
+A19-HullHeavy,A15-incumbent,61422,d26b2bd7a517e05d094b464b20b5577f99e35ab1bf4a960f64647d59fd553508,2026-12-15T18:51:48Z,402374451,910.648,4250,48406528,hyperbolic area cap on cyclic cuts
+A22-ZoneChords,A17-Zones+A18-Chords,57078,6bfda79ef164eb6e63e953f7bc70dfb68fb8a9a3c34c7b20d7306ed16bff93d3,,,,,,wedge plus unequal chord
+A61,A51+A60,38292,cba763953ba592a5e526aa771284d40ead3ae43e30ce364964c18f359227401a,2026-12-15T19:01:18Z,402375267,910.353,4515,34795520,residual set beam forward-reverse blank
+AR041c,AR011c+R24+R40,61200,ea6dfb54bc50ad85a558fc267a05772f970f66eff7e3fdff2a0c7979225d970a,2026-12-15T19:21:11Z,402376995,909.576,4343,26865664,sparse prefix transaction fusion
+A39-FrontierWake,A03+A30+A58,58662,d3bc480001be0b700db29bc4f113e2165e913db1a31fc91f24c7549cd4fcdb25,,,,,,mobility-directed residual scan explicit tail value
+A28-Guard,D184+Nest28,62567,fcacb819e409aec241917ffcf6ee25c65718feb61934cbb3dad934676ed7f0e0,,,,,,nested slot exact rescue
+A40-NestedWake,A39+A28-Guard,59485,7320ac867103875267127064ef753e42f6ec75ba464d0580f615990ab345b17c,2026-12-15T19:11:27Z,402376154,910.633,4406,27947008,residual beam and nested slot rescue
+A76,A61+dual_anchor,39648,f320146e29aa6a8584f9fabd9b739f2ef5763848984a6bd8af12191de5c54b1f,2026-12-15T19:41:27Z,402378968,910.886,4531,34811904,two live credits A and 25% earlier B
+A85,A76+A83,43355,887849ad225aea7dce2eb118648809b0f085824b579434c315c2e96e248e41cc,2026-12-15T20:01:30Z,402380387,910.089,4515,42344448,pair projection for narrow forced chains
+AI40-Wave,A19-HullHeavy,53710,350cc7698d13da7e450790390241acdb9af269dbf3e36ca437b118ac62df5a7e,,,,,,phase and depth-conditioned walk
+A56-MassCalendar,A40-NestedWake+A50,64515,f8df1566a409e44e03cd4bd4369125b914879b751729b79f9419db9fb12cbee8,2026-12-15T20:21:21Z,402382016,910.647,4406,64258048,posterior geometric warm calendar
+AI43-Canal,AI40-Wave+A25-inc,60663,e974cdadd4631dfd7a57b488a81e8217b44711a9b2d43b5a17407833933bd0d8,2026-12-15T20:11:11Z,402381048,910.719,4406,48545792,exact frontier cost fallback after SCC
+AR079c,AR041c+R78,61989,b4ee18d89c419c2807848c97b3024f73cca9f4b8299a8205bf88f74f3a7d7c2a,,,,,,Bellman-priced Hasse release and ideal lattice
+AI31-Slides,A19-HullHeavy,62120,f3b2eaeda2537452388286f6cabad34303571755626124803d1dd4f9a37acd11,,,,,,two independent insertion slots with paid seam
+A97,A85,45777,76682485d0f4337dadd62d6e2131a0a699d23703a5de38243ca3a0d9f014a69b,,,,,,mandatory-chain endpoint skipping and temperature
+AR070c,AR041c+R67,60957,b92b2aa554e2276b51de8e5517a5a4634491d66851a434ec9ca30bd45c0956fa,,,,,,bidirectional hole-ordered normalization and bridge repair
+A98,A76,52633,24990bc158ce73d4b4f785a6ee6a4f6788e091bef0a9a7e0d79c89c5ef6267f9,,,,,,continuous assignment prices for three cuts
+A99,A76,45173,1d7f7f1b66627c5c2480b12f2fa028a6b77ee23222edcfbd93a3d7cd8b4c5c93,,,,,,held variable-length parcel
+AL063-Zip,A85+L63,49961,2526ee7422d40bd6c8dda1b82cf7c5c4fc6d0aafd0119df81b0dbdb0eaf94bbb,,,,,,compact compulsory trellis and widened beam
+AI47-Hot,AI40-Wave,56871,51c11ff409fdabc8d776da2c32ef4470ca9a8c1438fd12850bb50663f4df5145,,,,,,persistent hot replica coupled fee exchange
+AI47-Cold,AI40-Wave,56871,8b581e0a9bb1604208b3121c4c80ba97a9d6577728e704c73148f4402a2abbdb,,,,,,persistent cold replica coupled fee exchange
+AR083c,AR070c+R72,62094,5ab5147fc915d5f4193a6f1e04e9202f315ed12027c3c453045627bdfd49a952,,,,,,early switch to island-penalized fast second pass
+A104,A76+A101,42410,e74fc48c4294c8a7c21b3a0f6bc50de8a3cfbf7d80cc0e59a17c94ec0243fa2b,2026-12-15T20:37:00Z,402383023,910.980,4515,34816000,single-step recourse within open chains
+AL072-Gibbs,A104+AL063+L71,53003,b1ec7f401e258743680dba29f7f56475fe4061784f1ea214ceb84c0246d5cbca,,,,,,full paired partition on mandatory chain covers
+A108,A104,43705,12d7233e9b6bf4df8254a5694562e23078cee5910f3e8778d06af8f94ddfa95a,,,,,,two-sided one-step recourse
+AI51-Bath,AI40-Wave,58089,548958f0544006ed0caff59579a4de55d2c50e57a877f168d1a66550298c0bef,,,,,,true conditional sampling in two lanes
+AL076-Wharf,AL072-Gibbs+AI43-Canal,59651,f87161f6e9cdc9f2af86f15271dbc9ff64eef1836d7ec8aa4271df784aa74c79,2026-12-15T20:48:43Z,402383760,910.487,4437,47947776,extra hard-cost-only nested rescue
+AR089c,AR083c+R87,64744,82bf020bf214785aa0eea8ebb30430c38f6409f66c3bf3443fa31130f6001fae,,,,,,next-step priced matrix over paid islands
+AL077-Abel,AL076-Wharf+L74+L75,60568,f6b9979eeaf15350c0fa1fc93f6d7bdf1830639f211623064ecd8b54be378d04,,,,,,mixed suffix difference extension to unrestricted labels
+A113,A104,45265,35832b1b889306a0e8364971e2de1bd03db02484948be117c52a0c98734edd29,,,,,,zero-refund cash side exit without truncating main chain
+AI53-Gibbs,AI40-Wave+AI51,59566,f2f082b627d15dc86301535fd3e926256c0ecee97674594a5ac8003c29509b91,2026-12-15T21:01:00Z,402384492,911.123,4437,68562944,conditional reweaving from DAG chain cover
+AL084-Tide,AL077-Abel+L81,62256,e6a149ef8df49a6402798814fe62d9b27b7c23d0483e300a7ff5c6e809f9fe01,,,,,,dynamic geometric displacement momentum
+AI59-Antipode,AI53-Gibbs,60017,3656d466cc31b61a69626bfaaf9b19d5b8dbfe846b073c1f8afbd849e790bafa,2026-12-15T21:12:36Z,402385172,911.302,4468,68558848,inverse transform coupling for two-way path shifts
+AI60-Section,AI59-Antipode,62084,e9b0b637b0881d6b26a69e823fe279bf275ec7f9fc22e6618013b213c6125147,2026-12-15T21:51:57Z,402387234,910.828,4437,72638464,highest variance cross section coupling
+A120,A104+A118,49389,b64ab20184082e24c09f3334f144b2cbf2bbda923e0ae3e6bd688fa3293990dc,,,,,,free three-job gap across bidirectional frontiers
+AI61-Median,AI59-Antipode,60965,81e7aa8ca32abd78f31fc87617110532b5c25eaa04eec8d6b3908762c3b5f6a4,,,,,,symmetric mass transport minimizing conditional self-loops
+AI62-RippleS,AI53+AI43,61700,75c4e71ae84b94cfb801be738348fceafad1ca0fc7b98eba88336d6e17f38a60,,,,,,full protected budget route plus AI53
+AI62b-CounterS,AI59+AI43,61944,acbaabca887d1eda8e0e1068e74eae80d3176b5e282c19ed71ddeaa4c72a61d2,,,,,,full protected budget route plus AI59
+AL088-Trident,AL077+L88+AI52,62813,aa0b76aeee0bc3b835c3ea38e91d417a75f658c3c7546e6b5ece017aebaa92b1,,,,,,whole order random bonded fragments transferable across three tapes
+AI63-Ladders,AI59+AI40,59455,fdfad516ac5728935a37154517d10d325efbdf4714e480ab53c926a62f9d310b,,,,,,automaton allowing adjacent in-track reorderings
+AI64-Arms,AI63-Ladders,60038,c625a535efffaace3033de957a26c345ce8ac5d364006f63d6386f9082da4ee3,,,,,,two long parcel paths under each projection
+AI65-Transit,AI59-Antipode,58196,fbd18d1faaf0584df77e6a628617f198d215712238f578429a6e7b6f9c86bab7,,,,,,five-step thermal protocol with whole-path correction
+AI66-Reroot,AI65-Transit,60010,96a7da3df141020cff73ab77bc6abc4fd51fda0bbd1ed7e7884876ae4371101b,,,,,,posterior over all roots of a path protocol
+AR110c,AR089c+R104+R108,64609,940ffea90963add3c70790eba8f161f1ccdfc078ac11e51389b6610f65d0e5b9,,,,,,residual shortest augmenting paths with column erasure dual
+AL092-SeaTurn,A104+Wharf+L89,49061,7057be009f24a9f62d0bf8303e429c2a018eee6a82fdaf2bdb1fd086c965b297,,,,,,bicausal reflection on independent unprojected A104 with nested budget guard
+AL093-Toll,AL077+L90,61047,01ef7d36489d80236da726a3c49607390c4c498fc90313233439f7acf2e84518,,,,,,obligate directed seam coupon and lease on two tracks
+A129,A104+deadline,46230,43eb0b40ab6cec66a35319b40c8484060bdf702ace5e94266fc6a18e86f7099e,,,,,,forced two-step lookahead and obstruction credit correction
+AI68-Stop,AI59+AI60,59738,49c0ea44279f505edf092d5392c787ad3561aafd4e3c901b807bfa98de533eee,,,,,,posterior task rank variation and conditional two-sided bridges
+AI69-Loops,AI53+AI59+AI40,58921,b468c0bdd1e4d365e3cb3dcbb34ace3c5a49982d3df550fce49e398899ae2056,,,,,,two-temperature exchange of interleaving excursions
+AL096-Tug,A104+Wharf+L95,54495,3bcff69ba81bae8d3405b2c04f720abec140bfa9609ab280c60947353803a145,,,,,,simultaneous host rerouting and floating packet reentry with one break credit
+AI71-Thermal,AI40+AI59,58297,87b1248105b4a6d758aff4ccf42e2dd51cec028a9bb64de3ef1a6774fe09bfac,2026-12-15T22:03:41Z,402387822,910.721,4468,52551680,conditional entropy and variance driven heating of frozen orbits
+AI72-Flow,AI69-Loops,59525,f260f9a893f4a5fbda49b49fdfa2046c7ea2d03f73a36fbea7d2553b87f649b9,,,,,,three warm paths rerouted under layer-wise count conservation
+AI73-Bridge,AI40+AI59,59452,a639120ee7e62edddadb15c045c915421de79c0f1d3311ce246ef60c7aa9b47d,,,,,,conditional cold-stage seam path bridge with exact posterior prices
+AI74-Excursion,AI73-Bridge,59634,987fbde805f2c2c1a1dcf13514c0f5c5a124096878fcc0cdadbb0f92d11a660e,,,,,,first-passage conditional path with single nontrivial excursion
+A136,A129+credit-gates,48345,f54d4ef25695db70eabb4c38305faeacd579bfe8e086089e878a1830653050d5,,,,,,adaptive outgoing support by label purchasing power and predecessor status
+AI76-LossRuns,AI73-Bridge,59825,d0180e97f74eeb0a07b5c3a177841425db07e65b6e4dea048066fcbb611dad99,,,,,,long-distance conditional bridge with low-frequency coloring at weak edges
+AR123h,V155+AR089+R119,65092,89fa70e845615f9002af4e7255ca99bf506453ebcaa5514529ae4314d92b8ca1,,,,,,forward-backward Markov count dual guides sparse prefix support
+AI77-Tide,AI40+AI59+A33,62330,fdd2f5d1fdaa52acc54453a9fb677219ade0eb0d2fa9cde326d6a21f44d51249,,,,,,parametric mincut partition onto a targeted hinge under total variation and job-pair prices
+A140,A104+A138+two-single,48760,b391ed3b817003a1dfc9056db6424bb884d7e89fe935327376ebce139b7c181b,,,,,,two-single scatter before normal pivot repair
+A141,A140+A139+two-run,49445,ff6f5055a76ee99a217c34131409ab21b09e9877d4c9c0fec5af2faa12d0de6a,2026-12-15T22:15:58Z,402388380,910.670,4531,34832384,dual interval-exact scatter of adjacent variable packets
+AL103-Wake,A104+Wharf+L102,49941,2f703b2f3e043ff24766197dc47da15420d044f5d58982c0ea8d2019b8f045e4,2026-12-15T22:31:36Z,402389734,910.918,4546,35094528,paid internal contact during arbitrary-order pivot interleavings
+AI78-Loom,AI40+AI59+AI75,61381,96b995d8c48dbdceed591b415823b7c39455f4d955a0c6f636bdfa4836ba2da0,,,,,,multi-color interlocking span path with jointly priced targeted hinges
+A146,A140+width-cycle,49477,aa589dcf42ffec0ceb9c8a44624da1a4445131a0cba910a500208d5c670c1db6,,,,,,sparse variable-length cycles carrying equal-width packets
+AI79-Link,AI40+AI59+AI78,59197,592e71366c8c78d7c1ad1759d64356e8868489a0798ed34e7c7367c32cbdc89e,,,,,,arbitrary chains of touching three-cut rotations
+AI80-Swell,AI79+L102,59924,95c393394d2ab9277c7f6df512a1892e8762759165a151d58540de2c7a0f5f64,,,,,,arbitrary touching chain of riffles instead of touching rotations
+AI82-Bouquet,AI40+AI59,61395,88bc0fe2b1a4d61a7e3ffd5f5dfdbbe3ceccb797aa5141f964da3601a10dcbd7,2026-12-15T22:56:25Z,402390903,910.934,4421,54419456,fixed-count weighted cuts with an exact all-packet Gibbs and MH correction
+A150,A104,43972,f37764ea9ec24d5ebf9d65724934d8669c191f2e5fdf6768b8682c17b27c06b1,,,,,,two-ended static price masks for wide-window swaps
+AI83-Shore,AI82+projection,59102,5ef7799b6fe503506c621c32ee884a97ec109c5acf0f4fd370083e07b0993baa,,,,,,two free blocks over a noisy projected moving rank distribution
+AI84-Strata,AI82+stratified,61246,8eb46e4efa090078b04636250f0b2d67e5b148402d13abb3a599ab9228f2016d,2026-12-15T22:43:06Z,402390194,911.416,4468,54374400,one endpoint per latent stratum implies local exact conditional factors; HOLD artificial nest28-64-7-8339-0 over budget
+A153,A104,43439,6d7ff808338f8848b186bb473ec7be8449ce79bd67a6c205bce2df941f30b707,,,,,,deadline-limited optional delay fee in residual beam ranking
+AI85-Beckon,AI84+directed-prior,58714,69ab4f3665c9ce73fde54798c86db35bf58ffc83cdb92a32c93285ef384ae186,,,,,,directed target encouraging one end as a singleton stratum
+AI87-Race,AI84+L110-clock,60892,88d8d7a2f2d9f123d6bd8aa612889d0b80e0b44fdbd6349f59f924d2f38b2533,2026-12-15T23:07:57Z,402391800,910.862,4453,54362112,condition on earliest uncut independent exponential race clock for exact fixed cuts
+AR138h,AR123h+R137,65098,6b08e7ca17b6aa279455d259c73bcf14038a797e44af48b9960e0cb679889471,,,,,,local position gradient with window overlap weights and gauge correction
+AL110-Commute,A104+Wharf+L110,50947,8e16960d854c9fdaa58d31e05ec9df52751846e4fc4e547edc779fba822c9de1,,,,,,exact reassignment of cross-house travelers under latent race observations
+AI84b-StrataCanal,AI84+AI43,62092,b145d34d6ad3a28d0f6a85f1465ae411ad3d6bf86e01f03580bdc6c5b5e1f2ad,,,,,,AI84 regular search plus the two conditional tight-budget rescue entries of AI43
+AI88-Drift,AI59+latent-resegmentation,56837,a0b902d9b176e1ef99b65e20d371f828098e9c6d000fff4d7b03208ce171e088,,,,,,randomly rotate segment tails to form a latent sequence and sample over all inverse segmentations
+A160,A104,44017,d2485b57a5774ac29f010b23333e84f4c870073cb784ee965c70f5cd3e027a5b,,,,,,future arc repair debt correction using centered per-arc residual memory
+AI89-Quay,AI84+buffer,59815,9c0276904bff3ba518ab3e6888a11d0520f076771cd6fb2ab86eb0306ed9bad1,,,,,,global inverse two-resident buffer with geometric latent deadlines
+AI90-Mist,AI84+geometric-rank-windows,57231,24be74453f49a4dbdccc1052f448170d54ddf5340f7b3db4a6db8e461ee5787d,,,,,,two-sided geometric rank windows plus a free traveler on 48 packets
+AL112-Ferry,AL076-Reef+L111,51899,5b47c5b598342fa0a13872dc966f6e59566a0c62668a5f5063063c39b4bd1bde,,,,,,HOLD pending budget rescue; variable-length traveling packets over exchangeable resident pairs
+A163,A104+Frame,48158,0d082bf7ff4a3fc4bed574057eb5f027f6602c23e4a6053082c006a1e57fc0de,,,,,,emergency repair only when over budget; independent tight guards
+AI91-Cast,AI90+random-precedence,57450,bd9cc89bffa6c3661ca35610dc1d389328b86f272703ea82109fcab300376604,,,,,,cheaper pair direction has higher latent observation probability
+A164,A162+Frame163,49643,53fb83e2a179c7e564695356c7f31e478999d74366dab41f6859a2fde8926662,,,,,,learn actual following repair debt for backup edges plus guarded rescue
+AI92-Rain,AI84+global-poset,60224,4af28b5c19be0f567e4662f2c6dc6c9e5f1b31b7883b9b8a54494a974a92f57e,,,,,,global latent pair order skipping implied comparisons
+AI93-Fog,AI84+AI92-packets,61505,753ba29a3aac61f89a213bf63be878400bb01bda0e7e027ce91198a4323313c4,2026-12-15T23:19:37Z,402392197,910.952,4437,66850816,threshold cuts and latent pair order over variable-length global packets
+A165,A153+Frame163,49190,fd7416db8886bdd3392ada71f51d4ea2ae52d54f6841a603138b9ea69bd70aa1,,,,,,deferred job saving price with protected rescue
+A166,A136+Frame163,54096,c5075760f364a1fb4f8eb5fdfbabc674f62c980db4f063e419d9a781506be4cf,,,,,,protected variant of unsubmitted A136
+A168,A164+A167,54585,2e7129876a5ebd393990d315a01f33a821c842832d9127a5e074a55e93f748ca,2026-12-15T23:26:01Z,402392358,910.830,4515,38707200,broader emergency beam on top of A164 with compulsory Smith residual; HOLD full CLI failure on nest28-64-7-8339-0
+A169,A165+A167,54132,25b92bda8def2ada04fe4d4f5e826703e1a08c55328ee1cc327ba684be11588c,,,,,,deferred job quote plus both emergency guards; HOLD inherited risk on nest28-64-7-8339-0
+AI95-Haze,AI93+cascade,61858,cca0033941e18d659c9673245225f727a823239cb22e9a21751f39af8008c892,,,,,,progressive symmetric observation with posterior stopping rule
+AI96-Beacon,AI93+dual-path,63040,5c7d9a1d354ed65f4ed231d427aee0e8fff707666c066bd7b2f42064502b2d4a,,,,,,true-price MAP and Gibbs sample over one latent order
+A172,A168+backup-family,55936,f18868adf8092b37f165a2ba526e0c34419e84a35f0ad5b8cdb65703204f4359,,,,,,diverse alternative first contact within a near-tie; HOLD inherited risk on nest28-64-7-8339-0
+AI98-Flash,AI96+early-MAP,60929,e6306d75eec6716a8f87c91eb67710b821d3f0d5d479f65a9111a0d2d96c1377,2026-12-15T23:48:42Z,402393073,911.187,4453,64376832,early sparse precedence with physical tangent optimizer replacing posterior; HOLD artificial nest28-64-7-8339-0 over budget
+AI99-Ferry,AI98+single-debt,62705,1dd8b5722db8035045f92dc5b1e8711ddbd14d0fa4af8018714560d07baef6ef,2026-12-15T23:37:12Z,402392665,910.762,4453,66781184,unpaid seam traceback in physical sparse order plus focused continuation
+AL122-Weft,A168+L119-static,55400,fd22d4698eb3f21b765de8a5e8658613c53729cfaa180c39124c7f46b86ff2fe,,,,,,HOLD CF CLI failed one nested min-budget case twice; inherited from A168
+AL125-Grove,A168+Grove,53913,dab0af3714859f60c6656e4bdb7e396b45a46ec1b9f73b35db2dceb6ec52cedd,,,,,,emergency-only noncrossing tight components and mixed-radix chain ideals
+AL126-WeftGuard,AL122-Weft+Grove,58883,80e1344779ddb6c24e513d0cd4568d6887086d4f5140aac7e24d7074339a7317,,,,,,deferred production checks; static three travelers plus Grove
+AL127-Trellis,A168+Grove+L123,60048,816ff5109199b3c0b92d691f3da619914016fbb4b9141297d10ccd5e59e56ceb,,,,,,exact conditional traveler deletion law plus elastic resident packets and Grove protection
+AI102-Duo,AI99+joint-discount,63532,cedbe9b47e4e86bd26e0506cef3cd1e1dc03162a07186c8fb6611bb09f5b6764,,,,,,two unpaid new seams; jointly repay with a rotation or equal-size packet swap; less immediate gain signal than one
+AI103-Lift,AI99+target-pay,63349,3d7f44657a6043c193935be9882de213d122918587d9ee62c69d92593e931353,,,,,,require actual repayment threshold and up to three successive targeted local cleanups; HOLD artificial nest28-64-7-8339-0 over budget; old_guard113
+AI104-Scour,AI84+cleanup,57294,6b487d45c8579e382a71b599a8ef2b189851ce1a64ffb2c8c65b3984b07bfcb7,,,,,,only targeted local cleanup without sparse comparison sampler; control for AI103; HOLD artificial nest28-64-7-8339-0 over budget; old_guard113
+A181,A178+A179-Peel,63996,f5b4ace0ec206805fd5b5a9a0857e7db248a542a074b0469ff860a07706e7013,,,,,,HOLD CRLF too large; exact quota q<=4 and saturated non-contiguous groups for emergency costs
+A181s,A181,62709,b0f50e66a262b37443e48f2c938a0389704c3f63aa152b5387ee874597d33a30,,,,,,blank comments preserving line numbers; identical preprocessor; rechecked exact budget production
+AI106-Deck,AI99+top4-seams,63482,76b213ef369d96c82e78f0373092fa3380533ef1cc5115a026e402ff4964cc03,,,,,,one-pass unique four separate best debt seams and subsequent repair; HOLD artificial nest28-64-7-8339-0 over budget; old_guard113
+AI107-Scour9,AI104-Scour,57294,6c5c4608a51f2ee4ac84184f81fe9b47800e778af031793f44664acdef7497e8,,,,,,repeat physical worst-port cleaning nine times without sparse comparison graph; HOLD artificial nest28-64-7-8339-0 over budget; old_guard113
+AL129-Dividend,AL125-Grove,54474,d1a58df82dc9c288ff1946c550a264f8eac979fb79e9898b4e370a46bcf1e3e7,,,,,,relative deficit stop against the best banked closure; mild; qualified diagnostic with 6 nested and 5 or more ordinary
+AL131-Threshold,AL125-Grove,54675,73000de06f68bb20ff41b45d03b95e31916b1aa01e48f4a7a06b841adbd39808,,,,,,sampled acceptance threshold; pure early rejection only; in qualification
+AL132-Sprint,AL129-Dividend,54471,700a157ebc5c85dddbcac78f63fe34b002fa5d627e0187cb427cc3e24008af5c,,,,,,relative best-closure cut; earlier go/no-go than mild; qualified diagnostic with 6 nested and 5 or more ordinary
+AI109-Quench,AI104-Scour+clock,57915,e5eee815445cd2a41826e4c5a33f732b10332981b27ec1b07bf1d6a88e50205e,,,,,,nine separate visits in early elapsed time and 81 directed sweeps at each; HOLD artificial nest28-64-7-8339-0 over budget
+A187,A180+SIMD lattice,60862,f361196391843e0a09f0da0cd339276f9c6e62fee9bf16b40c5df1fbc34b72cf,2026-12-15T23:59:56Z,402393487,910.382,4531,51302400,four-chain exact sliced or whole-lattice tangent with Peel emergency guard

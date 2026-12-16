@@ -1,0 +1,26 @@
+# A-blank reproduction guide
+
+Snapshots `a*.cpp` are complete, independent GNU C++23 submissions. The most recently tested production branch is described in STATUS.md. Most experimental variants are deliberately not production candidates. For example, a4p.cpp is a time-guarded a4.cpp. Without -DLOCAL, read one instance on stdin and write a one-based permutation to stdout. No environment overrides used unless -DLOCAL.
+  
+For a fresh local checkout with gcc, Python, numpy, scipy:
+```sh
+mkdir -p cases bin results
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+g++ -std=c++23 -O2 a4p.cpp -o bin/a4p-CF
+g++ -std=c++23 -O3 -DLOCAL -DCHECK -fsanitize=undefined -fno-sanitize-recover=all a4p.cpp -o bin/a4pcheck
+g++ -std=c++23 -O2 official_local_scorer.cpp -o bin/scorer
+bash validate a4p
+```
+`eval.py <tag> <seconds> <input-seed> <rng-id,...> <suite> <label/binary:OPTION=value> ...` generates missing private synthetic cases and stores resulting permutations, stderr logs and structured results beneath results/tag. Prefer a new tag, not a historical result directory. `-DLOCAL` accepts SECONDS_OVERRIDE and SEED_OVERRIDE. `dev` and `hold` omit official examples here. Generated inputs and binaries are intentionally omitted. The exact saved per-case scores are not deterministic across CPU speeds; fixed seeds control pseudo-random choices, not iteration counts.
+
+For tests in the original shared research environment all builds and trials are gated through the lead slot manager; see `./test` and timing.log. The paths in timing.log refer to this directory. `verify*` scripts and `validate` are single-thread trial batches and must be invoked through that manager there. Source-generator scripts gen*.py are convenience scripts; standalone snapshots are authoritative. The gen*.py scripts can overwrite experimental snapshots, so use a scratch copy for any regeneration.
+
+Raw evidence: results/*/pairs.json contains inputs, variants, trials, stdout verification, score components and stderr. Production permutations and selected microtest/dual inputs are also kept. Rebuild the latter cases with bench.prep(Path('cases/<stem>.in')) or eval.py, then run `./bin/dual <permutation> < <instance>` or `python3 profile.py A10d a6p` after compiling the matching helper. Micro.cpp is lowercase micro.cpp; it renames a complete solver's main, so gcc warns about the unused renamed function. Its own main runs the differential tests. The A20d closure comparison uses one fixed pool, then runs scalarized DP with original arcs and all single-item transitions, with exact recomputation of the resulting scores.
+
+A61 and A76 are frozen production snapshots. Their SHA256 identifiers and verification scope are recorded in STATUS.md. For A76 the normal production driver is `g++ -std=c++23 -O2 a76.cpp -o bin/a76-CF`; validate as above, replacing a4p by a76. `micro76.cpp` requires a76.cpp in the same directory and is compiled with -O3 -std=c++23 -DLOCAL -DCHECK -fsanitize=undefined -fno-sanitize-recover=all. `verify76` runs that micro check then deliberately exercises the late-stage beam on a short budget. A benchmark using seed207 is `python3 eval.py NewTag 0 207 0 'chains8:470 mix:500 window:450' a61-CF a76-CF`. Always use a new tag away from historical data. All benchmark commands here would require slot gating in the original shared environment.
+
+A83 uses a compact but lossless snapshot of the active integer W: output lines hold current best, quarter-progress best, raw quality used for W (integer), W[i][0] and W[0][j]−W[0][0]. Recompose W using the penalized raw matrix with these offsets; the check build asserts exact equality. Original lane-DAG samples have a compact name n-width-seed-style. lanes.py creates them in temporary directories, checks the known witness, then saves input SHA256 and stress evidence under Warm*/data.json. To reproduce fixed comparisons, compile probe83.cpp and use batch83.py with a new destination and the existing Warm83 and Warm83long roots as in run83 / run83long. Full chronological roots require compiling warm83.cpp and running lanes.py on new names or under new tags. trial84.py evaluates complete one-order solver entry points against these same independent input forms.
+
+H07 candidate: a181.cpp. In the original managed environment, ensure bin/a169-CF is built from a169.cpp and place the lead-authorized nested input in cases/ per PEEL.md. Then run: bash verify181 181 CUP=8:CUPW=5700:LATE=.15:FARE=.75 cup. The script regenerates output under matching result labels; use a scratch copy when revisiting archives. Without the private nested input, verify168 181 CUP=8:CUPW=5700:LATE=.15:FARE=.75 covers the two earlier suites but not the nesting-specific regression or the final quota stress. Direct differential binaries micro178.cpp and micro179.cpp verify the two independently integrated mechanisms.
+
+Correction for CRLF: A181s is the offered candidate, not A181. Run bash verify181s per STAGE-H07.md; it checks that only comment-only lines were shortened, compares both preprocessed files with identical stdin source name, compiles from the actual candidate filename, then replays a nested and a normal case. Compiler assertion source file names may differ in file-name builds, not in the common source-name comparison.

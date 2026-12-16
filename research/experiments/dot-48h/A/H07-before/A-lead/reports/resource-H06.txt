@@ -1,0 +1,21 @@
+CPU slot starts UTC 2026-12-15T17:03:30+00:00 to 2026-12-15T23:03:30+00:00 cut at 2026-12-15T23:04:03.915894+00:00
+Completed rows only; same process, concurrent work, failed calls and waits may overlap. No exact model active seconds or allowance telemetry.
+team,gate,jobs,nonzero,wall_s,rusage_raw_s,rusage_corrected_rows_s,pre_fix_rows,wait_sum_s,wait_median_s,wait_max_s,load_avg_sample,max_rss_kib
+A-blank,build,355,17,1932.8,1926.1,1850.5,21,658.7,0.0,20.07,3.28,364916
+A-blank,run,261,4,3437.2,3426.6,3197.1,16,1308.2,0.0,118.21,3.3,56728
+A-blank,short,95,0,1949.8,1945.5,1922.5,1,820.5,3.78,48.43,3.4,74616
+A-incumbent,build,341,8,3078.5,3091.4,2930.2,18,661.2,0.0,16.97,3.31,506968
+A-incumbent,run,598,1,8987.6,9071.9,8555.4,27,1866.3,0.0,134.83,3.21,433144
+A-incumbent,short,396,1,5750.9,5738.7,5721.7,3,1056.8,0.0,54.02,3.11,61084
+A-lead,build,270,12,1489.1,1484.1,1392.0,15,483.2,0.0,18.65,3.2,451336
+A-lead,run,2348,8,7653.3,7636.1,7354.6,17,3125.8,0.0,122.28,3.31,400808
+A-lead,short,1443,1,1832.4,1832.6,1825.9,2,1316.2,0.0,37.03,3.61,87912
+A-revival,build,309,9,1952.1,1946.3,1810.9,25,513.3,0.0,21.37,3.19,417584
+A-revival,run,636,11,3511.6,3522.0,3189.3,36,2552.0,0.0,142.86,3.42,139616
+A-revival,short,78,1,984.6,989.3,986.0,1,707.1,0.33,48.93,3.29,52388
+all,build,1275,46,8452.5,8447.9,7983.6,79,2316.4,0.0,21.37,3.25,506968
+all,run,3843,24,23589.8,23656.6,22296.3,96,8852.4,0.0,142.86,3.31,433144
+all,short,2012,3,10517.7,10506.2,10456.0,7,3900.6,0.0,54.02,3.49,87912
+Host sample UTC 2026-12-15T23:04:03.915894+00:00 load (4.0234375, 3.79248046875, 3.58203125) affinity [0, 1, 2, 3, 4, 5, 6, 7, 8]
+Kernel memory sample MemTotal:       10206448 kB MemFree:         7722980 kB MemAvailable:    8172336 kB
+Disk bytes available 11842600960
