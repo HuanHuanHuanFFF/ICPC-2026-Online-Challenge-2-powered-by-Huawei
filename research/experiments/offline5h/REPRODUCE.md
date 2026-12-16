@@ -180,3 +180,27 @@ python -B "$r/release.py" AL262 A299 V203 V203.1 V204
 python -B "$r/panel.py" --run --save --slots 3
 python -B "$r/judge.py" finalhold finalshift --below
 ~~~
+
+上述运行保留首轮，额外两轮可以运行 `python -B "$r/reliability.py" --slots 3`，随后 `python -B "$r/replicates.py"`。若只核对已保存的排列，在本机已生成开发与留出图的前提下，分别运行 `python -B "$r/publish.py" --name initial`、同命令的 `pair1` 与 `pair2`。标记超时而没有排列的行只检查失败记录与零分，不能据此复原超时时的进程输出。三轮保持每张图每个程序的初始种子和生成字节不变。
+
+## V205、V206 与整数证书
+
+先按 V203 小节建立原 116 张压力。下列四个检查器从已存文本证书出发，独立恢复后续新图并检查每个格或每个未被剪掉的前缀，不要求重新做限时优化。新版本实际重跑时先验证预处理和汇编，再用已登记单文件。下列 `$r` 沿用文首目录变量。
+
+~~~powershell
+python -B "$r/grid_verify.py" --check
+python -B "$r/grid_extra.py" --check
+python -B "$r/lattice_verify.py"
+python -B "$r/boundary.py"
+python -B "$r/grid_release.py" --asm
+python -B "$r/lattice_release.py" --asm
+python -B "$r/release.py" V205 V206 --run safetyNew --mode extended --slots 2
+python -B "$r/lattice_trial.py" --run manyNew --slots 2
+~~~
+
+若只检查本轮提交到私库的压力输出，生成上述输入、smoke、dev 和 hold 后执行 `python -B "$r/publish.py" --name protection` 及 `python -B "$r/publish.py" --name lattice`。前者含计时复测和早期双异常对照，后者含第七、八异常的失效例以及少量串行复测。实际从新数据做离线搜索的命令如下。不要用临时搜索结果覆盖已归档证书。
+
+~~~powershell
+python -B "$r/twins.py" --make --scan 2 --small 300
+python -B "$r/lattice.py" --make --scan 24 --seconds 4 --small 200
+~~~

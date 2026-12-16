@@ -2,7 +2,7 @@
 from release import *
 from judge import JUDGED
 FOLD=HERE/'findings'/'release'
-FIELDS='label case version input_sha source_sha exe_sha status B cost score quality E wall cpu peak_ws start stop judge_points'.split()
+FIELDS='label case version input_sha source_sha exe_sha status B cost score quality E wall cpu peak_ws start stop judge_points exit os_lifetime'.split()
 def audit(label,require=True):
     rows=load(label);assert rows
     out=[];points=[]
@@ -45,18 +45,24 @@ def export(name,labels,scored=False):
     FOLD.mkdir(exist_ok=True)
     table(FOLD/(name+'.csv'),rows,FIELDS)
     with (FOLD/(name+'-orders.txt')).open('w',encoding='ascii',newline='\n') as f:
-        for r in rows:print(r['label'],r['case'],r['version'],*r['order'],file=f)
+        for r in rows:print(r['label'],r['case'],r['version'],*r.get('order',[]),file=f)
 def verify(name):
     data=list(csv.DictReader((FOLD/(name+'.csv')).open()))
     orders=(FOLD/(name+'-orders.txt')).read_text().splitlines()
     assert len(data)==len(orders)
     summary=collections.Counter()
     for i,(r,line) in enumerate(zip(data,orders)):
-        lab,k,v,text=line.split(' ',3)
+        lab,k,v,*tail=line.split(' ',3)
+        text=tail[0] if tail else ''
         assert (lab,k,v)==(r['label'],r['case'],r['version'])
         f=source(v)
         if f:assert sha(f)==r['source_sha']
         z,h=readcase(k);assert h==r['input_sha']
+        if r['status'] in ('timeout','exit'):
+            assert not text.strip() and float(r['score'])==0
+            if r['judge_points']:assert float(r['judge_points'])==0
+            summary[v,r['status']]+=1
+            continue
         q=bench.inspect(z,text)
         assert q['status']==r['status'] and q['cost']==int(r['cost']) and int(r['B'])==z.B
         assert abs(q['score']-float(r['score']))<1e-8

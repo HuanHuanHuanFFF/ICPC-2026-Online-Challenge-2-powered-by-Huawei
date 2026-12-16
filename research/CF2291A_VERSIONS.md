@@ -191,6 +191,8 @@
 |[V203](solvers/CF2291A-Offline-RankQuay-Codex-V203.cpp)|Offline|RankQuay|Codex|—|
 |[V203.1](solvers/CF2291A-Offline-RankCalendar-Codex-V203.1.cpp)|Offline|RankCalendar|Codex|—|
 |[V204](solvers/CF2291A-Offline-ThresholdQuay-Codex-V204.cpp)|Offline|ThresholdQuay|Codex|—|
+|[V205](solvers/CF2291A-Offline-TwinQuay-Codex-V205.cpp)|Offline|TwinQuay|Codex|—|
+|[V206](solvers/CF2291A-Offline-LatticeQuay-Codex-V206.cpp)|Offline|LatticeQuay|Codex|—|
 
 ## 四路研究 · V23 至 V61
 
