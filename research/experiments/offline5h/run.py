@@ -72,6 +72,7 @@ def point(job,folder,trace=True,extra=None,timeout=None):
         assert not trace and seed==0
     else:
         env['OFF_SECONDS']=str(sec)
+        env['OFF_VARIANT']=name
         if seed:env['OFF_SEED']=str(seed)
         if trace:env['OFF_TRACE']=str(part)
     if extra:env.update(extra)
@@ -172,7 +173,7 @@ def execute(label,jobs,cap,cutoff=None,trace=True,extra=None,timeout=None):
     print('DONE',label,now(),round(time.monotonic()-t0,1),flush=True)
 if __name__=='__main__':
     p=argparse.ArgumentParser()
-    p.add_argument('mode',choices=['test','ref','pressure','deep'])
+    p.add_argument('mode',choices=['test','ref','pressure','deep','focus'])
     p.add_argument('--slots',type=int,default=5)
     p.add_argument('--until',help='UTC ISO 8601 with explicit timezone')
     p.add_argument('--count',type=int,default=64)
@@ -184,4 +185,7 @@ if __name__=='__main__':
     if raw:jobs=[(v+'-raw','n48',4.43 if v in ('Probe','Area') else 4.52,0) for v in BASE+['Area']]
     if opt.mode=='deep':
         jobs=[(v,f,300,SEED[8]) for f,*_ in list(spec('dev'))[:opt.count] for v in BASE]
+    if opt.mode=='focus':
+        cases=[list(spec('dev'))[i][0] for i in [1,3,6,9,11,13]]
+        jobs=[(BASE[(j+i)%3],f,300,SEED[8]) for i,f in enumerate(cases) for j in range(3)]
     execute(opt.mode,jobs,opt.slots,dt.datetime.fromisoformat(opt.until).timestamp() if opt.until else None,not raw)

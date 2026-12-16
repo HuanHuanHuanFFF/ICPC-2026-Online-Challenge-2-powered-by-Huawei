@@ -6,5 +6,7 @@
 
 第一阶段正在做同图多时限配对及轨迹分解，首个定理见[接缝锁定](findings/locks.md)。[实验设计](DESIGN.md) · [路线决策](ROUTES.md) · [公开资料与预测](SOURCES.md) · [复现步骤](REPRODUCE.md)。原始工件留在仓库根目录的 `build/cf2291/offline5h`。没有最优性证明的结果均称为参考解。
 
+**15:36 优先交接**　[费用线性化反例与 V200、V200.1](findings/affine.md)。旧版在定向新压力上 35/36 超支，修复版在同组 24/24 恰额，另各过 10 张 Ultra 压力、n48、12 张边界图和 16 张常规图。只主张解决这批已知失败，未证明普遍可行或普通提分。
+
 - dot 取件请读 [TO_DOT.md](TO_DOT.md)，回复可追加到 [FROM_DOT.md](FROM_DOT.md)。
 - 上一轮入口见 [R17](../r17/FINAL.md)、[Dot R01](../dot-r01/ARCHIVE.md) 和[主账本](../../CF2291A_STATE.md)。云端私有快照的确定版本见[实验设计](DESIGN.md)。

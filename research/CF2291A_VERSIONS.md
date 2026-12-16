@@ -182,6 +182,8 @@
 |[V197](solvers/CF2291A-EvoX-BorrowBlock-AstraG-V197.cpp)|EvoX|BorrowBlock|AstraG|[909.578](https://codeforces.com/contest/2291/submission/402277993)|
 |[V198](solvers/CF2291A-EvoX-ProbeTournament-AstraE-V198.cpp)|EvoX|ProbeTournament|AstraE|[910.586](https://codeforces.com/contest/2291/submission/402279426)|
 |[V199](solvers/CF2291A-EvoX-UnionLabels-AstraG-V199.cpp)|EvoX|UnionLabels|AstraG|[909.939](https://codeforces.com/contest/2291/submission/402280955)|
+|[V200](solvers/CF2291A-Offline-AffineQuay-Codex-V200.cpp)|Offline|AffineQuay|Codex|—|
+|[V200.1](solvers/CF2291A-Offline-AffineCalendar-Codex-V200.1.cpp)|Offline|AffineCalendar|Codex|—|
 
 ## 四路研究 · V23 至 V61
 

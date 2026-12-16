@@ -76,7 +76,7 @@ def compile_solver(name,source,parent,flags=None):
     exe=BIN/(name+'.exe'); meta=BIN/(name+'.json')
     h=sha(source.read_bytes())
     cc=os.environ.get('CXX','g++')
-    spec=dict(name=name,source_sha=h,parent=parent,flags=flags,compiler=subprocess.check_output([cc,'--version']).decode().splitlines()[0])
+    spec=dict(name=name,source_sha=h,parent=list(parent),flags=list(flags),compiler=subprocess.check_output([cc,'--version']).decode().splitlines()[0])
     if meta.is_file() and exe.is_file() and json.loads(meta.read_text())==dict(spec,exe_sha=sha(exe.read_bytes())):return
     temp=exe.with_suffix('.next.exe')
     subprocess.run([cc,*flags,str(source),'-o',str(temp)],check=True,timeout=150)
