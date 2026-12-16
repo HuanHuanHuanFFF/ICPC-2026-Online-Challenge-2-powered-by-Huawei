@@ -2,6 +2,12 @@
 
 以下命令在私人仓库根目录执行，依赖 Python 3.11+、NumPy、MinGW GCC 13.1 或兼容的 C++23 编译器。时间敏感的求解器在不同调度与机器上会输出不同排列。精确数学检查只需 Python 标准库。
 
+## 最短路径
+
+只核对参考解时，运行 `python -B research/experiments/offline5h/bundle.py --regenerate`。此命令只生成合成输入，并逐项检查已存终局，**无需跑数小时搜索**。归档包括[输入、二进制与源码身份](findings/reference/manifest.json)、[各次最终任务序列](findings/reference/orders.txt)、[运行与分数](findings/reference/runs.csv)、[每图主实验最好解](findings/reference/best.jsonl)。序列首字段为 图名__版本__内部秒__种子，其后从 1 开始编号。阶段切片和搜索计数仍依赖原始轨迹，核对终局不能证明那些时钟数据。本轮 Python 为 3.14，NumPy 为 2.4.6；输入哈希变化先复核版本和换行。
+
+只核对归零反例时，按[指派压力](findings/affine.md)与[单异常压力](findings/sweep.md)中的步骤，普通复核无需任何云端凭据。若复建十张 Ultra 压力，还需要取得 Ultra 分支 `dad8551` 的 Git 对象。算法假设、具体比较和所有非官方数字的解释见[路线记录](ROUTES.md)。
+
 ## 数学和反例
 
 ~~~powershell
@@ -33,3 +39,37 @@ python -B "$r/analyze.py" --out "$w/analysis"
 - A 系列的 phase 0、1、2、3、4 分别为建解与救援、预热、主修复、末段专用搜索、返回修复。ProbePrice 为 0、1、2。原版 ProbePrice 的 trials 只在调试宏下计数，本轮不启用，判断工作量用 steps 和 loops。记录只在改进时产生，某一时点取已记录的最后一份最佳排列，不能由此恢复所有曾访问的状态。
 - 跑同一标签时只开一个控制器。Windows 子进程用低于正常的优先级；`--until` 接受带时区的 ISO 时间，避免新开来不及完成的试验。每 5 秒读系统繁忙比例、可用内存、D 盘空间。可向 `$w/ref.slots` 写 1 到上限的整数调低并发、0 暂停新发、−1 排空退出。恢复前移除自己设置的限流文件，再用同一命令，已有结果按原始输入、源码与二进制指纹校验后跳过。跨机器复现实验请使用新目录，勿复用旧二进制和部分结果。
 - 墙秒含启动与读入，cpu 为 Windows 进程内核加用户态时长；internal 使用原求解器的 clock()，不假设等于进程 CPU 秒。记录步骤和用量可识别提前退出。离线长轨不受正式 5 秒限制。每份运行另有父进程超时；正式候选另做 5 秒外限测试。
+
+## 诊断与实钟对照
+
+下列命令以已有 ref 为起点。时间带和测量版只能在相应二进制与运行环境中重放。首次运行 `reach.py` 自己生成新带，不尝试还原跨机时钟。判断重放成功要求时间带读取恰好用完、搜索计数、逐链摘要、最终随机状态与输出完全一致。fork 的分支采用独立局部随机态，两次走六步以内，结束恢复父状态；保留同带验证，实际程序不会读取探针结果。不同反事实不能视为独立正式得分。
+
+~~~powershell
+python -B "$r/rank.py" --make --fit
+python -B "$r/early.py" --limit 16
+python -B "$r/choice.py"
+python -B "$r/classes.py"
+python -B "$r/reach.py" --make --run --count 16
+python -B "$r/other_target.py" --run --tags short,other
+python -B "$r/profile_replay.py" --make --run
+python -B "$r/fork.py" --make --run
+python -B "$r/fork_report.py"
+python -B "$r/shadow.py" --make --run
+python -B "$r/cycle.py" --make --test 260 --count 64
+python -B "$r/archive.py" --diag --folder "$w/analysis"
+~~~
+
+每一项开关见 [ROUTES](ROUTES.md)，索引是 trial.py 内的 DEVSEED。额外 300 秒用 `python -B "$r/run.py" focus --slots 2`，完成后运行 `python -B "$r/archive.py" --ref --extra --folder "$w/analysis"`。逐份用官方本地评分器复核可运行 `python -B "$r/judge.py" ref focus`；它会跳过已核实且原记录 SHA 相同的条目。不可在同一标签内混用不同源文件。以下用本次开发配置。
+
+~~~powershell
+python -B "$r/trial.py" r1dev --make R1 --names R1_0,R1_1,R1_2,R1_3,R1_4
+python -B "$r/trial.py" r2dev --make R2 --names R2_0,R2_1,R2_2,R2_3,R2_4,R2_5 --time 1.9 --indices 2,3
+python -B "$r/trial.py" r4dev --make R4 --names R4_0,R4_1,R4_2,R4_3,R4_4,R4_5,R4_6 --time 1.8 --indices 4,5
+python -B "$r/trial.py" r6dev --make R6 --names R6_0,R6_1,R6_2,R6_3,R6_4,R6_5,R6_6 --start 16 --time 2.1
+python -B "$r/trial.py" r6full --names R6_0,R6_3,R6_5,R6_6 --start 32 --count 32 --indices 6,7 --time 4.52
+python -B "$r/trial.py" r8dev --make R8 --names R8_0,R8_1,R8_2,R8_3,R8_4,R8_5 --start 16 --time 2.1 --indices 2,3
+python -B "$r/trial.py" r9full --make R9 --names R9_0,R9_1,R9_2,R9_3 --start 32 --count 32 --indices 4,5 --time 4.52
+python -B "$r/archive.py" --labels default --folder "$w/analysis"
+python -B "$r/release.py" AL262 A299 V202 V202.1 --run v202ordinary --mode dev --start 48 --count 16
+python -B "$r/repeat.py" --run --slots 3
+~~~

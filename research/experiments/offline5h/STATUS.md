@@ -4,7 +4,9 @@
 
 ## 执行中
 
-第一阶段正在做同图多时限配对及轨迹分解，首个定理见[接缝锁定](findings/locks.md)。[实验设计](DESIGN.md) · [路线决策](ROUTES.md) · [公开资料与预测](SOURCES.md) · [复现步骤](REPRODUCE.md)。原始工件留在仓库根目录的 `build/cf2291/offline5h`。没有最优性证明的结果均称为参考解。
+[两小时复盘](H2.md)汇总了 64 图 × 三程序、1,536 份终局和原时钟重放。取[参考解](findings/reference/best.jsonl)或检查结果，先看[复现步骤](REPRODUCE.md)。[实验设计](DESIGN.md) · [路线决策](ROUTES.md) · [公开资料与预测](SOURCES.md)。原始工件留在仓库根目录的 `build/cf2291/offline5h`。没有最优性证明的结果均称为参考解。
+
+第二阶段主攻[有序循环移位](findings/ordered.md)与早期修复，另有 32 图的独立 100 秒重复试验和官方本地评分器复算。上一阶段的常规提分改法未能稳定通过复测。
 
 **16:14 优先交接**　[单异常费用与 V202、V202.1](findings/sweep.md) 解决了[前一批 V200](findings/affine.md)的单任务偏价反例。新候选各过 47 张定向压力及边界图，未证明普遍可行或普通提分。B 跨路线测试见[交接](TO_DOT.md)。
 

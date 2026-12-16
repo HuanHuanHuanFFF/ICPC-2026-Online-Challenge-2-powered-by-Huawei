@@ -173,7 +173,7 @@ def execute(label,jobs,cap,cutoff=None,trace=True,extra=None,timeout=None):
     print('DONE',label,now(),round(time.monotonic()-t0,1),flush=True)
 if __name__=='__main__':
     p=argparse.ArgumentParser()
-    p.add_argument('mode',choices=['test','ref','pressure','deep','focus'])
+    p.add_argument('mode',choices=['test','ref','pressure','deep','focus','repeat100'])
     p.add_argument('--slots',type=int,default=5)
     p.add_argument('--until',help='UTC ISO 8601 with explicit timezone')
     p.add_argument('--count',type=int,default=64)
@@ -188,4 +188,7 @@ if __name__=='__main__':
     if opt.mode=='focus':
         cases=[list(spec('dev'))[i][0] for i in [1,3,6,9,11,13]]
         jobs=[(BASE[(j+i)%3],f,300,SEED[8]) for i,f in enumerate(cases) for j in range(3)]
+    if opt.mode=='repeat100':
+        jobs=[(v,f,100,153170119629) for f,*_ in list(spec('dev'))[:opt.count] for v in BASE]
+        random.Random(260092).shuffle(jobs)
     execute(opt.mode,jobs,opt.slots,dt.datetime.fromisoformat(opt.until).timestamp() if opt.until else None,not raw)
