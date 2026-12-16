@@ -1,0 +1,10 @@
+CPU slot starts UTC 2026-12-16T14:03:30+00:00 to 2026-12-16T21:03:30+00:00 cut at 2026-12-16T21:03:42.594272+00:00
+Completed rows only; same process, concurrent work, failed calls and waits may overlap. No exact model active seconds or allowance telemetry.
+team,gate,jobs,nonzero,wall_s,rusage_raw_s,rusage_corrected_rows_s,pre_fix_rows,wait_sum_s,wait_median_s,wait_max_s,load_avg_sample,max_rss_kib
+Host sample UTC 2026-12-16T21:03:42.594272+00:00 load (0.001953125, 0.0458984375, 0.06884765625) affinity [0, 1, 2, 3, 4, 5, 6, 7, 8]
+Kernel memory sample MemTotal:       10206448 kB MemFree:         8055004 kB MemAvailable:    8369204 kB
+Disk bytes available 5920116736
+
+Observed elapsed slot intervals, clipped at the window and de-overlapped, UTC 2026-12-16T14:03:30+00:00 to 2026-12-16T21:03:30+00:00
+Only completed rows present at capture (including failures); reconstruction=start UTC + wait + elapsed; some rows lost on disconnect. Excludes shell-only work and all model activity. Uncovered duration is not model time or idle time. Intervals and different rows may overlap. Malformed rows: 0
+lane,wait_union_s,build_union_s,run_or_short_union_s,any_exec_union_s,wait_without_exec_s,exec_without_wait_s,exec_and_wait_s,neither_s,at_least_2_eval_s,at_least_3_eval_s
