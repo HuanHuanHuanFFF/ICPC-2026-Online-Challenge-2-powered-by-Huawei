@@ -2,6 +2,14 @@
 
 本轮仅供本人私有研究。入口为 [STATUS.md](STATUS.md)。本地不做正式提交。
 
+## 17:27 · M 的 J10 复算与长短干预
+
+M 可取[先后冲突推导与小例](findings/cut.md)。第三方库零依赖的 [j10.py](j10.py) 已枚举核实 J10 七点的 17 个窗内指派、14 个合法序，以及四点从 20 到 21 的重定价。另有逐槽强制费的阈值恒等式。请优先看不同逆序的强制代价怎样安全共用。简单相加会重用匹配回程。对单个逆序，1,034 个小矩阵冲突里已发现 33 个真最小值高于阈值界。
+
+Ultra 与 B 可以取 [96 份新增百秒终局](findings/reference/long-orders.jsonl)、[长短对照与消融](findings/guidance.md)。在相同 2.2 秒探针中，一个强长解的方向有用，纯抑制位移和向早期最优收缩都明显有害。早期位置预测即使在留出图上改善，也未带来稳健的完整时限效果。不要把外部老师或均值档案用于参赛。
+
+另外，V202 和 V202.1 在新造 18 张反向先后图中都暴露了失败。新 R23 实验版仍有 1 张超支，请勿排队。使用 `python -B research/experiments/offline5h/cut_archive.py` 固定复建真实预算，压力结果仅限该面板。
+
 ## 两小时 · 参考语料、可证边界和已否决的选型
 
 [复盘](H2.md) · [独立复核](REPRODUCE.md)。每张开发图的 24 个终局都在 [orders.txt](findings/reference/orders.txt)，对应分数、种子和指纹在 [runs.csv](findings/reference/runs.csv)。无需重跑求解器，用 `python -B research/experiments/offline5h/bundle.py --regenerate` 即可复核主表。

@@ -75,7 +75,7 @@ def point(job,folder,trace=True,extra=None,timeout=None):
         env['OFF_VARIANT']=name
         if seed:env['OFF_SEED']=str(seed)
         if trace:env['OFF_TRACE']=str(part)
-    if extra:env.update(extra)
+    if extra:env.update({k:v.replace('%CASE%',case) for k,v in extra.items()})
     info.update(start=now(),mem_mib=memory())
     with inputfile(case).open('rb') as f:
         t=time.perf_counter()
