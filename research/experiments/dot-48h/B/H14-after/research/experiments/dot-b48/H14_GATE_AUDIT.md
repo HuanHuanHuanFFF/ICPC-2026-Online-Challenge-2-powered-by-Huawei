@@ -1,0 +1,9 @@
+# H14 empty-slot historical gate audit (private offers, not selections)
+
+No new experiment. Treat official feedback as validation of whether a **whole release** deserved a diagnostic trial, not a clean ablation or evidence about official input identities. Root checks submission ledger and schedules; not a direction to take or repeat a slot.
+
+1. **SmithBands**, previously stopped by tie/coverage-only and stronger successor priority. Exact SHA a6cb8ae9179868fa3a275ce4e73409b4562ced36f1d13a1100d5fa1976f5715f, source candidates/B48-D175SmithBands-Compact.cpp. 61,796 LF/61,849 CRLF, 6/6 dual scorer, CPU 4.433576s/RSS31,784KiB. Four large known optimum results unchanged but certified in .046–.151s. This tests whether narrow fast certification has enough whole-release utility. B ledger unsubmitted; no lock262/264 proof. SmithStrata omitted as much less informative subtype.
+2. **GlobalGeometry**, held because eight held cases aggregate −.147. Exact SHA f766e7d158f2419da1521e54c8ff6a45eaac1635028b174652237156899e6b0d, source candidates/B48-GlobalGeometry-Compact.cpp, 59,221 bytes. Whole-release 6/6 dual scorer, CPU 4.433986s /31,776KiB. It tests rejection based on a small held negative despite distinct exact 3-cut representation. B ledger unsubmitted; stricter locks unknown.
+3. **TwoEpoch**, held after mixed group signs (+.194 then −.163). Exact SHA 3ae8f4aaa55609a51531ae163c4e3ab6303271c6e1c4f9153e7921ec35c8cb29, source candidates/B48-D175TwoEpoch-Compact.cpp, 54,907 bytes. Recorded 6/6 dual scorer, CPU about 4.435s, exact release RSS not independently re-identified for this audit. Tests skepticism toward small hold-set reversals. B ledger unsubmitted; newer locks unknown, low priority until old exact resource row is positively identified.
+
+Known failures LockAuction, LockAuctionPairMicro, NeutralLockPortfolio, AreaMixedPortfolio and stand-alone SparseCash are not offers. AreaStarLate already #402417923; no repeat.
