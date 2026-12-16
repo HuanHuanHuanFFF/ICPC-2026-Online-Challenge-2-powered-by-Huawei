@@ -188,6 +188,8 @@
 |[V201.1](solvers/CF2291A-Offline-MovingCalendar-Codex-V201.1.cpp)|Offline|MovingCalendar|Codex|—|
 |[V202](solvers/CF2291A-Offline-MovingQuay-Codex-V202.cpp)|Offline|MovingQuay|Codex|—|
 |[V202.1](solvers/CF2291A-Offline-MovingCalendar-Codex-V202.1.cpp)|Offline|MovingCalendar|Codex|—|
+|[V203](solvers/CF2291A-Offline-RankQuay-Codex-V203.cpp)|Offline|RankQuay|Codex|—|
+|[V203.1](solvers/CF2291A-Offline-RankCalendar-Codex-V203.1.cpp)|Offline|RankCalendar|Codex|—|
 
 ## 四路研究 · V23 至 V61
 

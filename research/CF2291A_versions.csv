@@ -274,3 +274,5 @@ V201,Offline,MovingQuay,Codex,CF2291A-Offline-MovingQuay-Codex-V201.cpp,CF2291A_
 V201.1,Offline,MovingCalendar,Codex,CF2291A-Offline-MovingCalendar-Codex-V201.1.cpp,CF2291A_v201_1.cpp,bc9c3861ecc4638084cbc634bec70f826848af6260c52e28bb008529c3486ed4
 V202,Offline,MovingQuay,Codex,CF2291A-Offline-MovingQuay-Codex-V202.cpp,CF2291A_v202.cpp,7e2672250f1fca3eaeccc2588048ed17bf17210ff1fc4cac202a79e08516a673
 V202.1,Offline,MovingCalendar,Codex,CF2291A-Offline-MovingCalendar-Codex-V202.1.cpp,CF2291A_v202_1.cpp,6eaa3976b661b429d4dde8ae1a9bb4a7635700819d2f6689acce6419f51c739a
+V203,Offline,RankQuay,Codex,CF2291A-Offline-RankQuay-Codex-V203.cpp,CF2291A_v203.cpp,97b38a1ade09c7375691a6848f7f4fc7c1f184141371ff4740c2bc6927e5c090
+V203.1,Offline,RankCalendar,Codex,CF2291A-Offline-RankCalendar-Codex-V203.1.cpp,CF2291A_v203_1.cpp,9dafa8890bde14996de1a1c7b5bb856dd0d799ae212fd968359b3448285c7448

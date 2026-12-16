@@ -27,13 +27,19 @@ def rerate(label,until=None,limit=None):
                 assert old['input']==r['input_sha'] and old['row']==sha(p) and old['judge_source']==sig
                 cnt['cached']+=1
                 continue
+            # For a pressured desktop do not compete for memory with foreground work.
+            while memory()<1100:
+                if until and time.time()+45>until:
+                    print(label,'memory stop',dict(cnt),flush=True)
+                    return
+                time.sleep(5)
             assert sha(inp)==r['input_sha']
             order=r.get('order',[])
             out.write_bytes((' '.join(map(str,order))+'\n').encode())
             t=time.perf_counter()
             proc=subprocess.Popen([str(scorer),str(inp),str(out)],stdout=subprocess.PIPE,stderr=subprocess.PIPE,
                                 creationflags=(subprocess.IDLE_PRIORITY_CLASS|subprocess.CREATE_NO_WINDOW) if WIN else 0)
-            try:o,e=proc.communicate(timeout=16)
+            try:o,e=proc.communicate(timeout=40)
             except subprocess.TimeoutExpired:proc.kill();proc.communicate();raise
             wall=time.perf_counter()-t
             cpu,rss=telemetry(proc)

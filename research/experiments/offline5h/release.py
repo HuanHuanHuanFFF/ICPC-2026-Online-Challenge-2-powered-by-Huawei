@@ -6,7 +6,8 @@ sys.path.insert(0,str(HERE.parent/'core13'))
 import pack
 RELEASES={'V200':('AL262','AffineQuay'),'V200.1':('A299','AffineCalendar'),
           'V201':('AL262','MovingQuay'),'V201.1':('A299','MovingCalendar'),
-          'V202':('AL262','MovingQuay'),'V202.1':('A299','MovingCalendar')}
+          'V202':('AL262','MovingQuay'),'V202.1':('A299','MovingCalendar'),
+          'V203':('AL262','RankQuay'),'V203.1':('A299','RankCalendar')}
 SOLVERS=HERE.parents[1]/'solvers'
 def filename(version):
     return SOLVERS/f'CF2291A-Offline-{RELEASES[version][1]}-Codex-{version}.cpp'
@@ -15,6 +16,9 @@ def add_affine(s):
     return one(s,'if(!feasible){cur=cheap;tiled(LIMIT*.8);}',
                  'if(!feasible)Affine::solve(LIMIT*.32);if(!feasible){cur=cheap;tiled(LIMIT*.8);}')
 def production(version):
+    if version in ('V203','V203.1'):
+        import steps_release
+        return steps_release.source('V202'+version[4:])
     s=build.original(RELEASES[version][0]).read_text()
     if version in ('V201','V201.1','V202','V202.1'):
         from sweep import sweep_code
@@ -31,8 +35,8 @@ def production(version):
     return s.encode()
 def expanded(src):
     return subprocess.check_output(['g++','-std=gnu++23','-x','c++','-E','-P','-DNDEBUG','-'],input=src,timeout=60)
-def short(src):
-    blob=pack.shorten(src,compact=True,limit=65100)
+def short(src,single=False):
+    blob=pack.shorten(src,compact=True,limit=65100,single=single)
     assert len(blob)+blob.count(b'\n')<=65535 and blob.isascii()
     a=expanded(src);b=expanded(blob)
     if a!=b:
@@ -42,7 +46,7 @@ def short(src):
     return blob
 def materialize(version,write=False,asm=False):
     parent,_=RELEASES[version]
-    source=production(version);data=short(source)
+    source=production(version);data=short(source,single=version in ('V203','V203.1'))
     print(version,'source',len(source),'lf',len(data),'crlf',len(data)+data.count(b'\n'),build.sha(data),flush=True)
     if asm:
         x=pack.assembly(source,'-O2');y=pack.assembly(data,'-O2')
@@ -56,9 +60,13 @@ def materialize(version,write=False,asm=False):
 def release_cases(count=2):
     return ['n48']+[name for name,*_ in case_specs(count)]+[name for name,*_ in spec('smoke')]
 def validate(label,versions,count,slots,until,mode,start):
-    if mode=='compound':
+    if mode in ('compound','extended'):
         from regress import CPP,PY
         cases=[case.replace('aff','one') for case,*_ in case_specs(count)]+release_cases(count)+list(CPP)+list(PY)
+        if mode=='extended':
+            import tree_cases,cut_archive,last_cut
+            cases+=cut_archive.rebuild()+[x['case'] for x in tree_cases.remake()+last_cut.restore('strict')+last_cut.restore('guard')]
+            assert len(cases)==len(set(cases))==116
     elif mode=='qa':cases=release_cases(count)
     else:cases=[f for f,*_ in list(spec(mode))[start:start+count]]
     tasks=[]

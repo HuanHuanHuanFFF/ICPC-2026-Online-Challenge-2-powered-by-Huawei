@@ -73,3 +73,78 @@ python -B "$r/archive.py" --labels default --folder "$w/analysis"
 python -B "$r/release.py" AL262 A299 V202 V202.1 --run v202ordinary --mode dev --start 48 --count 16
 python -B "$r/repeat.py" --run --slots 3
 ~~~
+
+## 第二阶段
+
+以下同样在仓库根目录，沿用上文的 `$r` 和 `$w`。第一组依赖已完整生成的 ref、focus 与开发图。核心参考表仍可按最短路径复核。追加百秒组若省略 `--count 32` 会多跑一倍。
+
+~~~powershell
+python -B "$r/run.py" repeat100 --count 32 --slots 3
+python -B "$r/verify.py" repeat100 --events
+python -B "$r/judge.py" ref focus repeat100
+python -B "$r/repeat_long.py" --save "$w/analysis/repeated.csv"
+python -B "$r/crossing.py" --folder "$w/analysis"
+python -B "$r/horizon.py" --run --slots 4 --save "$w/analysis/far900.csv"
+~~~
+
+R14–R22 的父本、机理与停止条件在[路线记录](ROUTES.md)，实际原始分差在[配对表](findings/stage2/trials/effects.csv)。R15、R15B、R16、R18 都有依赖其他运行结果的专用诊断，须先有 ref，不可传入单文件。R21 须先按上文建立相同时钟带。后台对外部耗时设了截止保护，复现时以本机当前时间给出的未来时间替代。推荐分别启动，避免并发抢占。
+
+~~~powershell
+$stop=(Get-Date).ToUniversalTime().AddHours(4).ToString("o")
+python -B "$r/glide.py" --make --run
+python -B "$r/glide_more.py" 3 $stop
+python -B "$r/glide.py" --run --label r14full --names R14B_0,R14B_1,R14B_2 --time 4.52 --start 32 --count 32 --indices 4,5,6
+python -B "$r/oracle_guidance.py" --make --run
+python -B "$r/guide_mean.py" --make --run
+python -B "$r/calibration.py" --make --count 64
+python -B "$r/cal_hint.py" --make --run
+python -B "$r/motion.py" --make --run
+python -B "$r/moments.py"
+python -B "$r/rank_transfer.py" --make --run
+python -B "$r/priced.py" --make --run
+python -B "$r/priced.py" --run --label r19full --time 4.52 --start 0 --count 32 --indices 4,5 --modes 0,3,5,8
+python -B "$r/thermo.py" --make --run
+python -B "$r/thermo.py" --run --label r20full --time 4.52 --start 16 --count 32 --indices 2,5 --modes 0,4,5
+python -B "$r/perf.py" --make --run
+python -B "$r/contact.py" --make --run
+python -B "$r/contact.py" --run --start 0 --count 32 --indices 0,3 --time 4.52 --label r22full --modes 0,1,2,6
+~~~
+
+## V203 系列
+
+只验证数学反例时运行 [gap_check.py](gap_check.py) 与 [j10.py](j10.py)，只需 Python 标准库。以下先重建 116 张输入和已归档排列，无须重新求解。重新生成旧十张回归图需要前文的 Ultra Git 对象和 C++ 工具链。重建 n48 需要 B 快照。每张的预算取自已存合法序，切勿用当前机器定时重跑的结果换掉硬预算。
+
+~~~powershell
+python -B "$r/gap_check.py"
+python -B "$r/j10.py"
+python -B "$r/cases.py" smoke
+python -B "$r/affine_archive.py"
+python -B "$r/sweep_archive.py"
+python -B "$r/regress.py" --generate
+python -B "$r/cut_archive.py"
+python -B "$r/tree_cases.py"
+python -B "$r/last_cut.py" strict
+python -B "$r/last_cut.py" guard
+python -B "$r/publish.py" --name pressure
+~~~
+
+校验压缩前后两种编译结果及实际重新运行。参数 `--mode extended` 需要上述输入，保留默认 count=2。默认从已登记字节重建，若本地原件同名且不同则停止。
+
+~~~powershell
+python -B "$r/release.py" V203 V203.1 --asm --run verifyRank --mode extended --slots 2
+python -B "$r/judge.py" verifyRank
+python -B "$r/release.py" V203 V203.1 V202 V202.1 AL262 A299 --run devRank --mode dev --start 48 --count 16
+~~~
+
+需要比较求界方式时，先生成诊断源码再逐步运行。R26 的长复核只跑了 R25B 生成时花费超过 .25 秒的实例，选择口径见 [stairs.py](stairs.py) 与[证书记录](findings/cut/generalization.jsonl)。最后一项三分实验读上一步的长复核结果。未使用未来时刻的外部 CF 数据。
+
+~~~powershell
+python -B "$r/conflict.py" --make --small 360
+python -B "$r/long_cut.py" --seconds 40
+python -B "$r/rankprice.py" --make --scan --small 500
+python -B "$r/ranktree.py" --make --scan --small 700
+python -B "$r/ranktree.py" --scan --sec 40
+python -B "$r/stairs.py" --make --scan --small 550
+python -B "$r/stairs.py" --scan --rare --styles 2 --sec 32
+python -B "$r/trident.py" --make --scan --small 450
+~~~
