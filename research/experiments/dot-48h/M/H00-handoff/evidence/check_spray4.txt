@@ -1,0 +1,11 @@
+Wed Dec 16 06:18:14 UTC 2026
+134e16e171a94f6216c2fe8f41edf85bc7e4728221308c064925d291491fdde9  live/oracles/check_spray4.py
+ce9418caf871e1c5b79d0e9e3a2031c86647e1fcbfef9c0a88d2032b01a15cec  live/oracles/score_cert.py
+7d4fba2ec9f333d21516659fafd31c98efde91687616b961b3cd6084b2682449  live/evidence/profile_quotient_spray.txt
+synthetic=spray n=500 m=1200 unique_witness=1 root=tight d=4 dag_window_budget=PASS
+deleted [(272, 273), (273, 274), (454, 455), (472, 473)] added [(272, 274), (454, 473), (472, 273), (500, 455)]
+root Amount(h=72699694, cost=15134878148426, risk=25322) witness Amount(h=72656430, cost=15074075635203, risk=25676)
+inverted_pairs 731 fee_saved_parts 31503190608 29299322615 fee_saved 60802513223 delta_H -43264 delta_T 354
+witness_gain 0.091888062063 0.091888062064
+PASS (witness only; lower-radius exclusion requires complete W4 replay)
+cpu=0.184273s sys=0.012482s wall=0.197263s rss=10752KiB exit=0
