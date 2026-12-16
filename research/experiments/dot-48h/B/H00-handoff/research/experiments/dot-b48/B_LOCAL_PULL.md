@@ -1,0 +1,8 @@
+# B interim local-pull snapshot, independent of H14
+Verified deltas are separated from pending ideas. This is a private source/evidence selection, not a complete workspace. The H14 review has not been frozen by this snapshot.
+
+- ProbePrice: official preliminary 911.497/25 (#402397191), exact frozen submission source included. Historical high, **not** a safe final recommendation: supplied standalone n48 own input reproduces exact-budget failure (+403550). AreaPairs: official 911.422/25 (#402403024), meets C=B on n48 and passed scoped paired-family validation; no universal guarantee and not verified on both newer lock cases.
+- LockAuction (unsubmitted) exactly met budget on independent scoped lock262, but failed lock264 by +6470231147. NeutralLockPortfolio (unsubmitted) also met lock262 C=B; lock264 still +1780651233. Cross-team synthetic inputs/witnesses are not copied; log records outcomes. Do not submit these as verified final variants.
+- Pure crossed-fee determinant supports true 2/3-action budget barriers, but normal timed score runs did not show installs. Residual neutral SCC closure and position-cycle factorization evidence are included with limitations.
+- Two separately generated 4.43s overspent parent orders could be fused to exact C=B on lock264; this is an offline observation, not a 5s solver. Short (2.12s) donor portfolios failed that scoped case. Promising next step: create affordable diverse conditioned chain-route donors in one timed run, then apply the exact integer cycle mixer; no user witness as donor.
+- No new benchmark was initiated for this export. Maintain both active research and final-release eligibility as separate ledgers.
