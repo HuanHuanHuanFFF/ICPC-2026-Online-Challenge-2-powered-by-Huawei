@@ -7,7 +7,8 @@ import pack
 RELEASES={'V200':('AL262','AffineQuay'),'V200.1':('A299','AffineCalendar'),
           'V201':('AL262','MovingQuay'),'V201.1':('A299','MovingCalendar'),
           'V202':('AL262','MovingQuay'),'V202.1':('A299','MovingCalendar'),
-          'V203':('AL262','RankQuay'),'V203.1':('A299','RankCalendar')}
+          'V203':('AL262','RankQuay'),'V203.1':('A299','RankCalendar'),
+          'V204':('AL262','ThresholdQuay')}
 SOLVERS=HERE.parents[1]/'solvers'
 def filename(version):
     return SOLVERS/f'CF2291A-Offline-{RELEASES[version][1]}-Codex-{version}.cpp'
@@ -16,6 +17,9 @@ def add_affine(s):
     return one(s,'if(!feasible){cur=cheap;tiled(LIMIT*.8);}',
                  'if(!feasible)Affine::solve(LIMIT*.32);if(!feasible){cur=cheap;tiled(LIMIT*.8);}')
 def production(version):
+    if version=='V204':
+        import threshold
+        return threshold.patch(production('V203').decode()).encode()
     if version in ('V203','V203.1'):
         import steps_release
         return steps_release.source('V202'+version[4:])
@@ -46,7 +50,7 @@ def short(src,single=False):
     return blob
 def materialize(version,write=False,asm=False):
     parent,_=RELEASES[version]
-    source=production(version);data=short(source,single=version in ('V203','V203.1'))
+    source=production(version);data=short(source,single=version in ('V203','V203.1','V204'))
     print(version,'source',len(source),'lf',len(data),'crlf',len(data)+data.count(b'\n'),build.sha(data),flush=True)
     if asm:
         x=pack.assembly(source,'-O2');y=pack.assembly(data,'-O2')

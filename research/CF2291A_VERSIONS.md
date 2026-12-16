@@ -190,6 +190,7 @@
 |[V202.1](solvers/CF2291A-Offline-MovingCalendar-Codex-V202.1.cpp)|Offline|MovingCalendar|Codex|—|
 |[V203](solvers/CF2291A-Offline-RankQuay-Codex-V203.cpp)|Offline|RankQuay|Codex|—|
 |[V203.1](solvers/CF2291A-Offline-RankCalendar-Codex-V203.1.cpp)|Offline|RankCalendar|Codex|—|
+|[V204](solvers/CF2291A-Offline-ThresholdQuay-Codex-V204.cpp)|Offline|ThresholdQuay|Codex|—|
 
 ## 四路研究 · V23 至 V61
 

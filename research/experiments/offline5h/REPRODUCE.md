@@ -148,3 +148,35 @@ python -B "$r/stairs.py" --make --scan --small 550
 python -B "$r/stairs.py" --scan --rare --styles 2 --sec 32
 python -B "$r/trident.py" --make --scan --small 450
 ~~~
+
+## R27–R33 与 V204
+
+先有开发图和 ref。R31 只做诊断，读入的热身序不能传给候选。候选的同钟比较在仪器版本之间进行，正式字节的计时另算。下列命令分次执行，各自用新的输出目录或沿用同身份缓存。
+
+~~~powershell
+python -B "$r/group.py" --make --run
+python -B "$r/schedule.py" --make --run
+python -B "$r/schedule.py" --run --label r28full --modes 0,00,2,3 --start 0 --count 32 --time 4.52 --indices 0,5
+python -B "$r/exitpick.py" --make --run
+python -B "$r/exitpick.py" --run --label r29full --modes 0,1,8,10 --indices 4,7 --start 16 --count 32 --time 4.52
+python -B "$r/exitpick.py" --run --label r29confirm --modes 0,1,8,10 --indices 0,2,4,6 --start 48 --count 16 --time 4.52
+python -B "$r/arcprice.py" --make --run
+python -B "$r/exchange.py" --make --generate --run
+python -B "$r/diagnose.py" --confirm
+python -B "$r/parity.py"
+python -B "$r/threshold.py" --make --run
+python -B "$r/release.py" V204 --asm --run test204 --mode extended --slots 2
+~~~
+
+最后一行还需按 V203 小节重建所有压力。只复核数学结论时可跳到 `parity.py`，它不读其他运行结果。半权例可用 `python -B "$r/parity_search.py" --search 600 --lo 5` 和加 `--strong` 复找。两例搜索权重按减去 7 再乘 2 化简，在 p 恒定时只改常数和尺度。
+
+## 独立实钟验证
+
+本机已冻结五个程序。新目录中以下先检查编译对象，再按标签跑完。中断时保留本地结果和二进制，重复运行只补缺项。若有同标签不同编译哈希则停止，此时应换新的本地研究目录做复核。首次运行请为留出输入保留足够生成时间。计分器的 `--below` 指低于正常优先级，默认更低，空闲内存不足时暂停发新进程。
+
+~~~powershell
+python -B "$r/cases.py" hold shift
+python -B "$r/release.py" AL262 A299 V203 V203.1 V204
+python -B "$r/panel.py" --run --save --slots 3
+python -B "$r/judge.py" finalhold finalshift --below
+~~~

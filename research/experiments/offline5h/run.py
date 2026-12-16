@@ -87,6 +87,10 @@ def point(job,folder,trace=True,extra=None,timeout=None):
             info['timeout']=True
         wall=time.perf_counter()-t
         cpu,rss=telemetry(p)
+        if WIN:
+            a,b,c,d=[ct.c_uint64() for _ in range(4)]
+            if k32.GetProcessTimes(ct.c_void_p(int(p._handle)),ct.byref(a),ct.byref(b),ct.byref(c),ct.byref(d)):
+                info['os_lifetime']=(b.value-a.value)*1.e-7
     info.update(stop=now(),pid=p.pid,exit=p.returncode,wall=wall,cpu=cpu,peak_ws=rss)
     msg=err.decode(errors='replace').strip()
     stats=re.search(r'^OFF ([0-9.]+) (\d+) (\d+) (\d+) (\d+)$',msg,re.M)
@@ -142,9 +146,9 @@ def execute(label,jobs,cap,cutoff=None,trace=True,extra=None,timeout=None):
                 a,b=ticks()
                 util=100*(1-(a-tick[0])/(b-tick[1])) if b>tick[1] else -1
                 tick=a,b;last=t
-                if mem<750 or util>=78:
+                if mem<1500 or util>=76:
                     slots=max(1,slots-1);streak=0
-                elif mem>=1200 and util<64:
+                elif mem>=1950 and util<63:
                     streak+=1
                     if streak>=3: slots=min(cap,slots+1);streak=0
                 else:streak=0
@@ -158,7 +162,7 @@ def execute(label,jobs,cap,cutoff=None,trace=True,extra=None,timeout=None):
             if requested<0 or (cutoff and time.time()>=cutoff):
                 if queue:print('DRAIN',len(queue),now(),flush=True)
                 queue.clear()
-            while queue and len(running)<min(slots,requested) and mem>550:
+            while queue and len(running)<min(slots,requested) and mem>1000:
                 j=queue.pop()
                 if cutoff and time.time()+j[2]*1.25+6>cutoff:
                     print('DEFER',key(j),flush=True);continue

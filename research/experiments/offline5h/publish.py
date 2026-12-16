@@ -70,7 +70,7 @@ def ordinary(name):
         assert r['status']=='ok' and float(r['wall'])<5
         groups[r['case']][r['version'][:-4]]=float(r['score'])
     rows=[]
-    for v,b in [('V203','AL262'),('V203.1','A299'),('V203','V202'),('V203.1','V202.1'),('V203.1','V203'),('A299','AL262')]:
+    for v,b in [('V204','V203'),('V204','AL262'),('V204','V203.1'),('V203','AL262'),('V203.1','A299'),('V203','V202'),('V203.1','V202.1'),('V203.1','V203'),('A299','AL262')]:
         if any(v not in row or b not in row for row in groups.values()):continue
         parts=collections.defaultdict(list)
         for case,row in groups.items():parts[case.split('-')[0][:-1]].append(row[v]-row[b])

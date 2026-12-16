@@ -2,7 +2,7 @@
 from run import *
 import tempfile, collections
 JUDGED=WORK/'judged'
-def rerate(label,until=None,limit=None):
+def rerate(label,until=None,limit=None,below=False):
     scorer=WORK/'score.exe'
     source=WORK.parent/'files/local_scorer.cpp'
     sig='b667d71cbbe894311f16f688139922a632a0dd3aace1f9dc83758a8df46cd22e'
@@ -38,7 +38,7 @@ def rerate(label,until=None,limit=None):
             out.write_bytes((' '.join(map(str,order))+'\n').encode())
             t=time.perf_counter()
             proc=subprocess.Popen([str(scorer),str(inp),str(out)],stdout=subprocess.PIPE,stderr=subprocess.PIPE,
-                                creationflags=(subprocess.IDLE_PRIORITY_CLASS|subprocess.CREATE_NO_WINDOW) if WIN else 0)
+                                creationflags=PRIO if below else (subprocess.IDLE_PRIORITY_CLASS|subprocess.CREATE_NO_WINDOW) if WIN else 0)
             try:o,e=proc.communicate(timeout=40)
             except subprocess.TimeoutExpired:proc.kill();proc.communicate();raise
             wall=time.perf_counter()-t
@@ -57,5 +57,6 @@ if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('labels',nargs='+')
     p.add_argument('--until');p.add_argument('--limit',type=int)
+    p.add_argument('--below',action='store_true',help='Use BelowNormal for a dedicated scorer lane instead of Idle')
     opt=p.parse_args()
-    for label in opt.labels:rerate(label,dt.datetime.fromisoformat(opt.until).timestamp() if opt.until else None,opt.limit)
+    for label in opt.labels:rerate(label,dt.datetime.fromisoformat(opt.until).timestamp() if opt.until else None,opt.limit,opt.below)

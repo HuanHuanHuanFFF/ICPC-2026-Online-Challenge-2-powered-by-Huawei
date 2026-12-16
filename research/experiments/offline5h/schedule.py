@@ -32,7 +32,7 @@ void chained(double end){Stage::setup();''')
     t=t.replace('progress=(now-start)/(end-start);','progress=Stage::at((now-start)/(end-start));')
     t=one(t,'Flux::capture(progress);','if(!Stage::duration||Stage::resetDone)Flux::capture(progress);')
     return add_mode(t,'Stage')
-def register():aliases('R28',body(),range(12))
+def register():aliases('R28',body(),[*range(12),'00'])
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--make',action='store_true');p.add_argument('--run',action='store_true')
     p.add_argument('--start',type=int,default=48);p.add_argument('--count',type=int,default=16)
