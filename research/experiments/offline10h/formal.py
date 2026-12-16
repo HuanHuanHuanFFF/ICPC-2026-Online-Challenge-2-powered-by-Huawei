@@ -103,6 +103,9 @@ def sealed(label,vs,seeds,setup,p):
         tasks=jobs(label,vs,seeds,p.shuffle)
         print('manifest',len(tasks),sha(E/(label+'-plan.csv')))
         if p.run:execute(label,tasks,cap=1,hard=True,until=time.time()+8600)
+    if p.run and len(list(prefix_group(label).glob('*.json'))) < len(tasks):
+        print('checkpoint incomplete, resume with same --run')
+        return
     if p.run or p.report:
         import formal_report
         formal_report.summarize(label,vs)

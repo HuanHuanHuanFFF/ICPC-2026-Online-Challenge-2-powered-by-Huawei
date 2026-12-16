@@ -183,3 +183,48 @@ python -B "$d/audit_time.py"
 以上复现入口均不接触正式提交页面。固定时钟重放、外部老师、同一条路径末尾的即时抬分、异种子全程序计时四种证据分开解释。[完整干预记录](interventions.md)。
 
 H3 收尾增加[最小宽度的复查](windows.md)与跨四个候选的验证。执行 python -B "$d/frozen.py" --asm 核对已登记的源哈希、展开标记、汇编及 15+164+6 个回执。这些开发批次和 E1 的配置不同，只有 E1 要在所有本轮重任务退出之后单工人顺序执行。
+
+## H3 后首批
+
+[E1](E1.md)有独立计时、官方本地评分器和独立验算三层。以下为其它研究，按可用资源分别启动。带 --run 的过程与 E1 互斥。旧根类核验需要 H3 已有的 front2、上轮完整本地轨迹和图；[定理小例](evidence/law-tests.csv)不需要这些原始轨迹。
+
+~~~powershell
+python -B "$d/law_tests.py"
+python -B "$d/area_probe.py"
+python -B "$d/excursion.py" --make --late --terminal
+python -B "$d/triad.py" --make --test --suite front2 --dev 0 --label t36front0
+python -B "$d/triad.py" --suite front2 --dev 1,2,3 --label t36front
+python -B "$d/triad.py" --suite late --label t36late
+python -B "$d/triad.py" --suite short5 --label t36short
+python -B "$d/seam_swap.py" --make --audit --run --dev 0 --seconds .45 --label t37v --variants 0,2,3,7
+python -B "$d/seam_swap.py" --make --run
+python -B "$d/phase.py" --make --run
+python -B "$d/phase.py" --run --dev 0,2,3 --slots 2 --seconds 4.52 --label t38b --variants 0,1,2,7,10,12
+python -B "$d/rich.py" --make --run --slots 1
+python -B "$d/chords.py" --make --test --suite front2 --label t45front
+python -B "$d/chords.py" --suite short5 --label t45short
+python -B "$d/chords.py" --suite late --label t45late
+python -B "$d/chord_compare.py"
+python -B "$d/woven_check.py"
+python -B "$d/weave.py" --make --test --suites front2,late,short5
+python -B "$d/unwindowed.py"
+~~~
+
+预算路线的 12 份新增压力按两批价格证书构造。原始表元等价核对另需旧 30 张边界输入。单文件原件已经在仓库中，发布器只比较，已有文件字节不同时会报错。
+
+~~~powershell
+python -B "$d/factored_test.py" --check --generate
+python -B "$d/factored_test.py" --replay
+python -B "$d/more_locks.py" --cap 160
+python -B "$d/more_locks.py" --cap 160 --replay
+python -B "$d/publish.py" V211 --asm
+python -B "$d/refit.py"
+python -B "$d/publish.py" V213 --asm
+python -B "$d/check.py" --versions V211 --suite smoke --label smoke211 --judge
+python -B "$d/check.py" --versions V211 --suite boundary --label edge211 --judge
+python -B "$d/check.py" --versions V211 --suite pressure --label pressure211 --judge
+python -B "$d/guard_test.py" --label t42guard --groups new,extra
+python -B "$d/guard_test.py" --label g213 --versions V213 --groups new,extra,edge,smoke
+python -B "$d/check.py" --versions V213 --suite pressure --label pressure213 --judge
+python -B "$d/acceptance.py"
+~~~

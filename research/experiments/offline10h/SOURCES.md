@@ -35,3 +35,28 @@
 - [区间调度与整流](https://algorithm.tamnd.com/k-machine-interval-scheduling/)、[加权区间选择讲义](https://people.csail.mit.edu/ghaffari/MPA19/Notes/MPA.pdf#page=86)。T34 把一件任务在旧锚点左右的伸展独立计价，并为每一侧加一个容量一的结点。网络只优化离线提名覆盖，不宣称最优提名等于最优得分。
 
 - 北京时间 06:02:17 只读[官方榜](https://codeforces.com/contest/2291/standings)及 [HuanF 公开记录](https://codeforces.com/api/contest.status?contestId=2291&handle=HuanF&from=1&count=3000)。仍为 CODING，HuanF 444 条记录、峰值 [911.834](https://codeforces.com/contest/2291/submission/402412795)，最新正分 [909.989](https://codeforces.com/contest/2291/submission/402518226)。[Wi1l_ 915.056](https://codeforces.com/contest/2291/submission/402511394) 与 [mahiro_zcy 915.028](https://codeforces.com/contest/2291/submission/402467497) 的公开耗时与内存差异不能裁定哪种数学方法得分。未执行正式提交。
+
+- [Karapetyan–Gutin 的广义旅行商邻域](https://arxiv.org/abs/1005.5525)、[Merlet 的最大加法矩阵乘积](https://arxiv.org/abs/math/0405452)、[在线 Viterbi 的汇合点](https://www.compbio.fmph.uniba.sk/papers/07sramekth.pdf)。T36 把可随接缝变化的小排列连到切口三角形，要求相邻两个局部改动之间存在固定任务；不采用独立同分布随机矩阵的一般收敛结论。预测若能消除原始转动的部分先后障碍，同时做三处局部修复会得到单步和单处都找不到的改进。
+
+
+- [分数信念传播与永久式](https://www.jmlr.org/papers/v14/chertkov13a.html)、[永久式的二次时间迭代](https://arxiv.org/abs/0908.1769)。T38 在端口指派上再引入真实时刻的局部一致性。普通永久式的 Bethe 误差界不能直接套到同时带时刻和路径图的模型。可检验的预测是，在相似的额外开销下，机会价与两端时刻是否相容应一起估计。T16 的单次修正并不是收敛后的精确边际。
+- [Filar 与 Krass 的 Hamilton 路与马尔可夫链](https://doi.org/10.1287/moor.19.1.223)、[Litvak 与 Ejov 的基本矩阵](https://ris.utwente.nl/ws/files/6784435/2009-XLitvakEjov.pdf)、[行列式与最长圈](https://doi.org/10.1137/070693898)。T39 采用无外加跳转、带首尾虚点的双随机矩阵，除了访问量方差，研究首次返回时间恰为 n+1 的概率能强制多少次序信息，以及如何加入题目非线性真分。已有随机矩阵判圈工作不等于本题新评分或可行性实验。
+- [区间交换和反对称反转矩阵](https://annals.math.princeton.edu/wp-content/uploads/annals-v176-n3-p05-p.pdf#page=13)，结合前面 Christie 的块交换距离。T40 要检查的联系是费用的反转交互秩等于后继换位长度，以及改变顺序费的跳跃面积。有关基数与秩的数学背景已有先例，不预设首创。任一先后顺序的结论都必须单独过 DAG、位置和原预算。
+
+
+- [Vieira 与 Budroni 的时间序列问题](https://arxiv.org/abs/2104.02467)、[Lawler 与 Limic 的环擦除背景](https://www.math.uchicago.edu/~lawler/srwbook.pdf)。T41 从齐次有限链的重复任务污染推导单次吸收精确时长的阈值。外部资料用于识别相邻数学问题，论文中更一般的任意输出串猜想没有被本项目证明。下面只对一个指定返回时长和受限的评分函数给出直接推导。
+
+
+- [非对称行列式点过程](https://proceedings.neurips.cc/paper_files/paper/2019/file/cae82d4350cc23aca7fc9ae38dab38ab-Paper.pdf)。T40 的单圈选择权使用非负主子式。某个非根尾点下一头取决于两个活动端点与其间全部关闭的标签，不能把单开关边际直接当作接缝概率。[逆阵与间隙推导](successor.md)另用共同内部区间做两端增量消元。
+
+
+- [反馈弧排序与平衡三圈的可线性化条件](https://www.opt.math.tugraz.at/~cela/papers/linqapRevised.pdf)。如[上一轮仿射说明](../offline5h/findings/affine.md)，这里有已知部分先后，必须在未定向图上的所有圈检查方向差。T42 只改变独立列费表的表示和寻找冲突核的次序，不把三圈条件用于不完全图。
+
+
+- [有向欧拉图的转向代价](https://unige.iris.cineca.it/retrieve/e268c4cb-c777-a6b7-e053-3a05fe0adea1/PaperTurns.pdf#page=11)与[欧拉游走背景](https://iuuk.mff.cuni.cz/~andrew/VKKI.pdf)。T44 每个二进制选择是固定的两条弧交换后继，所有开关端口互异。现实多项切口的邻接代价不一定按开关可加，故将连通性精确优化与圈内的有向接缝报价拆开，检验两者的上界和可行解能否闭合。
+
+
+- [Congram 等在单机调度中的组合动态搜索](https://www.imada.sdu.dk/~marco/Teaching/Fall2007/DM87/Files/Congram2002.pdf)。T46 仅在已证可线性化的普通任务核心中考虑互不重叠的相邻换位，允许异常任务出现在这两件之间并与普通任务共同重新排位。需要通过原先后和原费用复核。
+
+
+- T47–48 把 k 切换序和旧路径前缀向量放在一起。[de Berg 等](https://arxiv.org/abs/1607.02725)按切口的交互图加速普通 TSP 的 k-opt，[Bonnet 等](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESA.2019.23)研究有界度图，[LKH-AMZ 的公开实现](https://www.math.uwaterloo.ca/tsp/amz/code.html)处理分区和先后要求。这里有稠密有向分值，还有按换序产生的费用耦合及硬预算。先验证哪一类任意维度的多切费用可按后继弧直接相加，再对 5 切剩余形态做区间上界。[非交叉划分与零亏格置换的背景](https://www.kurims.kyoto-u.ac.jp/EMIS/journals/JACO/Volume8_2/w4n9075222r235v1.fulltext.pdf#page=5)中的圈在自然顺序上前进一位，本轮先从星臂逆阵推导对前缀面积恒等的充要条件。

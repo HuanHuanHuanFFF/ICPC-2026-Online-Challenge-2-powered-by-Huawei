@@ -73,7 +73,10 @@ def execute(label,jobs,cap=2,until=None,extra=None,hard=False):
             if target<0 or time.time()>=until:
                 if queue:print('DRAIN',len(queue),now(),flush=True)
                 queue.clear()
-            while queue and len(active)<min(slots,target) and mem>2400 and util<90:
+            # The production panel uses a single child. Keep over 1.6 GiB free even
+            # for a child at the full 256 MiB limit. Leave larger batches conservative.
+            floor=1920 if hard and cap==1 and util<50 else 2400
+            while queue and len(active)<min(slots,target) and mem>floor and util<90:
                 j=queue.pop()
                 if time.time()+j[2]*1.25+6>until:print('DEFER',len(queue)+1,now());queue.clear();break
                 future=pool.submit(run.point,j,folder,False,extra,(5. if hard else None))
