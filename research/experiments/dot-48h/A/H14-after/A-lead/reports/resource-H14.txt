@@ -1,0 +1,30 @@
+CPU slot starts UTC 2026-12-16T00:03:30+00:00 to 2026-12-16T07:03:30+00:00 cut at 2026-12-16T07:03:39.944321+00:00
+Completed rows only; same process, concurrent work, failed calls and waits may overlap. No exact model active seconds or allowance telemetry.
+team,gate,jobs,nonzero,wall_s,rusage_raw_s,rusage_corrected_rows_s,pre_fix_rows,wait_sum_s,wait_median_s,wait_max_s,load_avg_sample,max_rss_kib
+A-blank,build,239,4,2606.6,2599.7,2599.7,0,600.7,0.0,27.12,3.33,395660
+A-blank,run,555,3,4899.1,4880.5,4880.5,0,733.0,0.0,24.31,3.38,209524
+A-blank,short,190,2,3456.2,3443.5,3443.5,0,218.9,0.0,23.15,3.56,56772
+A-incumbent,build,441,10,4037.7,4061.2,4061.2,0,1461.5,0.0,35.45,3.44,522716
+A-incumbent,run,1764,7,9718.1,9693.2,9693.2,0,1435.7,0.0,19.71,3.4,61224
+A-incumbent,short,92,0,1388.9,1383.6,1383.6,0,202.9,0.0,33.16,3.44,50180
+A-lead,build,227,10,1778.1,1773.0,1773.0,0,785.9,0.0,31.25,3.32,399020
+A-lead,run,2761,16,10143.4,10075.6,10075.6,0,2719.7,0.0,24.65,3.37,250996
+A-lead,short,550,0,3347.7,3334.2,3334.2,0,581.3,0.0,37.91,3.54,46840
+A-revival,build,166,4,972.1,968.9,968.9,0,590.8,0.0,32.52,3.3,498036
+A-revival,run,885,7,3659.3,3680.4,3680.4,0,1512.8,0.0,22.78,3.59,190712
+A-revival,short,14,0,130.3,130.3,130.3,0,106.9,0.0,31.07,2.58,44492
+all,build,1073,28,9394.5,9402.8,9402.8,0,3438.9,0.0,35.45,3.37,522716
+all,run,5965,33,28419.9,28329.8,28329.8,0,6401.2,0.0,24.65,3.41,250996
+all,short,846,2,8323.1,8291.7,8291.7,0,1110.1,0.0,37.91,3.52,56772
+Host sample UTC 2026-12-16T07:03:39.944321+00:00 load (0.11572265625, 0.1103515625, 0.1513671875) affinity [0, 1, 2, 3, 4, 5, 6, 7, 8]
+Kernel memory sample MemTotal:       10206448 kB MemFree:         7969676 kB MemAvailable:    8457536 kB
+Disk bytes available 6902206464
+
+Observed elapsed slot intervals, clipped at the window and de-overlapped, UTC 2026-12-16T00:03:30+00:00 to 2026-12-16T07:03:30+00:00
+Only completed rows present at capture (including failures); reconstruction=start UTC + wait + elapsed; some rows lost on disconnect. Excludes shell-only work and all model activity. Uncovered duration is not model time or idle time. Intervals and different rows may overlap. Malformed rows: 0
+lane,wait_union_s,build_union_s,run_or_short_union_s,any_exec_union_s,wait_without_exec_s,exec_without_wait_s,exec_and_wait_s,neither_s,at_least_2_eval_s,at_least_3_eval_s
+A-blank,1521.2,2606.6,8353.0,10288.8,1256.1,10023.7,265.2,13655.1,2.4,0.0
+A-incumbent,2906.5,4048.2,11092.4,13497.7,1783.3,12374.4,1123.3,9919.1,14.6,0.0
+A-lead,3703.7,1787.5,11117.1,12173.7,1682.8,10152.7,2020.9,11343.5,2358.3,24.8
+A-revival,2196.2,974.1,3789.6,4666.1,2114.7,4584.6,81.5,18419.2,0.0,0.0
+all,7702.9,9416.4,19751.0,20662.1,3.7,12962.9,7699.2,4534.2,13482.1,3519.1
