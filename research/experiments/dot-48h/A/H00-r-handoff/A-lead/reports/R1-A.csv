@@ -1,0 +1,7 @@
+version,parent,bytes,sha256,submitted_by_root_utc,id,points,ms,memory_bytes,notes
+AI217-SlabCanal,AI213-ScoutBanksCanal,65300,1901c23c5793482ec0a35d10f3ec3c72ff845109f90347c1ebf682490d15e0ff,2026-12-16T07:06:18Z,402420816,910.596,4421,56889344,mixed-radix cost rescue with per-transition checks; AI218 changes to whole-row feasible intervals
+AR138h,AR123h+R137,65098,6b08e7ca17b6aa279455d259c73bcf14038a797e44af48b9960e0cb679889471,2026-12-16T07:19:40Z,402422247,909.918,4437,106000384,local position gradient with window overlap weights and gauge correction
+AL196-Pivot,A223,60057,5bef016efbea61708fb94d8126a1eee7d6a950c9b5a2d310244c4cc078e8f372,2026-12-16T07:51:06Z,402425887,910.899,4500,51306496,"paired close rivalry, root payload chosen by advance, geometry, defect position, and clipped prefix survival"
+AR070c,AR041c+R67,60957,b92b2aa554e2276b51de8e5517a5a4634491d66851a434ec9ca30bd45c0956fa,2026-12-16T07:56:16Z,402426490,909.411,4421,65155072,bidirectional hole-ordered normalization and bridge repair
+AL205-Dovetail,A223,61578,17847e8376025bec2446e16ac7fd5d0c84330fa27d327065d49ba75cba2d1e4a,2026-12-16T08:06:42Z,402427631,911.177,4437,51298304,"stable two-pair five-cut bid; doubly credited, ledger and up to three saved debts"
+AL232-Ravel,A223,61360,f056c47250198bf89061a38171d97d208a84ced6aaee7b19a18e13ba5f7c1c92,2026-12-16T08:12:45Z,402428348,910.822,4484,52912128,"reverse-wave support: suffix ports, byte shortest paths, all drop matches, one narrow rerank"
