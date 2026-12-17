@@ -317,3 +317,48 @@ python -B "$d/field_live.py" --make --run
 ~~~
 
 独立计时 E2 与上述开发任务错峰。两批程序均已逐份生成计分表且按整图配对后，可运行 replicate.py 给 E1 和 E2 共有的版本增加整族抽样敏感度。
+
+## 10:52 前后的条件搜索
+
+T77 从 T73 训练表读取冻结系数。T78–79 的条件分布和付费对照见[两段重插](twoholes.md)。T80 原始大图驱动很慢，建议按下方只对前四根复算，直接使用 T81 处理其余图。两者 --test 都作独立全域小例检查。各脚本从本目录读取代码，完整根在前序证据或旧轨迹中。不要在串行计时组工作时同时运行。
+
+~~~powershell
+python -B "$d/contrast.py"
+python -B "$d/disagree_check.py"
+python -B "$d/disagree.py" --make --run
+python -B "$d/twoholes.py"
+python -B "$d/fees_check.py"
+python -B "$d/conditional.py" --make --run
+python -B "$d/double_move.py" --make --test --suite front4 --label t80front --cases dev0-chains8480,dev0-sparse500,dev0-risk410,dev0-dense480
+python -B "$d/double_move.py" --fast --make --test --suite front4 --label t81front
+python -B "$d/double_move.py" --fast --suite front4 --label t81wide --limit 24
+python -B "$d/double_move.py" --fast --suite late --label t81late
+python -B "$d/double_move.py" --fast --suite short5 --limit 2 --label t81short
+python -B "$d/twin_verify.py"
+python -B "$d/frontier.py" --label front5 --extra front4-valid,t81wide-winners
+python -B "$d/absorb_test.py"
+python -B "$d/absorb.py" --make
+python -B "$d/absorb.py" --label t82front --suite front4 --count 1
+python -B "$d/absorb_live.py" --make --run
+python -B "$d/sample.py" --make --run
+python -B "$d/qview.py" --run --dev 0,3 --label t72b --seconds 4.52 --variants 0,5,8,17
+python -B "$d/project.py" --run --dev 1,3 --label t74b --seconds 4.52 --variants 0,2,6,17
+python -B "$d/field_live.py" --run --dev 1,2 --label t76b --seconds 4.52 --variants 0,2,7,10
+python -B "$d/field_summary.py" --labels t71 t72 t72b t74 t74b t76 t76b t77 t79 t83 t85
+python -B "$d/after21.py"
+~~~
+
+### V214 与 E3
+
+V214 源文件生成不覆盖不同版本，先复核[候选](absorption.md)依赖的父版。link_eval.py 需要 E2 完整核判结果。E3 的 V213plus 仅改变内部钟，仍与其它程序一样接受 5 秒外限。若在其它机型重跑，用独立目录或把对应的旧证据备份后使用另一个标签；重编译后工作树的二进制摘要可能与已冻结计划不同，不应声称覆盖旧回执。
+
+~~~powershell
+python -B "$d/publish.py" V214 --asm
+python -B "$d/check.py" --versions V214 --suite pressure --label pressure214 --judge --slots 2
+python -B "$d/guard_test.py" --versions V214 --groups edge,new,extra,smoke --label g214
+python -B "$d/link_eval.py" --make
+python -B "$d/third_panel.py" --inputs --build --plan
+python -B "$d/third_panel.py" --run
+python -B "$d/formal_report.py" e3 --judge --threads 2
+python -B "$d/independent_panel.py" e3 --judged
+~~~

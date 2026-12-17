@@ -81,3 +81,8 @@
 - T67、T75 的假设在相邻文献中也叫[保行列式的随机矩阵](https://www.stat.berkeley.edu/~mmahoney/pubs/NeurIPS-2020-double-descent.pdf#page=7)。[Marcus 等的随机换位](https://www.cs.yale.edu/homes/spielman/PAPERS/IF4.pdf#page=9)和[截尾链的随机补矩阵](https://pure.rug.nl/ws/portalfiles/portal/66609296/1.4804191.pdf#page=4)分别提供分布生成与消去外部状态的背景。此处关心的是随机置换给定每个分量含有指定标记后，跳过未标点的精确条件分布、可行区间与保持的矩，而非仅求转移链稳态。
 
 - T78 参考 [SOP-3-exchange](https://people.idsia.ch/~roberto/SOP.pdf#page=30)、[带先后关系的 ACS](https://arxiv.org/abs/1705.01076)、[按 setup 时间限制局搜](https://arxiv.org/abs/1501.05882)和 [Gibbs 条件更新](https://wrap.warwick.ac.uk/id/eprint/187183/1/WRAP-Solidarity-Gibbs-samplers-the-spectral-gap-24.pdf#page=11)。这里不假设固定的 setup 上界能筛掉本题的有用动作，也不由一般谱隙结论声称快速混合。真实任务的费用依赖全部前驱。选定一对后，对其它件固定相对顺序的条件分布尝试一次扫描计算。先与完整穷举对拍，再检验知道这些条件概率能否改善未来决策。
+
+- T80 对照 [k-opt 的路径与最坏情形](https://arxiv.org/abs/2402.07061)、[dynasearch](https://www.sciencedirect.com/science/article/abs/pii/S0167637705001008) 与本地 [T48](pentagon.md)。六条有向切口、总费与全部位置约束都在本题内处理。此次允许两个动作在原序上有交叠影响，目标是用一个非零行列式就恢复互相影响的精确代价。文献的指数步数界不限制一个已知根的小邻域的实际扫描速度。
+
+
+- T82 [先后约束顺序的动态规划](https://pubsonline.informs.org/doi/10.1287/opre.26.3.444)、[分组顺序问题](https://www.sciencedirect.com/science/article/pii/S0305054820301805)，以及 [R16 D05](../r16/RLAR-D/conflict05.md) 与 [T59](thread.md)。从输入的先后关系选择一组需联动任务，要求该组和其余任务分别保持原序，用两条链的前缀作为状态。求的是切线最优，窗和先后结构逐次判断，真实预算与原分单独复算。

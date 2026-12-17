@@ -4,7 +4,7 @@ import re,release,lattice_release,grid_release,argparse
 SOL=ROOT/'research'/'solvers'
 V206='1d51b54f4067052f32baebcbf13ddc1bf1ce739c0059b7adf67252b09dce077b'
 HALL='3eecbaf05c2cf12368e306d0f96df9d93e82933de92e5c02ca4fe8af579966d7'
-NAMES={'V207':'HallQuay','V208':'PortCurrent','V209':'PrefixCurrent','V210':'CalendarCurrent','V211':'FactorCurrent','V213':'RefitCurrent'}
+NAMES={'V207':'HallQuay','V208':'PortCurrent','V209':'PrefixCurrent','V210':'CalendarCurrent','V211':'FactorCurrent','V213':'RefitCurrent','V214':'LinkCurrent'}
 def file(v):return SOL/f'CF2291A-Offline-{NAMES[v]}-Codex-{v}.cpp'
 def parent():
     assert sha(release.filename('V206'))==V206
@@ -35,6 +35,9 @@ def full(v):
     if v=='V213':
         import ship_refit
         return ship_refit.full()
+    if v=='V214':
+        import ship_link
+        return ship_link.full()
     raise ValueError(v)
 # All dictionary entries are ordinary C++ identifier paths or balanced expressions.
 COMMON=['Qh.a','[i]','[j]','[x]','[k]','[t]','[p[i]]','sizeof','constexpr','Qh.g','Qh.c','Qh.e','[i+1]','[t+1]','[x][y]','[n+1]','(G i=1;i<=n;','(G i=0;i<=n;','[i-1]']
@@ -97,7 +100,7 @@ def pack(raw):
     return tighter(s)
 def make(v,writefile,asm):
     raw=full(v)
-    if v in ('V210','V211','V213'):
+    if v in ('V210','V211','V213','V214'):
         from atlas import atlas
         st=atlas(raw)
     else:st=pack(raw)
@@ -117,7 +120,7 @@ def make(v,writefile,asm):
         with p.open('xb') as f:f.write(st)
     if p.exists():
         if v=='V208':assert sha(p)=='646c12a9f2d234679edda457382c32cb820996274be2479d721e1545f1060487'
-        previous={'V207':'V206','V208':'V207','V209':'V208','V210':'V209','V211':'V209','V213':'V211'}[v]
+        previous={'V207':'V206','V208':'V207','V209':'V208','V210':'V209','V211':'V209','V213':'V211','V214':'V213'}[v]
         compile_cpp(v+'-raw',p.read_bytes(),(previous,V206 if previous=='V206' else sha(file(previous))))
         print('exact',sha(p),flush=True)
 if __name__=='__main__':

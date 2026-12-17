@@ -3,7 +3,7 @@ from review_stats import compare
 from lab import *
 import argparse
 E=HERE/'evidence'
-BASE={'t71':(0,17),'t72':(0,17),'t74':(0,17),'t76':(0,7,10),'t77':(0,19,6)}
+BASE={'t71':(0,17),'t72':(0,17),'t74':(0,17),'t76':(0,7,10),'t77':(0,19,6),'t79':(0,7,14),'t83':(0,11,7),'t85':(0,2,3)}
 def collect(labels):
     results=[];effects=[]
     for label in labels:
