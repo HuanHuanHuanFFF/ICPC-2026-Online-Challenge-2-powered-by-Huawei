@@ -200,6 +200,7 @@
 |[V211](solvers/CF2291A-Offline-FactorCurrent-Codex-V211.cpp)|Offline|FactorCurrent|Codex|—|
 |[V213](solvers/CF2291A-Offline-RefitCurrent-Codex-V213.cpp)|Offline|RefitCurrent|Codex|—|
 |[V214](solvers/CF2291A-Offline-LinkCurrent-Codex-V214.cpp)|Offline|LinkCurrent|Codex|—|
+|[V215](solvers/CF2291A-Offline-LatchCurrent-Codex-V215.cpp)|Offline|LatchCurrent|Codex|—|
 
 ## 四路研究 · V23 至 V61
 

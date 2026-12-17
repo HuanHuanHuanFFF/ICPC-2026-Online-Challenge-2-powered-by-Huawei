@@ -82,3 +82,22 @@ E2 冻结表为 8361f61716afc1b0f28afd941e29cb5dd9b513b3ab2f54bbe34066bdd9463821
 第二批 E2 已推 589d3d0934fc6b766a4bab38477276a419b8fb7b。新增[两段重插与硬预算](twoholes.md)、[两次搬移](double_move.md)及[活动组](absorption.md)。DAG 互救剪枝把一张稠密图六切分类扫描进程从 160.455 秒降到 .077 秒，四种对照结果同为零。强根 64 图有两次新纪录，另有旧根一份 +.05819。实际密集活动组的同根额外收益较小。新 [front5](evidence/front5-valid.csv) 可复算，按完整输入 44/64 高于 H5，总计多 .581847。M 的[增量复核](m21.md)另有 38 次通过。
 
 [第三次对照](third_panel.py)冻结 720 项，[次序](evidence/e3-plan.csv) SHA-256 c54228a9a924859a0a9bcbc82a24b6bf430c72f1747d25954bbfda3557af524f。[60 份输入](evidence/e3-inputs.csv)全新，V214 与 AL262、V213、V213plus 同一 5 秒外限。[12 个二进制](evidence/e3-binaries.csv)分别用默认原件或仅改种子，plus 专门加长 V213 主钟。没有线上提交。
+
+## 11:00 · 进入 E3
+
+V214 和 E3 计划随 8fd6fdc6bcc970765813362f0e63efdf5979afcd 已在远端核实。T71–85 相关的[12 组付费开发试验](evidence/paid-credits.csv)合计 4,480 个已核合法、寿命与内存上限的进程，单个进程时间相加 11,864.92 核秒、12,043.32 墙秒，多组并行有重叠。含 T71 使用老师的研究上限，不能混入独立比赛面板。[T85](archive_flow.md) 未复现历史抽样的优势。[T77](transport.md) 增加了百秒特有边的净命中，却没有净分。
+
+
+## 第八到九小时 · 新问题与冻结点
+
+- [T86–87](laminar.md) 把 T47 单个可直接定价的奇圈扩展到多个外层动作及内层嵌套的窗口补偿。[T88](parking.md) 给所有旧区间的最远可行平移。[T89](zero_price.md) 用紧窗对偶价格在整数上检查全体深度。[T90](components.md) 从完整目标找最小的互相交错部分。
+- [T91](opposed.md) 以单动窗口违规为必要条件，把相向六切的落点分成至多八个直积区间。[T92](cross_lock.hpp) 是单件压缩版。T95 先做体积探针。它们不会覆盖同向的先后吸收。
+- [T93–94](residue.md) 推出接缝定价剩余费用矩阵的整数像、任意主子式和二次时间求可分角集合。已有 [T47](weave.md) 是误差恰为零的特殊情况。
+- 11:50 已取回 [A H35-before](https://github.com/HuanHuanHuanFFF/ICPC-2026-Online-Challenge-2-powered-by-Huawei/blob/e361bfc76f84596e538d7cddd7384d7d0bce1a4f/research/experiments/dot-48h/A/H35-before/A-lead/STAGE-H35.md)，R1440 的手证另做本地小例核对。A、B、M 都未合并入本分支。E3 计划次序核对后 11:01:16 启动单进程计时，期间只做手证和低负载代码准备。
+
+
+## 12:02 · H9 前
+
+[E3](E3.md) 的 720 个完整独立计时程序已结束，初判全合法，C++ 评分器核判在运行，原始分数字节待逐份再确认。V213 对 AL262 的 E2+E3 主要 64 图平均 +.01852，删去最强一族仍 +.01016；SHIFT 的 24 图均值为负。V214 未稳定胜过 V213。新理论与检查详见 [T86–87](laminar.md)、[T88](parking.md)、[T89](zero_price.md)、[T90](components.md)、[T91–92](opposed.md)、[T93–94](residue.md)、[云端 R1440 复核](gangway.md)。
+
+[原件 V215](../../solvers/CF2291A-Offline-LatchCurrent-Codex-V215.cpp) 已生成。相向单件互救的直接开销在 320 个已见终局上中位 .729 ms，触发实际增分仅 6 次。独立给它保留 E4 作为最后一批，按[60 个输入](evidence/e4-inputs.csv)、[二进制](evidence/e4-binaries.csv)、[预设次序](evidence/e4-plan.csv)复验。计划哈希 19a6968f117bb59d355f19a2614dd6a4a710198a94c89b0439ed9d1089896c80。V215 的压力与边界检查、E3 核判结束后再开独立计时。

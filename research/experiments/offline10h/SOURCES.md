@@ -86,3 +86,27 @@
 
 
 - T82 [先后约束顺序的动态规划](https://pubsonline.informs.org/doi/10.1287/opre.26.3.444)、[分组顺序问题](https://www.sciencedirect.com/science/article/pii/S0305054820301805)，以及 [R16 D05](../r16/RLAR-D/conflict05.md) 与 [T59](thread.md)。从输入的先后关系选择一组需联动任务，要求该组和其余任务分别保持原序，用两条链的前缀作为状态。求的是切线最优，窗和先后结构逐次判断，真实预算与原分单独复算。
+
+- [有 LIFO 缓冲的重排](https://arxiv.org/abs/2106.15901)、[圆图独立集实现](https://doi.org/10.1145/1412228.1455265)和[带交货期约束的重排](https://link.springer.com/article/10.1007/s10951-022-00751-9)。T86 不预设移动对象或同向入栈，选择圆上不互相交错的三切旋转。两组之间的相互作用由父内段平移传给窗，保留真实邻接增量、传播费和 DAG 约束。先用小规模直接追踪所有旋转后的原序来检验。另对照本线 [S10](structure/ROUTES.md) 的可变间隙流和旧 [F1](../round14/global/README.md) 的嵌套分组。
+
+
+- T87 对照[按转位分析断点图](https://acgt.cs.tau.ac.il/wp-content/uploads/2017/02/transpositions-IC06.pdf#page=6)、[重排和换块](https://link.springer.com/article/10.1186/1471-2105-10-398)与 [T47 的本题充要条件](weave.md)。相交图用于合并不能分拆的圈。此处不求基因序列距离，检验的是带位置窗口、任意有向邻接和二元传播费的一步精确最优域，另检验整条转移落在这些子类中的比例。
+
+
+- T88 的[凸二部匹配与区间约束](https://www.ps.uni-saarland.de/Publications/documents/thiel2004efficient.pdf#page=55)、[单位任务与多个区间](https://pubsonline.informs.org/doi/10.1287/opre.32.1.80)，以及 [A 的 WICKET](../dot-48h/A/H00-r-handoff/A-lead/WICKET.md)。本题每个任务只有一个整数区间，已有一个结构合法的根，强化后的前驱释放和截止均单调。研究在一张表中计算每个旧段任意内部重排后能保留的最远整体平移，不能将同样推断用于不连续的槽集。
+
+
+- T89 [带约束的列生成定价](https://www.sciencedirect.com/science/article/pii/S0377221714004123)。这里只在已有根上分离单个可直接定价的奇圈，没有把一般有资源约束的基本路当成可多项式求解。对全部嵌套圈的结论需用 T47 的费用与先后分解另证。
+
+
+- [静态区间最值的线性建表](https://codeforces.com/blog/entry/78931)、[笛卡尔树与常时询问](https://cp-algorithms.com/graph/lca_farachcoltonbender.html)。T91 的新问题是删除相向搬移里两个落点的联合限制，可分后所用区间最值是标准原语。验证代码优先用重叠稀疏表，按实际预处理和单次扫描记录总成本。
+
+
+- T93 联系[置换的亏格与循环数](https://dept-info.labri.u-bordeaux.fr/~cori/Publications/coriHetyeiSubmission.pdf#page=3)、[主子式单模的反对称矩阵](https://www.math.uwaterloo.ca/~jfgeelen/Publications/pumatrices2.pdf#page=5)和[圆图与单模性](https://www.sciencedirect.com/science/article/pii/0012365X87901324)。本轮从题目真实全对费减掉旧根接缝价格直接推导整数像、亏秩与删边。邻近文献提示结构可能已有不同表述，没有作首创认定。
+
+
+- 11:24 北京时间，[公开榜](https://codeforces.com/api/contest.standings?contestId=2291)仍为 CODING。HuanF 322，476 条，峰值 [911.834](https://codeforces.com/contest/2291/submission/402412795)，最近正分 [910.895](https://codeforces.com/contest/2291/submission/402530127)。榜首与次席仍为 915.056、915.028。本人未作新提交。
+- 11:50 抓取 A H35-before 提交 e361bfc76f84596e538d7cddd7384d7d0bce1a4f，四个 STAGE-H35.md 均注明无新增实测。除[主线](https://github.com/HuanHuanHuanFFF/ICPC-2026-Online-Challenge-2-powered-by-Huawei/blob/e361bfc76f84596e538d7cddd7384d7d0bce1a4f/research/experiments/dot-48h/A/H35-before/A-lead/STAGE-H35.md)外，重点核 [R1440](gangway.md) 的纯费下降和逆命题。A-blank 的强制相邻最小费与 A-lead 的推荐项要和 T47 的局部受限域区分；A-incumbent 和 A-lead 讨论的父本端口宽度与这里的 T93 费用误差秩不是同一个矩阵。
+
+
+- 北京时间 12:00:16，再核 [CF 榜](https://codeforces.com/api/contest.standings?contestId=2291) 与[本账号状态](https://codeforces.com/api/contest.status?contestId=2291&handle=HuanF&from=1&count=1000)。CODING，HuanF 排名 324，共 480 份，最高 [911.834](https://codeforces.com/contest/2291/submission/402412795)，最近正分 [909.980](https://codeforces.com/contest/2291/submission/402532084)。前三 [Wi1l_ 915.056](https://codeforces.com/contest/2291/submission/402511394)、[mahiro_zcy 915.028](https://codeforces.com/contest/2291/submission/402467497)、sZoom 914.977。没有据此推断具体算法，也没有由本线送测。

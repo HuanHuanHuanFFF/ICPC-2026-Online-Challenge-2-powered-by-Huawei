@@ -362,3 +362,52 @@ python -B "$d/third_panel.py" --run
 python -B "$d/formal_report.py" e3 --judge --threads 2
 python -B "$d/independent_panel.py" e3 --judged
 ~~~
+
+## T86–96 及第三次复验
+
+[T86、T87](laminar.md) 共用一个 T86 闭合表。T86 的全部三角形可以嵌套，T87 在其上再允许任意长度的外层直接奇圈及多个分开的外层动作。命令中的上限控制可用的内部位移与短段长度。这里不复用 T22 的 strand.py。 [T88](parking.md)、[T89](zero_price.md)、[T90](components.md)、[T91](opposed.md) 和 [T93–94](residue.md) 分别给出性质和限制。
+
+~~~powershell
+python -B "$d/laminar.py" --make --test --suite front4 --label t86front
+python -B "$d/nested_merge.py" --make --test --suite front4 --label t87front
+python -B "$d/parking.py" --make --test --run
+python -B "$d/zero_price.py" --make --test --suite front4 --label t89
+python -B "$d/components.py" --test --run
+python -B "$d/opposed.py" --make --test --suite front4 --label t91front --limit 2
+python -B "$d/opposed.py" --suite front4 --label t91wide --limit 8
+node "$d/cross_audit.js"
+node "$d/parking_audit.js"
+python -B "$d/cross_check.py" --make --test --suites front4,late,short5
+python -B "$d/residue.py" --make --test --n 8 --run
+python -B "$d/arc_adaptive.py"
+python -B "$d/gangway.py"
+foreach ($item in @("late","short5")) {
+    $suffix = if ($item -eq "late") {"late"} else {"short"}
+    python -B "$d/laminar.py" --suite $item --label "t86$suffix"
+    python -B "$d/nested_merge.py" --suite $item --label "t87$suffix"
+    python -B "$d/opposed.py" --suite $item --label "t91$suffix" --limit 2
+}
+~~~
+
+E3 运行时，CPU 只供单个正式计时子进程。以上 C++ 研究核和压力复算要与计时分开。E3 在正式核判完整前先用 after_panels.py --quick 核对每格排程与数据，核判结束后用下方命令验证两批共用版本的输入分组、编译字节、保护和重采样。
+
+~~~powershell
+python -B "$d/after_panels.py" --judged
+~~~
+
+### V215、V213plus 和 E4
+
+E3 的 V213plus 字节可以在 third_panel.py 的 extra(0) 复原。压力程序直接使用它的原二进制。本轮 V215 未修改主时限。先核对指纹、单文件优化汇编和对局外限，避免把插桩版与比赛版混用。
+
+~~~powershell
+python -B "$d/publish.py" V215 --asm
+python -B "$d/check.py" --versions V215 --suite pressure --label pressure215 --judge --slots 2
+python -B "$d/guard_test.py" --versions V215 --groups edge,new,extra,smoke --label g215
+python -B "$d/check.py" --versions V213plus --suite pressure --label pressure213plus --judge --slots 2
+python -B "$d/clock_guard.py"
+python -B "$d/fourth_panel.py" --inputs --build --plan
+python -B "$d/fourth_panel.py" --run
+python -B "$d/formal_report.py" e4 --judge --threads 2
+python -B "$d/independent_panel.py" e4 --judged
+python -B "$d/panel_health.py" e1 e2 e3 e4
+~~~
