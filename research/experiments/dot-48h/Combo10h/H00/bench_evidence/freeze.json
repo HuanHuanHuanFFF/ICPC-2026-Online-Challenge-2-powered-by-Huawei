@@ -1,0 +1,194 @@
+[
+  {
+    "file": "diffuse-0.in",
+    "sha256": "fad4ab6d2e3284a42ae41eb1e522915dc90feb57aa95bb1a9b1c88e44349d1e1",
+    "seed": 73194237,
+    "group": "holdout",
+    "family": "diffuse",
+    "n": 160
+  },
+  {
+    "file": "diffuse-1.in",
+    "sha256": "fe89d3a1c1bc3b24bc280c1150f25e2e4d779c6ccc58f58439a85e389d6215fe",
+    "seed": 73194940,
+    "group": "holdout",
+    "family": "diffuse",
+    "n": 389
+  },
+  {
+    "file": "diffuse-2.in",
+    "sha256": "55abe34049848afc5bcbd17b503a5068c9e228f3acd6e05cd81bb2324a1f9110",
+    "seed": 73195643,
+    "group": "holdout",
+    "family": "diffuse",
+    "n": 500
+  },
+  {
+    "file": "diffuse-3.in",
+    "sha256": "0df63398c937e0e001f40f94c4e5c0567ed24c7549d100d8d89c4447f9dcc02f",
+    "seed": 73196346,
+    "group": "holdout",
+    "family": "diffuse",
+    "n": 479
+  },
+  {
+    "file": "chainbraid-0.in",
+    "sha256": "f8bb2359d5f7bc4dcc632aaa967883f6a06ebcc1f8db99a0ccc28a3a6531af01",
+    "seed": 73203238,
+    "group": "holdout",
+    "family": "chainbraid",
+    "n": 160
+  },
+  {
+    "file": "chainbraid-1.in",
+    "sha256": "feb09605f648d77b8aff67a5bc408e68d5a108e35825fd8576e2df59a3ee90bd",
+    "seed": 73203941,
+    "group": "holdout",
+    "family": "chainbraid",
+    "n": 389
+  },
+  {
+    "file": "chainbraid-2.in",
+    "sha256": "8a7dcee6555900be8c12976997aefa140db3d88f396f9b71e5b77987ff4b5c74",
+    "seed": 73204644,
+    "group": "holdout",
+    "family": "chainbraid",
+    "n": 500
+  },
+  {
+    "file": "chainbraid-3.in",
+    "sha256": "aaaca1c14115287cb422e44a193bcdb0c588a617171bb0256a9c99a8eb189829",
+    "seed": 73205347,
+    "group": "holdout",
+    "family": "chainbraid",
+    "n": 479
+  },
+  {
+    "file": "blockseams-0.in",
+    "sha256": "8d730fd41cb09ce700a602a136c923ae559ad0bff55f05beae1394c5f11391b5",
+    "seed": 73212239,
+    "group": "holdout",
+    "family": "blockseams",
+    "n": 160
+  },
+  {
+    "file": "blockseams-1.in",
+    "sha256": "c7a995dd696376be443f9be34121a595d219f318d44b8fa7e3b6a65e2e2d0425",
+    "seed": 73212942,
+    "group": "holdout",
+    "family": "blockseams",
+    "n": 389
+  },
+  {
+    "file": "blockseams-2.in",
+    "sha256": "9a6322965fbec31c3cea5b9295620d0bf695ef83c396282484f9e8ce5cabefa7",
+    "seed": 73213645,
+    "group": "holdout",
+    "family": "blockseams",
+    "n": 500
+  },
+  {
+    "file": "blockseams-3.in",
+    "sha256": "6cd4a5c42ae5fcac55b2aecdd7e5458d8ccee2d12684a38cbedf5fa338f81a43",
+    "seed": 73214348,
+    "group": "holdout",
+    "family": "blockseams",
+    "n": 479
+  },
+  {
+    "file": "windowtrade-0.in",
+    "sha256": "41061f1a3d6d6a2512c495147ffbb8318bb63cdbdbcd5606338c8305afb6fc1c",
+    "seed": 73221240,
+    "group": "holdout",
+    "family": "windowtrade",
+    "n": 160
+  },
+  {
+    "file": "windowtrade-1.in",
+    "sha256": "8f99bf02ac0e3901636087b2f928ad42ef2bd1db7f961e7b6c9b4f35a96b9f3f",
+    "seed": 73221943,
+    "group": "holdout",
+    "family": "windowtrade",
+    "n": 389
+  },
+  {
+    "file": "windowtrade-2.in",
+    "sha256": "16db2c0be669e4e3b34c23c72dfc9e0f767b90045906aef7ee1077cbba9a8c01",
+    "seed": 73222646,
+    "group": "holdout",
+    "family": "windowtrade",
+    "n": 500
+  },
+  {
+    "file": "windowtrade-3.in",
+    "sha256": "2acb146265fa80a434a5890a77bc0ab614be18b11312069d69e9bee3a6c3f911",
+    "seed": 73223349,
+    "group": "holdout",
+    "family": "windowtrade",
+    "n": 479
+  },
+  {
+    "file": "riskprice-0.in",
+    "sha256": "e72944a545619bc65e662c592a9d5af4470e984b3e09aeb54d5c975828fda735",
+    "seed": 73230241,
+    "group": "holdout",
+    "family": "riskprice",
+    "n": 160
+  },
+  {
+    "file": "riskprice-1.in",
+    "sha256": "daa1d7c019b18c5f6a8dbc5d43e414921bd48f9c277f13f74cbe68220a839345",
+    "seed": 73230944,
+    "group": "holdout",
+    "family": "riskprice",
+    "n": 389
+  },
+  {
+    "file": "riskprice-2.in",
+    "sha256": "d6d684d07f4ebf0a53a98018cb3ba353edfcf2f848f90d3662ba5fa260035ada",
+    "seed": 73231647,
+    "group": "holdout",
+    "family": "riskprice",
+    "n": 500
+  },
+  {
+    "file": "riskprice-3.in",
+    "sha256": "0af9911ba8b2415401a68f8ff94de5376f205da0147c2d49d04d485d1b78886f",
+    "seed": 73232350,
+    "group": "holdout",
+    "family": "riskprice",
+    "n": 479
+  },
+  {
+    "file": "exactbudget-0.in",
+    "sha256": "331b2657dd12b1270d4a7d4f20f2dc369f97614522ec3ee922e6f36d3b475fa1",
+    "seed": 73239242,
+    "group": "pressure",
+    "family": "exactbudget",
+    "n": 160
+  },
+  {
+    "file": "exactbudget-1.in",
+    "sha256": "f71155756e3b4ef60843deb69f7ec510f2a9eb6ecae966c7e5f5692b570c2374",
+    "seed": 73239945,
+    "group": "pressure",
+    "family": "exactbudget",
+    "n": 389
+  },
+  {
+    "file": "exactbudget-2.in",
+    "sha256": "5c043b39b60158941bbe8b20593f5f81c2a03fec561b91afcc36f76eb26312a6",
+    "seed": 73240648,
+    "group": "pressure",
+    "family": "exactbudget",
+    "n": 500
+  },
+  {
+    "file": "exactbudget-3.in",
+    "sha256": "71c8fef23e8a6f002de68c02be768ca090c01e62dbc82a726fa80b8e8e43bf3b",
+    "seed": 73241351,
+    "group": "pressure",
+    "family": "exactbudget",
+    "n": 479
+  }
+]
