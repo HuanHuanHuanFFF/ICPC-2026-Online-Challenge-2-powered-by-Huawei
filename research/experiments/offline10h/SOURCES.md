@@ -110,3 +110,8 @@
 
 
 - 北京时间 12:00:16，再核 [CF 榜](https://codeforces.com/api/contest.standings?contestId=2291) 与[本账号状态](https://codeforces.com/api/contest.status?contestId=2291&handle=HuanF&from=1&count=1000)。CODING，HuanF 排名 324，共 480 份，最高 [911.834](https://codeforces.com/contest/2291/submission/402412795)，最近正分 [909.980](https://codeforces.com/contest/2291/submission/402532084)。前三 [Wi1l_ 915.056](https://codeforces.com/contest/2291/submission/402511394)、[mahiro_zcy 915.028](https://codeforces.com/contest/2291/submission/402467497)、sZoom 914.977。没有据此推断具体算法，也没有由本线送测。
+
+- T100 用[推断的对偶分解](https://people.csail.mit.edu/dsontag/papers/SonGloJaa_optbook.pdf#page=1)、[部分最优保证](https://proceedings.mlr.press/v89/bauer19b/bauer19b.pdf)作为小域因子约束拆分的参考。当前先按换头圈求分数上界，对旧序的相邻倒置作精确二分，对窗与祖先另作检查。不给对偶算法的未实现性质背书。真正非线性分数必须重建后复算。
+
+
+- 12:30 重读 [A H35-after](https://github.com/HuanHuanHuanFFF/ICPC-2026-Online-Challenge-2-powered-by-Huawei/blob/2cc40244b04f96ffa6e957c181e9b28c9ed6cbee/research/experiments/dot-48h/A/H35-after/A-lead/reports/H35-review.md)。A 对照中 AL192 历史回执 [911.692](https://codeforces.com/contest/2291/submission/402522065) 仍低于 AL262。局表能分别扩张不保证共同可扩张，所以 T100–102 都要求整体重建和真实检查；报告没有新的已验证可执行原件。B H35-before 同时给出[共用位置费用](https://github.com/HuanHuanHuanFFF/ICPC-2026-Online-Challenge-2-powered-by-Huawei/blob/cd5d9ef9aad40c4e4b89819062ee4e1328ffd6a5/research/experiments/dot-48h/B/H35-before/research/experiments/dot-b48/edge_slack_flow175_math.md)和[时序对偶](https://github.com/HuanHuanHuanFFF/ICPC-2026-Online-Challenge-2-powered-by-Huawei/blob/cd5d9ef9aad40c4e4b89819062ee4e1328ffd6a5/research/experiments/dot-48h/B/H35-before/research/experiments/dot-b48/edge_time_dual175_math.md)。这些可对真费用给单向界，T101 处理给定块形状上的二次误差，假设不同。

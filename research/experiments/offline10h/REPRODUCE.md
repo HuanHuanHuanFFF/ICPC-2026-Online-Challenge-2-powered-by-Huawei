@@ -412,3 +412,23 @@ python -B "$d/formal_report.py" e4 --judge --threads 2
 python -B "$d/independent_panel.py" e4 --judged
 python -B "$d/panel_health.py" e1 e2 e3 e4
 ~~~
+
+### H9 后
+
+[T98](angles.md) 从旧轨迹与相对形状恢复打孔位置。前一条命令需要旧轨迹。仅重放存档的 13 个打孔输入及对照 40 份增分解，先还原同名开发整图，再直接执行 angle_check.py。原始 V213plus 通过 197 份压力后按哈希写为 V213.1，生成器不会覆盖内容不同的文件。
+
+~~~powershell
+python -B "$d/angles.py" --test --run --all
+python -B "$d/angles_best.py"
+python -B "$d/angle_check.py"
+python -B "$d/guard_latch.py"
+python -B "$d/clock_bytes.py" --verify --register
+~~~
+
+
+T99 直接试一次历史变化的外推。E4 后的最后统计按整图赋权，每图先对自己的共同初始化取均值，默认原件另列。核验四张表的 240 份输入哈希和 E2–4 的 V213 跨组结果。
+
+~~~powershell
+python -B "$d/extrapolate.py"
+python -B "$d/fourth_stats.py" --judged
+~~~
