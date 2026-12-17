@@ -58,3 +58,7 @@ E1 完成 900/900，V209 在主面板对 AL262 +.03236。新 [V213](../../solver
 ### 09:05 附检
 
 [H3–H6 正常程序计量](evidence/h6-process-usage.csv)、[辅助核计量](evidence/h6-aux.csv)、[最新消融](evidence/h6-effects.csv)已出。启发式方向尚未在整图全时显著胜过必要对照。发现 M H21-before 新推送 ea6504e。隔离运行原版[15 项入口](evidence/m21.csv)、[扩展 5 项](evidence/m21-large.csv)，定位到了 [T278 八件实例的冲突](evidence/m21-eight.csv)。未改动云端分支。
+
+## 09:08 · [H6 深度复盘](H6.md)
+
+H6 前同步已完成，核对 ad86724933fa5b387a8f7389f1034e446c2a1360。[T278 的独立检查](m21.md)和[给 dot 的交接](TO_DOT.md)已更新。T58b 已跑完，证据不足以更换候选。下一步独占 E2，期间继续低负载推导。
