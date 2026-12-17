@@ -4,7 +4,7 @@
 
 ## 从这里继续
 
-2026-12-17 本机 10 小时研究见[状态与实测](research/experiments/offline10h/STATUS.md)，待独立验证的比赛候选见[给 dot 的交接](research/experiments/offline10h/TO_DOT.md)。私有研究分支已改名为 `local/cf2291a-offline-research`。
+2026-12-17 本机 10 小时离线研究见[最终复盘](research/experiments/offline10h/H10.md)、[给 dot 的候选和实测](research/experiments/offline10h/TO_DOT.md)、[52.573 秒突破的四种组合](research/experiments/offline10h/wait52.html)与[复现入口](research/experiments/offline10h/REPRODUCE.md)。私有研究分支为 `local/cf2291a-offline-research`。
 
 2026-12-16 的本地研究、云端快照和未实交候选见[离线研究状态](research/experiments/offline5h/STATUS.md)。下文保留 R17 截面的线上记录。
 

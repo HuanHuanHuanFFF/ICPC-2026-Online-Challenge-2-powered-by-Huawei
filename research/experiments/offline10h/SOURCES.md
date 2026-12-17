@@ -120,3 +120,8 @@
 
 
 - 12:46 获得 B 的 [H35-after](https://github.com/HuanHuanHuanFFF/ICPC-2026-Online-Challenge-2-powered-by-Huawei/blob/b65e8ed134cdbd9700d006d22bc86df925140c31/research/experiments/dot-48h/B/H35-after/research/experiments/dot-b48/H35_REVIEW.md)。其新费用松弛没有新增编译、测试或可交候选。B 保留 AreaPairs 作配对类对照，不能由 ProbePrice 的初测峰值忽略已知超支。当前分支不合并这些只读材料。
+
+- 北京时间 13:02:28，[CF 官方榜](https://codeforces.com/api/contest.standings?contestId=2291)仍在 CODING。本账号 482 条公开提交、排名 325，初测峰值 [AL262 911.834](https://codeforces.com/contest/2291/submission/402412795)，最近正分 [910.710](https://codeforces.com/contest/2291/submission/402533375)。前两名仍为 [Wi1l_ 915.056](https://codeforces.com/contest/2291/submission/402511394) 和 [mahiro_zcy 915.028](https://codeforces.com/contest/2291/submission/402467497)。这些记录与本地候选无关，未作正式提交。
+
+
+- 收尾 13:05:21 再查[官方榜](https://codeforces.com/api/contest.standings?contestId=2291)与[账号回执](https://codeforces.com/api/contest.status?contestId=2291&handle=HuanF&from=1&count=1000)，阶段 CODING，HuanF 排名 326、482 条，峰值 911.834、最近正分 910.710、前三分数和 13:02 核对相同。

@@ -5,7 +5,7 @@ groups='e2 e3 e4 e5 g213plus g214 g215 pressure213plus pressure214 pressure215 t
 def auxiliary():
     judge=[f'e{x}-judge-{k}' for x in (2,3,4,5) for k in range(2 if x>=4 else 3)]
     judge+=[q+'-judged' for q in groups if q.startswith(('g','pressure'))]
-    judge+='e2-tail214-wins e4-post-wins wait-view t81-judged t98-judged front5-valid'.split()
+    judge+='e2-tail214-wins e4-post-wins wait-view t81-judged t98-judged t105-judged front5-valid'.split()
     rows=[];seen=set()
     for p in sorted(E.glob('*.csv')):
         is_j=p.stem in judge

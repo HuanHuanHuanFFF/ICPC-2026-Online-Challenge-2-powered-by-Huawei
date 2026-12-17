@@ -481,3 +481,28 @@ T105 只更换证明树的剪枝与选点，继续用相同的四缝分箱与解
 ~~~powershell
 python -B "$d/angle_proof.py" --tight --make --test --run --widths 4 --steps 128 --cap 6000 --label t105
 ~~~
+
+重放 T105 提示时，bin_replay.py 只向内核提供根、箱号与块序，先核内核指纹。先前 4 批整图运行与追加的 16 图分开复核。确认前四组无缺失后，用以下命令汇总第五组与主程序的资源账。
+
+~~~powershell
+python -B "$d/bin_replay.py"
+python -B "$d/finish_panels.py" --judged
+python -B "$d/h10_usage.py"
+~~~
+
+
+最后用下方命令检查五批程序次序、非重叠时钟、源及二进制指纹、完整输入去重、剩余分数误差和四个候选各自的最大进程寿命。表内的 all 组不把所有版本混合成一次实验。
+
+~~~powershell
+python -B "$d/final_review.py"
+~~~
+
+
+最后一次补证 T105b 将结点上限扩大到 786,432，其他条件与 T105 一致。只在离线运行，样本里已有单个内核超过 18 秒。
+
+~~~powershell
+python -B "$d/angle_proof.py" --tight --run --widths 4 --steps 128 --cap 786432 --label t105b
+~~~
+
+
+如果只核对强根的 12 个盲重建，先按 T105 命令编译 tightShape，生成原始同名开发输入并备好本地评分器，然后直接执行 `python -B "$d/bin_replay.py" --blind-only`。这个入口只读 t105-blind.jsonl 中的允许字段，不查 t105-events.csv 或带输出的提示包。它仍有相对块序和桶号，不能直接参加比赛。
