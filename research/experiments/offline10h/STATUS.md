@@ -101,3 +101,7 @@ V214 和 E3 计划随 8fd6fdc6bcc970765813362f0e63efdf5979afcd 已在远端核�
 [E3](E3.md) 的 720 个完整独立计时程序已结束，初判全合法，C++ 评分器核判在运行，原始分数字节待逐份再确认。V213 对 AL262 的 E2+E3 主要 64 图平均 +.01852，删去最强一族仍 +.01016；SHIFT 的 24 图均值为负。V214 未稳定胜过 V213。新理论与检查详见 [T86–87](laminar.md)、[T88](parking.md)、[T89](zero_price.md)、[T90](components.md)、[T91–92](opposed.md)、[T93–94](residue.md)、[云端 R1440 复核](gangway.md)。
 
 [原件 V215](../../solvers/CF2291A-Offline-LatchCurrent-Codex-V215.cpp) 已生成。相向单件互救的直接开销在 320 个已见终局上中位 .729 ms，触发实际增分仅 6 次。独立给它保留 E4 作为最后一批，按[60 个输入](evidence/e4-inputs.csv)、[二进制](evidence/e4-binaries.csv)、[预设次序](evidence/e4-plan.csv)复验。计划哈希 19a6968f117bb59d355f19a2614dd6a4a710198a94c89b0439ed9d1089896c80。V215 的压力与边界检查、E3 核判结束后再开独立计时。
+
+## H9 · 第三次复盘
+
+[H9 结论](H9.md) · [最新给 dot 的建议](TO_DOT.md)。复盘前已在 12:04:10 核对本地、上游与远端 a30d68a65936c9cdb45ee9ba5c1259bea1f285a8。A 已到 H35-before，B 仍为 H28，M 为 H21-after。V213 的普通图信号在两批上同向，少数图族收益远高于平均。尚待 E3 全量核判、V215 与延时控制的压力核判和 E4 最后一批原件对照。所有新代码及操作都在本人研究分支。

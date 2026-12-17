@@ -379,6 +379,7 @@ node "$d/cross_audit.js"
 node "$d/parking_audit.js"
 python -B "$d/cross_check.py" --make --test --suites front4,late,short5
 python -B "$d/residue.py" --make --test --n 8 --run
+python -B "$d/residue_witness.py"
 python -B "$d/arc_adaptive.py"
 python -B "$d/gangway.py"
 foreach ($item in @("late","short5")) {

@@ -63,8 +63,12 @@ def certify(label):
         name=j['version'];h=j['source_sha'];assert h==plan['source'][name]
         if name.endswith('-raw'):
             p=name[:-4]
-            f=AL if p=='AL262' else release.filename(p) if p in release.RELEASES else file(p)
-            assert sha(f)==h
+            if p=='V213plus':
+                import third_panel
+                assert build.sha(third_panel.extra(0))==h==exe_info(name)['source_sha']
+            else:
+                f=AL if p=='AL262' else release.filename(p) if p in release.RELEASES else file(p)
+                assert sha(f)==h
         k=run.key((name,j['case'],j['seconds'],j['seed']))
         assert k in plan['keys']
         meta=cache/(k+'.json');identity=sha(prefix_group(label)/(k+'.json'))
