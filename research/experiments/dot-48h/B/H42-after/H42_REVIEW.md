@@ -1,0 +1,10 @@
+# B / H42 review · 2026-12-17 11:40:37 UTC
+
+## Evidence
+H35→H42: no new B builds, runs, official nominees or online scores. The shared filesystem presented an older view and was left intact. H35 was preserved in b65e8ed; the H42-before conversational handoff in e5fd837. ProbePrice 911.497 is a preliminary record, not a safe fallback: it has a deterministic over-budget counterexample. AreaPairs 911.422 is the more reliable independent pair-based comparison; a 25/25 result does not cover unseen tight-budget cases.
+
+## Global method
+Unify actual seam reward and slot-specific debt with a common budget ledger. A layered unit flow preserves order; pricing each task's relaxed count gives an upper bound, not a feasible solver. ABAB and CDCD mixed half-and-half explain why expected counts cannot certify a permutation. To also forbid ABA, keep the two best records from distinct predecessors a for each last task b; a proposed next task c must differ from both a and b. This stays O(n³) time and O(n²) rolling memory. Useful future comparison: ordinary assignment vs slot-consistent DP vs the ABA exclusion, reporting how many verified false high-scoring bounds vanish per wall second. Do not treat a repeated-task witness as an incumbent.
+
+## Generation versus validation
+M's synchronized seam shift supplies two genuine states for B's quadratic decoder; the dummy must remain fixed within the same branch and both arrays jointly rotate after aligning it to the same slot. M's 448 dual-seam exact restricted repair offers a separate path: retain block shape, enforce DAG, windows and budget, and allow a legal paired change even when both single changes are illegal. The two routes are paper-only; common downstream logic does not imply identical generators. Cross-box skeletons and named adjacencies need independent microchecks of all four quantities (fee, quality, risk and feasibility) before matched-CPU ordinary/tight cases or submission. With no testing authorization, retain papers and existing frozen versions only. H48 stop remains 17:40:37 UTC.
