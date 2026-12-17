@@ -115,3 +115,8 @@
 
 
 - 12:30 重读 [A H35-after](https://github.com/HuanHuanHuanFFF/ICPC-2026-Online-Challenge-2-powered-by-Huawei/blob/2cc40244b04f96ffa6e957c181e9b28c9ed6cbee/research/experiments/dot-48h/A/H35-after/A-lead/reports/H35-review.md)。A 对照中 AL192 历史回执 [911.692](https://codeforces.com/contest/2291/submission/402522065) 仍低于 AL262。局表能分别扩张不保证共同可扩张，所以 T100–102 都要求整体重建和真实检查；报告没有新的已验证可执行原件。B H35-before 同时给出[共用位置费用](https://github.com/HuanHuanHuanFFF/ICPC-2026-Online-Challenge-2-powered-by-Huawei/blob/cd5d9ef9aad40c4e4b89819062ee4e1328ffd6a5/research/experiments/dot-48h/B/H35-before/research/experiments/dot-b48/edge_slack_flow175_math.md)和[时序对偶](https://github.com/HuanHuanHuanFFF/ICPC-2026-Online-Challenge-2-powered-by-Huawei/blob/cd5d9ef9aad40c4e4b89819062ee4e1328ffd6a5/research/experiments/dot-48h/B/H35-before/research/experiments/dot-b48/edge_time_dual175_math.md)。这些可对真费用给单向界，T101 处理给定块形状上的二次误差，假设不同。
+
+- T103 采用有向欧拉回路的 [BEST 定理](https://www.cip.ifi.lmu.de/~grinberg/t/22s/lec16.pdf#page=11) 与[概述](https://mathworld.wolfram.com/BESTTheorem.html)。所有边均带不同标号，指定首边，平行运输边最后按阶乘扣除。活动缝必须真的换头，因此不能直接把无禁止条件的欧拉回路数当答案。关键验证是同桶不动点容斥和树数行列式的交互。
+
+
+- 12:46 获得 B 的 [H35-after](https://github.com/HuanHuanHuanFFF/ICPC-2026-Online-Challenge-2-powered-by-Huawei/blob/b65e8ed134cdbd9700d006d22bc86df925140c31/research/experiments/dot-48h/B/H35-after/research/experiments/dot-b48/H35_REVIEW.md)。其新费用松弛没有新增编译、测试或可交候选。B 保留 AreaPairs 作配对类对照，不能由 ProbePrice 的初测峰值忽略已知超支。当前分支不合并这些只读材料。

@@ -432,3 +432,52 @@ T99 直接试一次历史变化的外推。E4 后的最后统计按整图赋权�
 python -B "$d/extrapolate.py"
 python -B "$d/fourth_stats.py" --judged
 ~~~
+
+### T100–103 及时间汇总
+
+[T100–102](bins.md) 都是解码研究，不能做比赛原件。T100、T101 看根、箱号和块序；T102 仅看根和计数表；[T103](quota_count.md) 数单路体积。对照宽度 1 实际等于完整提示。需先保留开发图生成器、100 秒轨迹与 t59-proof.jsonl。实测大任务应在 E4 的正式计时进程退出以后运行。
+
+~~~powershell
+node "$d/gradient_audit.js"
+node "$d/quota_cross.js"
+python -B "$d/coarse.py" --make --test --run
+python -B "$d/angle_proof.py" --make --test --run
+python -B "$d/traffic.py" --make --test --run
+python -B "$d/quota_count.py" --test --run
+python -B "$d/wait_view.py"
+node "$d/wait_view_check.js"
+python -B "$d/h10_usage.py"
+~~~
+
+最后两项分开核对交互示例四个状态与已保存的子进程账。缺少原始大目录时，已随提交保存的统计表和小图重建仍可单独审阅，不能在没有原始时间记录时重造旧回执。
+
+
+四批均已计时、核判并有原始输入时，可运行 delivery.py 交叉核对每一份程序哈希、标准输入哈希、外限、上游原件和完整本地评分器结论。这个入口不运行新一次求解。
+
+~~~powershell
+python -B "$d/delivery.py"
+~~~
+
+
+### 补充确认和归因
+
+E5 在看到 E4 的差额后追加，程序和种子沿用原件，采用另外的完整 16 族输入。这个小组只比较三份候选，没有 AL262。T104 使用 E4 已有的 V213 整序，仅核算接力本身。请先生成 E4 全部记录，再运行这些对照。
+
+~~~powershell
+python -B "$d/latch_paired.py"
+python -B "$d/angle_proof.py" --run --widths 4,8 --steps 128 --cap 128 --label t101b
+python -B "$d/angle_proof.py" --run --widths 4 --steps 128 --cap 4096 --label t101c
+python -B "$d/angle_proof.py" --run --widths 4 --steps 128 --cap 196608 --label t101d
+python -B "$d/coarse.py" --run --widths 8,16 --steps 256 --mask 2 --label t100b
+python -B "$d/fifth_panel.py" --inputs --build --plan
+python -B "$d/fifth_panel.py" --run
+python -B "$d/formal_report.py" e5 --judge --threads 2
+python -B "$d/independent_panel.py" e5 --judged
+~~~
+
+
+T105 只更换证明树的剪枝与选点，继续用相同的四缝分箱与解码器。没有放开块序，未证明的根单列。
+
+~~~powershell
+python -B "$d/angle_proof.py" --tight --make --test --run --widths 4 --steps 128 --cap 6000 --label t105
+~~~
