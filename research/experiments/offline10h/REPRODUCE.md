@@ -228,3 +228,59 @@ python -B "$d/guard_test.py" --label g213 --versions V213 --groups new,extra,edg
 python -B "$d/check.py" --versions V213 --suite pressure --label pressure213 --judge
 python -B "$d/acceptance.py"
 ~~~
+
+## 07:50–H6
+
+[T48](pentagon.md)先有 T36、T45 等模块核验。T49–51 需要 AL262 的原始字节。若先做长跑，rich.py 只在空闲研究时执行。复现存档中的 12 份首刷见下方 thread_verify.py，无需重跑 3,840 秒。自造运行时钟变化会导致长跑轨迹变化；不应用不同的重新计时覆盖存档。
+
+~~~powershell
+python -B "$d/pentagon.py" --make --test --suite front2 --label t48front
+python -B "$d/pentagon.py" --suite late --label t48late
+python -B "$d/pentagon.py" --suite short5 --label t48short
+python -B "$d/five_trace.py"
+python -B "$d/nested_verify.py"
+python -B "$d/nested.py" --make --run
+python -B "$d/shoulder.py" --make --test --dev 0,1,2,3
+python -B "$d/rankloss_verify.py"
+python -B "$d/rankloss.py" --make --run
+~~~
+
+[T52–58](continuation.md)使用首轮[同钟材料](evidence/tapes.jsonl)。按上文 T01 重建后，原始样本保留在 build 目录。T57 要能使用 NVIDIA CUDA 的 NVRTC。CPU 组和 GPU 组分别启新进程。按日志列的输入和输出字节摘要核对。
+
+~~~powershell
+python -B "$d/recover.py" --make
+python -B "$d/recover_stats.py"
+python -B "$d/reclaim.py" --make --test --run --variants 0,2,8,13 --seconds .4 --dev 0 --label t53v
+python -B "$d/reclaim.py" --make --run
+python -B "$d/starting.py"
+python -B "$d/starter.py" --make --run
+python -B "$d/starter.py" --run --dev 1 --seconds 4.52 --variants 0,7,8,13 --label t55b
+python -B "$d/stop.py" --make --run
+python -B "$d/stop.py" --run --dev 2,3 --seconds 4.52 --variants 0,1,8,15 --label t56b
+python -B "$d/earlier.py" --make --small --large --val
+python -B "$d/apply_stop.py" --make --run
+python -B "$d/apply_stop.py" --run --dev 2,3 --seconds 4.52 --variants 0,2,15 --label t58b
+~~~
+
+[最短任务串](thread.md)依赖顺序见下，T60 使用的 C43 时钟终局源自子线目录。若只重做 [T59 和 T62–63 的证明](force.md)，使用上轮 cases.py 生成 dev3 十六图后，单独运行 thread_verify.py；它编译两个 C++ 核，使用本仓库 t59-proof、t62-proof 和 t63-certs 存档。它另对每种证明中的指定边执行一次不给未指定真值的匹配重建。其余从 T43 读取长跑轨迹的入口在原机使用。
+
+~~~powershell
+python -B "$d/thread_hint.py" --make --test --rich --rep 3
+python -B "$d/thread_hint.py" --late --label t59late
+python -B "$d/thread_live.py" --late --short
+python -B "$d/dilute.py" --make --run
+python -B "$d/frontier.py" --label front3 --extra front2-valid,t48front-winners,t43-final
+python -B "$d/frontier.py" --label front4 --extra front3-valid,t61-out
+python -B "$d/force.py" --make --test --rich --late --full
+python -B "$d/force_exact.py"
+python -B "$d/thread_verify.py"
+python -B "$d/reroute.py" --make --test --rich --late
+python -B "$d/dense_only.py"
+python -B "$d/conflict_price.py" --make
+python -B "$d/conflict_price.py" --late --label t65late --models 1,3,4,5
+python -B "$d/h6_audit.py"
+~~~
+
+E2 另使用 second_panel.py --inputs --build --plan 冻结，保留所有原件，H6 后单独以 --run 执行。结束后使用 formal_report.py e2 --judge 以及 independent_panel.py e2 --judged。原始 720 份程序次序、输入与三组编译指纹分别见 [顺序](evidence/e2-plan.csv)、[输入](evidence/e2-inputs.csv)、[原件和变体](evidence/e2-binaries.csv)。
+
+[H6 过程](h6_audit.py)逐组汇总完整程序的进程时长、CPU、可用内存及配对差。辅助组另运行 h6_usage.py，重复的本地 pilot 单列，判断时间与运行时间不可相加解释为单个求解器的开销。两张表不含未登记的单步验证、编译时间或模型推理秒数。

@@ -60,3 +60,15 @@
 
 
 - T47–48 把 k 切换序和旧路径前缀向量放在一起。[de Berg 等](https://arxiv.org/abs/1607.02725)按切口的交互图加速普通 TSP 的 k-opt，[Bonnet 等](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESA.2019.23)研究有界度图，[LKH-AMZ 的公开实现](https://www.math.uwaterloo.ca/tsp/amz/code.html)处理分区和先后要求。这里有稠密有向分值，还有按换序产生的费用耦合及硬预算。先验证哪一类任意维度的多切费用可按后继弧直接相加，再对 5 切剩余形态做区间上界。[非交叉划分与零亏格置换的背景](https://www.kurims.kyoto-u.ac.jp/EMIS/journals/JACO/Volume8_2/w4n9075222r235v1.fulltext.pdf#page=5)中的圈在自然顺序上前进一位，本轮先从星臂逆阵推导对前缀面积恒等的充要条件。
+
+- [Fokkink、Lidbetter 与 Végh 的次模搜索](https://arxiv.org/abs/1607.07598)、[Kumar 与 Bach 的图全变差](https://jmlr.org/papers/v18/17-101.html)、[单机调度完成时间多面体](https://web.mit.edu/schulz/www/epapers/queyranne-schulz.pdf)、[公开的单调参数割实现](https://github.com/jonas-sauer/MonotoneParametricMinCut)。T49 用本题任务总质量的中心坐标，把顺序费与稀疏弧接近度联合投影到有先后的前缀族上。用前缀两端值的梯形面积证明，真实带窗邻接奖仍另算。检验图割的联动能否按同一时限胜过原密度和只估单点。代码沿用 AL262 自带的稀疏 Dinic。
+
+- [Margot、Queyranne、Wang 的流和调度分解](https://doi.org/10.1287/opre.51.6.981.24912)与 [Correa、Schulz 的先后调度分析](https://web.mit.edu/schulz/www/epapers/cs-mor-2005.pdf)给出 Sidney 分解和参数割背景。T50 在这个下界上另做相邻任务收缩的批量敏感性分析，看全部任务对能否共享有限条截断前缀曲线。希望捕捉 DAG 内的连带代价，使用时需要立即在未定价对照里测试。
+
+- [Voudouris 与 Tsang 的引导式局部搜索](https://www.sciencedirect.com/science/article/pii/S037722179800099X)按路线特征对搜索加罚。T54–55 只在选本轮修复从哪里出发时，参考最近试过的有向初始接缝。保持链内打分、退火采纳、真实成绩、合法条件不变。T01 的强相关可能来自刚引入的边更差和当前工作态更活跃，不等同于值得主动挑选。
+
+- [Dilworth 对偶与可比图着色](https://page.math.tu-berlin.de/~felsner/Lehre/DSI25/Skript-v2025.pdf#page=110)、[Balas–Simonetti 与插入式动态邻域](https://www.sciencedirect.com/science/article/pii/S1572528605000733)，以及仓内 [hex13 的双父序](../hex13/README.md)。T59 所问是从给定旧根最少要标出哪些例外成员，就能让后继落在原序号差受限的普通流与例外流的交织中。旧父序公共先后和共同块不作为输入，后继只在离线选提示时可见。
+
+- [完美匹配的强迫数与交替圈](https://match.pmf.kg.ac.rs/electronic_versions/Match69/n3/match69n3_721-732.pdf#page=3)和[逆优化](https://doi.org/10.1287/opre.49.5.771.10607)。T62 固定一个允许的有向接缝指派图与整数权，研究额外指定多少条目标边才让原匹配成为唯一最优。标准无权强迫数要排除全部交替圈，这里只需排除非负增益圈。加入整段窗与压缩先后后仍是松弛，得到的强迫下界只限该解码器。
+
+- 08:59 北京时间，使用本页开头的 CF 公共 API 复核。阶段 CODING，HuanF 315，461 份公开条目，最高 [911.834](https://codeforces.com/contest/2291/submission/402412795)，最近正分 [911.083](https://codeforces.com/contest/2291/submission/402524461)。前三仍为 [Wi1l_ 915.056](https://codeforces.com/contest/2291/submission/402511394)、[mahiro_zcy 915.028](https://codeforces.com/contest/2291/submission/402467497)、sZoom 914.977。峰值用时分别为 4,937 ms 和 4,906 ms 的前二名内存差距很大，不能从公开消耗推断算法。未发起任何远端评测。
