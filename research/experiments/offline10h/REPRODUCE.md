@@ -284,3 +284,36 @@ python -B "$d/h6_audit.py"
 E2 另使用 second_panel.py --inputs --build --plan 冻结，保留所有原件，H6 后单独以 --run 执行。结束后使用 formal_report.py e2 --judge 以及 independent_panel.py e2 --judged。原始 720 份程序次序、输入与三组编译指纹分别见 [顺序](evidence/e2-plan.csv)、[输入](evidence/e2-inputs.csv)、[原件和变体](evidence/e2-binaries.csv)。
 
 [H6 过程](h6_audit.py)逐组汇总完整程序的进程时长、CPU、可用内存及配对差。辅助组另运行 h6_usage.py，重复的本地 pilot 单列，判断时间与运行时间不可相加解释为单个求解器的开销。两张表不含未登记的单步验证、编译时间或模型推理秒数。
+
+## H6 后的数学检验与推断实验
+
+[T66](m21.md) 独立检查 493 种长度。普通检查不需要网络。若指定 --compare，需已在同一私仓获取 M 的 ea6504e。此命令仅写本地被忽略的编译目录和本分支离线证据。
+
+~~~powershell
+python -B "$d/eight_repair.py" --compare
+python -B "$d/field_check.py"
+python -B "$d/marks.py"
+python -B "$d/bundle_check.py"
+~~~
+
+[二、三圈矩公式](dispersion.md)用独立置换枚举核验。field_check.py 还运行[强制插入](insert_kernel.md)的 Python 条件换头及多二换 C++ 全表内核。[四标记多面体](four_marks.md)分开核验。上面的程序无比赛提交入口。
+
+[历史环流](archive_flow.md)对照包含显式供体和只看本局两组。本地需已保存上轮 dev 图及 AL262 的五秒、百秒终序。T71 不可提交。T72 研究器也含诊断环境变量，只有额外生成的纯候选才是独立参赛件。
+
+~~~powershell
+python -B "$d/circulation.py" --make --run
+python -B "$d/qview.py" --make --run
+~~~
+
+[特征提取和逆匹配](transport.md)使用 T70 两个时点和离线强解。提取器输入不含未来目标；等其退出后才由 Python 比较真目标。学习只用 dev0 首个时点。T74 另起进程把训练常数编进 C++ 源，T76 用 [T69](insert_kernel.md) 的二换网络直接计算。
+
+~~~powershell
+python -B "$d/prospects.py" --make --generate --report --dev 0 --label t70
+python -B "$d/prospects.py" --generate --report --dev 1,2,3 --label t70h
+python -B "$d/inverse_fit.py" --check --train --eval 0
+python -B "$d/inverse_fit.py" --eval 1,2,3
+python -B "$d/project.py" --check --make --run
+python -B "$d/field_live.py" --make --run
+~~~
+
+独立计时 E2 与上述开发任务错峰。两批程序均已逐份生成计分表且按整图配对后，可运行 replicate.py 给 E1 和 E2 共有的版本增加整族抽样敏感度。
