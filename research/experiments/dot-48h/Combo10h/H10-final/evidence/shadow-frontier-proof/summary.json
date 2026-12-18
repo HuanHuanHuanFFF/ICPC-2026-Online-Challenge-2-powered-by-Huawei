@@ -1,0 +1,562 @@
+{
+  "wide": [
+    {
+      "kind": "rotation",
+      "n": 62,
+      "baseline": 96.25584204379192,
+      "target": 99.99999149280036,
+      "local": {
+        "summary": {
+          "valid": true,
+          "score": 96.25584204379192,
+          "cost": 85088,
+          "budget": 1000000000000,
+          "quality_milli": 6170000,
+          "risk_milli": 0
+        },
+        "trace": [
+          "SHADOWCASE",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "62",
+          "7",
+          "1",
+          "2921",
+          "0",
+          "0.000000000",
+          "0.00938800"
+        ],
+        "matches_target": false,
+        "movement": 0,
+        "span": 0
+      },
+      "blind": {
+        "summary": {
+          "valid": true,
+          "score": 99.99999149280036,
+          "cost": 85072,
+          "budget": 1000000000000,
+          "quality_milli": 6410000,
+          "risk_milli": 0
+        },
+        "trace": [
+          "SHADOWCASE",
+          "1",
+          "1",
+          "1",
+          "1",
+          "43",
+          "62",
+          "10",
+          "1",
+          "17128",
+          "0",
+          "0.038160433",
+          "0.01283400"
+        ],
+        "matches_target": true,
+        "movement": 44,
+        "span": 43
+      },
+      "guided": {
+        "summary": {
+          "valid": true,
+          "score": 99.99999149280036,
+          "cost": 85072,
+          "budget": 1000000000000,
+          "quality_milli": 6410000,
+          "risk_milli": 0
+        },
+        "trace": [
+          "SHADOWCASE",
+          "1",
+          "1",
+          "1",
+          "1",
+          "43",
+          "62",
+          "10",
+          "1",
+          "17128",
+          "0",
+          "0.038160433",
+          "0.01014100"
+        ],
+        "matches_target": true,
+        "movement": 44,
+        "span": 43
+      },
+      "file_sha256": "5e84322e837f1521733241c8d32f313e407bd64677b6b53c7d3366a5fd148755"
+    },
+    {
+      "kind": "pinned-swap",
+      "n": 67,
+      "baseline": 95.38571525537738,
+      "target": 99.99999028040048,
+      "local": {
+        "summary": {
+          "valid": true,
+          "score": 95.38571525537738,
+          "cost": 97814,
+          "budget": 1000000000000,
+          "quality_milli": 6615000,
+          "risk_milli": 0
+        },
+        "trace": [
+          "SHADOWCASE",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "66",
+          "7",
+          "1",
+          "2987",
+          "0",
+          "0.000000000",
+          "0.00522400"
+        ],
+        "matches_target": false,
+        "movement": 0,
+        "span": 0
+      },
+      "blind": {
+        "summary": {
+          "valid": true,
+          "score": 99.99999028040048,
+          "cost": 97196,
+          "budget": 1000000000000,
+          "quality_milli": 6935000,
+          "risk_milli": 0
+        },
+        "trace": [
+          "SHADOWCASE",
+          "1",
+          "1",
+          "1",
+          "2",
+          "43",
+          "66",
+          "10",
+          "1",
+          "15492",
+          "0",
+          "0.047241257",
+          "0.01017800"
+        ],
+        "matches_target": true,
+        "movement": 2,
+        "span": 43
+      },
+      "guided": {
+        "summary": {
+          "valid": true,
+          "score": 99.99999028040048,
+          "cost": 97196,
+          "budget": 1000000000000,
+          "quality_milli": 6935000,
+          "risk_milli": 0
+        },
+        "trace": [
+          "SHADOWCASE",
+          "1",
+          "1",
+          "1",
+          "2",
+          "43",
+          "66",
+          "10",
+          "1",
+          "15930",
+          "0",
+          "0.047241257",
+          "0.00962600"
+        ],
+        "matches_target": true,
+        "movement": 2,
+        "span": 43
+      },
+      "file_sha256": "91fe9f3a72e8d4c803bd5abc3fe4a407c70c18e84c7823d6c55eb80e9afb7566"
+    },
+    {
+      "kind": "two-separated",
+      "n": 75,
+      "baseline": 91.76847747304846,
+      "target": 99.99998772680075,
+      "local": {
+        "summary": {
+          "valid": true,
+          "score": 91.76847747304846,
+          "cost": 122841,
+          "budget": 1000000000000,
+          "quality_milli": 7135000,
+          "risk_milli": 0
+        },
+        "trace": [
+          "SHADOWCASE",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "75",
+          "7",
+          "1",
+          "3571",
+          "0",
+          "0.000000000",
+          "0.00501900"
+        ],
+        "matches_target": false,
+        "movement": 0,
+        "span": 0
+      },
+      "blind": {
+        "summary": {
+          "valid": true,
+          "score": 96.39870206880894,
+          "cost": 121968,
+          "budget": 1000000000000,
+          "quality_milli": 7495000,
+          "risk_milli": 0
+        },
+        "trace": [
+          "SHADOWCASE",
+          "1",
+          "1",
+          "1",
+          "3",
+          "25",
+          "75",
+          "9",
+          "1",
+          "7701",
+          "0",
+          "0.049223881",
+          "0.00868300"
+        ],
+        "matches_target": false,
+        "movement": 28,
+        "span": 25
+      },
+      "guided": {
+        "summary": {
+          "valid": true,
+          "score": 96.39870198918362,
+          "cost": 122794,
+          "budget": 1000000000000,
+          "quality_milli": 7495000,
+          "risk_milli": 0
+        },
+        "trace": [
+          "SHADOWCASE",
+          "1",
+          "1",
+          "1",
+          "3",
+          "26",
+          "75",
+          "9",
+          "1",
+          "8296",
+          "0",
+          "0.049223881",
+          "0.00883300"
+        ],
+        "matches_target": false,
+        "movement": 25,
+        "span": 26
+      },
+      "file_sha256": "3c49a4f15f3c9fa8a4d6a0fd26021ab639589b113452c5c0ffd5ff7d6631e5c4"
+    }
+  ],
+  "parked_champion_regular": [
+    {
+      "case": "braidband-2.in",
+      "methods": [
+        {
+          "kind": "local",
+          "score": 28.143141000541803,
+          "delta": 0.0,
+          "slots": 0,
+          "trace": [
+            "SHADOWCASE",
+            "1",
+            "0",
+            "1",
+            "0",
+            "0",
+            "109",
+            "7",
+            "1",
+            "6560",
+            "0",
+            "0.000000000",
+            "0.00885100"
+          ]
+        },
+        {
+          "kind": "replay",
+          "score": 28.143141000541803,
+          "delta": 0.0,
+          "slots": 0,
+          "trace": [
+            "SHADOWCASE",
+            "1",
+            "1",
+            "1",
+            "0",
+            "0",
+            "109",
+            "8",
+            "1",
+            "7189",
+            "0",
+            "0.000000000",
+            "0.00865900"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "hinged-2.in",
+      "methods": [
+        {
+          "kind": "local",
+          "score": 44.04907485063521,
+          "delta": 0.0,
+          "slots": 0,
+          "trace": [
+            "SHADOWCASE",
+            "1",
+            "0",
+            "1",
+            "0",
+            "0",
+            "326",
+            "7",
+            "1",
+            "11256",
+            "0",
+            "0.000000000",
+            "0.00999800"
+          ]
+        },
+        {
+          "kind": "replay",
+          "score": 44.04907485063521,
+          "delta": 0.0,
+          "slots": 0,
+          "trace": [
+            "SHADOWCASE",
+            "1",
+            "1",
+            "1",
+            "0",
+            "0",
+            "326",
+            "9",
+            "1",
+            "12514",
+            "0",
+            "0.000000000",
+            "0.01198400"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "lowq-2.in",
+      "methods": [
+        {
+          "kind": "local",
+          "score": 17.64028395706949,
+          "delta": 0.0,
+          "slots": 0,
+          "trace": [
+            "SHADOWCASE",
+            "1",
+            "0",
+            "1",
+            "0",
+            "0",
+            "84",
+            "7",
+            "1",
+            "5860",
+            "0",
+            "0.000000000",
+            "0.00859900"
+          ]
+        },
+        {
+          "kind": "replay",
+          "score": 17.64028395706949,
+          "delta": 0.0,
+          "slots": 0,
+          "trace": [
+            "SHADOWCASE",
+            "1",
+            "1",
+            "1",
+            "0",
+            "0",
+            "84",
+            "8",
+            "1",
+            "6356",
+            "0",
+            "0.000000000",
+            "0.00903500"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "riskfork-2.in",
+      "methods": [
+        {
+          "kind": "local",
+          "score": 24.968865538166188,
+          "delta": 0.0,
+          "slots": 0,
+          "trace": [
+            "SHADOWCASE",
+            "1",
+            "0",
+            "1",
+            "0",
+            "0",
+            "310",
+            "7",
+            "1",
+            "9730",
+            "0",
+            "0.000000000",
+            "0.00918000"
+          ]
+        },
+        {
+          "kind": "replay",
+          "score": 24.968865538166188,
+          "delta": 0.0,
+          "slots": 0,
+          "trace": [
+            "SHADOWCASE",
+            "1",
+            "1",
+            "1",
+            "0",
+            "0",
+            "310",
+            "8",
+            "1",
+            "10675",
+            "0",
+            "0.000000000",
+            "0.00903400"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "tiltedfee-2.in",
+      "methods": [
+        {
+          "kind": "local",
+          "score": 50.591738925273255,
+          "delta": 0.0,
+          "slots": 0,
+          "trace": [
+            "SHADOWCASE",
+            "1",
+            "0",
+            "1",
+            "0",
+            "0",
+            "343",
+            "7",
+            "1",
+            "12201",
+            "0",
+            "0.000000000",
+            "0.03947800"
+          ]
+        },
+        {
+          "kind": "replay",
+          "score": 50.591738925273255,
+          "delta": 0.0,
+          "slots": 0,
+          "trace": [
+            "SHADOWCASE",
+            "1",
+            "1",
+            "1",
+            "0",
+            "0",
+            "343",
+            "8",
+            "1",
+            "13167",
+            "0",
+            "0.000000000",
+            "0.01883300"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "multishell-2.in",
+      "methods": [
+        {
+          "kind": "local",
+          "score": 29.438930980210113,
+          "delta": 0.0,
+          "slots": 0,
+          "trace": [
+            "SHADOWCASE",
+            "1",
+            "0",
+            "1",
+            "0",
+            "0",
+            "248",
+            "7",
+            "1",
+            "8917",
+            "0",
+            "0.000000000",
+            "0.00942800"
+          ]
+        },
+        {
+          "kind": "replay",
+          "score": 29.438930980210113,
+          "delta": 0.0,
+          "slots": 0,
+          "trace": [
+            "SHADOWCASE",
+            "1",
+            "1",
+            "1",
+            "0",
+            "0",
+            "248",
+            "8",
+            "1",
+            "9914",
+            "0",
+            "0.000000000",
+            "0.00906400"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Each synthesized target is for diagnostic coverage only; production sees no witness or position identifier."
+}

@@ -1,0 +1,11 @@
+{
+  "n": 8,
+  "legal": 8,
+  "exact": 4,
+  "max_cpu": 4.5349099999999956,
+  "min_cpu": 4.522817999999998,
+  "source": "src/RegionDraft-submit.cpp",
+  "source_sha256": "d6bcb28c94c3447748be1a3dde7cd7ffa99cb1ff52fdd49582b3a0fa5c079c42",
+  "source_bytes": 62979,
+  "source_bytes_crlf": 63221
+}

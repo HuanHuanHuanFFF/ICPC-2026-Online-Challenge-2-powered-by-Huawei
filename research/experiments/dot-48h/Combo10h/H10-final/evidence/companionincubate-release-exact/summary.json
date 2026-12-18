@@ -1,0 +1,11 @@
+{
+  "n": 12,
+  "legal": 12,
+  "exact": 8,
+  "max_cpu": 4.527586999999995,
+  "min_cpu": 4.521446999999999,
+  "source": "src/CompanionIncubate-submit.cpp",
+  "source_sha256": "7379bdb20f889cd66ac38fcc2cc16e7f6cc611deec7ed357b053e30f10563920",
+  "source_bytes": 63201,
+  "source_bytes_crlf": 63420
+}

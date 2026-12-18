@@ -1,0 +1,44 @@
+{
+  "input_count": 6,
+  "phase": 2,
+  "manifest": {
+    "bin/prefixsalvage-live": "1acc97bc402b6b366b0a7a83a15edee668107a7d756078835795502bd149ce3a",
+    "bin/relaychoice-rawrank": "163968972693cfb878bc96ac9cb1d4a22371f596dd806fbc3797d765326229eb",
+    "bin/relaychoice-live": "06764afa2b36267b08bb7376bd83b55f8f3129f7b7075107bd50f1440f1a7162"
+  },
+  "summary": [
+    [
+      "bin/relaychoice-rawrank",
+      "bin/prefixsalvage-live",
+      6,
+      2,
+      2,
+      0.02540875860419926,
+      0.0,
+      -0.0299653245177538,
+      0.1974805129227235
+    ],
+    [
+      "bin/relaychoice-live",
+      "bin/prefixsalvage-live",
+      6,
+      2,
+      2,
+      0.00411524656229408,
+      0.0,
+      -0.024624781311771926,
+      0.06220781265616182
+    ],
+    [
+      "bin/relaychoice-live",
+      "bin/relaychoice-rawrank",
+      6,
+      2,
+      2,
+      -0.021293512041905178,
+      0.0,
+      -0.13527270026656169,
+      0.024472829378659355
+    ]
+  ]
+}

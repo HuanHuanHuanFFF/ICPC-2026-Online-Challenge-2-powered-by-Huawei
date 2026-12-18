@@ -1,0 +1,72 @@
+{
+  "input_count": 6,
+  "phase": 2,
+  "manifest": {
+    "bin/cycleweirflex-live": "136baf2bb6d6806ff41b3d6202c58e0f4734873df8bcfc49bacef65212d2e443",
+    "bin/collinearswitch-hold": "29bfc32e788869243dd6cf4c33d28c8aa438dfcd089039b82e06516ca3925823",
+    "bin/collinearswitch-live": "f19d2dcb5353a91f4fd101af4969b3f39d62f7c9459a92a222ab23cb2b613edc"
+  },
+  "summary": [
+    [
+      "bin/collinearswitch-hold",
+      "bin/cycleweirflex-live",
+      6,
+      1,
+      3,
+      0.012107044940351605,
+      -0.003391472807752649,
+      -0.03591989625942915,
+      0.146499233607031
+    ],
+    [
+      "bin/collinearswitch-live",
+      "bin/cycleweirflex-live",
+      6,
+      2,
+      2,
+      0.0316898277228758,
+      0.0,
+      -0.006638592451118086,
+      0.17866852330060112
+    ],
+    [
+      "bin/collinearswitch-live",
+      "bin/collinearswitch-hold",
+      6,
+      4,
+      0,
+      0.019582782782524195,
+      0.014850464380037565,
+      0.0,
+      0.05562647824149991
+    ]
+  ],
+  "legal": 18,
+  "max_cpu": 4.526116000000001,
+  "trace": {
+    "cycleweirflex-live": [
+      "WEIR flows 1 nonempty 1 paths 450 cycle 3 newSet 3 paidSet 6 win 0 completed 6 arcs 804 gain 0.00000000 paid 0.00000000",
+      "WEIR flows 1 nonempty 1 paths 7687 cycle 24 newSet 21 paidSet 10 win 0 completed 10 arcs 18428 gain 0.00000000 paid 0.00000000",
+      "WEIR flows 1 nonempty 1 paths 461 cycle 4 newSet 4 paidSet 9 win 0 completed 9 arcs 704 gain 0.00000000 paid 0.00000000",
+      "WEIR flows 1 nonempty 1 paths 6711 cycle 33 newSet 32 paidSet 10 win 0 completed 10 arcs 1301 gain 0.00000000 paid 0.00000000",
+      "WEIR flows 1 nonempty 1 paths 4125 cycle 3 newSet 3 paidSet 5 win 0 completed 5 arcs 15333 gain 0.00000000 paid 0.00401300",
+      "WEIR flows 1 nonempty 1 paths 1122 cycle 4 newSet 4 paidSet 10 win 1 completed 10 arcs 4441 gain 0.00002544 paid 0.00000000"
+    ],
+    "collinearswitch-hold": [
+      "COLLINEAR offered 0 complete 0 switches 0 direct 0 all 0 applied 0 supporting 0 nonlocal 0 gain 0.000000000 cpu 0.00000000\nWEIR flows 1 nonempty 1 paths 399 cycle 4 newSet 4 paidSet 10 win 0 completed 10 arcs 1551 gain 0.00000000 paid 0.00000000",
+      "COLLINEAR offered 0 complete 0 switches 0 direct 0 all 0 applied 0 supporting 0 nonlocal 0 gain 0.000000000 cpu 0.00000000\nWEIR flows 1 nonempty 1 paths 8465 cycle 34 newSet 30 paidSet 10 win 0 completed 10 arcs 12529 gain 0.00000000 paid 0.00000000",
+      "COLLINEAR offered 0 complete 0 switches 0 direct 0 all 0 applied 0 supporting 0 nonlocal 0 gain 0.000000000 cpu 0.00000000\nWEIR flows 1 nonempty 1 paths 528 cycle 7 newSet 6 paidSet 10 win 0 completed 10 arcs 797 gain 0.00000000 paid 0.00000000",
+      "COLLINEAR offered 0 complete 0 switches 0 direct 0 all 0 applied 0 supporting 0 nonlocal 0 gain 0.000000000 cpu 0.00000000\nWEIR flows 1 nonempty 1 paths 5807 cycle 51 newSet 48 paidSet 10 win 0 completed 10 arcs 1717 gain 0.00000000 paid 0.00000000",
+      "COLLINEAR offered 0 complete 0 switches 0 direct 0 all 0 applied 0 supporting 0 nonlocal 0 gain 0.000000000 cpu 0.00000000\nWEIR flows 1 nonempty 1 paths 3889 cycle 3 newSet 3 paidSet 5 win 0 completed 5 arcs 13993 gain 0.00000000 paid 0.00403100",
+      "COLLINEAR offered 0 complete 0 switches 0 direct 0 all 0 applied 0 supporting 0 nonlocal 0 gain 0.000000000 cpu 0.00000000\nWEIR flows 1 nonempty 1 paths 1340 cycle 11 newSet 11 paidSet 10 win 0 completed 10 arcs 1493 gain 0.00000000 paid 0.00000000"
+    ],
+    "collinearswitch-live": [
+      "COLLINEAR offered 0 complete 0 switches 0 direct 0 all 0 applied 0 supporting 0 nonlocal 0 gain 0.000000000 cpu 0.00000000\nWEIR flows 1 nonempty 1 paths 390 cycle 3 newSet 3 paidSet 6 win 0 completed 6 arcs 779 gain 0.00000000 paid 0.00000000",
+      "COLLINEAR offered 0 complete 0 switches 0 direct 0 all 0 applied 0 supporting 0 nonlocal 0 gain 0.000000000 cpu 0.00000000\nWEIR flows 1 nonempty 1 paths 8143 cycle 9 newSet 8 paidSet 10 win 0 completed 10 arcs 48264 gain 0.00000000 paid 0.00799600",
+      "COLLINEAR offered 0 complete 0 switches 0 direct 0 all 0 applied 0 supporting 0 nonlocal 0 gain 0.000000000 cpu 0.00000000\nWEIR flows 1 nonempty 1 paths 439 cycle 7 newSet 7 paidSet 10 win 0 completed 10 arcs 821 gain 0.00000000 paid 0.00000000",
+      "COLLINEAR offered 0 complete 0 switches 0 direct 0 all 0 applied 0 supporting 0 nonlocal 0 gain 0.000000000 cpu 0.00000000\nWEIR flows 1 nonempty 1 paths 7043 cycle 45 newSet 44 paidSet 10 win 0 completed 10 arcs 2187 gain 0.00000000 paid 0.00321600",
+      "COLLINEAR offered 0 complete 0 switches 0 direct 0 all 0 applied 0 supporting 0 nonlocal 0 gain 0.000000000 cpu 0.00000000\nWEIR flows 1 nonempty 1 paths 4828 cycle 9 newSet 8 paidSet 10 win 0 completed 10 arcs 13501 gain 0.00000000 paid 0.00401500",
+      "COLLINEAR offered 0 complete 0 switches 0 direct 0 all 0 applied 0 supporting 0 nonlocal 0 gain 0.000000000 cpu 0.00000000\nWEIR flows 1 nonempty 1 paths 1015 cycle 14 newSet 14 paidSet 10 win 0 completed 10 arcs 520 gain 0.00000000 paid 0.00000000"
+    ]
+  }
+}

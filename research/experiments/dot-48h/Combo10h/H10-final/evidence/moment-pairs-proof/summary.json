@@ -1,0 +1,55 @@
+{
+  "graphs": 250,
+  "delta_checked": 6000,
+  "cross_moment_invariant": 500,
+  "cross_moment_but_other_cost_changes": 493,
+  "witness": {
+    "n": 54,
+    "positions": [
+      19,
+      20,
+      36,
+      37
+    ],
+    "cut": 27,
+    "baseline": {
+      "valid": true,
+      "score": 36.188266031222135,
+      "cost": 55789,
+      "budget": 55789,
+      "quality_milli": 6276000,
+      "risk_milli": 0
+    },
+    "individual_A": {
+      "valid": false,
+      "score": 0.0,
+      "reason": "budget",
+      "cost": 56514,
+      "budget": 55789
+    },
+    "individual_B": {
+      "valid": true,
+      "score": 35.79706527281569,
+      "cost": 55064,
+      "budget": 55789,
+      "quality_milli": 6128000,
+      "risk_milli": 0
+    },
+    "new": {
+      "valid": true,
+      "score": 36.787944117144235,
+      "cost": 55789,
+      "budget": 55789,
+      "quality_milli": 6380000,
+      "risk_milli": 0
+    },
+    "trace": [
+      1,
+      4,
+      4,
+      1,
+      1
+    ]
+  },
+  "scope": "exact fee delta for four physical task changes and cross-cut fee invariance under balanced O/p moments; no global optimality of production search"
+}

@@ -1,0 +1,11 @@
+{
+  "n": 12,
+  "legal": 12,
+  "exact": 8,
+  "max_cpu": 4.525967000000004,
+  "min_cpu": 0.004661999999996169,
+  "source": "src/RankLiftExact-submit.cpp",
+  "source_sha256": "e231bb797b7ae96137ff0b60da73654f4f2edc71a468e91dc3edd1033bf4f0ee",
+  "source_bytes": 63754,
+  "source_bytes_crlf": 63946
+}

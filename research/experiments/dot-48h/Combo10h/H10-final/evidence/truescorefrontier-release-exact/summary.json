@@ -1,0 +1,11 @@
+{
+  "n": 12,
+  "legal": 12,
+  "exact": 8,
+  "max_cpu": 4.526768999999997,
+  "min_cpu": 4.521637999999998,
+  "source": "src/TrueScoreFrontier-verified-submit.cpp",
+  "source_sha256": "e2b3cd2fecf9d91e2333f00608293d99c9f9f4104e3d073bc0bd314734d9c3dd",
+  "source_bytes": 64475,
+  "source_bytes_crlf": 64671
+}

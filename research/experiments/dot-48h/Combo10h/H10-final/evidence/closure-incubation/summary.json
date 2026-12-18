@@ -1,0 +1,1109 @@
+{
+  "total": 24,
+  "distinct": 18,
+  "initially_weaker": 17,
+  "gains": 7,
+  "ties": 4,
+  "losses": 7,
+  "mean": -0.004654599144796379,
+  "cout": 420,
+  "source_binaries": {
+    "ClosureShortRoot": "ca0200a24720167fbe9370ed68b072abc483fad7388789a77f9c8b46162b6a59",
+    "ClosureWeakProbe": "10f643fcb38a582d13cd6d5ebf557aeed4a987ea40574e3b282ef54e5028a3a6",
+    "ClosureCapsule": "b49fc06a1f348f32846b7edf2ece3950e2032c13d19672b24aaaa05c62f4355a"
+  },
+  "rows": [
+    {
+      "case": "braidband-2.in",
+      "input_sha256": "225fdd4902f1abe44c575a2218556ce6f90faff6ff54c4b56969abe471af676a",
+      "initial_ms": 240,
+      "root": {
+        "valid": true,
+        "score": 28.143141000541803,
+        "cost": 6421834900253,
+        "budget": 6587559317198,
+        "quality_milli": 41229782,
+        "risk_milli": 71806,
+        "time": 0.241013,
+        "hash": "b9935ea0460a6daa1efc512b22b2f47a60dd64cd24c6c0a31177050a20ce7ffb",
+        "trace": ""
+      },
+      "alternate": {
+        "valid": true,
+        "score": 28.143141000541803,
+        "cost": 6421834900253,
+        "budget": 6587559317198,
+        "quality_milli": 41229782,
+        "risk_milli": 71806,
+        "time": 0.007860999999999979,
+        "hash": "b9935ea0460a6daa1efc512b22b2f47a60dd64cd24c6c0a31177050a20ce7ffb",
+        "trace": "QUOTEXACT 0 0 0 0 0 0\nQUOTCASE 0 0 0 0 0 0 0 0 0 0 0 0.000000000 0.00015600\n"
+      },
+      "changed_prefix_sets": 0,
+      "moved_tasks": 0
+    },
+    {
+      "case": "braidband-2.in",
+      "input_sha256": "225fdd4902f1abe44c575a2218556ce6f90faff6ff54c4b56969abe471af676a",
+      "initial_ms": 675,
+      "root": {
+        "valid": true,
+        "score": 28.143141000541803,
+        "cost": 6421834900253,
+        "budget": 6587559317198,
+        "quality_milli": 41229782,
+        "risk_milli": 71806,
+        "time": 0.676283,
+        "hash": "b9935ea0460a6daa1efc512b22b2f47a60dd64cd24c6c0a31177050a20ce7ffb",
+        "trace": ""
+      },
+      "alternate": {
+        "valid": true,
+        "score": 28.143141000541803,
+        "cost": 6421834900253,
+        "budget": 6587559317198,
+        "quality_milli": 41229782,
+        "risk_milli": 71806,
+        "time": 0.005796999999999941,
+        "hash": "b9935ea0460a6daa1efc512b22b2f47a60dd64cd24c6c0a31177050a20ce7ffb",
+        "trace": "QUOTEXACT 0 0 0 0 0 0\nQUOTCASE 0 0 0 0 0 0 0 0 0 0 0 0.000000000 0.00007700\n"
+      },
+      "changed_prefix_sets": 0,
+      "moved_tasks": 0
+    },
+    {
+      "case": "braidband-3.in",
+      "input_sha256": "35a3ba08c8727769bb9e5042160509cd57a59bf911839bdef7262f90d00dfabb",
+      "initial_ms": 240,
+      "root": {
+        "valid": true,
+        "score": 28.546217403073666,
+        "cost": 9240315153201,
+        "budget": 9919596230340,
+        "quality_milli": 50530718,
+        "risk_milli": 85248,
+        "time": 0.24100700000000008,
+        "hash": "4e551359b80b9e0c2b902d7507453fc77b075a19112886e735e6b7afd0169c10",
+        "trace": ""
+      },
+      "alternate": {
+        "valid": true,
+        "score": 28.461906444038085,
+        "cost": 9241015655463,
+        "budget": 9919596230340,
+        "quality_milli": 50444019,
+        "risk_milli": 85833,
+        "time": 0.010807999999999929,
+        "hash": "4eb29f8cc1aae05861a70a2c58fb0ff4ada3a35e4d211d2fa3d8a4d8a7a3a1b3",
+        "trace": "QUOTEXACT 1 1 1 4 15 15\nQUOTCASE 1 1 1 0 0 0 0 0 2 0 0 0.000000000 0.00013100\n"
+      },
+      "changed_prefix_sets": 12,
+      "moved_tasks": 4,
+      "no_adopt": {
+        "valid": true,
+        "score": 28.546217403073666,
+        "cost": 9240315153201,
+        "budget": 9919596230340,
+        "quality_milli": 50530718,
+        "risk_milli": 85248,
+        "time": 0.42719300000000016,
+        "hash": "4e551359b80b9e0c2b902d7507453fc77b075a19112886e735e6b7afd0169c10",
+        "trace": ""
+      },
+      "seed_adopt": {
+        "valid": true,
+        "score": 28.546217403073666,
+        "cost": 9240315153201,
+        "budget": 9919596230340,
+        "quality_milli": 50530718,
+        "risk_milli": 85248,
+        "time": 0.429009,
+        "hash": "4e551359b80b9e0c2b902d7507453fc77b075a19112886e735e6b7afd0169c10",
+        "trace": ""
+      }
+    },
+    {
+      "case": "braidband-3.in",
+      "input_sha256": "35a3ba08c8727769bb9e5042160509cd57a59bf911839bdef7262f90d00dfabb",
+      "initial_ms": 675,
+      "root": {
+        "valid": true,
+        "score": 28.54625007922652,
+        "cost": 9240764520749,
+        "budget": 9919596230340,
+        "quality_milli": 50410822,
+        "risk_milli": 84037,
+        "time": 0.6761429999999997,
+        "hash": "275de8742eb97091fce2177779c1bbd1cd90d8050344018f0ae30cc722a80a0f",
+        "trace": ""
+      },
+      "alternate": {
+        "valid": true,
+        "score": 28.461822678124275,
+        "cost": 9241465023011,
+        "budget": 9919596230340,
+        "quality_milli": 50324123,
+        "risk_milli": 84622,
+        "time": 0.007546000000000053,
+        "hash": "8e94dfb4f61cd33a79bd4d45dd6cba110106867d0b4ff0bfe3e5804d00d87c6d",
+        "trace": "QUOTEXACT 1 1 1 4 15 15\nQUOTCASE 1 1 1 0 0 0 0 0 2 0 0 0.000000000 0.00013000\n"
+      },
+      "changed_prefix_sets": 12,
+      "moved_tasks": 4,
+      "seed_adopt": {
+        "valid": true,
+        "score": 28.54625007922652,
+        "cost": 9240764520749,
+        "budget": 9919596230340,
+        "quality_milli": 50410822,
+        "risk_milli": 84037,
+        "time": 0.4300080000000004,
+        "hash": "275de8742eb97091fce2177779c1bbd1cd90d8050344018f0ae30cc722a80a0f",
+        "trace": ""
+      },
+      "no_adopt": {
+        "valid": true,
+        "score": 28.54625007922652,
+        "cost": 9240764520749,
+        "budget": 9919596230340,
+        "quality_milli": 50410822,
+        "risk_milli": 84037,
+        "time": 0.4320949999999999,
+        "hash": "275de8742eb97091fce2177779c1bbd1cd90d8050344018f0ae30cc722a80a0f",
+        "trace": ""
+      }
+    },
+    {
+      "case": "hinged-2.in",
+      "input_sha256": "afdc5fb7337539b3b8aff4bad9986ff261d8f8d5929e38de860520c094f2b0d6",
+      "initial_ms": 240,
+      "root": {
+        "valid": true,
+        "score": 35.23115746724192,
+        "cost": 3864873957282,
+        "budget": 6079561899287,
+        "quality_milli": 36916456,
+        "risk_milli": 61599,
+        "time": 0.2566839999999999,
+        "hash": "d1bbcf6d8024186e781aa379efdbc25c576b677ba4e12f247023b67c83a99fec",
+        "trace": ""
+      },
+      "alternate": {
+        "valid": true,
+        "score": 35.363266695110504,
+        "cost": 3868677214387,
+        "budget": 6079561899287,
+        "quality_milli": 37051238,
+        "risk_milli": 61237,
+        "time": 0.011289000000000105,
+        "hash": "6ff8501c5695ee987c80757aff6cfb00f0cdb6e7bab960ad4d1472ece2bbffe2",
+        "trace": "QUOTEXACT 5 5 5 16 66723 66435\nQUOTCASE 1 7 7 54 19 157 9 0 2 167 211 0.003742771 0.00218800\n"
+      },
+      "changed_prefix_sets": 85,
+      "moved_tasks": 2,
+      "no_adopt": {
+        "valid": true,
+        "score": 43.763569274833436,
+        "cost": 3934406651443,
+        "budget": 6079561899287,
+        "quality_milli": 43214730,
+        "risk_milli": 26207,
+        "time": 0.4300380000000006,
+        "hash": "f38ef28923ea1796d5936e022dce5695cd39a54fb1e9931c759aa8d013f6bc34",
+        "trace": ""
+      },
+      "seed_adopt": {
+        "valid": true,
+        "score": 43.74192791805329,
+        "cost": 3936787758014,
+        "budget": 6079561899287,
+        "quality_milli": 43437644,
+        "risk_milli": 28831,
+        "time": 0.4355159999999989,
+        "hash": "2f4c43c2204938a8bd6a029281af2ec5ef862424809c77ac948354ff0a69f741",
+        "trace": ""
+      }
+    },
+    {
+      "case": "hinged-2.in",
+      "input_sha256": "afdc5fb7337539b3b8aff4bad9986ff261d8f8d5929e38de860520c094f2b0d6",
+      "initial_ms": 675,
+      "root": {
+        "valid": true,
+        "score": 43.79133736131094,
+        "cost": 3931028809000,
+        "budget": 6079561899287,
+        "quality_milli": 43404369,
+        "risk_milli": 28357,
+        "time": 0.6767520000000005,
+        "hash": "7a864eddd117d53d8bbc9954cac029d0d8a318918739f238d88cb7be959abf15",
+        "trace": ""
+      },
+      "alternate": {
+        "valid": true,
+        "score": 43.68365683543672,
+        "cost": 3934434236952,
+        "budget": 6079561899287,
+        "quality_milli": 43339752,
+        "risk_milli": 28563,
+        "time": 0.007209000000000465,
+        "hash": "a550d6bd38012fcb9fe64e1c73107d0b13d3a9c2dcf97a122ce3cbf605b1cf47",
+        "trace": "QUOTEXACT 4 4 4 16 66084 49572\nQUOTCASE 1 6 6 47 19 132 6 0 1 177 179 0.000000000 0.00196900\n"
+      },
+      "changed_prefix_sets": 28,
+      "moved_tasks": 2,
+      "seed_adopt": {
+        "valid": true,
+        "score": 43.89751882527323,
+        "cost": 3930782958204,
+        "budget": 6079561899287,
+        "quality_milli": 43325243,
+        "risk_milli": 26254,
+        "time": 0.447538999999999,
+        "hash": "d7f5fdd4fbfea26add58759747899206aa4d4110571682e0f27566698b925fa1",
+        "trace": ""
+      },
+      "no_adopt": {
+        "valid": true,
+        "score": 43.88108830671521,
+        "cost": 3927960093650,
+        "budget": 6079561899287,
+        "quality_milli": 43305375,
+        "risk_milli": 26444,
+        "time": 0.43561600000000045,
+        "hash": "c8e27ab5ee854d7a86d784a345e3e7b1c9d811012083d630bfecd566e93721cc",
+        "trace": ""
+      }
+    },
+    {
+      "case": "hinged-3.in",
+      "input_sha256": "521498393ba385786bdaa1ad9a990c9c664646e364f13bbde3fa5a67f51265c3",
+      "initial_ms": 240,
+      "root": {
+        "valid": true,
+        "score": 45.18134252736016,
+        "cost": 5768968748425,
+        "budget": 9452864673399,
+        "quality_milli": 52620938,
+        "risk_milli": 31021,
+        "time": 0.24455199999999966,
+        "hash": "8e7038f296446a5c8957c2c58be8dda7b98f32c71e334954b06a21a4123552c0",
+        "trace": ""
+      },
+      "alternate": {
+        "valid": true,
+        "score": 45.16905588516734,
+        "cost": 5769231295963,
+        "budget": 9452864673399,
+        "quality_milli": 52602408,
+        "risk_milli": 30967,
+        "time": 0.009832000000000285,
+        "hash": "63c076163e5fb4d470ac73f2030364a024917616faf5c81c08b34043d7699996",
+        "trace": "QUOTEXACT 7 7 7 16 66071 65943\nQUOTCASE 1 9 9 75 20 211 6 0 2 178 286 0.000000000 0.00238000\n"
+      },
+      "changed_prefix_sets": 12,
+      "moved_tasks": 4,
+      "no_adopt": {
+        "valid": true,
+        "score": 45.36340437769165,
+        "cost": 5759532606902,
+        "budget": 9452864673399,
+        "quality_milli": 52484367,
+        "risk_milli": 28210,
+        "time": 0.42946300000000015,
+        "hash": "fd8ffc1ed3cb1f18d69cda2de2e8d211bdb961b8aeeffacb3f802bc649ff402b",
+        "trace": ""
+      },
+      "seed_adopt": {
+        "valid": true,
+        "score": 45.35706484661207,
+        "cost": 5778582195307,
+        "budget": 9452864673399,
+        "quality_milli": 52681419,
+        "risk_milli": 29146,
+        "time": 0.42841799999999974,
+        "hash": "eb38cdc2b2a601917703c01caa988332b2dc79efa924c5e2f20fc75c001df7f5",
+        "trace": ""
+      }
+    },
+    {
+      "case": "hinged-3.in",
+      "input_sha256": "521498393ba385786bdaa1ad9a990c9c664646e364f13bbde3fa5a67f51265c3",
+      "initial_ms": 675,
+      "root": {
+        "valid": true,
+        "score": 45.18247805843535,
+        "cost": 5754683188844,
+        "budget": 9452864673399,
+        "quality_milli": 52412022,
+        "risk_milli": 29775,
+        "time": 0.6776460000000002,
+        "hash": "46f492b2b8c2d884524a50659c70fbaf85df610cb1879b27a89d8b3690a942d1",
+        "trace": ""
+      },
+      "alternate": {
+        "valid": true,
+        "score": 45.11164457549297,
+        "cost": 5750513607990,
+        "budget": 9452864673399,
+        "quality_milli": 52312113,
+        "risk_milli": 29826,
+        "time": 0.013889000000000706,
+        "hash": "4cbcdba8f3050d58bfe455f10dcd5a926848daa5a82677065d21bd857965aaf3",
+        "trace": "QUOTEXACT 8 8 8 18 262352 196816\nQUOTCASE 1 10 10 67 24 144 6 0 1 180 211 0.000000000 0.00566400\n"
+      },
+      "changed_prefix_sets": 28,
+      "moved_tasks": 2,
+      "seed_adopt": {
+        "valid": true,
+        "score": 45.248012522134225,
+        "cost": 5797797116973,
+        "budget": 9452864673399,
+        "quality_milli": 52567724,
+        "risk_milli": 28253,
+        "time": 0.4305029999999981,
+        "hash": "139a30861d3bf5e83a13e618eb662cda21eb773558488549a9c0abd2c046fe7c",
+        "trace": ""
+      },
+      "no_adopt": {
+        "valid": true,
+        "score": 45.36033355891673,
+        "cost": 5764610570653,
+        "budget": 9452864673399,
+        "quality_milli": 52666356,
+        "risk_milli": 29706,
+        "time": 0.4305790000000016,
+        "hash": "c95116069d57b70857ee5e89e84729e296dffc90c381d460ea907501647d9236",
+        "trace": ""
+      }
+    },
+    {
+      "case": "lowq-2.in",
+      "input_sha256": "bb80ae28a8288cad43c0d8c3818d68f9d23d5c93929166bc0e5489cd0a067d76",
+      "initial_ms": 240,
+      "root": {
+        "valid": true,
+        "score": 17.64028395706949,
+        "cost": 6695422335567,
+        "budget": 6818108967906,
+        "quality_milli": 20009758,
+        "risk_milli": 113837,
+        "time": 0.24296200000000034,
+        "hash": "0a67d4f579c03b3b9892149f4739e4aafabf2058789d832f60aafb7eb9bc56d4",
+        "trace": ""
+      },
+      "alternate": {
+        "valid": true,
+        "score": 17.64028395706949,
+        "cost": 6695422335567,
+        "budget": 6818108967906,
+        "quality_milli": 20009758,
+        "risk_milli": 113837,
+        "time": 0.008417999999998926,
+        "hash": "0a67d4f579c03b3b9892149f4739e4aafabf2058789d832f60aafb7eb9bc56d4",
+        "trace": "QUOTEXACT 0 0 0 0 0 0\nQUOTCASE 0 0 0 0 0 0 0 0 0 0 0 0.000000000 0.00015100\n"
+      },
+      "changed_prefix_sets": 0,
+      "moved_tasks": 0
+    },
+    {
+      "case": "lowq-2.in",
+      "input_sha256": "bb80ae28a8288cad43c0d8c3818d68f9d23d5c93929166bc0e5489cd0a067d76",
+      "initial_ms": 675,
+      "root": {
+        "valid": true,
+        "score": 17.63513976251482,
+        "cost": 6692203871765,
+        "budget": 6818108967906,
+        "quality_milli": 20045854,
+        "risk_milli": 115120,
+        "time": 0.6774570000000004,
+        "hash": "e7697293804a5d1fd2eb86bb8ec2d61a4d5750780650e7f96e2e47aa40e2e340",
+        "trace": ""
+      },
+      "alternate": {
+        "valid": true,
+        "score": 17.63513976251482,
+        "cost": 6692203871765,
+        "budget": 6818108967906,
+        "quality_milli": 20045854,
+        "risk_milli": 115120,
+        "time": 0.009031999999999485,
+        "hash": "e7697293804a5d1fd2eb86bb8ec2d61a4d5750780650e7f96e2e47aa40e2e340",
+        "trace": "QUOTEXACT 0 0 0 0 0 0\nQUOTCASE 0 0 0 0 0 0 0 0 0 0 0 0.000000000 0.00010900\n"
+      },
+      "changed_prefix_sets": 0,
+      "moved_tasks": 0
+    },
+    {
+      "case": "lowq-3.in",
+      "input_sha256": "299a8982e85e4e909796cffbbc2eb9a957f2cbcbb8cbfc0c4a0c9939261106c2",
+      "initial_ms": 240,
+      "root": {
+        "valid": true,
+        "score": 17.741690875203822,
+        "cost": 9452825144082,
+        "budget": 10216249884859,
+        "quality_milli": 24332345,
+        "risk_milli": 136168,
+        "time": 0.2410709999999998,
+        "hash": "0b098224fbb3d354d2105443590923babb245cdaa4ab9a5d456c6412ef2733c2",
+        "trace": ""
+      },
+      "alternate": {
+        "valid": true,
+        "score": 17.741690875203822,
+        "cost": 9452825144082,
+        "budget": 10216249884859,
+        "quality_milli": 24332345,
+        "risk_milli": 136168,
+        "time": 0.01487900000000053,
+        "hash": "0b098224fbb3d354d2105443590923babb245cdaa4ab9a5d456c6412ef2733c2",
+        "trace": "QUOTEXACT 0 0 0 0 0 0\nQUOTCASE 0 0 0 0 0 0 0 0 0 0 0 0.000000000 0.00009700\n"
+      },
+      "changed_prefix_sets": 0,
+      "moved_tasks": 0
+    },
+    {
+      "case": "lowq-3.in",
+      "input_sha256": "299a8982e85e4e909796cffbbc2eb9a957f2cbcbb8cbfc0c4a0c9939261106c2",
+      "initial_ms": 675,
+      "root": {
+        "valid": true,
+        "score": 17.741690875203822,
+        "cost": 9452825144082,
+        "budget": 10216249884859,
+        "quality_milli": 24332345,
+        "risk_milli": 136168,
+        "time": 0.6760730000000006,
+        "hash": "0b098224fbb3d354d2105443590923babb245cdaa4ab9a5d456c6412ef2733c2",
+        "trace": ""
+      },
+      "alternate": {
+        "valid": true,
+        "score": 17.741690875203822,
+        "cost": 9452825144082,
+        "budget": 10216249884859,
+        "quality_milli": 24332345,
+        "risk_milli": 136168,
+        "time": 0.008038000000000878,
+        "hash": "0b098224fbb3d354d2105443590923babb245cdaa4ab9a5d456c6412ef2733c2",
+        "trace": "QUOTEXACT 0 0 0 0 0 0\nQUOTCASE 0 0 0 0 0 0 0 0 0 0 0 0.000000000 0.00008900\n"
+      },
+      "changed_prefix_sets": 0,
+      "moved_tasks": 0
+    },
+    {
+      "case": "riskfork-2.in",
+      "input_sha256": "4888d1f67c513e43ae967d4c6813414c4414da375fc3423ee75681b00688402e",
+      "initial_ms": 240,
+      "root": {
+        "valid": true,
+        "score": 24.829158075108268,
+        "cost": 6092843028999,
+        "budget": 6591511636381,
+        "quality_milli": 41143113,
+        "risk_milli": 148001,
+        "time": 0.24140199999999723,
+        "hash": "cef3550186781b6da91cd56d6b2f8182cc18011307b22bd33d4fae54a857f03f",
+        "trace": ""
+      },
+      "alternate": {
+        "valid": true,
+        "score": 24.768508830357636,
+        "cost": 6090807285971,
+        "budget": 6591511636381,
+        "quality_milli": 41076577,
+        "risk_milli": 148569,
+        "time": 0.006128000000000355,
+        "hash": "502187a089de20db89b95a8537ca0c910bd12002be5e629b8ad1040dd50c93b8",
+        "trace": "QUOTEXACT 2 2 2 9 766 766\nQUOTCASE 1 2 2 0 0 0 0 0 1 0 0 0.000000000 0.00020800\n"
+      },
+      "changed_prefix_sets": 11,
+      "moved_tasks": 2,
+      "no_adopt": {
+        "valid": true,
+        "score": 24.85735753693013,
+        "cost": 6109886876840,
+        "budget": 6591511636381,
+        "quality_milli": 41050022,
+        "risk_milli": 145008,
+        "time": 0.4300820000000005,
+        "hash": "981d76d9c73c50f68c19706ec30a63a1ca828d3b0f97924b25aa7168273ee0a9",
+        "trace": ""
+      },
+      "seed_adopt": {
+        "valid": true,
+        "score": 24.869271507621797,
+        "cost": 6102342583289,
+        "budget": 6591511636381,
+        "quality_milli": 40966637,
+        "risk_milli": 144324,
+        "time": 0.4621460000000006,
+        "hash": "ec6444c0638e782dd9999ed5f56523b3aed45668f96b0983049954aa8953d641",
+        "trace": ""
+      }
+    },
+    {
+      "case": "riskfork-2.in",
+      "input_sha256": "4888d1f67c513e43ae967d4c6813414c4414da375fc3423ee75681b00688402e",
+      "initial_ms": 675,
+      "root": {
+        "valid": true,
+        "score": 24.926282278182295,
+        "cost": 6172766250997,
+        "budget": 6591511636381,
+        "quality_milli": 41388199,
+        "risk_milli": 142956,
+        "time": 0.6759850000000007,
+        "hash": "c9ce06be94e745f8f929a08b4118beb3ee72580cd8b27f9c33f8165b1961edc0",
+        "trace": ""
+      },
+      "alternate": {
+        "valid": true,
+        "score": 24.900033095816983,
+        "cost": 6173787405220,
+        "budget": 6591511636381,
+        "quality_milli": 41349862,
+        "risk_milli": 142942,
+        "time": 0.010093999999998715,
+        "hash": "73197f8004c56c68630e52008e5b9bc6385e2f2964ce2e4fd624c4634cd20cd0",
+        "trace": "QUOTEXACT 2 2 2 7 254 222\nQUOTCASE 1 2 2 0 0 0 0 0 1 0 0 0.000000000 0.00064800\n"
+      },
+      "changed_prefix_sets": 11,
+      "moved_tasks": 2,
+      "seed_adopt": {
+        "valid": true,
+        "score": 24.926282278182295,
+        "cost": 6172766250997,
+        "budget": 6591511636381,
+        "quality_milli": 41388199,
+        "risk_milli": 142956,
+        "time": 0.43004400000000054,
+        "hash": "c9ce06be94e745f8f929a08b4118beb3ee72580cd8b27f9c33f8165b1961edc0",
+        "trace": ""
+      },
+      "no_adopt": {
+        "valid": true,
+        "score": 24.926282278182295,
+        "cost": 6172766250997,
+        "budget": 6591511636381,
+        "quality_milli": 41388199,
+        "risk_milli": 142956,
+        "time": 0.4324180000000002,
+        "hash": "c9ce06be94e745f8f929a08b4118beb3ee72580cd8b27f9c33f8165b1961edc0",
+        "trace": ""
+      }
+    },
+    {
+      "case": "riskfork-3.in",
+      "input_sha256": "00212aaf2035ed91d4e82fea46a956f020833a5e677e8343d9b44784f1a0c220",
+      "initial_ms": 240,
+      "root": {
+        "valid": true,
+        "score": 24.613399009312,
+        "cost": 9593129995758,
+        "budget": 10655454901624,
+        "quality_milli": 48950034,
+        "risk_milli": 154867,
+        "time": 0.24099899999999863,
+        "hash": "9940aadfbb5ba641a4d7b5ae16fcccd66a2eb00d86b70122abf78c80a068f2bd",
+        "trace": ""
+      },
+      "alternate": {
+        "valid": true,
+        "score": 24.569147588973415,
+        "cost": 9593991606366,
+        "budget": 10655454901624,
+        "quality_milli": 48953920,
+        "risk_milli": 155766,
+        "time": 0.006949000000000538,
+        "hash": "0c85d9c1fb1e1aa1cb955e0cf5f9ac04844d515ea3758448239bb761331938eb",
+        "trace": "QUOTEXACT 4 4 4 9 588 588\nQUOTCASE 1 4 4 0 0 0 0 0 1 0 0 0.000000000 0.00027100\n"
+      },
+      "changed_prefix_sets": 23,
+      "moved_tasks": 4,
+      "no_adopt": {
+        "valid": true,
+        "score": 24.739896515823613,
+        "cost": 9675565342641,
+        "budget": 10655454901624,
+        "quality_milli": 49401398,
+        "risk_milli": 153025,
+        "time": 0.42829599999999957,
+        "hash": "f1be80dfec0e8c011a54e3ab6addbcc3f1f38faf047609cdfd5e5c1eb8e94a04",
+        "trace": ""
+      },
+      "seed_adopt": {
+        "valid": true,
+        "score": 24.688146762291264,
+        "cost": 9598078224529,
+        "budget": 10655454901624,
+        "quality_milli": 49042473,
+        "risk_milli": 154062,
+        "time": 0.42781100000000194,
+        "hash": "5ce7d0a96f1bccdffe63a7132f5c76cf8eaa96b296c6ec514d235ceff5e89aac",
+        "trace": ""
+      }
+    },
+    {
+      "case": "riskfork-3.in",
+      "input_sha256": "00212aaf2035ed91d4e82fea46a956f020833a5e677e8343d9b44784f1a0c220",
+      "initial_ms": 675,
+      "root": {
+        "valid": true,
+        "score": 24.733750156488593,
+        "cost": 9707255081592,
+        "budget": 10655454901624,
+        "quality_milli": 49394461,
+        "risk_milli": 151592,
+        "time": 0.6761969999999984,
+        "hash": "ddda07792dcf686b6ba0ac4dc79f8a13617388940fa8c6d83bd190acf06aec53",
+        "trace": ""
+      },
+      "alternate": {
+        "valid": true,
+        "score": 24.710122962921048,
+        "cost": 9709458054414,
+        "budget": 10655454901624,
+        "quality_milli": 49322843,
+        "risk_milli": 151241,
+        "time": 0.00853600000000121,
+        "hash": "83f943a636b95edbcdd5760b98e020ecbfb3d800d9c0676c32550962c55c778e",
+        "trace": "QUOTEXACT 2 2 2 9 638 510\nQUOTCASE 1 2 2 0 0 0 0 0 1 0 0 0.000000000 0.00030500\n"
+      },
+      "changed_prefix_sets": 11,
+      "moved_tasks": 2,
+      "seed_adopt": {
+        "valid": true,
+        "score": 24.733750156488593,
+        "cost": 9707255081592,
+        "budget": 10655454901624,
+        "quality_milli": 49394461,
+        "risk_milli": 151592,
+        "time": 0.4304609999999993,
+        "hash": "ddda07792dcf686b6ba0ac4dc79f8a13617388940fa8c6d83bd190acf06aec53",
+        "trace": ""
+      },
+      "no_adopt": {
+        "valid": true,
+        "score": 24.733750156488593,
+        "cost": 9707255081592,
+        "budget": 10655454901624,
+        "quality_milli": 49394461,
+        "risk_milli": 151592,
+        "time": 0.430828,
+        "hash": "ddda07792dcf686b6ba0ac4dc79f8a13617388940fa8c6d83bd190acf06aec53",
+        "trace": ""
+      }
+    },
+    {
+      "case": "tiltedfee-2.in",
+      "input_sha256": "f11105c745f99395240db95b9f3010f6385361f75eb0f29cfa740797fe8b13c2",
+      "initial_ms": 240,
+      "root": {
+        "valid": true,
+        "score": 49.942585316994396,
+        "cost": 2924546658125,
+        "budget": 6655499754083,
+        "quality_milli": 40307090,
+        "risk_milli": 40978,
+        "time": 0.24173899999999904,
+        "hash": "f423316bec83422189e370700ece256155279b88258249c8e71fd2f0ed070bbe",
+        "trace": ""
+      },
+      "alternate": {
+        "valid": true,
+        "score": 49.856358733763464,
+        "cost": 2926750124354,
+        "budget": 6655499754083,
+        "quality_milli": 40288032,
+        "risk_milli": 41440,
+        "time": 0.008109000000001032,
+        "hash": "3553739841d94ca38cd25b5b5c42cb39adb3b1d229a8dca0073b066822244df2",
+        "trace": "QUOTEXACT 4 4 4 16 66140 28124\nQUOTCASE 1 6 6 63 22 144 9 0 2 161 207 0.000000000 0.00163800\n"
+      },
+      "changed_prefix_sets": 12,
+      "moved_tasks": 4,
+      "no_adopt": {
+        "valid": true,
+        "score": 50.17916466326696,
+        "cost": 2921082275226,
+        "budget": 6655499754083,
+        "quality_milli": 40240530,
+        "risk_milli": 38049,
+        "time": 0.4278530000000025,
+        "hash": "df716f7628c1f6670c8b3f87e07063e080950c589404e493c58d0d1aeb875edd",
+        "trace": ""
+      },
+      "seed_adopt": {
+        "valid": true,
+        "score": 50.24211549459053,
+        "cost": 2935265842947,
+        "budget": 6655499754083,
+        "quality_milli": 40382864,
+        "risk_milli": 38122,
+        "time": 0.4280509999999964,
+        "hash": "90fc6839dce7fd5db7d9a6038f2cbea42391bf9c618d958dfbeeb86ca69f1524",
+        "trace": ""
+      }
+    },
+    {
+      "case": "tiltedfee-2.in",
+      "input_sha256": "f11105c745f99395240db95b9f3010f6385361f75eb0f29cfa740797fe8b13c2",
+      "initial_ms": 675,
+      "root": {
+        "valid": true,
+        "score": 50.316505869451795,
+        "cost": 2948837611512,
+        "budget": 6655499754083,
+        "quality_milli": 40505763,
+        "risk_milli": 37882,
+        "time": 0.6770269999999989,
+        "hash": "2dbb93e7910a5a51c640128c1463c16a373efe46f30ec949b49d01efefaf8c37",
+        "trace": ""
+      },
+      "alternate": {
+        "valid": true,
+        "score": 50.20514800750924,
+        "cost": 2948070557450,
+        "budget": 6655499754083,
+        "quality_milli": 40474713,
+        "risk_milli": 38664,
+        "time": 0.008560000000002788,
+        "hash": "12d936798bf66b930fe0f11837dba477ff1326470b6272c7d01902a5ac0467bc",
+        "trace": "QUOTEXACT 5 5 5 11 2719 2462\nQUOTCASE 1 7 7 59 21 144 6 0 1 161 203 0.000000000 0.00079500\n"
+      },
+      "changed_prefix_sets": 28,
+      "moved_tasks": 2,
+      "seed_adopt": {
+        "valid": true,
+        "score": 50.39886507412825,
+        "cost": 2948125632228,
+        "budget": 6655499754083,
+        "quality_milli": 40545742,
+        "risk_milli": 37611,
+        "time": 0.4262750000000004,
+        "hash": "8cf26290be83d0cf40d6fff013fcad6efe65299c97a74a62dfdc8445d6c3be47",
+        "trace": ""
+      },
+      "no_adopt": {
+        "valid": true,
+        "score": 50.316505869451795,
+        "cost": 2948837611512,
+        "budget": 6655499754083,
+        "quality_milli": 40505763,
+        "risk_milli": 37882,
+        "time": 0.4301309999999994,
+        "hash": "2dbb93e7910a5a51c640128c1463c16a373efe46f30ec949b49d01efefaf8c37",
+        "trace": ""
+      }
+    },
+    {
+      "case": "tiltedfee-3.in",
+      "input_sha256": "5c0ad7de7ce03c243217a1b2d0fa27d03d48427b23c1bd92887e62d8d18a8507",
+      "initial_ms": 240,
+      "root": {
+        "valid": true,
+        "score": 51.78884378869048,
+        "cost": 4242074145289,
+        "budget": 10493615479824,
+        "quality_milli": 48929246,
+        "risk_milli": 39850,
+        "time": 0.2415060000000011,
+        "hash": "ef8be96a22f57d65417e418f1d77578e02aaf4828c7a298eb0fc59cb6caf2958",
+        "trace": ""
+      },
+      "alternate": {
+        "valid": true,
+        "score": 51.60776308417246,
+        "cost": 4252430023767,
+        "budget": 10493615479824,
+        "quality_milli": 48924658,
+        "risk_milli": 41061,
+        "time": 0.00846999999999909,
+        "hash": "42c6a34852d059d1cadde4b20832ac9a5b8fc51e9ed36886e01aa8c3e948da8a",
+        "trace": "QUOTEXACT 8 8 8 13 8444 6394\nQUOTCASE 1 10 10 69 22 143 6 0 1 188 212 0.000000000 0.00150500\n"
+      },
+      "changed_prefix_sets": 50,
+      "moved_tasks": 2,
+      "no_adopt": {
+        "valid": true,
+        "score": 52.18463266159692,
+        "cost": 4198607839087,
+        "budget": 10493615479824,
+        "quality_milli": 49086617,
+        "risk_milli": 39720,
+        "time": 0.46951899999999824,
+        "hash": "eede016f36da7aa8f99322525dda20b7a8abd827f9e32f087ebc5592f91a51ff",
+        "trace": ""
+      },
+      "seed_adopt": {
+        "valid": true,
+        "score": 52.10650255603093,
+        "cost": 4237738852558,
+        "budget": 10493615479824,
+        "quality_milli": 49105800,
+        "risk_milli": 38800,
+        "time": 0.4378719999999987,
+        "hash": "eb316e48d9b90c912f070bbec9a8a4cf127355698e1d1387ef8e2719167a8eaf",
+        "trace": ""
+      }
+    },
+    {
+      "case": "tiltedfee-3.in",
+      "input_sha256": "5c0ad7de7ce03c243217a1b2d0fa27d03d48427b23c1bd92887e62d8d18a8507",
+      "initial_ms": 675,
+      "root": {
+        "valid": true,
+        "score": 52.156159782962376,
+        "cost": 4242761598624,
+        "budget": 10493615479824,
+        "quality_milli": 49019312,
+        "risk_milli": 37203,
+        "time": 0.6764440000000036,
+        "hash": "f9c4bc51f880cd03903d6e496a3fd28d4709591d821153b73ef9cf0e7f75dd61",
+        "trace": ""
+      },
+      "alternate": {
+        "valid": true,
+        "score": 52.036948735867945,
+        "cost": 4242528353712,
+        "budget": 10493615479824,
+        "quality_milli": 48975190,
+        "risk_milli": 37908,
+        "time": 0.00960099999999997,
+        "hash": "1bc9c0d822224931f9f82826df8ca5c82f4d63aa7b87272fb23cf7b4567c5e89",
+        "trace": "QUOTEXACT 9 9 9 12 4901 4703\nQUOTCASE 1 11 11 62 25 157 14 0 2 193 219 0.000000000 0.00132700\n"
+      },
+      "changed_prefix_sets": 11,
+      "moved_tasks": 2,
+      "seed_adopt": {
+        "valid": true,
+        "score": 52.202304082911304,
+        "cost": 4255379493276,
+        "budget": 10493615479824,
+        "quality_milli": 48987106,
+        "risk_milli": 35831,
+        "time": 0.43483300000000114,
+        "hash": "b1f38fb9ad0fbc9f02d558fb4798fce723a36abac391ce8865fa5383a4ff15cb",
+        "trace": ""
+      },
+      "no_adopt": {
+        "valid": true,
+        "score": 52.156159782962376,
+        "cost": 4242761598624,
+        "budget": 10493615479824,
+        "quality_milli": 49019312,
+        "risk_milli": 37203,
+        "time": 0.43901599999999874,
+        "hash": "f9c4bc51f880cd03903d6e496a3fd28d4709591d821153b73ef9cf0e7f75dd61",
+        "trace": ""
+      }
+    },
+    {
+      "case": "multishell-2.in",
+      "input_sha256": "fd076bf9178e0c46cfbb1780ba75b1d92a47442aed0bb38b50fcf27b0a8dbb23",
+      "initial_ms": 240,
+      "root": {
+        "valid": true,
+        "score": 29.19698686405024,
+        "cost": 6633932605612,
+        "budget": 6850041871517,
+        "quality_milli": 41731970,
+        "risk_milli": 59312,
+        "time": 0.24357300000000137,
+        "hash": "c1aceada5bd0c846f799da376bc869c5b8351f8f9e46ccc18a33b43b62b50a10",
+        "trace": ""
+      },
+      "alternate": {
+        "valid": true,
+        "score": 29.116090477038007,
+        "cost": 6633897502364,
+        "budget": 6850041871517,
+        "quality_milli": 41653351,
+        "risk_milli": 59759,
+        "time": 0.006383999999997059,
+        "hash": "5d1e1cfcadb2ca0d17b987517b23ba36984412de17d9f9b2e9294ee2dfd2e509",
+        "trace": "QUOTEXACT 1 1 1 6 63 63\nQUOTCASE 1 1 1 0 0 0 0 0 1 0 0 0.000000000 0.00013200\n"
+      },
+      "changed_prefix_sets": 11,
+      "moved_tasks": 2,
+      "no_adopt": {
+        "valid": true,
+        "score": 29.322701044144427,
+        "cost": 6650663770372,
+        "budget": 6850041871517,
+        "quality_milli": 41691300,
+        "risk_milli": 55455,
+        "time": 0.42741900000000044,
+        "hash": "a07f8e396980ec91dfaf7b309e73f49d1b7b657d1460846bca719c0500dd5d3f",
+        "trace": ""
+      },
+      "seed_adopt": {
+        "valid": true,
+        "score": 29.336534166915918,
+        "cost": 6652026794229,
+        "budget": 6850041871517,
+        "quality_milli": 41778552,
+        "risk_milli": 56165,
+        "time": 0.4268730000000005,
+        "hash": "1072c95701b474dbdb2404dc5d6d8f63fbd6f76ec433aa2b793b2474c14700fe",
+        "trace": ""
+      }
+    },
+    {
+      "case": "multishell-2.in",
+      "input_sha256": "fd076bf9178e0c46cfbb1780ba75b1d92a47442aed0bb38b50fcf27b0a8dbb23",
+      "initial_ms": 675,
+      "root": {
+        "valid": true,
+        "score": 29.396423606679424,
+        "cost": 6639432016521,
+        "budget": 6850041871517,
+        "quality_milli": 41812939,
+        "risk_milli": 56476,
+        "time": 0.67605,
+        "hash": "89ef8fa783c550d42e32a382970d5893e1909cf72d4b7a486fa8caf9a4797201",
+        "trace": ""
+      },
+      "alternate": {
+        "valid": true,
+        "score": 29.321712617821106,
+        "cost": 6639519036083,
+        "budget": 6850041871517,
+        "quality_milli": 41764964,
+        "risk_milli": 57168,
+        "time": 0.005710000000000548,
+        "hash": "2d8c63182aa0970e9e681c498eaf84ddaaf4b9890fb315dae0a901e84ddbfa27",
+        "trace": "QUOTEXACT 1 1 1 4 15 15\nQUOTCASE 1 1 1 0 0 0 0 0 1 0 0 0.000000000 0.00012200\n"
+      },
+      "changed_prefix_sets": 11,
+      "moved_tasks": 2,
+      "seed_adopt": {
+        "valid": true,
+        "score": 29.396423606679424,
+        "cost": 6639432016521,
+        "budget": 6850041871517,
+        "quality_milli": 41812939,
+        "risk_milli": 56476,
+        "time": 0.42641499999999866,
+        "hash": "89ef8fa783c550d42e32a382970d5893e1909cf72d4b7a486fa8caf9a4797201",
+        "trace": ""
+      },
+      "no_adopt": {
+        "valid": true,
+        "score": 29.40319827116858,
+        "cost": 6651626733845,
+        "budget": 6850041871517,
+        "quality_milli": 41982653,
+        "risk_milli": 57496,
+        "time": 0.4270700000000005,
+        "hash": "1e8e1402f92eaca9cdd5b222d95893ee24e9f8cf89a3113197b22512f0005a99",
+        "trace": ""
+      }
+    },
+    {
+      "case": "multishell-3.in",
+      "input_sha256": "93e6ef059bc4c3d771eb7e85618552d070b12305ebdf4a45659594c747659396",
+      "initial_ms": 240,
+      "root": {
+        "valid": true,
+        "score": 30.71384055418852,
+        "cost": 10014374887760,
+        "budget": 10946664135475,
+        "quality_milli": 51564842,
+        "risk_milli": 61748,
+        "time": 0.24115300000000062,
+        "hash": "fbb582561f401c7b203df3b3027774fd0f8c836054c917dbced032cd277fd349",
+        "trace": ""
+      },
+      "alternate": {
+        "valid": true,
+        "score": 30.618060889158144,
+        "cost": 10016546296466,
+        "budget": 10946664135475,
+        "quality_milli": 51467324,
+        "risk_milli": 62264,
+        "time": 0.007093999999998601,
+        "hash": "63a3df3a77ccc48ab26c36d2c9229322d2eb296b60bb02fe999ae2898b502324",
+        "trace": "QUOTEXACT 2 2 2 7 142 142\nQUOTCASE 1 2 2 0 0 0 0 0 1 0 0 0.000000000 0.00030500\n"
+      },
+      "changed_prefix_sets": 11,
+      "moved_tasks": 2,
+      "no_adopt": {
+        "valid": true,
+        "score": 30.85390853421625,
+        "cost": 10018945052982,
+        "budget": 10946664135475,
+        "quality_milli": 51361642,
+        "risk_milli": 57290,
+        "time": 0.42762600000000006,
+        "hash": "1b468412d0eda85dbdbfad9e8711b46d06f6dfb3dd765721fa33d0ebe312809f",
+        "trace": ""
+      },
+      "seed_adopt": {
+        "valid": true,
+        "score": 30.79442761309396,
+        "cost": 10038612401548,
+        "budget": 10946664135475,
+        "quality_milli": 51398891,
+        "risk_milli": 57719,
+        "time": 0.4292770000000026,
+        "hash": "4186e375c621c50689b99c3da9d627543df8ee357faf258269b03ab07981777f",
+        "trace": ""
+      }
+    },
+    {
+      "case": "multishell-3.in",
+      "input_sha256": "93e6ef059bc4c3d771eb7e85618552d070b12305ebdf4a45659594c747659396",
+      "initial_ms": 675,
+      "root": {
+        "valid": true,
+        "score": 30.871874231125794,
+        "cost": 10043312932151,
+        "budget": 10946664135475,
+        "quality_milli": 51337311,
+        "risk_milli": 55649,
+        "time": 0.6762259999999998,
+        "hash": "cb76100419f63e6b44ec82e815f21b9fb52a7d935ea97e397fcf714ab6adcd40",
+        "trace": ""
+      },
+      "alternate": {
+        "valid": true,
+        "score": 30.783877037657653,
+        "cost": 10046930179945,
+        "budget": 10946664135475,
+        "quality_milli": 51264975,
+        "risk_milli": 56206,
+        "time": 0.007360999999999507,
+        "hash": "5e17a9baa9c442f0c75de55be25d5ab28ec85a793debd60b2e53d91a1a9a613c",
+        "trace": "QUOTEXACT 2 2 2 6 70 70\nQUOTCASE 1 2 2 0 0 0 0 0 1 0 0 0.000000000 0.00020700\n"
+      },
+      "changed_prefix_sets": 11,
+      "moved_tasks": 2,
+      "seed_adopt": {
+        "valid": true,
+        "score": 30.890896867901347,
+        "cost": 10047090371498,
+        "budget": 10946664135475,
+        "quality_milli": 51253139,
+        "risk_milli": 54348,
+        "time": 0.4291969999999985,
+        "hash": "be43fd93a917d31b44d3569272f8010d624544aa2c559982b8610d164bb4849f",
+        "trace": ""
+      },
+      "no_adopt": {
+        "valid": true,
+        "score": 30.871874231125794,
+        "cost": 10043312932151,
+        "budget": 10946664135475,
+        "quality_milli": 51337311,
+        "risk_milli": 55649,
+        "time": 0.42746500000000154,
+        "hash": "cb76100419f63e6b44ec82e815f21b9fb52a7d935ea97e397fcf714ab6adcd40",
+        "trace": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "collinear_scopes": 195,
+  "other_scopes": 65,
+  "profiles": 288814,
+  "geometry_legal": 2934,
+  "fee_bound_valid": 2934,
+  "exact_affine_decodes": 195,
+  "approx_decodes": 65,
+  "wide": {
+    "n": 68,
+    "free": 13,
+    "Cmin": 447930680047,
+    "old": {
+      "valid": true,
+      "score": 35.939995269657544,
+      "cost": 447930680047,
+      "budget": 447930682777,
+      "quality_milli": 6612000,
+      "risk_milli": 0
+    },
+    "target": {
+      "valid": true,
+      "score": 36.787944117144235,
+      "cost": 447930682777,
+      "budget": 447930682777,
+      "quality_milli": 6768000,
+      "risk_milli": 0
+    },
+    "raw_gain": 0.8479488474866912,
+    "closest_nonbest_margin": 0.0008869119235349475,
+    "fixed_stats": [
+      0,
+      0,
+      0,
+      0,
+      13
+    ],
+    "blind_stats": [
+      0,
+      0,
+      9,
+      9,
+      13
+    ],
+    "proven_true_optimum": true
+  },
+  "scope": "arbitrary assignment of chosen nonadjacent antichain slots; fixed affine objectives, true nonlinear proof only for the separately certified witness"
+}

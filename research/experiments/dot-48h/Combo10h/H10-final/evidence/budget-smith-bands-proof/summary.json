@@ -1,0 +1,42 @@
+{
+  "domains": 180,
+  "profiles": 110628,
+  "legal_profiles": 1747,
+  "exact_certified": 180,
+  "global_optima": 180,
+  "max_unclosed": 0.0,
+  "wide": {
+    "n": 160,
+    "bands": 40,
+    "budget": 29579110,
+    "minimum": 29579080,
+    "units": 15,
+    "expected": {
+      "valid": true,
+      "score": 24.457339933919613,
+      "cost": 29579110,
+      "budget": 29579110,
+      "quality_milli": 10677000,
+      "risk_milli": 0
+    },
+    "actual": {
+      "valid": true,
+      "score": 24.457339933919613,
+      "cost": 29579110,
+      "budget": 29579110,
+      "quality_milli": 10677000,
+      "risk_milli": 0
+    },
+    "trace": [
+      1,
+      1,
+      40,
+      4,
+      1,
+      7680,
+      15,
+      30
+    ]
+  },
+  "scope": "actual hard budget over complete fixed-band resource DP, certificates for nonlinear objective only on a closed tangent"
+}

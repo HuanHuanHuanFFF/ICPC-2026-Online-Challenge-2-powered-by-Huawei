@@ -1,0 +1,3 @@
+7a3014fd1ac474f999b9cc93bb0daad81cda18069bc4fdeb48164ebc0c495fa8  bin/AffineEscrow
+6420457619140fbffcb467b7e5c6a8b0fcad2d62c34fa2046418336987f87374  bin/AffineLease
+b53dba43ea565baf051f3894932f3ca86b6b8ea6170789ef1b701f53ddbb9f94  bin/CycleWeirFlex

@@ -1,0 +1,112 @@
+[
+  {
+    "file": "signedprice-0.in",
+    "sha256": "3e822bf4f131bc0193e3e663a698c41c985baebe3639769be1cc493c39467797",
+    "seed": 70192381128,
+    "group": "holdout",
+    "family": "signedprice",
+    "n": 287,
+    "known_feasible_cost": 5242684041004,
+    "budget": 5263654777168
+  },
+  {
+    "file": "signedprice-1.in",
+    "sha256": "b1208e02f1a938c689d760f71d9d1c94cb54e3b011c34a1a97332de6d4fdb5e3",
+    "seed": 70192645865,
+    "group": "holdout",
+    "family": "signedprice",
+    "n": 487,
+    "known_feasible_cost": 14148799431082,
+    "budget": 14205394628806
+  },
+  {
+    "file": "riskdisagreement-0.in",
+    "sha256": "f0154bdd6da0aa04df3b0a94bb98d9f4209ee32716c941619d41949fa8e7cb25",
+    "seed": 70193358449,
+    "group": "holdout",
+    "family": "riskdisagreement",
+    "n": 287,
+    "known_feasible_cost": 5642003942957,
+    "budget": 5822548069131
+  },
+  {
+    "file": "riskdisagreement-1.in",
+    "sha256": "78d995bc1365ddfc14aa85db198da62aaecab7cc5da1fd2e48d918563e95af37",
+    "seed": 70193623186,
+    "group": "holdout",
+    "family": "riskdisagreement",
+    "n": 487,
+    "known_feasible_cost": 15746411349173,
+    "budget": 16250296512346
+  },
+  {
+    "file": "alternatingfork-0.in",
+    "sha256": "5104bbe2d938a4f50454d522784d4200f0fef9e3e5f48c001e98de85d715a1a4",
+    "seed": 70194335770,
+    "group": "holdout",
+    "family": "alternatingfork",
+    "n": 287,
+    "known_feasible_cost": 4865827926745,
+    "budget": 4919352033939
+  },
+  {
+    "file": "alternatingfork-1.in",
+    "sha256": "194f19f784110807d35c84e34e134e24fe401a77eb8cf3306d2382b3f07dc51d",
+    "seed": 70194600507,
+    "group": "holdout",
+    "family": "alternatingfork",
+    "n": 487,
+    "known_feasible_cost": 13993923469522,
+    "budget": 14147856627686
+  },
+  {
+    "file": "tightcomb-0.in",
+    "sha256": "0c383b6de663bc95ba9b9c7471f4ea9fd9389854f2c5568f744de721f80b8673",
+    "seed": 70195313091,
+    "group": "exact-fee",
+    "family": "tightcomb",
+    "n": 287,
+    "known_feasible_cost": 1918442692118,
+    "budget": 1918442692118
+  },
+  {
+    "file": "tightcomb-1.in",
+    "sha256": "f840826f36e0ccc1d8141473a75a05bb2eec6c97ebd9cadf8a50a975af3e5920",
+    "seed": 70195577828,
+    "group": "exact-fee",
+    "family": "tightcomb",
+    "n": 487,
+    "known_feasible_cost": 6044153793477,
+    "budget": 6044153793477
+  },
+  {
+    "file": "retight-signedprice-2.in",
+    "sha256": "eb2c6e3169987c4dd3d421e3cc1ebf284995796280a37bd384d36dfe6b46d7d9",
+    "group": "retight-order-stress",
+    "family": "signedprice",
+    "n": 496,
+    "budget": 14957805451448,
+    "previous_input_sha256": "034eff3d039eea198637b200d4dbef9b6255ccb7c3028e2f0fb40261b5887799",
+    "previous_order_sha256": "c5a7bdce3fe4f20b2ef587ca7fa345575755cbfc410b323b3face22c8382c30e"
+  },
+  {
+    "file": "retight-riskdisagreement-2.in",
+    "sha256": "92e4eba8751c2c4a4f034138c85f1eeaad4f5e428579748e9b70981a65a46612",
+    "group": "retight-order-stress",
+    "family": "riskdisagreement",
+    "n": 496,
+    "budget": 14361630078040,
+    "previous_input_sha256": "266a09bcf7162eea4a2eda6bd8981f4f67755f5336f29cdf17aaa3bd5dfc24e5",
+    "previous_order_sha256": "004204a6efe9d8cfacb6f541143f2251d08a66e3dce8b631762dab8d6b6740d2"
+  },
+  {
+    "file": "retight-alternatingfork-2.in",
+    "sha256": "f18fa0f967a4d58f8c65410ca4c612067f6eaea28854aa4e1a3e6fefd9ab3767",
+    "group": "retight-order-stress",
+    "family": "alternatingfork",
+    "n": 496,
+    "budget": 15375706815215,
+    "previous_input_sha256": "ecaa4d826e76d280ab24797ba7c7fa49b0fbc6972e4ffea960698c723f479add",
+    "previous_order_sha256": "9c7a8adc9a3c3635e8eafd0f3ad29eb25ec5cbd694542bbc8145b0b6303eac92"
+  }
+]

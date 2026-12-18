@@ -1,0 +1,11 @@
+{
+  "n": 12,
+  "legal": 12,
+  "exact": 8,
+  "max_cpu": 4.526994999999999,
+  "min_cpu": 4.521888999999998,
+  "source": "src/AxisPivot-submit.cpp",
+  "source_sha256": "7e4e5d80ec09b65a5b64bf9d711459952bf5e0e1203a5d8d9b9759ac69336670",
+  "source_bytes": 63196,
+  "source_bytes_crlf": 64537
+}

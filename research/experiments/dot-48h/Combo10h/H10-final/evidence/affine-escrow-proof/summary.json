@@ -1,0 +1,57 @@
+{
+  "cases": 390,
+  "scope_profiles": 1800,
+  "legal_profiles": 1063,
+  "with_legal_solution": 304,
+  "both_donors_over": 105,
+  "rescued_even_though_both_over": 19,
+  "beats_best_legal_donor": 143,
+  "wide": {
+    "n": 80,
+    "chosen": 16,
+    "original": {
+      "valid": true,
+      "score": 34.132573714703746,
+      "cost": 733873716932,
+      "budget": 733873716932,
+      "quality_milli": 7404000,
+      "risk_milli": 0
+    },
+    "cheap": {
+      "valid": true,
+      "score": 34.058813534902534,
+      "cost": 733873714580,
+      "budget": 733873716932,
+      "quality_milli": 7388000,
+      "risk_milli": 0
+    },
+    "excess_gain_only": 2352,
+    "target": {
+      "valid": true,
+      "score": 36.71418382818756,
+      "cost": 733873716932,
+      "budget": 733873716932,
+      "quality_milli": 7964000,
+      "risk_milli": 0
+    },
+    "fixed": {
+      "active": 1,
+      "fitted": 1,
+      "cycles": 5,
+      "over": 1,
+      "both": 0,
+      "profiles": 32,
+      "above_parents": 1
+    },
+    "blind": {
+      "active": 1,
+      "fitted": 9,
+      "cycles": 5,
+      "over": 3,
+      "both": 0,
+      "profiles": 192,
+      "above_parents": 1
+    }
+  },
+  "scope": "per pair exact feasible subset of all relative cycles, both parents geometrically legal; beyond that only heuristic generated assignments"
+}

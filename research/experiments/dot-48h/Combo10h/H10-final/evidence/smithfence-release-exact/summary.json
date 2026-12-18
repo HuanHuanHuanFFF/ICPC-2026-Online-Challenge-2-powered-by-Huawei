@@ -1,0 +1,11 @@
+{
+  "n": 12,
+  "legal": 12,
+  "exact": 8,
+  "max_cpu": 4.538189,
+  "min_cpu": 4.521983999999998,
+  "source": "src/SmithFence-submit.cpp",
+  "source_sha256": "9d8c033b87fd81f1f7ab077ab99c72b12cb85f33e1f8b7441df8dd79cff3e02b",
+  "source_bytes": 58310,
+  "source_bytes_crlf": 58536
+}

@@ -1,0 +1,11 @@
+{
+  "graphs": 180,
+  "delta_checks": 7380,
+  "three_cycle_checks": 2520,
+  "noncollinear_checks": 4920,
+  "fee_range": [
+    -29492478988,
+    29616154976
+  ],
+  "scope": "independent full words validate every candidate delta of a fixed 2/3-macro placement move; no search-quality claim"
+}

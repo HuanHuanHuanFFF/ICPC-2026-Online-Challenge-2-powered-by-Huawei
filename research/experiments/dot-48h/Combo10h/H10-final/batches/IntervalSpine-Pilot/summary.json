@@ -1,0 +1,44 @@
+{
+  "input_count": 6,
+  "phase": 2,
+  "manifest": {
+    "bin/cycleweirflex-live": "136baf2bb6d6806ff41b3d6202c58e0f4734873df8bcfc49bacef65212d2e443",
+    "bin/intervalspine-hold": "531bd31d37c3926ea9fcbda105ff3b3b1bf6ea7b04c38e014a575c9f26408ce2",
+    "bin/intervalspine-live": "d35e8e8a6756e6d08354def7552d3ae9a2ca3728fa151eb9b61f2e1b88ec6b0f"
+  },
+  "summary": [
+    [
+      "bin/intervalspine-hold",
+      "bin/cycleweirflex-live",
+      6,
+      0,
+      4,
+      -0.01474735826370536,
+      -0.01153088028121907,
+      -0.04152247230479844,
+      0.0
+    ],
+    [
+      "bin/intervalspine-live",
+      "bin/cycleweirflex-live",
+      6,
+      0,
+      4,
+      -0.012151231052605738,
+      -0.00887461905085729,
+      -0.030565577144564315,
+      0.0
+    ],
+    [
+      "bin/intervalspine-live",
+      "bin/intervalspine-hold",
+      6,
+      1,
+      3,
+      0.0025961272110996227,
+      -0.0014900997426856577,
+      -0.010122393391473139,
+      0.03534501657301092
+    ]
+  ]
+}

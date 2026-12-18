@@ -1,0 +1,42 @@
+{
+  "domains": 214,
+  "physical_profiles": 99364,
+  "legal_profiles": 13098,
+  "global_optima": 214,
+  "exact_certified": 214,
+  "max_uncertified_error": 0.0,
+  "wide": {
+    "n": 192,
+    "original": {
+      "valid": true,
+      "score": 0.7303432820270703,
+      "cost": 2043696000,
+      "budget": 2043696000,
+      "quality_milli": 383000,
+      "risk_milli": 0
+    },
+    "target": {
+      "valid": true,
+      "score": 36.787944117144235,
+      "cost": 2043696000,
+      "budget": 2043696000,
+      "quality_milli": 19292000,
+      "risk_milli": 0
+    },
+    "score": {
+      "valid": true,
+      "score": 36.787944117144235,
+      "cost": 2043696000,
+      "budget": 2043696000,
+      "quality_milli": 19292000,
+      "risk_milli": 0
+    },
+    "solved": true,
+    "bands": 32,
+    "width": 6,
+    "steps": 4,
+    "proved": true,
+    "gap": 0.0
+  },
+  "scope": "complete affine DP inside fixed membership bands; true nonlinear optimality claimed only for closed log tangent or separately exhaustive cases"
+}
