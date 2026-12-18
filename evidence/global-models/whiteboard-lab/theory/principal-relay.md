@@ -1,0 +1,13 @@
+# Three-rail relay: membership from three destinations, no guessed split
+
+Orient a cyclic transport from an early sparse support U to the intermediate sparse support V, V to late W, W back to early U. Their old positions are disjoint and ordered left to right; all other tasks stay in their own slots. U is the principal upper closure of its first task a clipped to the early band, V the principal upper closure of its first v clipped to the middle band, W the principal lower closure of its last b clipped to the late band. The three sets have equal size. They may branch and their tasks need not be adjacent.
+
+For *any feasible internal assignments*, a must occupy the first middle slot v; v must occupy the first late slot F; b must occupy the last early slot L. No a-descendant at an old position strictly before v can remain fixed, since a moves to v. Such a descendant can only belong to U. Similarly, no b-ancestor originally after L can stay fixed or land in V/U's two later bands; it must be in W. Finally every v-descendant strictly before F (these follow v in the original word) must be in V. Conversely the clipped principal definitions cannot include anything else. Hence:
+```
+U = up(a) with original position < v    (including a);  L = max U
+W = down(b) with position > L           (including b);  F = min W
+V = up(v) with original position < F    (including v).
+```
+Reject unless L < v ≤ max V < F, the cardinalities agree, a and v are each incomparable with b, and the original windows/neighbours admit a→v, v→F, b→L. The support above is the **only candidate for named a,v,b** and provides witnesses for the clipped definitions (cut e.g. after L and after max V); the other constraints still must be checked. Unlike swapping two supports, a can precede v: their groups advance one band in the same direction. Fixed destination extrema explain why no target word, artificial pin or gap membership needs to be supplied.
+
+The cross fees for the three groups are constants. W is incomparable with either other group; any U→V order stays correct (V→U is impossible originally). Sparse slot feasibility again separates against the unchanged background. If the early and middle bands touch, their seam is the fixed b→a. If middle and late touch, the right endpoint is the fixed v; the varying left endpoint belongs to the middle assignment and that whole edge can be priced in the middle table. The frozen true-score tangent therefore separates into *three* independent sparse-assignment optima; a hard budget and nonlinear final score still couple their labels. A reverse cyclic relay is obtained by physically reflecting slots and transposing all constraints rather than claiming it symmetry is free.

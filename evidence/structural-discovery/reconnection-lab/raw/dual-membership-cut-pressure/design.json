@@ -1,0 +1,372 @@
+{
+  "split": "ledger-pressure",
+  "ids": [
+    1,
+    3,
+    5,
+    7
+  ],
+  "jobs": [
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ]
+  ],
+  "binary": "e08e7633462ac041c3fbe2b22a4ccf6833bc5b129f17201f7b05284044e2c846",
+  "arms": [
+    "true raw only",
+    "same paired prefix debt",
+    "contact plane shorter hard debt",
+    "mixed-branched contact budget prices"
+  ],
+  "source": {
+    "DualMembershipFlow.hpp": "42d05556958bad70dc13a76d0400d4ded599bef2a3678fc178112e20af1d8bd6",
+    "DualMembershipProbe.cpp": "6a8040e91beefce401d371e0014dcfa4f0349c450d07241be8510dc70020ae5d",
+    "CoupledHoles.hpp": "72e5ad40fcc5fa7e816c2627e5554fd6ba313ac906dcccbb933dab16afa67d40",
+    "ThresholdMembership.hpp": "59964cf2204f54026b25a9021d755b20395356b3951d33598e8d415c7d5f0998",
+    "FeeThresholdPlane.hpp": "3bc8c3161da3cc331253f9e346f71fe6c490893fcffd855feb602f2024b3f0a4"
+  },
+  "exposure": "Original graph and a single earlier root per call; earlier trace used only to tally novelty; no subsequent endpoints.",
+  "cases": [
+    {
+      "i": 1,
+      "input": {
+        "split": "ledger-pressure",
+        "family": "slope-islands",
+        "arm": 1,
+        "n": 327,
+        "seed": 12290954054636495202,
+        "path": "inputs/ledger-pressure/slope-islands-1.in",
+        "sha256": "be7d4369bde21dd513c63648f4f34c27d6dd2e63d8e14ccd8e69676ef5d23abd",
+        "minimum_fee": 3068295065098,
+        "known_feasible_fee": 3068295065098,
+        "feasible_witness_sha": "8251fb46ccca409db37e69484769f7ec56515d5862ae0ee6f6db7b0c737be195",
+        "B": 3068316543163,
+        "room": 21478065
+      },
+      "prior": {
+        "input_sha": "be7d4369bde21dd513c63648f4f34c27d6dd2e63d8e14ccd8e69676ef5d23abd",
+        "members": [
+          [
+            0,
+            {
+              "budget": 3068316543163,
+              "cost": 3068316467233,
+              "quality_milli": 39156000,
+              "risk_milli": 108258,
+              "score": 23.679556833061486,
+              "valid": true
+            }
+          ],
+          [
+            1,
+            {
+              "budget": 3068316543163,
+              "cost": 3068316510329,
+              "quality_milli": 39103000,
+              "risk_milli": 108375,
+              "score": 23.641971928416122,
+              "valid": true
+            }
+          ],
+          [
+            2,
+            {
+              "budget": 3068316543163,
+              "cost": 3068316532896,
+              "quality_milli": 39321000,
+              "risk_milli": 110313,
+              "score": 23.68180740970967,
+              "valid": true
+            }
+          ],
+          [
+            3,
+            {
+              "budget": 3068316543163,
+              "cost": 3068316539932,
+              "quality_milli": 39386000,
+              "risk_milli": 110270,
+              "score": 23.72299491041561,
+              "valid": true
+            }
+          ],
+          [
+            4,
+            {
+              "budget": 3068316543163,
+              "cost": 3068316522158,
+              "quality_milli": 39320000,
+              "risk_milli": 109227,
+              "score": 23.732696701136607,
+              "valid": true
+            }
+          ]
+        ],
+        "sha_tape": "e19dacccb71dcee58739031fc0d0af2921b96a77757cd26462d0410d723404d1"
+      },
+      "CPU": 2.72197,
+      "KiB": 19336
+    },
+    {
+      "i": 3,
+      "input": {
+        "split": "ledger-pressure",
+        "family": "gapped-calendar",
+        "arm": 1,
+        "n": 496,
+        "seed": 14946953983677944208,
+        "path": "inputs/ledger-pressure/gapped-calendar-1.in",
+        "sha256": "cac99d16362c9a71f51a10a4e7bad54b7de6153d6180d7acabc1ac6bab47a09f",
+        "minimum_fee": 10875261953219,
+        "known_feasible_fee": 10875261953219,
+        "feasible_witness_sha": "a630ac21793dce78fdb94d402bed953f4ad1da6499ee699bf6e71248f9c6a3aa",
+        "B": 10875566460527,
+        "room": 304507308
+      },
+      "prior": {
+        "input_sha": "cac99d16362c9a71f51a10a4e7bad54b7de6153d6180d7acabc1ac6bab47a09f",
+        "members": [
+          [
+            0,
+            {
+              "budget": 10875566460527,
+              "cost": 10875566117991,
+              "quality_milli": 57948000,
+              "risk_milli": 141485,
+              "score": 21.732382560018454,
+              "valid": true
+            }
+          ],
+          [
+            1,
+            {
+              "budget": 10875566460527,
+              "cost": 10875566371960,
+              "quality_milli": 57678000,
+              "risk_milli": 139530,
+              "score": 21.715866540519496,
+              "valid": true
+            }
+          ],
+          [
+            2,
+            {
+              "budget": 10875566460527,
+              "cost": 10875566030754,
+              "quality_milli": 58115000,
+              "risk_milli": 143629,
+              "score": 21.701756229504028,
+              "valid": true
+            }
+          ],
+          [
+            3,
+            {
+              "budget": 10875566460527,
+              "cost": 10875566305602,
+              "quality_milli": 58204000,
+              "risk_milli": 142333,
+              "score": 21.791400925887643,
+              "valid": true
+            }
+          ],
+          [
+            4,
+            {
+              "budget": 10875566460527,
+              "cost": 10875566380107,
+              "quality_milli": 57815000,
+              "risk_milli": 139224,
+              "score": 21.780773015636086,
+              "valid": true
+            }
+          ]
+        ],
+        "sha_tape": "4447ca23addc678f0dfa8ef4aa8fd86fa25f5645a5b20d9bd1f3d52f46949651"
+      },
+      "CPU": 2.8408330000000004,
+      "KiB": 32536
+    },
+    {
+      "i": 5,
+      "input": {
+        "split": "ledger-pressure",
+        "family": "braided-ranks",
+        "arm": 1,
+        "n": 344,
+        "seed": 11762194069856871457,
+        "path": "inputs/ledger-pressure/braided-ranks-1.in",
+        "sha256": "efdfc8556cf6d39b2b8be3b1235a9d159fc778da13c5cf6b096deb6a96a5e9e6",
+        "minimum_fee": 5150907665770,
+        "known_feasible_fee": 5150907665770,
+        "feasible_witness_sha": "9c7226cb8b972f6e16b573e0fee04b6f35451a79f3e172131b3f21ac74f0a63c",
+        "B": 5151232172911,
+        "room": 324507141
+      },
+      "prior": {
+        "input_sha": "efdfc8556cf6d39b2b8be3b1235a9d159fc778da13c5cf6b096deb6a96a5e9e6",
+        "members": [
+          [
+            0,
+            {
+              "budget": 5151232172911,
+              "cost": 5151231997771,
+              "quality_milli": 42582000,
+              "risk_milli": 117626,
+              "score": 23.79399599343498,
+              "valid": true
+            }
+          ],
+          [
+            1,
+            {
+              "budget": 5151232172911,
+              "cost": 5151230800521,
+              "quality_milli": 42639000,
+              "risk_milli": 118403,
+              "score": 23.788855405660914,
+              "valid": true
+            }
+          ],
+          [
+            2,
+            {
+              "budget": 5151232172911,
+              "cost": 5151231251330,
+              "quality_milli": 42718000,
+              "risk_milli": 119063,
+              "score": 23.80148974104009,
+              "valid": true
+            }
+          ],
+          [
+            3,
+            {
+              "budget": 5151232172911,
+              "cost": 5151232002433,
+              "quality_milli": 42543000,
+              "risk_milli": 117209,
+              "score": 23.792037815567657,
+              "valid": true
+            }
+          ],
+          [
+            4,
+            {
+              "budget": 5151232172911,
+              "cost": 5151230281163,
+              "quality_milli": 42849000,
+              "risk_milli": 120392,
+              "score": 23.81111031451996,
+              "valid": true
+            }
+          ]
+        ],
+        "sha_tape": "8d5658d5b47ecadd5e17a56860f32e3cedbca4533771c7b73fddf8c5383aae5b"
+      },
+      "CPU": 0.086712,
+      "KiB": 30820
+    },
+    {
+      "i": 7,
+      "input": {
+        "split": "ledger-pressure",
+        "family": "ferry-pockets",
+        "arm": 1,
+        "n": 335,
+        "seed": 13066166742784380469,
+        "path": "inputs/ledger-pressure/ferry-pockets-1.in",
+        "sha256": "ac60f2cc91c4be49af7b1e2d6be3131e9535a17c4a88213a3f74ec947bd0ab3c",
+        "minimum_fee": 5842777940570,
+        "known_feasible_fee": 5842777940570,
+        "feasible_witness_sha": "277b235e2930ed278eb83a20021652e0f52304424170fbf4d7a68b9a7742909f",
+        "B": 5842900638887,
+        "room": 122698317
+      },
+      "prior": {
+        "input_sha": "ac60f2cc91c4be49af7b1e2d6be3131e9535a17c4a88213a3f74ec947bd0ab3c",
+        "members": [
+          [
+            0,
+            {
+              "budget": 5842900638887,
+              "cost": 5842900375564,
+              "quality_milli": 40538000,
+              "risk_milli": 99956,
+              "score": 24.241415912509716,
+              "valid": true
+            }
+          ],
+          [
+            1,
+            {
+              "budget": 5842900638887,
+              "cost": 5842900251933,
+              "quality_milli": 41065000,
+              "risk_milli": 105516,
+              "score": 24.28500214837971,
+              "valid": true
+            }
+          ],
+          [
+            2,
+            {
+              "budget": 5842900638887,
+              "cost": 5842900503719,
+              "quality_milli": 41064000,
+              "risk_milli": 104687,
+              "score": 24.324706670586313,
+              "valid": true
+            }
+          ],
+          [
+            3,
+            {
+              "budget": 5842900638887,
+              "cost": 5842900632621,
+              "quality_milli": 40882000,
+              "risk_milli": 103230,
+              "score": 24.287567412263147,
+              "valid": true
+            }
+          ],
+          [
+            4,
+            {
+              "budget": 5842900638887,
+              "cost": 5842900620199,
+              "quality_milli": 41045000,
+              "risk_milli": 104228,
+              "score": 24.335781325624758,
+              "valid": true
+            }
+          ]
+        ],
+        "sha_tape": "faf6352933ca2964da07129503cb8a197ce4187aa23c17f2a9414874d841ad49"
+      },
+      "CPU": 0.06606,
+      "KiB": 31332
+    }
+  ]
+}

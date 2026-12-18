@@ -1,0 +1,3 @@
+// Scanner only: two named jobs and one fixed original background chain.
+// Emits true original C/H/R for every possible word, independent of predicted potential and path.
+int main(int argc,char**argv){if(argc!=2)return 1;read();FILE*f=fopen(argv[1],"r");if(!f)return 2;int x,y,C[N],m=n-2;assert(fscanf(f,"%d%d",&x,&y)==2);for(int i=0;i<m;i++)assert(fscanf(f,"%d",C+i)==1);fclose(f);Plan w{};for(int i=0;i<=m;i++)for(int j=i;j<=m;j++){int k=0;for(int s=0;s<=m;s++){if(s==i)w.a[++k]=x;if(s==j)w.a[++k]=y;if(s<m)w.a[++k]=C[s];}assert(k==n);w.assess();assert(w.a[i+1]==x&&w.a[j+2]==y);fwrite(&w.c,8,1,stdout);fwrite(&w.g,4,1,stdout);fwrite(&w.e,4,1,stdout);}return 0;}

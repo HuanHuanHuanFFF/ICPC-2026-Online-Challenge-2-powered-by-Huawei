@@ -1,0 +1,1 @@
+graphs 330 brute_permutations 401502 feasible_prefix_states 66482 exact_ready_checks 115090 exact_two_step_checks 113446 legal_without_binding_fee 990 exact_budget_greedy_success 138 exact_budget_heuristic_failed 192

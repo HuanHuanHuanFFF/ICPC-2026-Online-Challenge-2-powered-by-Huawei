@@ -1,0 +1,166 @@
+{
+  "arms": {
+    "base": {
+      "env": {},
+      "path": "bin/base",
+      "sha256": "0820a188aa901921f22d5a6a5b7cfd01d47abee66327b2b776ca807bbc42a3ab"
+    },
+    "membership-own": {
+      "env": {
+        "PF_ARCMEMO": "2",
+        "PF_GRAPH": "5",
+        "PF_MEMLIVE": "4",
+        "PF_MODE": "2"
+      },
+      "path": "bin/membership-live",
+      "sha256": "6c7ff3bd9451ba6bc1d15762261cf718b39b4775e7aefd2170a6379ab63df530"
+    },
+    "membership-paid": {
+      "env": {
+        "PF_ARCMEMO": "2",
+        "PF_GRAPH": "5",
+        "PF_MEMLIVE": "0",
+        "PF_MODE": "2"
+      },
+      "path": "bin/membership-live",
+      "sha256": "6c7ff3bd9451ba6bc1d15762261cf718b39b4775e7aefd2170a6379ab63df530"
+    },
+    "membership-raw": {
+      "env": {
+        "PF_ARCMEMO": "2",
+        "PF_GRAPH": "5",
+        "PF_MEMLIVE": "5",
+        "PF_MODE": "2"
+      },
+      "path": "bin/membership-live",
+      "sha256": "6c7ff3bd9451ba6bc1d15762261cf718b39b4775e7aefd2170a6379ab63df530"
+    },
+    "membership-reset": {
+      "env": {
+        "PF_ARCMEMO": "2",
+        "PF_GRAPH": "5",
+        "PF_MEMLIVE": "1",
+        "PF_MODE": "2"
+      },
+      "path": "bin/membership-live",
+      "sha256": "6c7ff3bd9451ba6bc1d15762261cf718b39b4775e7aefd2170a6379ab63df530"
+    },
+    "repeat": {
+      "env": {},
+      "path": "bin/base",
+      "sha256": "0820a188aa901921f22d5a6a5b7cfd01d47abee66327b2b776ca807bbc42a3ab"
+    }
+  },
+  "cpu": 7,
+  "formal": true,
+  "ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "inputs": [
+    [
+      "inputs/membership-replication/wide-dag-0.in",
+      "d3bf6d74bfdba54832a54ad0190d495529cc1bc063991b4300e5874dfbcc79e2"
+    ],
+    [
+      "inputs/membership-replication/wide-dag-1.in",
+      "b3e0a7c59f60dc342fb8e8f7cfb0fa4309038c18bf13b517491b41386e1d89a3"
+    ],
+    [
+      "inputs/membership-replication/wide-dag-2.in",
+      "9692b19ba1fe3a80864739417c645542bd48134d8ee720bace1d6e0102577b0f"
+    ],
+    [
+      "inputs/membership-replication/wide-dag-3.in",
+      "cce402dfa047427cc1f2d49b27f0561af6dc4db76f0295a37e15e204d7776b93"
+    ],
+    [
+      "inputs/membership-replication/pinned-cross-0.in",
+      "acf41c379bbfa982226c108e10b72eafc037854eeca1bad661de10fe1515f2db"
+    ],
+    [
+      "inputs/membership-replication/pinned-cross-1.in",
+      "089d1bfbd69cccacb8c89612ca36147a634722429b850c2ca37625f7e5aa4e0e"
+    ],
+    [
+      "inputs/membership-replication/pinned-cross-2.in",
+      "6ab0f3d675440f9f1a58f6c5b1fc8ed4bd03eacf30441de260f10b4cf41906ba"
+    ],
+    [
+      "inputs/membership-replication/pinned-cross-3.in",
+      "fa79069e85c92d530fa23181750b4c210ecc066a89bb2e57eef35feaae3f791e"
+    ],
+    [
+      "inputs/membership-replication/fee-twist-0.in",
+      "935720650f927a02640c67e424b38684fe86ff298ce09ad545b8dd534abf31fb"
+    ],
+    [
+      "inputs/membership-replication/fee-twist-1.in",
+      "e54473695320103113a3da561e8db5e2a1c0f9cd063bfa336e0c933c5456dfd4"
+    ],
+    [
+      "inputs/membership-replication/fee-twist-2.in",
+      "7d20d2aaa624db47b359213d72a18bb308cc7acd514822cecbfdb3e79d0a6425"
+    ],
+    [
+      "inputs/membership-replication/fee-twist-3.in",
+      "7f388b2a55b6613a717020f6acacc72b018aec80b50f21f96dd6d455f7e967ec"
+    ],
+    [
+      "inputs/membership-replication/risk-balance-0.in",
+      "b26f92f1ed5d506c0de22d26b3c0feed254df0cb2e2ac4908a78533fbe5064a5"
+    ],
+    [
+      "inputs/membership-replication/risk-balance-1.in",
+      "2cd2db737caeee28687e4128432bb7989ff9f3b55d242d2d1fc5aef700d7e390"
+    ],
+    [
+      "inputs/membership-replication/risk-balance-2.in",
+      "127740a1ecab5ded186e6e5cad9c8e823d3c1206205ed0a60d4d5755beb470da"
+    ],
+    [
+      "inputs/membership-replication/risk-balance-3.in",
+      "720f31810afee1be4c2ad12bf6bbcf714dbebd226b368cb70123122cd73e2b44"
+    ],
+    [
+      "inputs/membership-replication/mixed-tilt-0.in",
+      "0bd2ab03d75faca9d5f9656cfb95fa82d5166f49a58923488de895ae04e5ee96"
+    ],
+    [
+      "inputs/membership-replication/mixed-tilt-1.in",
+      "d3659a06c95fccfd077554efba5f0288df20c03fe89f96c679474e13fbf81eb8"
+    ],
+    [
+      "inputs/membership-replication/mixed-tilt-2.in",
+      "600c07b35de49710d07597e09308df7daf0e176bce4053e4c88c2a220fa08488"
+    ],
+    [
+      "inputs/membership-replication/mixed-tilt-3.in",
+      "26e1c85e5fdd28014ee4f69bc40c53a59795b9e314abcfebecbb95ebf8e0dbdb"
+    ]
+  ],
+  "limit": 4.52,
+  "order_offset": 4,
+  "seeds": [
+    81461732712468825
+  ],
+  "split": "membership-replication"
+}
