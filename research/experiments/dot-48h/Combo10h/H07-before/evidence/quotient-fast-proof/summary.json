@@ -1,0 +1,17 @@
+{
+  "small": {
+    "cases": 420,
+    "profiles": 12373,
+    "legal": 5775,
+    "strict_beats_both": 245
+  },
+  "big": {
+    "cases": 16,
+    "same_scope": 14,
+    "total_paired_builds": 2048,
+    "full_paired_builds": 1792,
+    "cpu_speed_ratio_median": 11.012300556421295,
+    "cpu_per_build_old_median": 0.0003105390625,
+    "cpu_per_build_new_median": 2.271484375e-05
+  }
+}

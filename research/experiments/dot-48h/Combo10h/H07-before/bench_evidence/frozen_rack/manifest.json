@@ -1,0 +1,62 @@
+[
+  {
+    "file": "signedprice-0.in",
+    "sha256": "388e6a13fc63f69add3ff27ca536cbd1297298715162f5d3c0e15cffcc044cc6",
+    "seed": 24008228877,
+    "group": "holdout",
+    "family": "signedprice",
+    "n": 261,
+    "known_feasible_cost": 4200113682088,
+    "budget": 4216914136816
+  },
+  {
+    "file": "signedprice-1.in",
+    "sha256": "6caff55c651264142dd02b3453d58a87dd40245d839d940a2242a7adb1150d9e",
+    "seed": 24008493614,
+    "group": "holdout",
+    "family": "signedprice",
+    "n": 447,
+    "known_feasible_cost": 13277264961842,
+    "budget": 13330374021689
+  },
+  {
+    "file": "alternatingfork-0.in",
+    "sha256": "2947b6bfab3d8fcee7e1b134a0a77e2888dac7ebe19f1d92a56f2e8884e95bfe",
+    "seed": 24010183519,
+    "group": "holdout",
+    "family": "alternatingfork",
+    "n": 261,
+    "known_feasible_cost": 4129411741087,
+    "budget": 4174835270238
+  },
+  {
+    "file": "alternatingfork-1.in",
+    "sha256": "bbcbfae536dfcc057d30757b908ff14cc28f5b61cd6fa25d3c80870f290e9b73",
+    "seed": 24010448256,
+    "group": "holdout",
+    "family": "alternatingfork",
+    "n": 447,
+    "known_feasible_cost": 11613566771023,
+    "budget": 11741316005504
+  },
+  {
+    "file": "tightcomb-0.in",
+    "sha256": "d31dfea5d699df4fe3c0b2a4f783092a9ef676505eb6e3cc484ac8f01f218362",
+    "seed": 24011160840,
+    "group": "exact-fee",
+    "family": "tightcomb",
+    "n": 261,
+    "known_feasible_cost": 1489203484619,
+    "budget": 1489203484619
+  },
+  {
+    "file": "tightcomb-1.in",
+    "sha256": "1f2ce38461e4bedc7b028603392185cafb898ce0df3832ba6e81f2b76cec7703",
+    "seed": 24011425577,
+    "group": "exact-fee",
+    "family": "tightcomb",
+    "n": 447,
+    "known_feasible_cost": 4844503327648,
+    "budget": 4844503327648
+  }
+]

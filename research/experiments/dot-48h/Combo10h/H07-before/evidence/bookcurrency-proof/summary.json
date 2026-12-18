@@ -1,0 +1,201 @@
+{
+  "counts": {
+    "tries": 530,
+    "shapes": 502,
+    "old": 383,
+    "new": 393,
+    "gained": 10,
+    "lost": 0,
+    "strictly_better": 94,
+    "strictly_worse": 20,
+    "best_witnesses": 7,
+    "best_exactB": 0
+  },
+  "examples": [
+    {
+      "index": 157,
+      "fixture": "rescued-157",
+      "root": 26.597915469725578,
+      "new": 28.527412213679817,
+      "best": 28.527412213679817,
+      "B": 3398028637,
+      "outputs": [
+        null,
+        null,
+        null,
+        {
+          "valid": true,
+          "score": 28.527412213679817,
+          "cost": 3351581435,
+          "budget": 3398028637,
+          "quality_milli": 879000,
+          "risk_milli": 5305
+        },
+        {
+          "valid": true,
+          "score": 28.527412213679817,
+          "cost": 3351581435,
+          "budget": 3398028637,
+          "quality_milli": 879000,
+          "risk_milli": 5305
+        },
+        {
+          "valid": true,
+          "score": 28.527412213679817,
+          "cost": 3351581435,
+          "budget": 3398028637,
+          "quality_milli": 879000,
+          "risk_milli": 5305
+        }
+      ]
+    },
+    {
+      "index": 201,
+      "fixture": "rescued-201",
+      "root": 23.949988678190596,
+      "new": 26.155093309979037,
+      "best": 26.155093309979037,
+      "B": 4963784161,
+      "outputs": [
+        null,
+        null,
+        null,
+        {
+          "valid": true,
+          "score": 26.155093309979037,
+          "cost": 4881649438,
+          "budget": 4963784161,
+          "quality_milli": 696000,
+          "risk_milli": 3670
+        },
+        {
+          "valid": true,
+          "score": 26.155093309979037,
+          "cost": 4881649438,
+          "budget": 4963784161,
+          "quality_milli": 696000,
+          "risk_milli": 3670
+        },
+        {
+          "valid": true,
+          "score": 26.155093309979037,
+          "cost": 4881649438,
+          "budget": 4963784161,
+          "quality_milli": 696000,
+          "risk_milli": 3670
+        }
+      ]
+    },
+    {
+      "index": 261,
+      "fixture": "rescued-261",
+      "root": 25.778399854044054,
+      "new": 30.105329218919817,
+      "best": 30.105329218919817,
+      "B": 10799696021,
+      "outputs": [
+        null,
+        null,
+        null,
+        {
+          "valid": true,
+          "score": 30.105329218919817,
+          "cost": 10274307244,
+          "budget": 10799696021,
+          "quality_milli": 1324000,
+          "risk_milli": 4598
+        },
+        {
+          "valid": true,
+          "score": 30.105329218919817,
+          "cost": 10274307244,
+          "budget": 10799696021,
+          "quality_milli": 1324000,
+          "risk_milli": 4598
+        },
+        {
+          "valid": true,
+          "score": 30.105329218919817,
+          "cost": 10274307244,
+          "budget": 10799696021,
+          "quality_milli": 1324000,
+          "risk_milli": 4598
+        }
+      ]
+    },
+    {
+      "index": 271,
+      "fixture": "rescued-271",
+      "root": 24.904109308603744,
+      "new": 26.169513879250605,
+      "best": 26.169513879250605,
+      "B": 3791789763,
+      "outputs": [
+        null,
+        null,
+        null,
+        {
+          "valid": true,
+          "score": 26.169513879250605,
+          "cost": 3789978763,
+          "budget": 3791789763,
+          "quality_milli": 1157000,
+          "risk_milli": 5014
+        },
+        {
+          "valid": true,
+          "score": 25.468867779495245,
+          "cost": 3642777032,
+          "budget": 3791789763,
+          "quality_milli": 1083000,
+          "risk_milli": 4946
+        },
+        {
+          "valid": true,
+          "score": 26.169513879250605,
+          "cost": 3789978763,
+          "budget": 3791789763,
+          "quality_milli": 1157000,
+          "risk_milli": 5014
+        }
+      ]
+    },
+    {
+      "index": 281,
+      "fixture": "rescued-281",
+      "root": 25.18460037155174,
+      "new": 28.500235301378,
+      "best": 28.500235301378,
+      "B": 6087279775,
+      "outputs": [
+        null,
+        null,
+        null,
+        {
+          "valid": true,
+          "score": 28.500235301378,
+          "cost": 6052261205,
+          "budget": 6087279775,
+          "quality_milli": 1210000,
+          "risk_milli": 4114
+        },
+        {
+          "valid": true,
+          "score": 28.500235301378,
+          "cost": 6052261205,
+          "budget": 6087279775,
+          "quality_milli": 1210000,
+          "risk_milli": 4114
+        },
+        {
+          "valid": true,
+          "score": 28.500235301378,
+          "cost": 6052261205,
+          "budget": 6087279775,
+          "quality_milli": 1210000,
+          "risk_milli": 4114
+        }
+      ]
+    }
+  ]
+}

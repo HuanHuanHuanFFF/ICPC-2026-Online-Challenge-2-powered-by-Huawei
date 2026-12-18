@@ -1,0 +1,46 @@
+{
+  "small": {
+    "cases": 280,
+    "tried": 23644,
+    "legal": 5283,
+    "wins": 235
+  },
+  "wide_one_circuit": {
+    "n": 480,
+    "base": {
+      "valid": true,
+      "score": 23.0871343382541,
+      "cost": 1962960,
+      "budget": 1962960,
+      "quality_milli": 30362000,
+      "risk_milli": 0
+    },
+    "other": {
+      "valid": true,
+      "score": 22.936575989035525,
+      "cost": 1962960,
+      "budget": 1962960,
+      "quality_milli": 30164000,
+      "risk_milli": 0
+    },
+    "target": {
+      "valid": true,
+      "score": 36.787944117144235,
+      "cost": 1962960,
+      "budget": 1962960,
+      "quality_milli": 48380000,
+      "risk_milli": 0
+    },
+    "actual": {
+      "valid": true,
+      "score": 36.787944117144235,
+      "cost": 1962960,
+      "budget": 1962960,
+      "quality_milli": 48380000,
+      "risk_milli": 0
+    },
+    "nonsource_task_slots": 1,
+    "changed_positions": 91,
+    "trace": "SPLINTER parents 1 orbits 1 proposals 229440 checked 1675 saved 90 wins 1 maxword 91 over 0 cutoff 0 cpu 0.01121500 peak 0.46589468"
+  }
+}

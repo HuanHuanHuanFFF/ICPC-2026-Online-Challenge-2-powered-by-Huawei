@@ -1,0 +1,32 @@
+{
+  "bin/fencedincubator-control": {
+    "n": 6,
+    "same_ideal_at_release": 0,
+    "tiered": 0,
+    "anchor_at_release": 0,
+    "anchor_end": 2,
+    "same_ideal_end": 0,
+    "same_parked_end": 2,
+    "wins_isolated_end": 5
+  },
+  "bin/tieredfence-plain": {
+    "n": 6,
+    "same_ideal_at_release": 6,
+    "tiered": 0,
+    "anchor_at_release": 6,
+    "anchor_end": 2,
+    "same_ideal_end": 0,
+    "same_parked_end": 1,
+    "wins_isolated_end": 5
+  },
+  "bin/tieredfence-live": {
+    "n": 6,
+    "same_ideal_at_release": 0,
+    "tiered": 6,
+    "anchor_at_release": 6,
+    "anchor_end": 3,
+    "same_ideal_end": 0,
+    "same_parked_end": 1,
+    "wins_isolated_end": 3
+  }
+}

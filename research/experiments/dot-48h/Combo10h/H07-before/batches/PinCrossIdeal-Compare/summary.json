@@ -1,0 +1,44 @@
+{
+  "input_count": 6,
+  "phase": 2,
+  "manifest": {
+    "bin/stablestart-live": "057d6585d2d5869c262bf1fd4c62391472887641864c398c31ae678516aad792",
+    "bin/pincrossideal-neutral": "bcd5e2734c5d5014c694b875a0eff9ba79eee1e3757cf53ec5f012f220c845a0",
+    "bin/pincrossideal-live": "9dc353dd91cda53716a57cc3714cc8f2f77c4a1eaf3bb11d8aec972546ba978b"
+  },
+  "summary": [
+    [
+      "bin/pincrossideal-neutral",
+      "bin/stablestart-live",
+      6,
+      3,
+      1,
+      0.005764491330144376,
+      0.0012522483262458195,
+      -0.01684286927754286,
+      0.03623825559483862
+    ],
+    [
+      "bin/pincrossideal-live",
+      "bin/stablestart-live",
+      6,
+      4,
+      0,
+      0.014763305910583094,
+      0.015692769819676045,
+      0.0,
+      0.029925653120493223
+    ],
+    [
+      "bin/pincrossideal-live",
+      "bin/pincrossideal-neutral",
+      6,
+      3,
+      1,
+      0.008998814580438719,
+      0.001116305323140665,
+      -0.008969612891185363,
+      0.04349130161812198
+    ]
+  ]
+}

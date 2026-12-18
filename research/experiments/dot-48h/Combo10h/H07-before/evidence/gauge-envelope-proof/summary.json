@@ -1,0 +1,22 @@
+{
+  "small": {
+    "graphs": 280,
+    "enumerated": 25164,
+    "has_upper": 280,
+    "certified_true_optimal": 271
+  },
+  "wide": {
+    "n": 480,
+    "variables": 240,
+    "certified": true,
+    "result": {
+      "valid": true,
+      "score": 36.787944117144235,
+      "cost": 115920,
+      "budget": 115920,
+      "quality_milli": 48380000,
+      "risk_milli": 0
+    },
+    "trace": "GAUGEENVELOPE exactProj 2 closed 1 advances 1 over 0 failed 0 gap 0.000000000010 cpu 0.00072400\nGAUGEENVELOPE certificate 1"
+  }
+}

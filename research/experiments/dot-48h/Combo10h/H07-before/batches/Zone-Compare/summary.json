@@ -1,0 +1,44 @@
+{
+  "input_count": 12,
+  "phase": 0,
+  "manifest": {
+    "bin/zone-open": "22ea3d8447edf3a1401349503b650781a113d86df99e3de2a37536cfd255b9ee",
+    "bin/zone-solvent": "812563d03e3ce43cd5c37c11722a2de9fc5b68e2a5cba3797694aae491731475",
+    "bin/zone-causeway": "fa563ac35fa98363b998eb5c1ac4e94c975546a80b6f403508bbac62aec7fc26"
+  },
+  "summary": [
+    [
+      "bin/zone-solvent",
+      "bin/zone-open",
+      12,
+      4,
+      4,
+      -0.001882049737575997,
+      0.0,
+      -0.04354384104737363,
+      0.027018280005894013
+    ],
+    [
+      "bin/zone-causeway",
+      "bin/zone-open",
+      12,
+      2,
+      5,
+      -0.001213943013668839,
+      0.0,
+      -0.032042336618197,
+      0.06723323971858974
+    ],
+    [
+      "bin/zone-causeway",
+      "bin/zone-solvent",
+      12,
+      2,
+      5,
+      0.0006681067239071581,
+      0.0,
+      -0.04091153558492522,
+      0.11077708076596338
+    ]
+  ]
+}

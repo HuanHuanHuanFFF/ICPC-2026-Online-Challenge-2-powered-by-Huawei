@@ -1,0 +1,44 @@
+{
+  "input_count": 6,
+  "phase": 2,
+  "manifest": {
+    "bin/gallery-quay-base": "e9b6bdd36bf0b3f4d04e1662beead57b3d1dac2019c25b352bdf3ecf6f0bc743",
+    "bin/teeterroot-one": "5f7c4ea79bd5adac0ec12c4e345d342604db9f07e3a13e0fb0a88d10956133f3",
+    "bin/teeterroot-live": "532abf50dbd7bb902110b53ef5d101f21f9350c1ce73d81562a4e332c9fb1e9c"
+  },
+  "summary": [
+    [
+      "bin/teeterroot-one",
+      "bin/gallery-quay-base",
+      6,
+      2,
+      2,
+      -0.0031507763950321768,
+      0.0,
+      -0.039295939742935104,
+      0.01697028803260281
+    ],
+    [
+      "bin/teeterroot-live",
+      "bin/gallery-quay-base",
+      6,
+      0,
+      4,
+      -0.012050622719320003,
+      -0.006333069426361249,
+      -0.04796142964141126,
+      0.0
+    ],
+    [
+      "bin/teeterroot-live",
+      "bin/teeterroot-one",
+      6,
+      1,
+      3,
+      -0.008899846324287827,
+      -0.001356979423762894,
+      -0.06493171767401407,
+      0.030689176360418458
+    ]
+  ]
+}

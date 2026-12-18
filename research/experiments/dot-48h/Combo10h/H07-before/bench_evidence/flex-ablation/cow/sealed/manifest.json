@@ -1,0 +1,11 @@
+{
+  "attempts": 146,
+  "naturally_triggered": 4,
+  "distinct_triggered_inputs": 3,
+  "all_outputs_valid": true,
+  "normalized_cpu_limit_s": 4.52,
+  "release_cpp_sha256": "724f5f443f3c49252b75e7be71e87c3f1646c1a93eff05173bd896822a0efd6b",
+  "instrumented_binary_sha256": "29e5f67667ac9f38f78b7e25c44d7be62fffe56b17e9f37880e4c92a094b2aa9",
+  "raw_prefix_sha256": "51ff3c1e7aff16d649adfeea716669456ed51d3b33b1bf7284c318374a119580",
+  "schedule_sha256": "19ee09aa3dd2a77306d01f97c42919e8919ff0dc62be25a70a489e69e4d233f1"
+}

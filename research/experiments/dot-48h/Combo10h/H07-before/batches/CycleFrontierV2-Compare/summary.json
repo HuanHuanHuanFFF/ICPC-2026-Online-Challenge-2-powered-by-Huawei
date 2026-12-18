@@ -1,0 +1,21 @@
+{
+  "input_count": 12,
+  "phase": 1,
+  "manifest": {
+    "bin/quotientsolo-promote": "b038ccf20b0199258e36ff4843592389d97f79e61bf8f186e0c8c66b227c131b",
+    "bin/cyclefrontier-v2-live": "f6bf5b18e4f380bf805875329044824592929105912d3a55650e8ca89506afb3"
+  },
+  "summary": [
+    [
+      "bin/cyclefrontier-v2-live",
+      "bin/quotientsolo-promote",
+      12,
+      4,
+      2,
+      0.012942424695258895,
+      0.0,
+      -0.030770133532932675,
+      0.10562128941405291
+    ]
+  ]
+}

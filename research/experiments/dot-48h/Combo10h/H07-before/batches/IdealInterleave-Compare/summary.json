@@ -1,0 +1,21 @@
+{
+  "input_count": 6,
+  "phase": 2,
+  "manifest": {
+    "bin/orthogonalideal-live": "fa097faceb08fb239dc9f1c30ac570fc3b102851bfcaba4eddf690a9642f3466",
+    "bin/idealinterleave-live": "aaeb31b7cd6eb690b588cf88fc3b252acc8891156fb2d9c5f0629413b9dea7c7"
+  },
+  "summary": [
+    [
+      "bin/idealinterleave-live",
+      "bin/orthogonalideal-live",
+      6,
+      0,
+      4,
+      -0.029070802583381905,
+      -0.00972674792050121,
+      -0.07781828024571524,
+      0.0
+    ]
+  ]
+}

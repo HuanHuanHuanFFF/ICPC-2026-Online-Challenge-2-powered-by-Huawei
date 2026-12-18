@@ -1,0 +1,44 @@
+{
+  "input_count": 6,
+  "phase": 2,
+  "manifest": {
+    "bin/cycleweirflex-live": "136baf2bb6d6806ff41b3d6202c58e0f4734873df8bcfc49bacef65212d2e443",
+    "bin/weirbundle-control": "5404b992f65d7d34a6a5c8a2bae352985eb97c601bbd258c2d4dbc34e5d65a7b",
+    "bin/weirbundle-promote": "863ae48451a37dc574cc77db7a2c5354f5b222ee5ee1324209aead1031e4e274"
+  },
+  "summary": [
+    [
+      "bin/weirbundle-control",
+      "bin/cycleweirflex-live",
+      6,
+      3,
+      1,
+      -0.014031790729366259,
+      0.003393994206469131,
+      -0.11351011172163084,
+      0.011469011304029664
+    ],
+    [
+      "bin/weirbundle-promote",
+      "bin/cycleweirflex-live",
+      6,
+      2,
+      2,
+      -0.0071954963013851625,
+      0.0,
+      -0.08369922343056402,
+      0.022954197910209473
+    ],
+    [
+      "bin/weirbundle-promote",
+      "bin/weirbundle-control",
+      6,
+      3,
+      1,
+      0.006836294427981097,
+      0.004265026164718577,
+      -0.0134893835498886,
+      0.029810888291066817
+    ]
+  ]
+}

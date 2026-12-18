@@ -1,0 +1,44 @@
+{
+  "input_count": 6,
+  "phase": 2,
+  "manifest": {
+    "bin/cycleweirflex-live": "136baf2bb6d6806ff41b3d6202c58e0f4734873df8bcfc49bacef65212d2e443",
+    "bin/seedrail-solo": "f5c63eae99374edbc3e6133d800fc8ccc64c6bbb50484b62dfb93742f5a3d31c",
+    "bin/seedrail-fuse": "3c128e62d616e8c95e5e1c982bfa97532fb9e4930e5446b950038c94d4deb599"
+  },
+  "summary": [
+    [
+      "bin/seedrail-solo",
+      "bin/cycleweirflex-live",
+      6,
+      2,
+      2,
+      -0.007682814573549024,
+      0.0,
+      -0.032347853440363394,
+      0.0073557789267297835
+    ],
+    [
+      "bin/seedrail-fuse",
+      "bin/cycleweirflex-live",
+      6,
+      2,
+      2,
+      -0.009357855188143324,
+      0.0,
+      -0.07736911047864226,
+      0.0361507623445263
+    ],
+    [
+      "bin/seedrail-fuse",
+      "bin/seedrail-solo",
+      6,
+      2,
+      2,
+      -0.0016750406145942993,
+      0.0,
+      -0.04502125703827886,
+      0.028794983417796516
+    ]
+  ]
+}

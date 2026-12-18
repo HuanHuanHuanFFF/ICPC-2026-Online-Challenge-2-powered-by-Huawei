@@ -1,0 +1,64 @@
+{
+  "tiny": {
+    "instances": 200,
+    "finite_matchings": 11841,
+    "legal_contract": 128,
+    "cycle_or_window_rejects": 72
+  },
+  "large": {
+    "root": {
+      "valid": true,
+      "score": 12.386603526729159,
+      "cost": 14256,
+      "budget": 14256,
+      "quality_milli": 3231000,
+      "risk_milli": 0
+    },
+    "known_goal": {
+      "valid": true,
+      "score": 36.787944117144235,
+      "cost": 14256,
+      "budget": 14256,
+      "quality_milli": 9596000,
+      "risk_milli": 0
+    },
+    "results": {
+      "0": {
+        "actual": {
+          "valid": true,
+          "score": 36.787944117144235,
+          "cost": 14256,
+          "budget": 14256,
+          "quality_milli": 9596000,
+          "risk_milli": 0
+        },
+        "trace": "BOOK edges 2304 assign 1 cycles 1 cyUsed 1 proposal 2 geometry 2 feasible 5 wins 1 localWin 0 cpu 0.00027100",
+        "right": true
+      },
+      "1": {
+        "actual": {
+          "valid": true,
+          "score": 36.787944117144235,
+          "cost": 14256,
+          "budget": 14256,
+          "quality_milli": 9596000,
+          "risk_milli": 0
+        },
+        "trace": "BOOK edges 2304 assign 1 cycles 1 cyUsed 1 proposal 2 geometry 2 feasible 5 wins 1 localWin 0 cpu 0.00050500",
+        "right": true
+      },
+      "2": {
+        "actual": {
+          "valid": true,
+          "score": 36.787944117144235,
+          "cost": 14256,
+          "budget": 14256,
+          "quality_milli": 9596000,
+          "risk_milli": 0
+        },
+        "trace": "BOOK edges 2304 assign 1 cycles 1 cyUsed 1 proposal 2 geometry 2 feasible 5 wins 1 localWin 0 cpu 0.00031000",
+        "right": true
+      }
+    }
+  }
+}

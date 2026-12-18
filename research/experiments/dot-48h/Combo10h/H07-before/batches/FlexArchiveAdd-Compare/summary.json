@@ -1,0 +1,21 @@
+{
+  "input_count": 6,
+  "phase": 2,
+  "manifest": {
+    "bin/cycleweirflex-release": "ba53c9c6e98f9332f36e6647946c7f905973e56a677ba456dcc1c01b0e369ca5",
+    "bin/flexarchiveadd-release": "712aed682b961380a84114a3b636189cf8ecc14857275e39546b2b5cb9bffc8e"
+  },
+  "summary": [
+    [
+      "bin/flexarchiveadd-release",
+      "bin/cycleweirflex-release",
+      6,
+      2,
+      2,
+      -0.0254178666530418,
+      0.0,
+      -0.10816159519006163,
+      0.00818423392655987
+    ]
+  ]
+}

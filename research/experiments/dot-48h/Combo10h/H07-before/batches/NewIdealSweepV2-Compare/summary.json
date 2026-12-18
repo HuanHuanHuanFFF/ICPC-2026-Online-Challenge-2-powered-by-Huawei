@@ -1,0 +1,21 @@
+{
+  "input_count": 6,
+  "phase": 2,
+  "manifest": {
+    "bin/cycleweirflex-release": "ba53c9c6e98f9332f36e6647946c7f905973e56a677ba456dcc1c01b0e369ca5",
+    "bin/newidealsweepv2-release": "a3f4542b1fc3d92c22ccc7487d8c79950f675999d63215188dd3b887e9c510be"
+  },
+  "summary": [
+    [
+      "bin/newidealsweepv2-release",
+      "bin/cycleweirflex-release",
+      6,
+      1,
+      3,
+      0.001072744083723265,
+      -0.0013406007518206309,
+      -0.05492114223017808,
+      0.06962134900062011
+    ]
+  ]
+}

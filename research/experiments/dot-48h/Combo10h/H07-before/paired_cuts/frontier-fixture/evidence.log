@@ -1,0 +1,5 @@
+n=9 raw_circles=3 max_live=1 B=96 A(g=245,score=10.0144958986) B_parent(g=267,score=10.9137567548) oracle(g=280,score=11.4451381698)
+n=18 raw_circles=6 max_live=1 B=352 A(g=390,score=7.97072122538) B_parent(g=434,score=8.86998208158) oracle(g=460,score=9.4013634966)
+n=27 raw_circles=9 max_live=1 B=768 A(g=535,score=7.28946300099) B_parent(g=601,score=8.18872385719) oracle(g=640,score=8.72010527221)
+n=360 raw_circles=120 max_live=1 B=128640 A(g=5900,score=6.02913528587) B_parent(g=6780,score=6.92839614206) oracle(g=7300,score=7.45977755709)
+n=495 raw_circles=165 max_live=1 B=242880 A(g=8075,score=6.00126563123) B_parent(g=9285,score=6.90052648743) oracle(g=10000,score=7.43190790245)

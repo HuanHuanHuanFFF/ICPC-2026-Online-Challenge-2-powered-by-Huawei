@@ -1,0 +1,52 @@
+{
+  "theorem": {
+    "cases": 360,
+    "enumerated_sets": 70355,
+    "exchange_exists": 165,
+    "max_minimum": 2
+  },
+  "construction": {
+    "score": {
+      "valid": true,
+      "score": 36.787944117144235,
+      "cost": 8645,
+      "budget": 8645,
+      "quality_milli": 13030000,
+      "risk_milli": 0
+    },
+    "old": {
+      "valid": true,
+      "score": 36.5112581214819,
+      "cost": 8645,
+      "budget": 8645,
+      "quality_milli": 12932000,
+      "risk_milli": 0
+    },
+    "trace": "ORTHOGONAL scans 1 tries 6 viable 6 fresh 6 fail 0 branches 0 lower 0 retainedUnseen 0 maxMembership 10 combined 0 warm 0.00000000 gain 0.00000000 cpu 0.00567800\nORTHOSeed 79 130 10",
+    "p": 79,
+    "x": 130,
+    "changed": 10
+  },
+  "fixed_control": {
+    "score": {
+      "valid": true,
+      "score": 36.787944117144235,
+      "cost": 8645,
+      "budget": 8645,
+      "quality_milli": 13030000,
+      "risk_milli": 0
+    },
+    "old": {
+      "valid": true,
+      "score": 36.787944117144235,
+      "cost": 8645,
+      "budget": 8645,
+      "quality_milli": 13030000,
+      "risk_milli": 0
+    },
+    "trace": "ORTHOGONAL scans 1 tries 0 viable 0 fresh 0 fail 0 branches 0 lower 0 retainedUnseen 0 maxMembership 0 combined 0 warm 0.00000000 gain 0.00000000 cpu 0.00000800\nORTHOSeed 0 0 0",
+    "p": 0,
+    "x": 0,
+    "changed": 0
+  }
+}

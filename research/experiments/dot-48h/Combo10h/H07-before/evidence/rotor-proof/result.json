@@ -1,0 +1,62 @@
+{
+  "tiny": {
+    "checked": 200,
+    "physical": 8430,
+    "valid": 6563,
+    "beats": 161
+  },
+  "all_flip": {
+    "start": {
+      "valid": true,
+      "score": 29.503808759506693,
+      "cost": 19260,
+      "budget": 19260,
+      "quality_milli": 9640000,
+      "risk_milli": 0
+    },
+    "target": {
+      "valid": true,
+      "score": 36.787944117144235,
+      "cost": 19260,
+      "budget": 19260,
+      "quality_milli": 12020000,
+      "risk_milli": 0
+    },
+    "worst_first": -0.17445198125434658,
+    "full": {
+      "0": {
+        "out": {
+          "valid": true,
+          "score": 36.787944117144235,
+          "cost": 19260,
+          "budget": 19260,
+          "quality_milli": 12020000,
+          "risk_milli": 0
+        },
+        "trace": "ROTOR scopes 1 words 60 edges 238 dom 2 cap 0 loops 60 records 3 gain 0.22065082 cpu 0.00003800"
+      },
+      "1": {
+        "out": {
+          "valid": true,
+          "score": 36.787944117144235,
+          "cost": 19260,
+          "budget": 19260,
+          "quality_milli": 12020000,
+          "risk_milli": 0
+        },
+        "trace": "ROTOR scopes 1 words 60 edges 238 dom 2 cap 0 loops 60 records 3 gain 0.22065082 cpu 0.00003300"
+      },
+      "2": {
+        "out": {
+          "valid": true,
+          "score": 29.503808759506693,
+          "cost": 19260,
+          "budget": 19260,
+          "quality_milli": 9640000,
+          "risk_milli": 0
+        },
+        "trace": "ROTOR scopes 0 words 0 edges 0 dom 0 cap 0 loops 0 records 0 gain 0.00000000 cpu 0.00000000"
+      }
+    }
+  }
+}
