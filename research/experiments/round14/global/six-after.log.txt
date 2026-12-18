@@ -1,5 +1,0 @@
-valid: yes
-cost: 13 / 13
-gain: 1080.000000
-risk: 0.000000
-points: 34.4016990933

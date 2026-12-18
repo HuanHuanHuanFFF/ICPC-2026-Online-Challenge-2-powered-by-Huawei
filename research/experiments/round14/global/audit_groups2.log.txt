@@ -1,1 +1,0 @@
-trials=900 permutations=8599248 feasible=1180909 fold_domain=195841 group_wins=551 fold_wins=797

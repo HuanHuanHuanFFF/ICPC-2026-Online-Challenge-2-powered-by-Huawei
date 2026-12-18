@@ -1,2 +1,0 @@
-fuse exact=1800 improved=1289 monotone cycles=16630 time=0.491139
-large random cases=125 steps=337500 merge4=500 time=5.3981

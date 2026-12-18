@@ -1,0 +1,86 @@
+{
+  "passportB": {
+    "n": 20,
+    "products": [
+      38752,
+      1518,
+      97,
+      27
+    ],
+    "tests": 340,
+    "cross": 152,
+    "qualityTrades": 73,
+    "costExceptions": 174,
+    "differentOptima": 0
+  },
+  "passportA": {
+    "n": 20,
+    "products": [
+      30134,
+      2590,
+      92,
+      30
+    ],
+    "tests": 381,
+    "cross": 156,
+    "qualityTrades": 73,
+    "costExceptions": 239,
+    "differentOptima": 0
+  },
+  "tiny": {
+    "n": 587,
+    "products": [
+      20844,
+      5599,
+      3671,
+      1529
+    ],
+    "tests": 3870,
+    "cross": 1193,
+    "qualityTrades": 164,
+    "costExceptions": 847,
+    "differentOptima": 0
+  },
+  "actual": {
+    "n": 39,
+    "products": [
+      2699874,
+      9303,
+      535,
+      58
+    ],
+    "tests": 889,
+    "cross": 361,
+    "qualityTrades": 192,
+    "costExceptions": 618,
+    "differentOptima": 0
+  },
+  "wide-passportA": {
+    "n": 23,
+    "products": [
+      4659622,
+      15272,
+      946,
+      52
+    ],
+    "tests": 1146,
+    "cross": 464,
+    "qualityTrades": 208,
+    "costExceptions": 616,
+    "differentOptima": 0
+  },
+  "wide-passportB": {
+    "n": 24,
+    "products": [
+      5474646,
+      18017,
+      936,
+      50
+    ],
+    "tests": 1177,
+    "cross": 515,
+    "qualityTrades": 225,
+    "costExceptions": 775,
+    "differentOptima": 0
+  }
+}

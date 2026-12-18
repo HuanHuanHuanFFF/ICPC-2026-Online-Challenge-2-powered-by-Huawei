@@ -1,0 +1,30 @@
+{
+  "TrimCargo": {
+    "n": 6,
+    "valid": 6,
+    "oracleHit": 6,
+    "meanMaxCPU": 4.483351000000001,
+    "fail": []
+  },
+  "FleetCargo": {
+    "n": 6,
+    "valid": 6,
+    "oracleHit": 6,
+    "meanMaxCPU": 4.518584,
+    "fail": []
+  },
+  "PortcallerCargo": {
+    "n": 6,
+    "valid": 6,
+    "oracleHit": 6,
+    "meanMaxCPU": 2.448066,
+    "fail": []
+  },
+  "BallastCargo": {
+    "n": 6,
+    "valid": 6,
+    "oracleHit": 6,
+    "meanMaxCPU": 2.460235,
+    "fail": []
+  }
+}

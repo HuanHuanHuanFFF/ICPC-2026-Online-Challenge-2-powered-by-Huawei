@@ -1,0 +1,163 @@
+{
+  "gusthold": {
+    "physical": 144,
+    "valid": 144,
+    "officialLikeArms": 48,
+    "groupPassAtLeastOnce": 37,
+    "totalPaidOffers": 45057,
+    "groupQuotesAboveRequiredFloor": 155,
+    "groupProvenanceFinalWins": 3,
+    "groupFinalWins": [
+      {
+        "i": "0c2e197ccfc2ab34ba5abf46f17f36bb71a74e6a714a8c0ff8cf5446001be2c9",
+        "delta": 0.002851973477994818
+      },
+      {
+        "i": "bf5a70534c32701021065185d59dfe23a81eb9672d836270f5d9bc64da13ba81",
+        "delta": 0.0003563087562383771
+      },
+      {
+        "i": "3eb3f19120bc257bda658b0e9fcd4e8e04ddc5b86e7ddaadc0cabfb3995830f3",
+        "delta": 0.021486360383669023
+      }
+    ],
+    "paired": {
+      "2-1": {
+        "n": 24,
+        "mean": -0.011465649592872218,
+        "graphCI": [
+          -0.02676057694912985,
+          0.004966101047988669
+        ],
+        "w": 4,
+        "l": 17
+      },
+      "1-0": {
+        "n": 24,
+        "mean": 0.011671923632615785,
+        "graphCI": [
+          -0.007828576689516087,
+          0.035157788400406766
+        ],
+        "w": 12,
+        "l": 9
+      },
+      "2-0": {
+        "n": 24,
+        "mean": 0.0002062740397435666,
+        "graphCI": [
+          -0.012500133133756494,
+          0.013980297697273159
+        ],
+        "w": 11,
+        "l": 10
+      }
+    }
+  },
+  "pilot": {
+    "physical": 24,
+    "valid": 24,
+    "officialLikeArms": 8,
+    "groupPassAtLeastOnce": 7,
+    "totalPaidOffers": 7472,
+    "groupQuotesAboveRequiredFloor": 22,
+    "groupProvenanceFinalWins": 1,
+    "groupFinalWins": [
+      {
+        "i": "f373dd86152b0e73817ae59585119c9feb515fe79690e54da5a820070b47ff72",
+        "delta": 0.013408906243817853
+      }
+    ],
+    "paired": {
+      "2-1": {
+        "n": 8,
+        "mean": 0.026857610826150236,
+        "graphCI": [
+          -0.0011426813251560475,
+          0.06558444608931957
+        ],
+        "w": 5,
+        "l": 2
+      },
+      "1-0": {
+        "n": 8,
+        "mean": -0.05440969839755061,
+        "graphCI": [
+          -0.10037404467204558,
+          -0.01236299105172467
+        ],
+        "w": 1,
+        "l": 6
+      },
+      "2-0": {
+        "n": 8,
+        "mean": -0.027552087571400374,
+        "graphCI": [
+          -0.081593700266954,
+          0.011924579561148008
+        ],
+        "w": 2,
+        "l": 5
+      }
+    }
+  },
+  "islands": {
+    "physical": 144,
+    "valid": 144,
+    "officialLikeArms": 48,
+    "groupPassAtLeastOnce": 33,
+    "totalPaidOffers": 44410,
+    "groupQuotesAboveRequiredFloor": 146,
+    "groupProvenanceFinalWins": 4,
+    "groupFinalWins": [
+      {
+        "i": "9d696dd640ab2cef2feb77781bec16ae20f25053ffc83e6f39158d27a37a1cd4",
+        "delta": 0.001234762806127776
+      },
+      {
+        "i": "9d696dd640ab2cef2feb77781bec16ae20f25053ffc83e6f39158d27a37a1cd4",
+        "delta": 0.003946239188394429
+      },
+      {
+        "i": "b4cd538e7d5755bd593816ade3aea70369d451ea7d665021344e59ebfc0adc5f",
+        "delta": 0.0015766349166099758
+      },
+      {
+        "i": "2b260a2de37ea66e2ab0fd5c00303636bd7b3225ca9b3db63bfb16812790a265",
+        "delta": 0.0010581233667252832
+      }
+    ],
+    "paired": {
+      "2-1": {
+        "n": 24,
+        "mean": -0.003619560375597075,
+        "graphCI": [
+          -0.014039611160047816,
+          0.006093901661757013
+        ],
+        "w": 12,
+        "l": 9
+      },
+      "1-0": {
+        "n": 24,
+        "mean": -0.001508935673236067,
+        "graphCI": [
+          -0.013440310877192108,
+          0.00961683716107616
+        ],
+        "w": 10,
+        "l": 11
+      },
+      "2-0": {
+        "n": 24,
+        "mean": -0.005128496048833142,
+        "graphCI": [
+          -0.018184504863061335,
+          0.007542691071147356
+        ],
+        "w": 10,
+        "l": 11
+      }
+    }
+  }
+}

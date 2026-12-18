@@ -1,0 +1,64 @@
+{
+  "graphs": 48,
+  "distinct": 41,
+  "budget": 12000000,
+  "arms": {
+    "500000": {
+      "n": 41,
+      "choseCargo": 19,
+      "correctTerminal": 18,
+      "medianExcessWork": 3574,
+      "maximumExcessWork": 19503,
+      "meanForegoneOracle": 0.025675947146326438,
+      "compared": {
+        "noPilotRaw": {
+          "mean": 0.0029307399801883783,
+          "wins": 22,
+          "loss": 19,
+          "familyCI": [
+            -0.007233214310746823,
+            0.017448340185119465
+          ]
+        },
+        "noPilotCargo": {
+          "mean": -0.007798575683289222,
+          "wins": 19,
+          "loss": 22,
+          "familyCI": [
+            -0.016712870783382794,
+            0.005051945296342098
+          ]
+        }
+      }
+    },
+    "1650000": {
+      "n": 41,
+      "choseCargo": 18,
+      "correctTerminal": 25,
+      "medianExcessWork": 2263,
+      "maximumExcessWork": 17579,
+      "meanForegoneOracle": 0.014688793312779048,
+      "compared": {
+        "noPilotRaw": {
+          "mean": 0.004289979635101439,
+          "wins": 21,
+          "loss": 20,
+          "familyCI": [
+            -0.007702115659937814,
+            0.017319360460706524
+          ]
+        },
+        "noPilotCargo": {
+          "mean": -0.006439336028376162,
+          "wins": 18,
+          "loss": 23,
+          "familyCI": [
+            -0.018082857629679278,
+            0.005665907206001686
+          ]
+        }
+      }
+    }
+  },
+  "scope": "Uses same uninterrupted horizon-aware trace for pilot and final winner, charges loser only to pilot; all actual integer overshoot retained. Offline counterfactual, not two full runs in a 5-second submission."
+}

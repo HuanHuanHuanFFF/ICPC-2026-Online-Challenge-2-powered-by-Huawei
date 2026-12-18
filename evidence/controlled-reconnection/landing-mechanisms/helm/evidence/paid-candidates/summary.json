@@ -1,0 +1,65 @@
+{
+  "physical": 80,
+  "completeBlocks": 16,
+  "arms": {
+    "ClockCargo": {
+      "n": 16,
+      "valid": 16,
+      "meanCPU": 2.2912544375
+    },
+    "FleetCargo": {
+      "n": 16,
+      "valid": 16,
+      "meanCPU": 2.3064628750000002
+    },
+    "BallastCargo": {
+      "n": 16,
+      "valid": 16,
+      "meanCPU": 2.3141381874999998
+    },
+    "TrimCargo": {
+      "n": 16,
+      "valid": 16,
+      "meanCPU": 2.2998598125
+    },
+    "ClockCargo.replay": {
+      "n": 16,
+      "valid": 16,
+      "meanCPU": 2.3120518125
+    }
+  },
+  "paired": {
+    "FleetCargo": {
+      "n": 16,
+      "mean": -0.009471098339495887,
+      "w": 7,
+      "l": 7,
+      "familyCI": [
+        -0.03228126335878567,
+        0.013003909532534719
+      ]
+    },
+    "BallastCargo": {
+      "n": 16,
+      "mean": -0.01698034951192362,
+      "w": 6,
+      "l": 8,
+      "familyCI": [
+        -0.037139156452072664,
+        -0.0017070464244244299
+      ]
+    },
+    "TrimCargo": {
+      "n": 16,
+      "mean": -0.027502288379797735,
+      "w": 5,
+      "l": 9,
+      "familyCI": [
+        -0.06283902636184946,
+        -0.0004411188494941598
+      ]
+    }
+  },
+  "repeatAbsolute": 0.049570548555369465,
+  "scope": "Authentic exact packed single case, random arm order, repeated original baseline; shared server and time-based controller. Every input hash is an owned held graph, not a contest sample."
+}

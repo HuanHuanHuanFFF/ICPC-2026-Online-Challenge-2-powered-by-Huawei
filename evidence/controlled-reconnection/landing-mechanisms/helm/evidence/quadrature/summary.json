@@ -1,0 +1,38 @@
+{
+  "tiny": {
+    "n": 587,
+    "visits": [
+      1529,
+      1519,
+      2198,
+      2183
+    ],
+    "extraChecks": 23,
+    "smallerFinite": 8,
+    "smallerAll": 7
+  },
+  "native": {
+    "n": 39,
+    "visits": [
+      58,
+      58,
+      549,
+      549
+    ],
+    "extraChecks": 0,
+    "smallerFinite": 0,
+    "smallerAll": 0
+  },
+  "fresh": {
+    "n": 47,
+    "visits": [
+      102,
+      102,
+      1256,
+      1256
+    ],
+    "extraChecks": 0,
+    "smallerFinite": 0,
+    "smallerAll": 0
+  }
+}

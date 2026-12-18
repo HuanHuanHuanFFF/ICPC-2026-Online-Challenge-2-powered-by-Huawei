@@ -1,0 +1,60 @@
+{
+  "input": "f21ee3ff9b11d989b2ca7e0c50545f17cc5b5e7e5c34fc94eedec0d4edd106fb",
+  "k": 11,
+  "n": 458,
+  "side": 0,
+  "newOnly": false,
+  "differenceOld": 0.022949626567140058,
+  "results": [
+    {
+      "mode": 0,
+      "prev": 5,
+      "left": 5,
+      "right": 42,
+      "checks": 210,
+      "paid": 0,
+      "score": 37.99905436476458,
+      "hash": "230b9cc7f9c7c3f652d4f4ce2553b6ea325bf04cb88ebcc01093d4a7dd61ba20"
+    },
+    {
+      "mode": 1,
+      "prev": 5,
+      "left": 1,
+      "right": 42,
+      "checks": 42,
+      "paid": 0,
+      "score": 37.97610473819744,
+      "hash": "f0bc6f76ea7a220dc98861c59cbc02dba5c7bad22e6cc8498de6d14f2062ddda"
+    },
+    {
+      "mode": 2,
+      "prev": 5,
+      "left": 4,
+      "right": 42,
+      "checks": 168,
+      "paid": 0,
+      "score": 37.99905436476458,
+      "hash": "230b9cc7f9c7c3f652d4f4ce2553b6ea325bf04cb88ebcc01093d4a7dd61ba20"
+    },
+    {
+      "mode": 3,
+      "prev": 5,
+      "left": 4,
+      "right": 42,
+      "checks": 168,
+      "paid": 0,
+      "score": 37.99905436476458,
+      "hash": "230b9cc7f9c7c3f652d4f4ce2553b6ea325bf04cb88ebcc01093d4a7dd61ba20"
+    },
+    {
+      "mode": 4,
+      "prev": 5,
+      "left": 2,
+      "right": 42,
+      "checks": 84,
+      "paid": 0,
+      "score": 37.99905436476458,
+      "hash": "230b9cc7f9c7c3f652d4f4ce2553b6ea325bf04cb88ebcc01093d4a7dd61ba20"
+    }
+  ]
+}

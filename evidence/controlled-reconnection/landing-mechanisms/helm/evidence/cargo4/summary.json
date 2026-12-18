@@ -1,0 +1,98 @@
+{
+  "passportB": {
+    "n": 20,
+    "wins": 2,
+    "loss": 0,
+    "mean": 0.0008818261455893151,
+    "max": 0.016711509175188155,
+    "sumInRawRoster": 475628,
+    "sumPruned": 3493,
+    "twoInEitherSide": 1,
+    "twoInBothSides": 0,
+    "fundingAcrossSides": 0
+  },
+  "passportA": {
+    "n": 20,
+    "wins": 0,
+    "loss": 0,
+    "mean": 0.0,
+    "max": 0.0,
+    "sumInRawRoster": 137381,
+    "sumPruned": 4549,
+    "twoInEitherSide": 0,
+    "twoInBothSides": 0,
+    "fundingAcrossSides": 0
+  },
+  "tiny": {
+    "n": 587,
+    "wins": 248,
+    "loss": 0,
+    "mean": 0.8805986503873441,
+    "max": 10.463953871196093,
+    "sumInRawRoster": 248239,
+    "sumPruned": 12009,
+    "twoInEitherSide": 239,
+    "twoInBothSides": 51,
+    "fundingAcrossSides": 70
+  },
+  "actual": {
+    "n": 39,
+    "wins": 11,
+    "loss": 0,
+    "mean": 0.016523602086081814,
+    "max": 0.1954594585891556,
+    "sumInRawRoster": 16073391,
+    "sumPruned": 36919,
+    "twoInEitherSide": 11,
+    "twoInBothSides": 6,
+    "fundingAcrossSides": 0
+  },
+  "follow-passportA": {
+    "n": 0,
+    "wins": 0,
+    "loss": 0,
+    "mean": null,
+    "max": null,
+    "sumInRawRoster": 0,
+    "sumPruned": 0,
+    "twoInEitherSide": 0,
+    "twoInBothSides": 0,
+    "fundingAcrossSides": 0
+  },
+  "wide-passportA": {
+    "n": 23,
+    "wins": 18,
+    "loss": 0,
+    "mean": 0.05575673078285765,
+    "max": 0.1911480990352885,
+    "sumInRawRoster": 39228341,
+    "sumPruned": 93142,
+    "twoInEitherSide": 18,
+    "twoInBothSides": 13,
+    "fundingAcrossSides": 0
+  },
+  "wide-passportB": {
+    "n": 24,
+    "wins": 18,
+    "loss": 0,
+    "mean": 0.046573320663791794,
+    "max": 0.13580214539657476,
+    "sumInRawRoster": 55991668,
+    "sumPruned": 103118,
+    "twoInEitherSide": 18,
+    "twoInBothSides": 12,
+    "fundingAcrossSides": 0
+  },
+  "follow-passportB": {
+    "n": 0,
+    "wins": 0,
+    "loss": 0,
+    "mean": null,
+    "max": null,
+    "sumInRawRoster": 0,
+    "sumPruned": 0,
+    "twoInEitherSide": 0,
+    "twoInBothSides": 0,
+    "fundingAcrossSides": 0
+  }
+}

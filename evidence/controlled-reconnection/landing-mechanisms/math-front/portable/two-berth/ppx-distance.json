@@ -1,0 +1,453 @@
+{
+  "tiny": {
+    "n": 7,
+    "attempt": 7,
+    "cut": 2,
+    "mask": 1,
+    "mode": 0,
+    "i": 2,
+    "j": 3,
+    "A": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "B": [
+      7,
+      5,
+      6,
+      4,
+      1,
+      2,
+      3
+    ],
+    "word": [
+      2,
+      6,
+      5,
+      4,
+      7,
+      1,
+      3
+    ],
+    "windows": [
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        1,
+        7
+      ]
+    ],
+    "dag": [
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "direct_parent_dist": [
+      4,
+      3
+    ],
+    "focal_canonical_dist": [
+      3,
+      3
+    ],
+    "all_PPXS_even_illegal_min": 3,
+    "all_PPX_count": 18,
+    "legal_PPX_count": 2,
+    "naive_perms": [
+      [
+        5,
+        2,
+        6,
+        4,
+        1,
+        7,
+        3
+      ],
+      [
+        7,
+        2,
+        6,
+        4,
+        1,
+        5,
+        3
+      ]
+    ],
+    "both_naive_illegal": true,
+    "hash": "e5adfcf938d349ce3a07ed8b99c9e7b6f59fe65a50baa7edbfc7032c216e5689",
+    "all_C_eq_B": true,
+    "CGR": [
+      7,
+      607000,
+      0
+    ],
+    "actual_whole_CPP_selects": true
+  },
+  "live": [
+    {
+      "method": "two-berth",
+      "i": 2,
+      "j": 1,
+      "H": "66f275554d052dc8f1678289b9ecc7f63836f4d5272a9eb9fe0cc357a8a0fda5",
+      "source": "9285faf71101c89a15a90ffe42c9fa1e5c258b5a8325dbf7164ddf7b09806998",
+      "focal_mask": 3,
+      "n": 467,
+      "end": false,
+      "CGR": [
+        11971637681636,
+        63873103,
+        78399
+      ],
+      "bound": [
+        4,
+        2
+      ],
+      "focal": [
+        3,
+        1
+      ],
+      "all": 1573,
+      "all_legal": 894,
+      "nearest_all": 1,
+      "nearest_funded": 1
+    },
+    {
+      "method": "two-berth",
+      "i": 3,
+      "j": 0,
+      "H": "5077bdeefc774ece22f39431d668504b0c3c5378f52b2f5f7c36bff507df8497",
+      "source": "9285faf71101c89a15a90ffe42c9fa1e5c258b5a8325dbf7164ddf7b09806998",
+      "focal_mask": 2,
+      "n": 500,
+      "end": false,
+      "CGR": [
+        13593734393775,
+        67293192,
+        78233
+      ],
+      "bound": [
+        3,
+        3
+      ],
+      "focal": [
+        1,
+        1
+      ],
+      "all": 494,
+      "all_legal": 426,
+      "nearest_all": 0,
+      "nearest_funded": 0
+    },
+    {
+      "method": "two-berth",
+      "i": 4,
+      "j": 1,
+      "H": "20985cd5043ace4426f4ebb9487e70e65ab462eb87d9b5eef7bb93203757e634",
+      "source": "9285faf71101c89a15a90ffe42c9fa1e5c258b5a8325dbf7164ddf7b09806998",
+      "focal_mask": 3,
+      "n": 459,
+      "end": true,
+      "CGR": [
+        12306611461850,
+        59088540,
+        59709
+      ],
+      "bound": [
+        4,
+        2
+      ],
+      "focal": [
+        2,
+        0
+      ],
+      "all": 197,
+      "all_legal": 189,
+      "nearest_all": 0,
+      "nearest_funded": 0
+    },
+    {
+      "method": "two-berth",
+      "i": 5,
+      "j": 0,
+      "H": "1a18f3e153a9661aa42f99ece4ca91fee6ffd12f81cd53099fc1d4450ff71afb",
+      "source": "9285faf71101c89a15a90ffe42c9fa1e5c258b5a8325dbf7164ddf7b09806998",
+      "focal_mask": 3,
+      "n": 500,
+      "end": false,
+      "CGR": [
+        14414284453473,
+        63489842,
+        59058
+      ],
+      "bound": [
+        4,
+        2
+      ],
+      "focal": [
+        2,
+        0
+      ],
+      "all": 69,
+      "all_legal": 67,
+      "nearest_all": 0,
+      "nearest_funded": 0
+    },
+    {
+      "method": "two-berth",
+      "i": 5,
+      "j": 1,
+      "H": "1a18f3e153a9661aa42f99ece4ca91fee6ffd12f81cd53099fc1d4450ff71afb",
+      "source": "9285faf71101c89a15a90ffe42c9fa1e5c258b5a8325dbf7164ddf7b09806998",
+      "focal_mask": 3,
+      "n": 500,
+      "end": false,
+      "CGR": [
+        14511828245817,
+        63367817,
+        58681
+      ],
+      "bound": [
+        4,
+        2
+      ],
+      "focal": [
+        2,
+        0
+      ],
+      "all": 404,
+      "all_legal": 235,
+      "nearest_all": 0,
+      "nearest_funded": 0
+    },
+    {
+      "method": "two-berth",
+      "i": 6,
+      "j": 1,
+      "H": "5964e485f5eacc6eb2e126023c7a1fbf3dc3db0a0eaf0157230ada0992ea08b0",
+      "source": "9285faf71101c89a15a90ffe42c9fa1e5c258b5a8325dbf7164ddf7b09806998",
+      "focal_mask": 3,
+      "n": 489,
+      "end": false,
+      "CGR": [
+        13708993844297,
+        61396772,
+        95218
+      ],
+      "bound": [
+        4,
+        2
+      ],
+      "focal": [
+        2,
+        0
+      ],
+      "all": 312,
+      "all_legal": 294,
+      "nearest_all": 0,
+      "nearest_funded": 0
+    },
+    {
+      "method": "two-berth",
+      "i": 7,
+      "j": 0,
+      "H": "704ff0ae49bdd2abb18d67c127a67b7db28c99fc7b35a1ff65f4fee0d6043130",
+      "source": "9285faf71101c89a15a90ffe42c9fa1e5c258b5a8325dbf7164ddf7b09806998",
+      "focal_mask": 3,
+      "n": 500,
+      "end": false,
+      "CGR": [
+        13850215570345,
+        64422122,
+        92630
+      ],
+      "bound": [
+        4,
+        2
+      ],
+      "focal": [
+        2,
+        0
+      ],
+      "all": 430,
+      "all_legal": 326,
+      "nearest_all": 0,
+      "nearest_funded": 0
+    },
+    {
+      "method": "price-berth",
+      "i": 1,
+      "j": 1,
+      "H": "e8cfd8279c386817c6d49ee8388ad9c9e137882147f2c10bcfbf9cf743142777",
+      "source": "7bc3d5edf2ebff3574c6c19018015a14e7da5160146a8b5aa9e58b5f04507a6a",
+      "focal_mask": 0,
+      "n": 500,
+      "end": false,
+      "CGR": [
+        14240507298810,
+        68292875,
+        45606
+      ],
+      "bound": [
+        2,
+        4
+      ],
+      "focal": [
+        1,
+        2
+      ],
+      "all": 1066,
+      "all_legal": 685,
+      "nearest_all": 0,
+      "nearest_funded": 0
+    },
+    {
+      "method": "price-berth",
+      "i": 2,
+      "j": 1,
+      "H": "d16c2651878ca264bdea2a5e311158cfed31e350ddc186eb89b956030f670d67",
+      "source": "7bc3d5edf2ebff3574c6c19018015a14e7da5160146a8b5aa9e58b5f04507a6a",
+      "focal_mask": 0,
+      "n": 477,
+      "end": false,
+      "CGR": [
+        12844191565883,
+        63787010,
+        78424
+      ],
+      "bound": [
+        2,
+        4
+      ],
+      "focal": [
+        1,
+        3
+      ],
+      "all": 696,
+      "all_legal": 428,
+      "nearest_all": 0,
+      "nearest_funded": 0
+    },
+    {
+      "method": "price-berth",
+      "i": 4,
+      "j": 0,
+      "H": "d11f9416cf520195b7a4f46d26bd3bc6821428b7f2f3e36d77a2bb8269c0db9b",
+      "source": "7bc3d5edf2ebff3574c6c19018015a14e7da5160146a8b5aa9e58b5f04507a6a",
+      "focal_mask": 0,
+      "n": 447,
+      "end": false,
+      "CGR": [
+        11928770981612,
+        55204420,
+        54059
+      ],
+      "bound": [
+        2,
+        4
+      ],
+      "focal": [
+        1,
+        3
+      ],
+      "all": 191,
+      "all_legal": 141,
+      "nearest_all": 0,
+      "nearest_funded": 0
+    },
+    {
+      "method": "price-berth",
+      "i": 6,
+      "j": 0,
+      "H": "dd33e3c3a16f55b1196be89be8e24c41b87ad5b5ebe936617127183b9fe9b7f9",
+      "source": "7bc3d5edf2ebff3574c6c19018015a14e7da5160146a8b5aa9e58b5f04507a6a",
+      "focal_mask": 3,
+      "n": 483,
+      "end": false,
+      "CGR": [
+        11611831116526,
+        60480571,
+        97080
+      ],
+      "bound": [
+        4,
+        2
+      ],
+      "focal": [
+        2,
+        0
+      ],
+      "all": 288,
+      "all_legal": 248,
+      "nearest_all": 0,
+      "nearest_funded": 0
+    },
+    {
+      "method": "price-berth",
+      "i": 7,
+      "j": 1,
+      "H": "eb30bcdffe3c35bf51a6075482156fd7de7d4e34697283ef556d7d2e7fb18dbd",
+      "source": "7bc3d5edf2ebff3574c6c19018015a14e7da5160146a8b5aa9e58b5f04507a6a",
+      "focal_mask": 0,
+      "n": 500,
+      "end": false,
+      "CGR": [
+        12802988289762,
+        62961466,
+        98070
+      ],
+      "bound": [
+        2,
+        4
+      ],
+      "focal": [
+        1,
+        2
+      ],
+      "all": 416,
+      "all_legal": 367,
+      "nearest_all": 0,
+      "nearest_funded": 0
+    }
+  ],
+  "nearest_by_any_PPX": {
+    "1": 1,
+    "0": 11
+  },
+  "nearest_by_funded_PPX": {
+    "1": 1,
+    "0": 11
+  },
+  "scope": "Raw distance counts single-item removals/reinsertions whether intermediate words are legal or not; the upper bound selects a same oriented same-cut canonical PPX which need not be legal. Derived on the bounded two omitted labels, not a search solver."
+}

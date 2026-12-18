@@ -1,4 +1,0 @@
-# Preserve original bytes, including mixed line endings, for all archived solvers.
-CF2291A-*-V*.cpp -text !eol
-CF2291A-*-V*.rs -text !eol
-experiments/round14/** text eol=lf

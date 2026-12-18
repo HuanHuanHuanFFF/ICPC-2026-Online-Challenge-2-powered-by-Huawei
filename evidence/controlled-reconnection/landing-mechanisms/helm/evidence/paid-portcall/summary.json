@@ -1,0 +1,35 @@
+{
+  "physical": 48,
+  "completeBlocks": 16,
+  "arms": {
+    "ClockCargo": {
+      "n": 16,
+      "valid": 16,
+      "meanCPU": 2.3122288125
+    },
+    "PortcallerCargo": {
+      "n": 16,
+      "valid": 16,
+      "meanCPU": 2.3169273125
+    },
+    "ClockCargo.replay": {
+      "n": 16,
+      "valid": 16,
+      "meanCPU": 2.3167766875
+    }
+  },
+  "paired": {
+    "PortcallerCargo": {
+      "n": 16,
+      "mean": -0.013658698528535629,
+      "w": 4,
+      "l": 10,
+      "familyCI": [
+        -0.04144507071078962,
+        0.018112287603048616
+      ]
+    }
+  },
+  "repeatAbsolute": 0.03953600473056018,
+  "scope": "Authentic exact packed single case, random arm order, repeated original baseline; shared server and time-based controller. Every input hash is an owned held graph, not a contest sample."
+}

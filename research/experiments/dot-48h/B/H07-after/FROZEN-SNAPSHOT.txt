@@ -1,4 +1,0 @@
-Persistent H07 after, frozen 2026-12-16 00:51:01 UTC.
-Full manifest SHA256: 5537d00f410f3f419f0228b045f9714e0e5d55bf933ab7cea2be439988fae0c5
-Full local archive SHA256: a85411bb595e706aa2028fe2f53c655f79f642044449a8a198c56ff009c734d9
-969 files, 6714943 bytes. SHA256SUMS here covers the selected subset only.

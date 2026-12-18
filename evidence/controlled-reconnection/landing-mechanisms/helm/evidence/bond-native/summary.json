@@ -1,0 +1,50 @@
+{
+  "all": {
+    "tracks": 34,
+    "higher": [
+      0,
+      0
+    ],
+    "mean": [
+      0.0,
+      0.0
+    ],
+    "moreThanSingle": 0,
+    "lessThanSingle": 0,
+    "both": 0,
+    "funded": 0,
+    "max": 0.0
+  },
+  "early": {
+    "tracks": 34,
+    "higher": [
+      0,
+      0
+    ],
+    "mean": [
+      0.0,
+      0.0
+    ],
+    "moreThanSingle": 0,
+    "lessThanSingle": 0,
+    "both": 0,
+    "funded": 0,
+    "max": 0.0
+  },
+  "late": {
+    "tracks": 34,
+    "higher": [
+      0,
+      0
+    ],
+    "mean": [
+      0.0,
+      0.0
+    ],
+    "moreThanSingle": 0,
+    "lessThanSingle": 0,
+    "both": 0,
+    "funded": 0,
+    "max": 0.0
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "sha": "8a8d0470d858474e50a6d45c812ae04d0feebb3ee9a75576c5522f732f217cfc",
+  "scoreGap": -2.5673726913022996,
+  "k": 3,
+  "all": [
+    {
+      "score": 24.715136182380228,
+      "C": 6021,
+      "G": 468000,
+      "R": 1447,
+      "sha": "be5d9086270c53c5b07e8edd087a80cfd190f8f78d8af2806cb4fea0f08cc8db",
+      "seen": 3,
+      "initialLoss": 0,
+      "fromWeak": 0,
+      "physical": [
+        5,
+        6,
+        3,
+        2,
+        1,
+        4,
+        7
+      ]
+    },
+    {
+      "score": 24.715136182380228,
+      "C": 6021,
+      "G": 468000,
+      "R": 1447,
+      "sha": "be5d9086270c53c5b07e8edd087a80cfd190f8f78d8af2806cb4fea0f08cc8db",
+      "seen": 3,
+      "initialLoss": 0,
+      "fromWeak": 0,
+      "physical": [
+        5,
+        6,
+        3,
+        2,
+        1,
+        4,
+        7
+      ]
+    },
+    {
+      "score": 24.715136182380228,
+      "C": 6021,
+      "G": 468000,
+      "R": 1447,
+      "sha": "be5d9086270c53c5b07e8edd087a80cfd190f8f78d8af2806cb4fea0f08cc8db",
+      "seen": 1,
+      "initialLoss": 0,
+      "fromWeak": 0,
+      "physical": [
+        5,
+        6,
+        3,
+        2,
+        1,
+        4,
+        7
+      ]
+    },
+    {
+      "score": 28.219265710975204,
+      "C": 5854,
+      "G": 521000,
+      "R": 1972,
+      "sha": "8c7643f54ef802a13d5f5ce70926dd9a008c5e50bd61e3e2525ca880f713c88a",
+      "seen": 3,
+      "initialLoss": 0,
+      "fromWeak": 3,
+      "physical": [
+        5,
+        6,
+        3,
+        2,
+        7,
+        1,
+        4
+      ]
+    },
+    {
+      "score": 28.219265710975204,
+      "C": 5854,
+      "G": 521000,
+      "R": 1972,
+      "sha": "8c7643f54ef802a13d5f5ce70926dd9a008c5e50bd61e3e2525ca880f713c88a",
+      "seen": 3,
+      "initialLoss": 0,
+      "fromWeak": 3,
+      "physical": [
+        5,
+        6,
+        3,
+        2,
+        7,
+        1,
+        4
+      ]
+    },
+    {
+      "score": 25.651893019672904,
+      "C": 6035,
+      "G": 488000,
+      "R": 2665,
+      "sha": "bcd660d7dc28d883f149af1b9209dcb38330001c394de59f98dcf5da3e3a763b",
+      "seen": 1,
+      "initialLoss": 0,
+      "fromWeak": 1,
+      "physical": [
+        5,
+        6,
+        3,
+        2,
+        1,
+        7,
+        4
+      ]
+    }
+  ]
+}

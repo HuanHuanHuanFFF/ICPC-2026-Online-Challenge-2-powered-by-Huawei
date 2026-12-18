@@ -1,0 +1,193 @@
+{
+  "native": {
+    "n": 39,
+    "raw": 2699874,
+    "products": [
+      9303,
+      58,
+      556,
+      556,
+      556
+    ],
+    "pruned": [
+      0,
+      846,
+      619,
+      619,
+      619
+    ],
+    "crossPort": [
+      0,
+      361,
+      163,
+      163,
+      163
+    ],
+    "changedImmediateOptimum": 0,
+    "endpointHelp": 0,
+    "residueIndirect": 0,
+    "skip": 0,
+    "checks": {}
+  },
+  "fresh": {
+    "n": 47,
+    "raw": 10134268,
+    "products": [
+      33289,
+      102,
+      1257,
+      1257,
+      1257
+    ],
+    "pruned": [
+      0,
+      2070,
+      1663,
+      1663,
+      1663
+    ],
+    "crossPort": [
+      0,
+      979,
+      604,
+      604,
+      604
+    ],
+    "changedImmediateOptimum": 0,
+    "endpointHelp": 0,
+    "residueIndirect": 0,
+    "skip": 0,
+    "checks": {}
+  },
+  "tiny": {
+    "n": 587,
+    "raw": 20844,
+    "products": [
+      5599,
+      1529,
+      2133,
+      2310,
+      2282
+    ],
+    "pruned": [
+      0,
+      1713,
+      1366,
+      1278,
+      1293
+    ],
+    "crossPort": [
+      0,
+      1193,
+      980,
+      903,
+      909
+    ],
+    "changedImmediateOptimum": 0,
+    "endpointHelp": 43,
+    "residueIndirect": 17,
+    "skip": 239,
+    "checks": {
+      "FP:claims": 1713,
+      "FP:physicalPairs": 173502,
+      "FP:lawfulBefore": 37723,
+      "FP:failedPairs": 3621,
+      "FP:failedClaims": 258,
+      "FP:retainedClaims": 1095,
+      "UP:claims": 1366,
+      "UP:physicalPairs": 126072,
+      "UP:failedPairs": 0,
+      "UP:failedClaims": 0,
+      "UP:retainedClaims": 1170,
+      "UP:lawfulBefore": 24747,
+      "EP:claims": 1278,
+      "EP:physicalPairs": 125662,
+      "EP:lawfulBefore": 24879,
+      "EP:failedPairs": 0,
+      "EP:failedClaims": 0,
+      "EP:retainedClaims": 1083,
+      "LP:claims": 1293,
+      "LP:physicalPairs": 125788,
+      "LP:lawfulBefore": 24904,
+      "LP:failedPairs": 0,
+      "LP:failedClaims": 0,
+      "LP:retainedClaims": 1098,
+      "FP:outsideExhaustiveDomain": 360,
+      "UP:outsideExhaustiveDomain": 196,
+      "EP:outsideExhaustiveDomain": 195,
+      "LP:outsideExhaustiveDomain": 195,
+      "LR:claims": 17,
+      "LR:physicalPairs": 138,
+      "LR:lawfulBefore": 29,
+      "LR:failedPairs": 0,
+      "LR:failedClaims": 0,
+      "LR:retainedClaims": 17
+    }
+  },
+  "designed": {
+    "n": 1151,
+    "raw": 16562,
+    "products": [
+      7666,
+      1726,
+      2320,
+      2356,
+      2296
+    ],
+    "pruned": [
+      0,
+      3172,
+      2678,
+      2661,
+      2700
+    ],
+    "crossPort": [
+      0,
+      2239,
+      1757,
+      1733,
+      1754
+    ],
+    "changedImmediateOptimum": 0,
+    "endpointHelp": 61,
+    "residueIndirect": 42,
+    "skip": 47,
+    "checks": {
+      "FP:claims": 3172,
+      "FP:physicalPairs": 187826,
+      "FP:lawfulBefore": 56576,
+      "FP:failedPairs": 3903,
+      "FP:failedClaims": 321,
+      "FP:retainedClaims": 2803,
+      "UP:claims": 2678,
+      "UP:physicalPairs": 130934,
+      "UP:lawfulBefore": 41850,
+      "UP:failedPairs": 0,
+      "UP:failedClaims": 0,
+      "UP:retainedClaims": 2665,
+      "EP:claims": 2661,
+      "EP:physicalPairs": 131288,
+      "EP:lawfulBefore": 42081,
+      "EP:failedPairs": 0,
+      "EP:failedClaims": 0,
+      "EP:retainedClaims": 2648,
+      "LP:claims": 2700,
+      "LP:physicalPairs": 135452,
+      "LP:lawfulBefore": 43607,
+      "LP:failedPairs": 0,
+      "LP:failedClaims": 0,
+      "LP:retainedClaims": 2685,
+      "FP:outsideExhaustiveDomain": 48,
+      "LR:claims": 42,
+      "LR:physicalPairs": 4896,
+      "LR:lawfulBefore": 1660,
+      "LR:failedPairs": 0,
+      "LR:failedClaims": 0,
+      "LR:retainedClaims": 40,
+      "UP:outsideExhaustiveDomain": 13,
+      "EP:outsideExhaustiveDomain": 13,
+      "LP:outsideExhaustiveDomain": 15,
+      "LR:outsideExhaustiveDomain": 2
+    }
+  }
+}

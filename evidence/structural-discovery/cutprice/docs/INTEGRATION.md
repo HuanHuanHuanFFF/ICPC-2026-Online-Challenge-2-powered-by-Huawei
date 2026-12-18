@@ -1,0 +1,9 @@
+# C++23 interface (prototype)
+Use src/CutPrice.hpp and src/ConflictSeeds.hpp. Within cutprice namespace, Graph takes n, B, C0=L0 Σp+ΣOq, Q=ΣQi in thousandths, IDs 1..n, P, O, 0-based inclusive lo/hi, arcs directed u->v, dense S/R values in integer thousandths indexed u*(n+1)+v. Edges at sentinel 0 are zero; do not populate them. Input must be a legal full root order in 0-indexed vector length n.
+
+Router r(g,root); Planner p(r); RNG rng(fixedSeed); Options o; o.width=18;o.pad=5;o.maxBand=140;
+auto primary=p.seeds(28,2,o.maxBand-2*o.pad,rng);
+for (auto&s:primary){auto packet=p.companion(s,3,rng,o.maxBand-2*o.pad);auto alt=r.route(packet.gg,o); if(alt.ok){/* alt.best.p is BROADCAST only after re-assessing legality. May be BELOW root but is genuine; archive best separately. */}}
+Calling route with first+second external gate works without p.seeds / p.companion. Gate syntax {slot0,{u,v}}. route accepts 1–2 gates and allows any gate length; production proposer samples pairs. cfg.width=0 is exhaustive only when <=10 free tasks, else throws. Frozen evidence traces use CLI's search, no file writes except explicit path.
+
+Recommended full-solver hooking: call in early/middle chained phase from a legal best/current; use a separate RNG (no hidden draw from strong solver seed), allow adopting lower starts into current but never overwrite incumbent unless full cost<=B and value better. Always reset all move caches and oldW after replacing current, not W/learned or RNG. One-shot branch ablation: origin/produce+discard/produce+adopt/origin-repeat on matched input and same fixed budget. Check actual achieved routes, remaining CPU after full graph conversion, planner time and continuation phases. Do not attach only as a final improving move; no evidence for that. No C++ binary compiled before 11:35Z.

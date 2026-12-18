@@ -1,0 +1,58 @@
+{
+  "old_score_units": 280,
+  "low_score_units": 202,
+  "oracle_best_units": 400,
+  "two_parent_words": [
+    [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    [
+      1,
+      4,
+      3,
+      2,
+      5
+    ]
+  ],
+  "two_parent_max": 280,
+  "anchor_only_words": [],
+  "responsibility1_words": [
+    [
+      2,
+      5,
+      3,
+      1,
+      4
+    ],
+    [
+      2,
+      5,
+      3,
+      4,
+      1
+    ]
+  ],
+  "responsibility1_best": 400,
+  "novel": [
+    [
+      0,
+      2
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      5,
+      3
+    ]
+  ]
+}

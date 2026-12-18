@@ -1,0 +1,60 @@
+{
+  "input": "2bb1b281d23e31ba8a3ebc9aa93d85cc23b8bdb00ebfb5f8545acaabd07f96c1",
+  "k": 11,
+  "n": 14,
+  "side": 1,
+  "newOnly": false,
+  "differenceOld": 0.061858164618392664,
+  "results": [
+    {
+      "mode": 0,
+      "prev": 4,
+      "left": 4,
+      "right": 7,
+      "checks": 28,
+      "paid": 0,
+      "score": 29.061169035673558,
+      "hash": "6a7587aafcc0f1d4330212a6c81ead623b1ccb6a058b80d965d059cc424763f3"
+    },
+    {
+      "mode": 1,
+      "prev": 4,
+      "left": 1,
+      "right": 7,
+      "checks": 7,
+      "paid": 0,
+      "score": 28.999310871055165,
+      "hash": "9cb9920f8c7585acf6d247832d79b01954de2407afe70d8f649196f00500ffba"
+    },
+    {
+      "mode": 2,
+      "prev": 4,
+      "left": 4,
+      "right": 7,
+      "checks": 28,
+      "paid": 0,
+      "score": 29.061169035673558,
+      "hash": "6a7587aafcc0f1d4330212a6c81ead623b1ccb6a058b80d965d059cc424763f3"
+    },
+    {
+      "mode": 3,
+      "prev": 4,
+      "left": 4,
+      "right": 7,
+      "checks": 28,
+      "paid": 0,
+      "score": 29.061169035673558,
+      "hash": "6a7587aafcc0f1d4330212a6c81ead623b1ccb6a058b80d965d059cc424763f3"
+    },
+    {
+      "mode": 4,
+      "prev": 4,
+      "left": 3,
+      "right": 7,
+      "checks": 21,
+      "paid": 0,
+      "score": 29.061169035673558,
+      "hash": "6a7587aafcc0f1d4330212a6c81ead623b1ccb6a058b80d965d059cc424763f3"
+    }
+  ]
+}

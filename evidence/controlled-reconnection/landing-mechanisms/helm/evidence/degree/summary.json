@@ -1,0 +1,49 @@
+{
+  "tiny": {
+    "n": 587,
+    "rosters": [
+      5599,
+      1529,
+      2133,
+      2310,
+      2282,
+      2198
+    ],
+    "strongerThanBaseline": 89,
+    "checks": {
+      "geometric": 25860,
+      "basicExtraMilli": 162013000,
+      "basicExactEndpoints": 503,
+      "degreeExtraMilli": 112209000,
+      "degreeExactEndpoints": 610,
+      "possibleClass": 2387,
+      "tighterClass": 1393
+    }
+  },
+  "native": {
+    "n": 39,
+    "rosters": [
+      9303,
+      58,
+      556,
+      556,
+      556,
+      549
+    ],
+    "strongerThanBaseline": 3,
+    "checks": {}
+  },
+  "fresh": {
+    "n": 47,
+    "rosters": [
+      33289,
+      102,
+      1257,
+      1257,
+      1257,
+      1256
+    ],
+    "strongerThanBaseline": 1,
+    "checks": {}
+  }
+}

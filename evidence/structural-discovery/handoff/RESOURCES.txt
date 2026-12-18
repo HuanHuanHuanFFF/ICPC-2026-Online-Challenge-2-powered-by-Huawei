@@ -1,0 +1,1 @@
+PAUSED by the owner. No CPU, no compilation, no benchmark and no auto-start. The previous 11:35 CPU allocations are revoked. No work has been written to any other line or main and no contest submission is authorized.

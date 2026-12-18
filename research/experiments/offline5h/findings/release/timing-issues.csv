@@ -1,3 +1,0 @@
-split,run,case,version,start,stop,status,wall,os_lifetime,cpu,exit,mem_mib
-hold,final,hold1-window500,V204-raw,2026-12-16T10:31:57.538+00:00,2026-12-16T10:32:03.017+00:00,timeout,5.4787899,,3.59375,0,2408
-hold,paired2,hold2-swap500,A299-raw,2026-12-16T10:50:16.443+00:00,2026-12-16T10:50:22.128+00:00,timeout,5.6840877,5.677011,3.28125,0,1719

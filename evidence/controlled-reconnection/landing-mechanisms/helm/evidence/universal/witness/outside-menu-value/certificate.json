@@ -1,0 +1,31 @@
+{
+  "tag": "outside-menu-value",
+  "n": 7,
+  "k": 4,
+  "side": 1,
+  "moves": [
+    6,
+    7,
+    6,
+    5
+  ],
+  "dominator": {
+    "cost": 7599,
+    "budget": 7914,
+    "valid": true,
+    "score": 21.612180931714946,
+    "quality_milli": 410000,
+    "risk_milli": 2924
+  },
+  "dominated": {
+    "cost": 7617,
+    "budget": 7914,
+    "valid": true,
+    "score": 22.527941802972705,
+    "quality_milli": 429000,
+    "risk_milli": 3687
+  },
+  "source": "7289cc6fddcfce0163dbb327439525a5104f2673d5b03a0d7e3f39416d02de2e",
+  "logGap": "0.0414993088884959324507887524613003728117373257098882163580",
+  "scope": "The finite-menu claim is true for offered partners and false on this previously unoffered physical opposite word."
+}

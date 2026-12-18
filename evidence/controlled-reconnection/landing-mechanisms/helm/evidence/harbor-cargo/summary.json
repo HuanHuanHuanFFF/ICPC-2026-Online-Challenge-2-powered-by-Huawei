@@ -1,0 +1,122 @@
+{
+  "tiny": {
+    "graphs": 587,
+    "policy": {
+      "0": {
+        "raw": 248239,
+        "roster": 12009,
+        "extraChecks": 0,
+        "sumMedianCPU": 0.0047205,
+        "sourceFaster": 0,
+        "worstSeconds": 6.6e-05
+      },
+      "1": {
+        "raw": 248239,
+        "roster": 2071,
+        "extraChecks": 7504,
+        "sumMedianCPU": 0.005869,
+        "sourceFaster": 37,
+        "worstSeconds": 4.95e-05
+      },
+      "2": {
+        "raw": 248239,
+        "roster": 12009,
+        "extraChecks": 0,
+        "sumMedianCPU": 0.004111,
+        "sourceFaster": 158,
+        "worstSeconds": 7.55e-05
+      }
+    },
+    "scope": "Four interleaved repeats of each policy in the same compiled process on each stored physical input. Time includes constructing both full menus and any safe hull overhead. Not a full CF run."
+  },
+  "actual": {
+    "graphs": 39,
+    "policy": {
+      "0": {
+        "raw": 16073391,
+        "roster": 36919,
+        "extraChecks": 0,
+        "sumMedianCPU": 0.0072169999999999995,
+        "sourceFaster": 0,
+        "worstSeconds": 0.001851
+      },
+      "1": {
+        "raw": 16073391,
+        "roster": 87,
+        "extraChecks": 1785,
+        "sumMedianCPU": 0.0067595,
+        "sourceFaster": 11,
+        "worstSeconds": 0.001952
+      },
+      "2": {
+        "raw": 16073391,
+        "roster": 3754,
+        "extraChecks": 1185,
+        "sumMedianCPU": 0.0064104999999999995,
+        "sourceFaster": 16,
+        "worstSeconds": 0.001854
+      }
+    },
+    "scope": "Four interleaved repeats of each policy in the same compiled process on each stored physical input. Time includes constructing both full menus and any safe hull overhead. Not a full CF run."
+  },
+  "wide-passportA": {
+    "graphs": 23,
+    "policy": {
+      "0": {
+        "raw": 39228341,
+        "roster": 93142,
+        "extraChecks": 0,
+        "sumMedianCPU": 0.01383,
+        "sourceFaster": 0,
+        "worstSeconds": 0.0015845
+      },
+      "1": {
+        "raw": 39228341,
+        "roster": 77,
+        "extraChecks": 2583,
+        "sumMedianCPU": 0.013227000000000001,
+        "sourceFaster": 12,
+        "worstSeconds": 0.0015295
+      },
+      "2": {
+        "raw": 39228341,
+        "roster": 2238,
+        "extraChecks": 2365,
+        "sumMedianCPU": 0.012266,
+        "sourceFaster": 17,
+        "worstSeconds": 0.0014185
+      }
+    },
+    "scope": "Four interleaved repeats of each policy in the same compiled process on each stored physical input. Time includes constructing both full menus and any safe hull overhead. Not a full CF run."
+  },
+  "wide-passportB": {
+    "graphs": 24,
+    "policy": {
+      "0": {
+        "raw": 55991668,
+        "roster": 103118,
+        "extraChecks": 0,
+        "sumMedianCPU": 0.0161825,
+        "sourceFaster": 0,
+        "worstSeconds": 0.002913
+      },
+      "1": {
+        "raw": 55991668,
+        "roster": 83,
+        "extraChecks": 2963,
+        "sumMedianCPU": 0.0150385,
+        "sourceFaster": 16,
+        "worstSeconds": 0.0026839999999999998
+      },
+      "2": {
+        "raw": 55991668,
+        "roster": 1010,
+        "extraChecks": 2857,
+        "sumMedianCPU": 0.0147565,
+        "sourceFaster": 18,
+        "worstSeconds": 0.0027215
+      }
+    },
+    "scope": "Four interleaved repeats of each policy in the same compiled process on each stored physical input. Time includes constructing both full menus and any safe hull overhead. Not a full CF run."
+  }
+}

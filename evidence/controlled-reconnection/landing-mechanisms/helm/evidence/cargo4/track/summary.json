@@ -1,0 +1,217 @@
+{
+  "physicalChecked": 48,
+  "activeDifferent": 36,
+  "stats": {
+    "0": {
+      "n": 36,
+      "mean": 0.0666712362204647,
+      "w": 36,
+      "l": 0,
+      "preservation": {
+        "best": {
+          "n": 36,
+          "Tadd": 231,
+          "addedInOffspring": 231,
+          "addedInControl": 0,
+          "Tpairs": 1031,
+          "pairOffspring": 1031,
+          "pairControl": 0,
+          "exactCutOffspring": 36,
+          "exactCutControl": 36
+        },
+        "live": {
+          "n": 36,
+          "Tadd": 231,
+          "addedInOffspring": 231,
+          "addedInControl": 0,
+          "Tpairs": 1031,
+          "pairOffspring": 1031,
+          "pairControl": 0,
+          "exactCutOffspring": 36,
+          "exactCutControl": 36
+        }
+      }
+    },
+    "120000": {
+      "n": 36,
+      "mean": 0.001138965532234298,
+      "w": 20,
+      "l": 16,
+      "preservation": {
+        "best": {
+          "n": 36,
+          "Tadd": 231,
+          "addedInOffspring": 39,
+          "addedInControl": 18,
+          "Tpairs": 1031,
+          "pairOffspring": 458,
+          "pairControl": 380,
+          "exactCutOffspring": 0,
+          "exactCutControl": 0
+        },
+        "live": {
+          "n": 36,
+          "Tadd": 231,
+          "addedInOffspring": 39,
+          "addedInControl": 18,
+          "Tpairs": 1031,
+          "pairOffspring": 460,
+          "pairControl": 385,
+          "exactCutOffspring": 0,
+          "exactCutControl": 0
+        }
+      }
+    },
+    "500000": {
+      "n": 36,
+      "mean": 0.010322133050980595,
+      "w": 21,
+      "l": 15,
+      "preservation": {
+        "best": {
+          "n": 36,
+          "Tadd": 231,
+          "addedInOffspring": 16,
+          "addedInControl": 14,
+          "Tpairs": 1031,
+          "pairOffspring": 510,
+          "pairControl": 372,
+          "exactCutOffspring": 0,
+          "exactCutControl": 0
+        },
+        "live": {
+          "n": 36,
+          "Tadd": 231,
+          "addedInOffspring": 15,
+          "addedInControl": 14,
+          "Tpairs": 1031,
+          "pairOffspring": 512,
+          "pairControl": 370,
+          "exactCutOffspring": 0,
+          "exactCutControl": 0
+        }
+      }
+    },
+    "1650000": {
+      "n": 36,
+      "mean": -0.011310455975818319,
+      "w": 12,
+      "l": 24,
+      "preservation": {
+        "best": {
+          "n": 36,
+          "Tadd": 231,
+          "addedInOffspring": 12,
+          "addedInControl": 9,
+          "Tpairs": 1031,
+          "pairOffspring": 538,
+          "pairControl": 412,
+          "exactCutOffspring": 0,
+          "exactCutControl": 0
+        },
+        "live": {
+          "n": 36,
+          "Tadd": 231,
+          "addedInOffspring": 16,
+          "addedInControl": 13,
+          "Tpairs": 1031,
+          "pairOffspring": 491,
+          "pairControl": 411,
+          "exactCutOffspring": 0,
+          "exactCutControl": 0
+        }
+      }
+    },
+    "4750000": {
+      "n": 36,
+      "mean": 0.01207359971237724,
+      "w": 19,
+      "l": 17,
+      "preservation": {
+        "best": {
+          "n": 36,
+          "Tadd": 231,
+          "addedInOffspring": 12,
+          "addedInControl": 9,
+          "Tpairs": 1031,
+          "pairOffspring": 468,
+          "pairControl": 437,
+          "exactCutOffspring": 0,
+          "exactCutControl": 0
+        },
+        "live": {
+          "n": 36,
+          "Tadd": 231,
+          "addedInOffspring": 10,
+          "addedInControl": 8,
+          "Tpairs": 1031,
+          "pairOffspring": 474,
+          "pairControl": 424,
+          "exactCutOffspring": 0,
+          "exactCutControl": 0
+        }
+      }
+    },
+    "9500000": {
+      "n": 36,
+      "mean": -0.0025483896130842096,
+      "w": 19,
+      "l": 17,
+      "preservation": {
+        "best": {
+          "n": 36,
+          "Tadd": 231,
+          "addedInOffspring": 14,
+          "addedInControl": 10,
+          "Tpairs": 1031,
+          "pairOffspring": 527,
+          "pairControl": 422,
+          "exactCutOffspring": 0,
+          "exactCutControl": 0
+        },
+        "live": {
+          "n": 36,
+          "Tadd": 231,
+          "addedInOffspring": 12,
+          "addedInControl": 9,
+          "Tpairs": 1031,
+          "pairOffspring": 522,
+          "pairControl": 424,
+          "exactCutOffspring": 0,
+          "exactCutControl": 0
+        }
+      }
+    },
+    "12000000": {
+      "n": 36,
+      "mean": -0.003302698162297545,
+      "w": 20,
+      "l": 16,
+      "preservation": {
+        "best": {
+          "n": 36,
+          "Tadd": 231,
+          "addedInOffspring": 13,
+          "addedInControl": 9,
+          "Tpairs": 1031,
+          "pairOffspring": 524,
+          "pairControl": 432,
+          "exactCutOffspring": 0,
+          "exactCutControl": 0
+        },
+        "live": {
+          "n": 36,
+          "Tadd": 231,
+          "addedInOffspring": 12,
+          "addedInControl": 9,
+          "Tpairs": 1031,
+          "pairOffspring": 482,
+          "pairControl": 427,
+          "exactCutOffspring": 0,
+          "exactCutControl": 0
+        }
+      }
+    }
+  },
+  "scope": "All recorded final physical permutations must be byte-identical to separate untouched native binary. Nominal work quotas need not equal wall time; 12M uninterrupted and shorter scheduled runs are different experiments."
+}

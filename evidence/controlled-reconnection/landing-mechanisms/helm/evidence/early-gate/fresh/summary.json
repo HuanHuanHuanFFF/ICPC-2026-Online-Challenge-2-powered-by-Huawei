@@ -1,0 +1,384 @@
+{
+  "seen": 48,
+  "active": 40,
+  "nonredundant": 34,
+  "results": {
+    "0->4750000": {
+      "graphs": 34,
+      "families": 8,
+      "earlyWins": 18,
+      "worstRecovers": 13,
+      "allFinalAreInBottom": 14,
+      "meanGraph": {
+        "regret": 0.025213581941128577,
+        "relativeOriginal": -0.004808427057363971,
+        "relativeUniform": -0.00110258144028208,
+        "oracle": 0.020405154883764605
+      },
+      "byFamily": {
+        "pasture": {
+          "n": 5,
+          "discardWins": 3
+        },
+        "two-highways": {
+          "n": 6,
+          "discardWins": 4
+        },
+        "fee-exchange": {
+          "n": 5,
+          "discardWins": 1
+        },
+        "flat-quality": {
+          "n": 6,
+          "discardWins": 1
+        },
+        "tempered-blocks": {
+          "n": 3,
+          "discardWins": 2
+        },
+        "interlaced-stages": {
+          "n": 3,
+          "discardWins": 1
+        },
+        "opposed-risks": {
+          "n": 5,
+          "discardWins": 2
+        },
+        "short-deadlines": {
+          "n": 1,
+          "discardWins": 0
+        }
+      }
+    },
+    "0->12000000": {
+      "graphs": 34,
+      "families": 8,
+      "earlyWins": 16,
+      "worstRecovers": 16,
+      "allFinalAreInBottom": 16,
+      "meanGraph": {
+        "regret": 0.020295493447428908,
+        "relativeOriginal": 0.0033705015393165386,
+        "relativeUniform": 0.004040534549530108,
+        "oracle": 0.02366599498674545
+      },
+      "byFamily": {
+        "pasture": {
+          "n": 5,
+          "discardWins": 2
+        },
+        "two-highways": {
+          "n": 6,
+          "discardWins": 3
+        },
+        "fee-exchange": {
+          "n": 5,
+          "discardWins": 3
+        },
+        "flat-quality": {
+          "n": 6,
+          "discardWins": 1
+        },
+        "tempered-blocks": {
+          "n": 3,
+          "discardWins": 2
+        },
+        "interlaced-stages": {
+          "n": 3,
+          "discardWins": 2
+        },
+        "opposed-risks": {
+          "n": 5,
+          "discardWins": 3
+        },
+        "short-deadlines": {
+          "n": 1,
+          "discardWins": 0
+        }
+      }
+    },
+    "120000->4750000": {
+      "graphs": 34,
+      "families": 8,
+      "earlyWins": 15,
+      "worstRecovers": 17,
+      "allFinalAreInBottom": 17,
+      "meanGraph": {
+        "regret": 0.026142266102239332,
+        "relativeOriginal": -0.005737111218474729,
+        "relativeUniform": -0.0020312656013928387,
+        "oracle": 0.020405154883764605
+      },
+      "byFamily": {
+        "pasture": {
+          "n": 5,
+          "discardWins": 2
+        },
+        "two-highways": {
+          "n": 6,
+          "discardWins": 3
+        },
+        "fee-exchange": {
+          "n": 5,
+          "discardWins": 3
+        },
+        "flat-quality": {
+          "n": 6,
+          "discardWins": 3
+        },
+        "tempered-blocks": {
+          "n": 3,
+          "discardWins": 2
+        },
+        "interlaced-stages": {
+          "n": 3,
+          "discardWins": 1
+        },
+        "opposed-risks": {
+          "n": 5,
+          "discardWins": 2
+        },
+        "short-deadlines": {
+          "n": 1,
+          "discardWins": 1
+        }
+      }
+    },
+    "120000->12000000": {
+      "graphs": 34,
+      "families": 8,
+      "earlyWins": 15,
+      "worstRecovers": 17,
+      "allFinalAreInBottom": 17,
+      "meanGraph": {
+        "regret": 0.024045798114147154,
+        "relativeOriginal": -0.0003798031274017057,
+        "relativeUniform": 0.00029022988281186417,
+        "oracle": 0.02366599498674545
+      },
+      "byFamily": {
+        "pasture": {
+          "n": 5,
+          "discardWins": 2
+        },
+        "two-highways": {
+          "n": 6,
+          "discardWins": 2
+        },
+        "fee-exchange": {
+          "n": 5,
+          "discardWins": 3
+        },
+        "flat-quality": {
+          "n": 6,
+          "discardWins": 3
+        },
+        "tempered-blocks": {
+          "n": 3,
+          "discardWins": 2
+        },
+        "interlaced-stages": {
+          "n": 3,
+          "discardWins": 2
+        },
+        "opposed-risks": {
+          "n": 5,
+          "discardWins": 2
+        },
+        "short-deadlines": {
+          "n": 1,
+          "discardWins": 1
+        }
+      }
+    },
+    "500000->4750000": {
+      "graphs": 34,
+      "families": 8,
+      "earlyWins": 14,
+      "worstRecovers": 14,
+      "allFinalAreInBottom": 15,
+      "meanGraph": {
+        "regret": 0.025095985161318692,
+        "relativeOriginal": -0.0046908302775540865,
+        "relativeUniform": -0.0009849846604721958,
+        "oracle": 0.020405154883764605
+      },
+      "byFamily": {
+        "pasture": {
+          "n": 5,
+          "discardWins": 2
+        },
+        "two-highways": {
+          "n": 6,
+          "discardWins": 5
+        },
+        "fee-exchange": {
+          "n": 5,
+          "discardWins": 2
+        },
+        "flat-quality": {
+          "n": 6,
+          "discardWins": 3
+        },
+        "tempered-blocks": {
+          "n": 3,
+          "discardWins": 1
+        },
+        "interlaced-stages": {
+          "n": 3,
+          "discardWins": 1
+        },
+        "opposed-risks": {
+          "n": 5,
+          "discardWins": 1
+        },
+        "short-deadlines": {
+          "n": 1,
+          "discardWins": 0
+        }
+      }
+    },
+    "500000->12000000": {
+      "graphs": 34,
+      "families": 8,
+      "earlyWins": 13,
+      "worstRecovers": 19,
+      "allFinalAreInBottom": 19,
+      "meanGraph": {
+        "regret": 0.024643647329064322,
+        "relativeOriginal": -0.0009776523423188747,
+        "relativeUniform": -0.00030761933210530487,
+        "oracle": 0.02366599498674545
+      },
+      "byFamily": {
+        "pasture": {
+          "n": 5,
+          "discardWins": 2
+        },
+        "two-highways": {
+          "n": 6,
+          "discardWins": 4
+        },
+        "fee-exchange": {
+          "n": 5,
+          "discardWins": 2
+        },
+        "flat-quality": {
+          "n": 6,
+          "discardWins": 5
+        },
+        "tempered-blocks": {
+          "n": 3,
+          "discardWins": 1
+        },
+        "interlaced-stages": {
+          "n": 3,
+          "discardWins": 2
+        },
+        "opposed-risks": {
+          "n": 5,
+          "discardWins": 3
+        },
+        "short-deadlines": {
+          "n": 1,
+          "discardWins": 0
+        }
+      }
+    },
+    "1650000->4750000": {
+      "graphs": 34,
+      "families": 8,
+      "earlyWins": 11,
+      "worstRecovers": 18,
+      "allFinalAreInBottom": 18,
+      "meanGraph": {
+        "regret": 0.024504044128533287,
+        "relativeOriginal": -0.004098889244768683,
+        "relativeUniform": -0.0003930436276867928,
+        "oracle": 0.020405154883764605
+      },
+      "byFamily": {
+        "pasture": {
+          "n": 5,
+          "discardWins": 2
+        },
+        "two-highways": {
+          "n": 6,
+          "discardWins": 4
+        },
+        "fee-exchange": {
+          "n": 5,
+          "discardWins": 0
+        },
+        "flat-quality": {
+          "n": 6,
+          "discardWins": 6
+        },
+        "tempered-blocks": {
+          "n": 3,
+          "discardWins": 2
+        },
+        "interlaced-stages": {
+          "n": 3,
+          "discardWins": 2
+        },
+        "opposed-risks": {
+          "n": 5,
+          "discardWins": 2
+        },
+        "short-deadlines": {
+          "n": 1,
+          "discardWins": 0
+        }
+      }
+    },
+    "1650000->12000000": {
+      "graphs": 34,
+      "families": 8,
+      "earlyWins": 18,
+      "worstRecovers": 11,
+      "allFinalAreInBottom": 11,
+      "meanGraph": {
+        "regret": 0.0211438589646259,
+        "relativeOriginal": 0.0025221360221195466,
+        "relativeUniform": 0.003192169032333116,
+        "oracle": 0.02366599498674545
+      },
+      "byFamily": {
+        "pasture": {
+          "n": 5,
+          "discardWins": 1
+        },
+        "two-highways": {
+          "n": 6,
+          "discardWins": 2
+        },
+        "fee-exchange": {
+          "n": 5,
+          "discardWins": 2
+        },
+        "flat-quality": {
+          "n": 6,
+          "discardWins": 2
+        },
+        "tempered-blocks": {
+          "n": 3,
+          "discardWins": 2
+        },
+        "interlaced-stages": {
+          "n": 3,
+          "discardWins": 1
+        },
+        "opposed-risks": {
+          "n": 5,
+          "discardWins": 1
+        },
+        "short-deadlines": {
+          "n": 1,
+          "discardWins": 0
+        }
+      }
+    }
+  },
+  "limitations": "Horizon endpoints for a separate fixed RNG compared against early ranking on original RNG, all from the same physically observed warm inputs. Absent proposals, duplicated starting permutations and attainable finite menu do not count as evidence against new methods. Screening is free in this calculation; a live taster would have to pay. No claim about CF leaderboard."
+}

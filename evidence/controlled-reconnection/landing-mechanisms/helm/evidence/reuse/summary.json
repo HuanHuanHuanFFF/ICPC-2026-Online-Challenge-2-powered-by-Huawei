@@ -1,0 +1,98 @@
+{
+  "native": {
+    "pooled": {
+      "inputRoots": 39,
+      "directionTests": 78,
+      "activePartner": 78,
+      "oldChanged": 1,
+      "oldWorse": 0.022949626567140058,
+      "oldMean": 0.00029422598163000076,
+      "products": [
+        46027,
+        3081,
+        11865,
+        11865,
+        3137
+      ]
+    },
+    "newOnly": {
+      "inputRoots": 39,
+      "directionTests": 78,
+      "activePartner": 29,
+      "oldChanged": 1,
+      "oldWorse": 0.0829820581557641,
+      "oldMean": 0.001063872540458514,
+      "products": [
+        40715,
+        2424,
+        10101,
+        10101,
+        2424
+      ]
+    }
+  },
+  "fresh": {
+    "pooled": {
+      "inputRoots": 47,
+      "directionTests": 94,
+      "activePartner": 94,
+      "oldChanged": 0,
+      "oldWorse": 0.0,
+      "oldMean": 0.0,
+      "products": [
+        183032,
+        11197,
+        40219,
+        40219,
+        11197
+      ]
+    },
+    "newOnly": {
+      "inputRoots": 47,
+      "directionTests": 94,
+      "activePartner": 82,
+      "oldChanged": 0,
+      "oldWorse": 0.0,
+      "oldMean": 0.0,
+      "products": [
+        170147,
+        10367,
+        37074,
+        37074,
+        10367
+      ]
+    }
+  },
+  "tiny": {
+    "pooled": {
+      "inputRoots": 587,
+      "directionTests": 1174,
+      "activePartner": 1174,
+      "oldChanged": 2,
+      "oldWorse": 0.061858164618392664,
+      "oldMean": 5.666207900193263e-05,
+      "products": [
+        16282,
+        8788,
+        10263,
+        10481,
+        8927
+      ]
+    },
+    "newOnly": {
+      "inputRoots": 587,
+      "directionTests": 1174,
+      "activePartner": 691,
+      "oldChanged": 4,
+      "oldWorse": 1.3002209798066566,
+      "oldMean": 0.0011693942388275973,
+      "products": [
+        12541,
+        6583,
+        7809,
+        7964,
+        6701
+      ]
+    }
+  }
+}

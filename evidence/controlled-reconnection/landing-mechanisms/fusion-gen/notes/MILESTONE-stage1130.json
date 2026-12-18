@@ -1,0 +1,45 @@
+{
+ "at": "2026-12-18 11:29:30 UTC",
+ "label": "stage1130",
+ "archives": [
+  {
+   "at": "2026-12-18 11:28:55 UTC",
+   "zip": "artifacts/FrozenSubmissionBundle-stage1130.zip",
+   "bytes": 3375657,
+   "sha256": "2425ee902a52194264494dea271d22f5f6ec7ddbd1c975c897fa0fa40969d14e",
+   "distinctByteSources": 95,
+   "directEvidence": 52,
+   "TSV": "notes/ALL-SHIP-stage1130.tsv",
+   "TSVsha": "c8c4e8a6c21abd92f10ccb71648e2d9ea4241079be3f85cfcb027939e76c43ed",
+   "summary": "notes/ALL-SHIP-stage1130.md",
+   "summarySHA": "88d972a1bc7f4212b8837513239a4c2c49cdb8445ab2e1283bcba65c912f6535",
+   "json": "notes/ALL-SHIP-stage1130.json",
+   "jsonSHA": "bebb2cc8475695780c1beb73f989167479d10e2b122135ea18e5de250bc191fe",
+   "verified": true
+  },
+  {
+   "at": "2026-12-18 11:29:02 UTC",
+   "zip": "artifacts/LateFusionProof-stage1130.zip",
+   "sha": "aaa745d35803cd91d634e9ea138bf90993eca421f3974a52ab3cc050da3ad026",
+   "n": 3178,
+   "bytes": 37716264,
+   "uncompressed": 95611928,
+   "physicalFixtures": 146,
+   "uniquePhysicalWords": 2494,
+   "verifiedAll": true
+  },
+  {
+   "at": "2026-12-18 11:29:30 UTC",
+   "file": "artifacts/CompleteFusionEvidence-stage1130.zip",
+   "sha256": "27a3d1f46bc43ca88f977a019d8709fbf8f292ccc1a2164685c6f63c761b2721",
+   "bytes": 137724073,
+   "entries": 16926,
+   "logicalSavedDataFiles": 27498,
+   "uniqueWordBlobs": 14806,
+   "uniqueInputBlobs": 272,
+   "originalBytesNoDuplicates": 371264298,
+   "allSHAReopened": true
+  }
+ ],
+ "unverifiedNewRowsNotPromoted": true
+}

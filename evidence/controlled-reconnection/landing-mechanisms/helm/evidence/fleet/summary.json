@@ -1,0 +1,50 @@
+{
+  "tiny": {
+    "graphs": 587,
+    "strict": 56,
+    "avg": 0.09998155390777527,
+    "physicalThreeEither": 45,
+    "physicalThreeBoth": 1,
+    "cofinance": 68,
+    "raw": [
+      248239,
+      364051
+    ],
+    "after": [
+      12009,
+      12544
+    ]
+  },
+  "native": {
+    "graphs": 39,
+    "strict": 4,
+    "avg": 0.0058408825712487665,
+    "physicalThreeEither": 4,
+    "physicalThreeBoth": 1,
+    "cofinance": 0,
+    "raw": [
+      16073391,
+      30223297
+    ],
+    "after": [
+      36919,
+      53797
+    ]
+  },
+  "fresh": {
+    "graphs": 47,
+    "strict": 33,
+    "avg": 0.022259030679430317,
+    "physicalThreeEither": 30,
+    "physicalThreeBoth": 9,
+    "cofinance": 0,
+    "raw": [
+      95220009,
+      172699785
+    ],
+    "after": [
+      196260,
+      264392
+    ]
+  }
+}

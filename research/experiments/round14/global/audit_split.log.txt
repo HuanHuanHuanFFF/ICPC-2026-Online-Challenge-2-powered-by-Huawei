@@ -1,1 +1,0 @@
-rows=3500 examined=773740 tiny=1761 valid=2854 skipped=646 exact=2807 wins=2021 lost_feasible=0 suboptimal=47 sum_gap=16.5068

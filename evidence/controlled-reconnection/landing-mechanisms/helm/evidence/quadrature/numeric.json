@@ -1,0 +1,24 @@
+{
+  "counters": {
+    "values": 92229,
+    "down": 45005,
+    "stillBelowExact": 5598,
+    "strictlyStronger": 25739,
+    "up": 47224
+  },
+  "illustrations": {
+    "down": [
+      63842557,
+      99443816,
+      162308579202820,
+      -37154269719603212744
+    ],
+    "up": [
+      59394483,
+      43233241,
+      810741502936883,
+      110301403148897490098
+    ]
+  },
+  "scope": "75-digit independent logarithms at adjacent integral prices, n<=500 Q range and B<=1e15. Not a claim of distinct physical instances or a prediction."
+}

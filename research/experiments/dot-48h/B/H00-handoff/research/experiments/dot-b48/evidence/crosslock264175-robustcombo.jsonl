@@ -1,2 +1,0 @@
-{"case": "lock264-264922", "witness": {"status": "ok", "score": 17.44468263468986, "raw": 17.44468263468986, "cost": 16482308380719, "B": 16482308380719, "rel": 1.0, "quality": 43920.0, "E": 0.0}}
-{"candidate": "residual_robustcombo175_release", "score": {"status": "budget", "score": 0.0, "raw": 17.442798116025372, "cost": 16484089031952, "B": 16482308380719, "rel": 1.0001080340927901, "quality": 43920.0, "E": 0.0}, "scorer": ["valid: no", "reason: token-cost budget exceeded", "points: 0.0000000000"], "cpu": 4.4336649999999995, "rss": 13644, "wall": 4.556041081996227}

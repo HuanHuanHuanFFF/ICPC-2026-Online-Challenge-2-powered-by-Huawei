@@ -1,0 +1,64 @@
+{
+  "input": "af33a7b064e97479973e95cfd05c1b1304993f6d66c599b17851dbc76e6728b6",
+  "k": 260,
+  "key": "reach-real-branch-af33a7b064e974",
+  "scores": {
+    "guardian": {
+      "cost": 8921897883552,
+      "budget": 9108251999392,
+      "valid": true,
+      "score": 28.4874918625529,
+      "quality_milli": 49696000,
+      "risk_milli": 68958
+    },
+    "raw": {
+      "cost": 8921985105764,
+      "budget": 9108251999392,
+      "valid": true,
+      "score": 28.46135177813441,
+      "quality_milli": 49709000,
+      "risk_milli": 69543
+    },
+    "greedy4": {
+      "cost": 8921985105764,
+      "budget": 9108251999392,
+      "valid": true,
+      "score": 28.46135177813441,
+      "quality_milli": 49709000,
+      "risk_milli": 69543
+    },
+    "branch": {
+      "cost": 8920255476803,
+      "budget": 9108251999392,
+      "valid": true,
+      "score": 28.469312784821504,
+      "quality_milli": 49660000,
+      "risk_milli": 69005
+    },
+    "weak": {
+      "cost": 8921791925047,
+      "budget": 9108251999392,
+      "valid": true,
+      "score": 28.445258858509575,
+      "quality_milli": 49686000,
+      "risk_milli": 69605
+    },
+    "clamp": {
+      "cost": 8921985105764,
+      "budget": 9108251999392,
+      "valid": true,
+      "score": 28.46135177813441,
+      "quality_milli": 49709000,
+      "risk_milli": 69543
+    }
+  },
+  "sha": {
+    "guardian": "d9544e31fd98e4d7043d181eca53e6b2b8e2b7568245f3627fd8097ca35fbd4a",
+    "raw": "a52a1117c73bd5bfa6708c05364b5e998b997ba227e5e9b2553407715ca1cfbb",
+    "greedy4": "a52a1117c73bd5bfa6708c05364b5e998b997ba227e5e9b2553407715ca1cfbb",
+    "branch": "8edd095e88f5df01fef7d9eff1dbf7f359bb3a5f3ab2effe9bc661e6b2334887",
+    "weak": "dffa722702d06cc49c17d04d704ab96608289984f77081c420c429f3b2682b06",
+    "clamp": "a52a1117c73bd5bfa6708c05364b5e998b997ba227e5e9b2553407715ca1cfbb"
+  },
+  "scope": "Physical lower first move, then a second legal callback; if lower sibling omitted, all other first siblings with score at least the input are exposed to identical unrestricted callback. Greedy-four control attached; a success versus the clamped selector need not beat greedy."
+}

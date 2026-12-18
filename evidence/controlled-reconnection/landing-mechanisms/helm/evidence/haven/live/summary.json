@@ -1,0 +1,104 @@
+{
+  "arms": {
+    "0": {
+      "planned5sRecords": 64,
+      "valid": 64,
+      "cpuMean": 2.613360765625,
+      "actual": 61,
+      "strictlyNew": 0,
+      "enteredLower": 0,
+      "strictlyWonThroughLower": 0,
+      "meanPaidMs": 0.0
+    },
+    "1": {
+      "planned5sRecords": 64,
+      "valid": 64,
+      "cpuMean": 2.609837734375,
+      "actual": 60,
+      "strictlyNew": 57,
+      "enteredLower": 32,
+      "strictlyWonThroughLower": 5,
+      "meanPaidMs": 1.8268456666666666
+    },
+    "2": {
+      "planned5sRecords": 64,
+      "valid": 64,
+      "cpuMean": 2.604984171875,
+      "actual": 62,
+      "strictlyNew": 57,
+      "enteredLower": 28,
+      "strictlyWonThroughLower": 0,
+      "meanPaidMs": 1.0404512903225807
+    },
+    "3": {
+      "planned5sRecords": 64,
+      "valid": 64,
+      "cpuMean": 2.586107703125,
+      "actual": 57,
+      "strictlyNew": 51,
+      "enteredLower": 27,
+      "strictlyWonThroughLower": 4,
+      "meanPaidMs": 1.4319170175438596
+    },
+    "4": {
+      "planned5sRecords": 64,
+      "valid": 64,
+      "cpuMean": 2.62071328125,
+      "actual": 59,
+      "strictlyNew": 54,
+      "enteredLower": 0,
+      "strictlyWonThroughLower": 0,
+      "meanPaidMs": 1.3085116949152542
+    }
+  },
+  "paired": {
+    "3-2": {
+      "pairedGraphs": 32,
+      "mean": -0.0073543720040279426,
+      "ci": [
+        -0.020720430643905274,
+        0.0065596626132303215
+      ]
+    },
+    "3-1": {
+      "pairedGraphs": 32,
+      "mean": -0.0045759744098684,
+      "ci": [
+        -0.02137982203584926,
+        0.012076572551936282
+      ]
+    },
+    "3-0": {
+      "pairedGraphs": 32,
+      "mean": 0.00022332653045165074,
+      "ci": [
+        -0.020379939616598952,
+        0.02063206410179763
+      ]
+    },
+    "3-4": {
+      "pairedGraphs": 32,
+      "mean": -0.004609500167621738,
+      "ci": [
+        -0.019689463449303113,
+        0.009582980033365052
+      ]
+    },
+    "2-0": {
+      "pairedGraphs": 32,
+      "mean": 0.007577698534479593,
+      "ci": [
+        -0.010978465196431364,
+        0.024824098569757036
+      ]
+    },
+    "4-0": {
+      "pairedGraphs": 32,
+      "mean": 0.004832826698073389,
+      "ci": [
+        -0.011450820712638976,
+        0.021363392374458168
+      ]
+    }
+  }
+}

@@ -1,6 +1,0 @@
-hashes, score, route legality, costs, directed edge totals, and seed consistency OK 77
-candidate01.cpp 6d27f8c9c14275b7499463a0a9b4b73448daf6a8a44581613c8e9bbe92a7daa9 unchanged
-candidate01.md 59374b1fe753985984573c089f5f113b067dd12129bc19afb032b252c5f2efeb unchanged
-READY.txt 855d99efe8169f7e435d1c039fe37df7f6873f8aed72573d357e87a4b3e9cff5 unchanged
-edges02.txt OK 24 pairs 13912 signed arcs
-extraedges02.txt OK 5 pairs 2722 signed arcs

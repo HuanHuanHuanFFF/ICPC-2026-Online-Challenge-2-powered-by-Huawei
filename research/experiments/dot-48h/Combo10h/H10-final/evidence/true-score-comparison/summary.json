@@ -1,8 +1,0 @@
-{
-  "n": 6400,
-  "known_comparisons": 5478,
-  "unresolved": 922,
-  "max_scaled_interval_width": 863,
-  "scale": 72057594037927936,
-  "no_wrong_strict": true
-}

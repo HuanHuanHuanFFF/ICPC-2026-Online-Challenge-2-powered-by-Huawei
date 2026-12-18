@@ -1,0 +1,35 @@
+{
+  "tiny": {
+    "roots": 587,
+    "gain": 97,
+    "mean": 0.3641589221492831,
+    "bothNew": 7,
+    "oneNew": 90,
+    "totalCombinations": [
+      12009,
+      14991
+    ]
+  },
+  "fresh": {
+    "roots": 47,
+    "gain": 7,
+    "mean": 0.0026291359037098243,
+    "bothNew": 0,
+    "oneNew": 7,
+    "totalCombinations": [
+      196260,
+      392591
+    ]
+  },
+  "native": {
+    "roots": 39,
+    "gain": 4,
+    "mean": 0.002553097674109859,
+    "bothNew": 0,
+    "oneNew": 4,
+    "totalCombinations": [
+      36919,
+      101812
+    ]
+  }
+}

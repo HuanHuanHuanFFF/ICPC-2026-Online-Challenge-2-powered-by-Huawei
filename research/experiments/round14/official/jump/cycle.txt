@@ -1,4 +1,0 @@
-A mathematical example only, no additional trial input.
-Edges of value 100: AB BC CA DE. All other edges 0.
-Count by adjacency sum: [(0, 54), (100, 42), (200, 18), (300, 6)]
-Maximum 300, witness ABCDE. Relaxation 400 at zero prices.

@@ -1,6 +1,0 @@
-{"rep": 0, "name": "safe", "case": "q5lost500.in", "status": "valid", "points": 36.4959763067, "seconds": 4.569083900016267, "peak_mib": 14.41}
-{"rep": 0, "name": "safe", "case": "q5barrier500.in", "status": "valid", "points": 36.5689682593, "seconds": 4.463803199992981, "peak_mib": 14.72}
-{"rep": 0, "name": "safe", "case": "q3multi8.in", "status": "valid", "points": 28.6692254154, "seconds": 4.473571499984246, "peak_mib": 14.04}
-{"rep": 0, "name": "safe", "case": "q3multi24.in", "status": "valid", "points": 28.7674357223, "seconds": 4.573061000002781, "peak_mib": 14.49}
-{"rep": 0, "name": "safe", "case": "q3multi16.in", "status": "valid", "points": 28.7183305689, "seconds": 4.4641239999909885, "peak_mib": 14.32}
-{"rep": 0, "name": "safe", "case": "q3100.in", "status": "valid", "points": 0.4046673853, "seconds": 4.466484600008698, "peak_mib": 8.11}

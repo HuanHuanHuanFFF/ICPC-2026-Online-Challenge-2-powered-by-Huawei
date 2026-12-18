@@ -1,0 +1,399 @@
+{
+  "stages": [
+    "f<.6",
+    ".6<=f<.91",
+    ".91<=f<.985",
+    ".985<=f"
+  ],
+  "raw_sha": {
+    "gap-quilt": "eac2eb5633b590a9fe97a26c88491702a6795e17d98e5a2ef72e30b2e199f89e",
+    "rivet-live": "c74126e87aa562a66449b8d1cc80aac75b88749c71ba20fd2d1fa6c0886fa3d1",
+    "duo-rivet-live": "58967a3fbb7d26a69fd7be87100a25f77ab1466233f64a107b1827a111636c8c",
+    "orphan-quay-live": "07c8543b21d7d2ff6fc2fca562783927d90b8e1e78bd0cc4b07abc32d4721f13",
+    "two-berth-live": "d4a04cbc70777540a73687c17af67e56f5217b6f372de7248c635e5454bdf415",
+    "price-berth-live": "93b56ea9ea40a81780abe7036edfc4d05ff340903177b80ab32878f96c68eb44"
+  },
+  "by_method": {
+    "GapQuilt": {
+      "traces": 16,
+      "distinct_inputs": 8,
+      "total_deposits": 162,
+      "tracks_with_deposits": 16,
+      "tracks_with_actual_invocation_by_stage": [
+        16,
+        16,
+        3,
+        16
+      ],
+      "mean_paid_ms_per_entrance_by_stage": [
+        4.83949875,
+        7.583600000000001,
+        0.04771875,
+        5.649039374999999
+      ],
+      "last_retained_by_stage": [
+        0,
+        10,
+        0,
+        6
+      ],
+      "end_improved_by_last_stage": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "RivetQuilt": {
+      "traces": 16,
+      "distinct_inputs": 8,
+      "total_deposits": 24,
+      "tracks_with_deposits": 13,
+      "tracks_with_actual_invocation_by_stage": [
+        16,
+        16,
+        3,
+        16
+      ],
+      "mean_paid_ms_per_entrance_by_stage": [
+        4.570849999999999,
+        8.810811874999999,
+        0.6354737500000001,
+        11.378124999999999
+      ],
+      "last_retained_by_stage": [
+        6,
+        3,
+        0,
+        4
+      ],
+      "end_improved_by_last_stage": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "DuoRivet": {
+      "traces": 16,
+      "distinct_inputs": 8,
+      "total_deposits": 31,
+      "tracks_with_deposits": 15,
+      "tracks_with_actual_invocation_by_stage": [
+        16,
+        16,
+        6,
+        16
+      ],
+      "mean_paid_ms_per_entrance_by_stage": [
+        4.3254925,
+        8.846253749999999,
+        0.912285,
+        10.348535625
+      ],
+      "last_retained_by_stage": [
+        5,
+        8,
+        0,
+        2
+      ],
+      "end_improved_by_last_stage": [
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    "OrphanQuay": {
+      "traces": 16,
+      "distinct_inputs": 8,
+      "total_deposits": 35,
+      "tracks_with_deposits": 10,
+      "tracks_with_actual_invocation_by_stage": [
+        16,
+        16,
+        7,
+        16
+      ],
+      "mean_paid_ms_per_entrance_by_stage": [
+        5.001849375,
+        8.541088125,
+        0.37355437500000005,
+        12.165778125000001
+      ],
+      "last_retained_by_stage": [
+        2,
+        6,
+        0,
+        2
+      ],
+      "end_improved_by_last_stage": [
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    "TwoBerth": {
+      "traces": 16,
+      "distinct_inputs": 8,
+      "total_deposits": 11,
+      "tracks_with_deposits": 7,
+      "tracks_with_actual_invocation_by_stage": [
+        16,
+        16,
+        4,
+        16
+      ],
+      "mean_paid_ms_per_entrance_by_stage": [
+        5.48693625,
+        7.884919375000001,
+        0.204149375,
+        11.0586825
+      ],
+      "last_retained_by_stage": [
+        3,
+        1,
+        0,
+        3
+      ],
+      "end_improved_by_last_stage": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "PriceBerth": {
+      "traces": 16,
+      "distinct_inputs": 8,
+      "total_deposits": 8,
+      "tracks_with_deposits": 5,
+      "tracks_with_actual_invocation_by_stage": [
+        16,
+        16,
+        8,
+        16
+      ],
+      "mean_paid_ms_per_entrance_by_stage": [
+        5.172251875000001,
+        8.215348125,
+        1.09015375,
+        10.981124375
+      ],
+      "last_retained_by_stage": [
+        3,
+        1,
+        0,
+        1
+      ],
+      "end_improved_by_last_stage": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "all": {
+    "traces": 96,
+    "distinct_inputs": 48,
+    "total_deposits": 271,
+    "tracks_with_deposits": 66,
+    "tracks_with_actual_invocation_by_stage": [
+      96,
+      96,
+      31,
+      96
+    ],
+    "mean_paid_ms_per_entrance_by_stage": [
+      4.899479791666666,
+      8.313670208333333,
+      0.5438891666666666,
+      10.2635475
+    ],
+    "last_retained_by_stage": [
+      19,
+      29,
+      0,
+      18
+    ],
+    "end_improved_by_last_stage": [
+      0,
+      0,
+      0,
+      7
+    ]
+  },
+  "actual_final_witnesses": [
+    {
+      "key": "GapQuilt",
+      "i": 1,
+      "j": 1,
+      "H": "434343b1f584e1232f2ac2e032c1bac883a24572dd5ede0ecd5fc4729fd0189d",
+      "n": 500,
+      "source": "b3b2ddd7b6d69c0de8994d4d6d11a3544c4e16fcde4490f5a461612ec394d614",
+      "winner": true,
+      "last_stage": 3,
+      "generated": 14,
+      "actual_gain": 0.0072707322693759124,
+      "band_calls": [
+        21,
+        39,
+        0,
+        72
+      ],
+      "band_paid_seconds": [
+        0.00402933,
+        0.00702542,
+        0.0,
+        0.00678087
+      ]
+    },
+    {
+      "key": "RivetQuilt",
+      "i": 3,
+      "j": 0,
+      "H": "51aaa0ede2b18859451632ff1839756daf979ca0f04b6929e23194da1f329ce0",
+      "n": 500,
+      "source": "09a82f42ee88031cc4eea337a906edaeb5a7f827cbecbc16a5a56a867354caea",
+      "winner": true,
+      "last_stage": 3,
+      "generated": 1,
+      "actual_gain": 0.001325649812308427,
+      "band_calls": [
+        8,
+        13,
+        0,
+        28
+      ],
+      "band_paid_seconds": [
+        0.00427961,
+        0.00734953,
+        0.0,
+        0.01051336
+      ]
+    },
+    {
+      "key": "DuoRivet",
+      "i": 1,
+      "j": 1,
+      "H": "f4f273d7dcd171c7ccf523ffa6e679aba99a5bf8e03a6245df2e6e585c15e660",
+      "n": 500,
+      "source": "72468407bbf58ea1ad8d1d56250ae161cc5818ed60e8bb8e45fc11dbf7fc3994",
+      "winner": true,
+      "last_stage": 3,
+      "generated": 2,
+      "actual_gain": 0.0034405066958527186,
+      "band_calls": [
+        7,
+        4,
+        6,
+        16
+      ],
+      "band_paid_seconds": [
+        0.00463206,
+        0.01400036,
+        0.00302295,
+        0.01378871
+      ]
+    },
+    {
+      "key": "DuoRivet",
+      "i": 3,
+      "j": 1,
+      "H": "c23f29315c2fc8b6ab772cbcdb48bcde7d839d4ae878ea64395d7c13dee3a13e",
+      "n": 500,
+      "source": "72468407bbf58ea1ad8d1d56250ae161cc5818ed60e8bb8e45fc11dbf7fc3994",
+      "winner": true,
+      "last_stage": 3,
+      "generated": 2,
+      "actual_gain": 0.0058591815864161845,
+      "band_calls": [
+        7,
+        11,
+        0,
+        22
+      ],
+      "band_paid_seconds": [
+        0.00458311,
+        0.00754788,
+        0.0,
+        0.01001752
+      ]
+    },
+    {
+      "key": "OrphanQuay",
+      "i": 3,
+      "j": 1,
+      "H": "5dd4ff8306a29c5f51cb0acbadff828ee57aea41ab7367cf7907f2bb46d147a0",
+      "n": 500,
+      "source": "524525727fff4bb92f81afb89bb41b1a00f2a19f8b1aba1ee5d332edbf5a1926",
+      "winner": true,
+      "last_stage": 3,
+      "generated": 4,
+      "actual_gain": 0.002538017185429453,
+      "band_calls": [
+        8,
+        11,
+        1,
+        17
+      ],
+      "band_paid_seconds": [
+        0.00428039,
+        0.00861082,
+        0.00087868,
+        0.01107843
+      ]
+    },
+    {
+      "key": "OrphanQuay",
+      "i": 5,
+      "j": 1,
+      "H": "4ae1876d6410699abb32d180c61fdabff0400995492940b994b25dfb6b243f4b",
+      "n": 500,
+      "source": "524525727fff4bb92f81afb89bb41b1a00f2a19f8b1aba1ee5d332edbf5a1926",
+      "winner": true,
+      "last_stage": 3,
+      "generated": 2,
+      "actual_gain": 0.0005618535246298961,
+      "band_calls": [
+        7,
+        11,
+        0,
+        25
+      ],
+      "band_paid_seconds": [
+        0.00401978,
+        0.00712718,
+        0.0,
+        0.010625
+      ]
+    },
+    {
+      "key": "TwoBerth",
+      "i": 4,
+      "j": 1,
+      "H": "20985cd5043ace4426f4ebb9487e70e65ab462eb87d9b5eef7bb93203757e634",
+      "n": 459,
+      "source": "9285faf71101c89a15a90ffe42c9fa1e5c258b5a8325dbf7164ddf7b09806998",
+      "winner": true,
+      "last_stage": 3,
+      "generated": 2,
+      "actual_gain": 1.057003215265695e-05,
+      "band_calls": [
+        4,
+        3,
+        0,
+        15
+      ],
+      "band_paid_seconds": [
+        0.00507115,
+        0.00769955,
+        0.0,
+        0.0116084
+      ]
+    }
+  ],
+  "interpretation": "Attribution of the last banked quote, never of the effect of moving processing time; paired entrances of the same graph and the same four development generator families are not independent judges."
+}

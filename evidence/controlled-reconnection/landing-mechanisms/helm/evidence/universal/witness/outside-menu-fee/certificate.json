@@ -1,0 +1,30 @@
+{
+  "tag": "outside-menu-fee",
+  "n": 7,
+  "k": 5,
+  "side": 1,
+  "moves": [
+    7,
+    7,
+    7,
+    6
+  ],
+  "dominator": {
+    "cost": 4811,
+    "budget": 4731,
+    "valid": false,
+    "score": 0.0,
+    "reason": "budget"
+  },
+  "dominated": {
+    "cost": 4667,
+    "budget": 4731,
+    "valid": true,
+    "score": 16.273834041965593,
+    "quality_milli": 293000,
+    "risk_milli": 3261
+  },
+  "source": "86723c8b61862658514bbc94bea9d31ae34b4e8daa2887089539c3a5a964d374",
+  "logGap": null,
+  "scope": "The finite-menu claim is true for offered partners and false on this previously unoffered physical opposite word."
+}

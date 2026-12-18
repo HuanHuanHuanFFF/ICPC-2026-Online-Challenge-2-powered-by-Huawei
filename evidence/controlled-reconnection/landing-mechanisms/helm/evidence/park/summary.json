@@ -1,0 +1,56 @@
+{
+  "passportB": {
+    "n": 20,
+    "oneStepChanged": 0,
+    "twoStepWins": 0,
+    "twoStepLoss": 0,
+    "mean": 0.0,
+    "worst": 0.0,
+    "best": 0.0
+  },
+  "passportA": {
+    "n": 20,
+    "oneStepChanged": 0,
+    "twoStepWins": 0,
+    "twoStepLoss": 0,
+    "mean": 0.0,
+    "worst": 0.0,
+    "best": 0.0
+  },
+  "tiny": {
+    "n": 587,
+    "oneStepChanged": 0,
+    "twoStepWins": 6,
+    "twoStepLoss": 55,
+    "mean": -0.09513256869769053,
+    "worst": -6.81680247197891,
+    "best": 1.4238567327135208
+  },
+  "actual": {
+    "n": 39,
+    "oneStepChanged": 0,
+    "twoStepWins": 1,
+    "twoStepLoss": 4,
+    "mean": -0.0018169932336700339,
+    "worst": -0.03824715046845739,
+    "best": 0.001076938886239276
+  },
+  "wide-passportA": {
+    "n": 23,
+    "oneStepChanged": 0,
+    "twoStepWins": 3,
+    "twoStepLoss": 1,
+    "mean": 0.00021705718710129457,
+    "worst": -0.0008209730794348502,
+    "best": 0.004417914633783937
+  },
+  "wide-passportB": {
+    "n": 24,
+    "oneStepChanged": 0,
+    "twoStepWins": 1,
+    "twoStepLoss": 4,
+    "mean": -0.0034614561449030448,
+    "worst": -0.06620960723029867,
+    "best": 0.016097543803194725
+  }
+}

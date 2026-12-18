@@ -1,0 +1,11 @@
+{
+ "at": "2026-12-18 11:33:22 UTC",
+ "source": "artifacts/TrioScoutBondSwift-submit.cpp",
+ "SHA": "dc0fe649a2a1f7cb4bfa23390875ba7bd89faf86432f77fdc9f0aad363c8b6f6",
+ "checked": 3,
+ "dualGood": 3,
+ "maxCPU": 4.524739,
+ "maxRSS": 19680,
+ "maxWall": 4.532348,
+ "raw": "results/pocket-scoutbond-raw-hard.jsonl"
+}

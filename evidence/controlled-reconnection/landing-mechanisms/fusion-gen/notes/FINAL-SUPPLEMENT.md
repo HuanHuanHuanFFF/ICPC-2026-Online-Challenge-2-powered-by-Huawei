@@ -1,0 +1,7 @@
+# 11:30 冻结以后的已验证增补
+
+- **只有一个新的真实轻编候选**，`artifacts/TrioScoutBondSwift-submit.cpp`，SHA `dc0fe649a2a1f7cb4bfa23390875ba7bd89faf86432f77fdc9f0aad363c8b6f6`，模块 `modules/TrioScoutBond.hpp` SHA `bef9a470bdc5a1341ff00027aaba87a214fac51da763fe08982190336d8f9868`。编辑源为真实 `artifacts/TrioDagBond.cpp`，最接近原样可交参照是 `artifacts/TrioDagBondSwift-submit.cpp`。相同受限120圈/7任务，按真实DAG的三父槽域端点可能倒序，将两步可碰到它们的起点提前，其余仍按原步距走。与原接口完全相同，包括可返回低分，成功只写out；失败保留，不写入原父/宿主档案。走原暖段剩余时限，函数不暗开第二程。
+- **实际干预 vs 参照**：本地500任务、有83处六槽、415个真实但绝大多数与目标无关的短圈。旧菜单前120内48格两指定圈全无、22格只含一个、13格都在。四个预定/诊断位置，稀疏暖父旧和新皆4/4；零相关供体圈占满时旧1/4，新4/4，两个孤立违例、联合得到唯一100邻接的合法见证逐图核对。另12个实际捕获的暖父/原题、同原语充足截止，旧/新12/12同一个输出词（都3图真采用DAG双环）。不能说自然普益，更不能宣称整机新版本常换词。
+- 原样GNU C++23 14.2静态编译7.626898 CPU秒，7.750943墙秒；62223 LF/62447 CRLF。三次正式(5,5)CPU秒/AS256MiB最大4.524739 CPU、4.532348墙、19680KiB，经两种独立方法核对输出3/3合法。原始见 `results/pocket-scoutbond-raw-hard.jsonl`、`results/build-TrioScoutBondSwift.json`、`results/scout-bond-end-summary.json` 和 `results/bond-capacity-stress.jsonl`。早期TrioDagBond和TrioAbstainRelay另对同四个恰额极端各4/4；其中2个原题合法零分，3图n500，最高m5000。二者各计四图，不把同图算八个独立样本。`results/bond-relay-extreme.jsonl`。
+- 某些自然双圈弱根后来能赢旧A，却输同菜单最强单圈：在另一12个自然捕获状态3个真触发组，4.75M等工下对A +.09286（3胜），对同价最佳正常单圈−.08775（3负），对实际合法分量−.12478（1胜2负）。`results/bond-fixed-physical-4750000-summary.json`。早先4个完整运行实际发出的根与这3个快照属于同图但不同原进程，不得拼成7个独立图。其它源固定工作已闭表看 `notes/FINAL-FIXED-final.md`。
+- 对已冻11:30的证明ZIP，真的从压缩包中单独冷编原DagBond和独立裁判，生成二进制SHA与先前硬测完全一致。重新受压三图3/3，最大4.524956 CPU秒；与打包共用CPU时open图7.003746墙秒，不宣称硬5墙秒通过。另一个图终词可不同但仍双裁合法。见 `results/zip-frozen-1130-rebuild.json`。

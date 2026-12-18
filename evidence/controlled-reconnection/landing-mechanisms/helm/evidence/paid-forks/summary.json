@@ -1,0 +1,87 @@
+{
+  "casesObserved": 48,
+  "actual": 40,
+  "groups": {
+    "all": {
+      "earnedOther-single": {
+        "n": 40,
+        "mean": -0.030195205472378285,
+        "w": 10,
+        "l": 30,
+        "familyMean": -0.02540959155589719,
+        "cohortBootstrap95": [
+          -0.042803993792272184,
+          -0.007590989811982163
+        ]
+      },
+      "earnedOther-independentRestarts": {
+        "n": 40,
+        "mean": 0.0012383099010353504,
+        "w": 19,
+        "l": 15,
+        "familyMean": 0.0011609040643261624,
+        "cohortBootstrap95": [
+          -0.0011775245867110171,
+          0.0035589198363102704
+        ]
+      },
+      "independentRestarts-single": {
+        "n": 40,
+        "mean": -0.031433515373413635,
+        "w": 9,
+        "l": 31,
+        "familyMean": -0.026570495620223355,
+        "cohortBootstrap95": [
+          -0.04306274195701648,
+          -0.00930861374790699
+        ]
+      }
+    },
+    "distinct": {
+      "earnedOther-single": {
+        "n": 34,
+        "mean": -0.026399799846301225,
+        "w": 9,
+        "l": 25,
+        "familyMean": -0.021304207563902455,
+        "cohortBootstrap95": [
+          -0.038522051503446605,
+          -0.00586360029949254
+        ]
+      },
+      "earnedOther-independentRestarts": {
+        "n": 34,
+        "mean": 0.0014568351776886475,
+        "w": 19,
+        "l": 15,
+        "familyMean": 0.001522067698488024,
+        "cohortBootstrap95": [
+          -0.0011051991260878562,
+          0.004261039036872679
+        ]
+      },
+      "independentRestarts-single": {
+        "n": 34,
+        "mean": -0.027856635023989874,
+        "w": 8,
+        "l": 26,
+        "familyMean": -0.02282627526239048,
+        "cohortBootstrap95": [
+          -0.03855203469094534,
+          -0.007698616230282133
+        ]
+      }
+    }
+  },
+  "scope": {
+    "registeredUTC": "2026-12-18T10:49Z prior to collecting any paid-fork outcome",
+    "inputs": "48 predefined passport A/B inputs previously drawn for held-out ranking; no tuning from observed paid scores. Analysis conditional on obtaining an actual novel cut, plus crossover/ITT totals (absent offer = unchanged; no hypothetical score invented).",
+    "selector": "Prescribed alternate: physical Portage joint if its permutation differs, else Keystone, else Latch, else raw; no threshold based on score; alternative may initially be worse. Compare 12M uninterrupted single path against a two-path strategy using 6M each, and against matched 6M+6M independent restart on precisely same native root. For split on identical root, second RNG differs. Two crossed seeded layouts + one canonical whole-horizon seed. Checks of actual overshoot and missing physical coverage provided. This is a matched-accounted-work experiment, not a full contest-time claim.",
+    "rng": "s1=splitmix64(original), s2=splitmix64(s1), crossed forks raw(s1)+other(s2) and raw(s2)+other(s1), compare to RAW(s1)+RAW(s2).",
+    "horizon": [
+      6000000,
+      12000000
+    ],
+    "note": "Previously observed early-gate endpoint can supply 12M s1 exactly only after matching source, input, initial bytes, work and seed. No new decision uses endpoint before selecting its two roots."
+  }
+}

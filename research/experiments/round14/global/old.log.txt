@@ -1,1 +1,0 @@
-trials=7000 returns=1840 changed=3021 improved_over_root=1835

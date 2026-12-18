@@ -1,0 +1,26 @@
+{
+  "small": {
+    "cases": 587,
+    "statements": 4070,
+    "geometryFeasibleBoth": 3490,
+    "dominatedAlreadyOver": 580,
+    "dominatorMoreFee": 1754,
+    "dominatorLowerQuality": 307,
+    "distinctPorts": 2373,
+    "mutualScoreTies": 0,
+    "strict": 3490,
+    "uniquePhysical": 6045
+  },
+  "actual": {
+    "cases": 39,
+    "statements": 9245,
+    "geometryFeasibleBoth": 9245,
+    "dominatedAlreadyOver": 0,
+    "dominatorMoreFee": 7012,
+    "dominatorLowerQuality": 1461,
+    "distinctPorts": 3838,
+    "mutualScoreTies": 0,
+    "strict": 9245,
+    "uniquePhysical": 9869
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "pairs": 145,
+  "single_layer": 1,
+  "two_layer": 145,
+  "middle_is_multiple": 134,
+  "steals_median": 6,
+  "steals_maximum": 90,
+  "middle_rings_median": 3,
+  "note": "Target-known prescribed factorization, no blind success implied. Other factorizations may have different physical rings."
+}

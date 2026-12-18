@@ -1,0 +1,116 @@
+{
+  "regime": "finite deliberately designed input only; retain all actual words, first-parent supplied versus full blind programs are different experiments",
+  "same_windows_as": "6d4cc3696f18bd4f2995658922e6d51e68be013d94b2e735b2ccd325477e9e60",
+  "runs": 8,
+  "all_under_cpu_and_wall5": true,
+  "planted": {
+    "leap17": {
+      "H": "955a2b932227a2234e34050cfb185ecf76e088e426636566c6964da23d3bdcdb",
+      "decoy_arcs_with100": 7277,
+      "seeded_core_returns_unique_best": true,
+      "supplied_core_CGR": [
+        500,
+        50400000,
+        0
+      ],
+      "trueCGR": [
+        500,
+        50400000,
+        0
+      ],
+      "PPX_feasible_max": 32.371930984034655,
+      "core_sha": "cbf7dcd42a9e85ae7ac04806469954e4a97739bf0c852bd8c1839cacf47bbe48"
+    },
+    "allforward": {
+      "H": "f4702edc4b0baf2528ccfea0ad458af168fb787503fcbe05c8bd436e39e6c4d8",
+      "decoy_arcs_with100": 124251,
+      "seeded_core_returns_unique_best": true,
+      "supplied_core_CGR": [
+        500,
+        50400000,
+        0
+      ],
+      "trueCGR": [
+        500,
+        50400000,
+        0
+      ],
+      "PPX_feasible_max": 34.50694559797606,
+      "core_sha": "cbf7dcd42a9e85ae7ac04806469954e4a97739bf0c852bd8c1839cacf47bbe48"
+    }
+  },
+  "whole_program": [
+    {
+      "kind": "leap17",
+      "arm": "ShelfHold",
+      "j": 0,
+      "missing_perfect_edges": 0,
+      "descents_against_known_opt": 0,
+      "physical_gap_to_best": 0.0,
+      "known_unique_best": true
+    },
+    {
+      "kind": "leap17",
+      "arm": "OrphanQuay",
+      "j": 1,
+      "missing_perfect_edges": 0,
+      "descents_against_known_opt": 0,
+      "physical_gap_to_best": 0.0,
+      "known_unique_best": true
+    },
+    {
+      "kind": "leap17",
+      "arm": "OrphanQuay",
+      "j": 2,
+      "missing_perfect_edges": 0,
+      "descents_against_known_opt": 0,
+      "physical_gap_to_best": 0.0,
+      "known_unique_best": true
+    },
+    {
+      "kind": "leap17",
+      "arm": "ShelfHold",
+      "j": 3,
+      "missing_perfect_edges": 0,
+      "descents_against_known_opt": 0,
+      "physical_gap_to_best": 0.0,
+      "known_unique_best": true
+    },
+    {
+      "kind": "allforward",
+      "arm": "OrphanQuay",
+      "j": 0,
+      "missing_perfect_edges": 23,
+      "descents_against_known_opt": 23,
+      "physical_gap_to_best": 0.41970372752694374,
+      "known_unique_best": false
+    },
+    {
+      "kind": "allforward",
+      "arm": "ShelfHold",
+      "j": 1,
+      "missing_perfect_edges": 23,
+      "descents_against_known_opt": 23,
+      "physical_gap_to_best": 0.41970372752694374,
+      "known_unique_best": false
+    },
+    {
+      "kind": "allforward",
+      "arm": "ShelfHold",
+      "j": 2,
+      "missing_perfect_edges": 24,
+      "descents_against_known_opt": 24,
+      "physical_gap_to_best": 0.4379517156802919,
+      "known_unique_best": false
+    },
+    {
+      "kind": "allforward",
+      "arm": "OrphanQuay",
+      "j": 3,
+      "missing_perfect_edges": 25,
+      "descents_against_known_opt": 25,
+      "physical_gap_to_best": 0.45619970383363295,
+      "known_unique_best": false
+    }
+  ]
+}
