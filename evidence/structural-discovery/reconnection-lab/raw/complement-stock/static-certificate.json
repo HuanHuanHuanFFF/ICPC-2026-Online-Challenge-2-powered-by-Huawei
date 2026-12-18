@@ -1,0 +1,13 @@
+{
+  "cpu": 0.08082299999999999,
+  "peakKiB": 10416,
+  "returncode": 5,
+  "wall": 0.26121706901176367,
+  "shaInput": "9781470398862ecceba18461a755ab161392b7fbc8af608f4107924cf4a0d141",
+  "shaBin": "c613218708dbbf5bd489b6a1658ac36df58552d4526284db34fd189739271e60",
+  "arguments": [
+    "static"
+  ],
+  "outSHA": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "all_outputs": []
+}

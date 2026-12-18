@@ -183,11 +183,11 @@ def cmp(d,U,T,A,B,x,y,k,gref,small=False,keep_top=True):
  assert out['all']['score']+1e-10>=out['one_source_may_flip']['score']>=out['native_no_mix']['score']-1e-10
  premiums=[]
  for o in (0,1):
-  j=1+2*o;Bf=d.B;den=500000*gref*Bf
+  jj=1+2*o;Bf=d.B;den=500000*gref*Bf
   def QP(t):
-   c=t['st'];return Bf*(500000*c[j]-gref*c[j+1])-500000*gref*c[0]
+   c=t['st'];return Bf*(500000*c[jj]-gref*c[jj+1])-500000*gref*c[0]
   pts=[[max((t for t in op if t['side']==s),key=QP)for s in (0,1)]for op in opts];diff=[QP(v[0])-QP(v[1])for v in pts];prem=min(sum(max(0,v)for v in diff),sum(max(0,-v)for v in diff));winners=[max(q0,key=QP)for q0 in pts];native=[sum(QP(p0[k])for p0 in pts)for k in (0,1)];ub=sum(QP(q0)for q0 in winners);assert ub-max(native)==prem
   cost=outside[o]+sum(t['st'][0]for t in winners);fullH=ub+500000*d.B*d.Q-500000*gref*outside[o];att=bestdemand[o][0];assert att<=fullH and (cost>d.B or att==fullH)
-  full_raw_ub=100*gref/(d.Q+100000*(d.n-1))*math.exp(fullH/den-1);chosenG=d.Q+sum(t['st'][j]for t in winners);assert full_raw_ub>=max(v[0]for k,v in best.items()if isinstance(k,tuple)and k[1]==o)-1e-8 if keep_top or small else True
+  full_raw_ub=100*gref/(d.Q+100000*(d.n-1))*math.exp(fullH/den-1);chosenG=d.Q+sum(t['st'][jj]for t in winners);assert full_raw_ub>=max(v[0]for k,v in best.items()if isinstance(k,tuple)and k[1]==o)-1e-8 if keep_top or small else True
   premiums.append(dict(raw_score_upper_all_extreme_words_at_source_tangent=full_raw_ub,unconstrained_winner_quality=chosenG,exact_at_root_straight_tangent=(chosenG==gref and cost<=d.B),native_pair_diff_integer=list(map(str,diff)),mix_unconstrained_log_tangent_premium=prem/den,mix_premium_integer=str(prem),chosen_cost=cost,tangent_cap_loss=(fullH-att)/den,chosen_provenance=[q0['side']for q0 in winners]))
  return dict(premiums=premiums,coords=[x,y,i,j],free_counts=[[len(sg)for sg in so.seg]for so in side],options=[len(x)for x in opts],stats=ss,best=out,outside_cost=outside,abs_fee_upper_by_orientation=[outside[o]+sum(max(g0.cupper[h],g1.cupper[h])for h in range(3))for o in (0,1)]),side
