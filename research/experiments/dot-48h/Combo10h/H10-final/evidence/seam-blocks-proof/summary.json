@@ -1,0 +1,292 @@
+{
+  "micro_sets": 100,
+  "raw_joint_edits": 4262,
+  "cost_nonadditive": 1800,
+  "quality_nonadditive": 1821,
+  "risk_nonadditive": 1833,
+  "pressure": [
+    {
+      "hard": false,
+      "input_sha256": "2487ba4826be5a0eaff30755c739c85d4aa1ba86f3aaf052cbf04060bb704909",
+      "root": 70.59012540180483,
+      "single_old": [
+        70.20245014853899,
+        70.20245014853899
+      ],
+      "target": 70.75627193891876,
+      "actual": 70.75627193891876,
+      "n": 178,
+      "trace": [
+        "SEAMBLOCKCASE",
+        "1",
+        "94087",
+        "14239",
+        "1",
+        "0",
+        "13",
+        "40",
+        "1",
+        "0.002350914",
+        "0.00737500"
+      ],
+      "changed": 40
+    },
+    {
+      "hard": true,
+      "input_sha256": "6ff09898921483256c150ba4256d056f53f92d411799c263e1c6679c82a344b6",
+      "root": 25.969159045033255,
+      "single_old": [
+        null,
+        25.837955699735115
+      ],
+      "target": 26.030282124536704,
+      "actual": 26.030282124536704,
+      "n": 178,
+      "trace": [
+        "SEAMBLOCKCASE",
+        "1",
+        "504",
+        "1979",
+        "1",
+        "1",
+        "13",
+        "40",
+        "1",
+        "0.002350914",
+        "0.00214000"
+      ],
+      "changed": 40
+    }
+  ],
+  "ordinary_positive": 0,
+  "ordinary": [
+    {
+      "case": "signedprice-0.in",
+      "phase": 0.57,
+      "gain": 0.0,
+      "changed": 0,
+      "trace": [
+        "SEAMBLOCKCASE",
+        "0",
+        "4263",
+        "10161",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0.000000000",
+        "0.00150200"
+      ]
+    },
+    {
+      "case": "signedprice-0.in",
+      "phase": 1.04,
+      "gain": 0.0,
+      "changed": 0,
+      "trace": [
+        "SEAMBLOCKCASE",
+        "0",
+        "4280",
+        "10216",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0.000000000",
+        "0.00158400"
+      ]
+    },
+    {
+      "case": "signedprice-1.in",
+      "phase": 0.57,
+      "gain": 0.0,
+      "changed": 0,
+      "trace": [
+        "SEAMBLOCKCASE",
+        "0",
+        "12779",
+        "23036",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0.000000000",
+        "0.00325900"
+      ]
+    },
+    {
+      "case": "signedprice-1.in",
+      "phase": 1.04,
+      "gain": 0.0,
+      "changed": 0,
+      "trace": [
+        "SEAMBLOCKCASE",
+        "0",
+        "13195",
+        "23421",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0.000000000",
+        "0.00345700"
+      ]
+    },
+    {
+      "case": "riskdisagreement-0.in",
+      "phase": 0.57,
+      "gain": 0.0,
+      "changed": 0,
+      "trace": [
+        "SEAMBLOCKCASE",
+        "0",
+        "8707",
+        "15085",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0.000000000",
+        "0.00218800"
+      ]
+    },
+    {
+      "case": "riskdisagreement-0.in",
+      "phase": 1.04,
+      "gain": 0.0,
+      "changed": 0,
+      "trace": [
+        "SEAMBLOCKCASE",
+        "0",
+        "8594",
+        "14542",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0.000000000",
+        "0.00243500"
+      ]
+    },
+    {
+      "case": "riskdisagreement-1.in",
+      "phase": 0.57,
+      "gain": 0.0,
+      "changed": 0,
+      "trace": [
+        "SEAMBLOCKCASE",
+        "0",
+        "23096",
+        "35088",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0.000000000",
+        "0.00496500"
+      ]
+    },
+    {
+      "case": "riskdisagreement-1.in",
+      "phase": 1.04,
+      "gain": 0.0,
+      "changed": 0,
+      "trace": [
+        "SEAMBLOCKCASE",
+        "0",
+        "23167",
+        "35622",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0.000000000",
+        "0.00484300"
+      ]
+    },
+    {
+      "case": "alternatingfork-0.in",
+      "phase": 0.57,
+      "gain": 0.0,
+      "changed": 0,
+      "trace": [
+        "SEAMBLOCKCASE",
+        "0",
+        "1219",
+        "7258",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0.000000000",
+        "0.00093600"
+      ]
+    },
+    {
+      "case": "alternatingfork-0.in",
+      "phase": 1.04,
+      "gain": 0.0,
+      "changed": 0,
+      "trace": [
+        "SEAMBLOCKCASE",
+        "0",
+        "1219",
+        "7258",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0.000000000",
+        "0.00091600"
+      ]
+    },
+    {
+      "case": "alternatingfork-1.in",
+      "phase": 0.57,
+      "gain": 0.0,
+      "changed": 0,
+      "trace": [
+        "SEAMBLOCKCASE",
+        "0",
+        "2135",
+        "13152",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0.000000000",
+        "0.00152600"
+      ]
+    },
+    {
+      "case": "alternatingfork-1.in",
+      "phase": 1.04,
+      "gain": 0.0,
+      "changed": 0,
+      "trace": [
+        "SEAMBLOCKCASE",
+        "0",
+        "2135",
+        "13152",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0.000000000",
+        "0.00147900"
+      ]
+    }
+  ]
+}

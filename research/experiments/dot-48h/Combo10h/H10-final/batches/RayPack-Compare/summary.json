@@ -1,0 +1,72 @@
+{
+  "input_count": 6,
+  "phase": 2,
+  "manifest": {
+    "bin/cycleweirflex-live": "136baf2bb6d6806ff41b3d6202c58e0f4734873df8bcfc49bacef65212d2e443",
+    "bin/raypack-hold": "6a565a5408fc3ab33dfebc1c1594b68f77321c53e32ec95a0cc24c383394dd06",
+    "bin/raypack-live": "4fc4c15a2ddf1b972b3ec8cd772b4bba4437af6f3cb9a72ea8894cf73eb1109f"
+  },
+  "summary": [
+    [
+      "bin/raypack-hold",
+      "bin/cycleweirflex-live",
+      6,
+      3,
+      1,
+      0.008555218364986553,
+      0.009237504963914844,
+      -0.025757331286946794,
+      0.036213179181970645
+    ],
+    [
+      "bin/raypack-live",
+      "bin/cycleweirflex-live",
+      6,
+      3,
+      1,
+      0.015267314645241115,
+      0.015830143575406908,
+      -0.024853495139577575,
+      0.04777595381370503
+    ],
+    [
+      "bin/raypack-live",
+      "bin/raypack-hold",
+      6,
+      3,
+      1,
+      0.006712096280254561,
+      0.004629917391874017,
+      -0.043328505067407264,
+      0.06277847333345221
+    ]
+  ],
+  "legal": 18,
+  "max_cpu": 4.525616000000003,
+  "trace": {
+    "cycleweirflex-live": [
+      "WEIR flows 1 nonempty 1 paths 451 cycle 6 newSet 5 paidSet 10 win 0 completed 10 arcs 864 gain 0.00000000 paid 0.00000000",
+      "WEIR flows 1 nonempty 1 paths 7902 cycle 15 newSet 14 paidSet 10 win 0 completed 10 arcs 6576 gain 0.00000000 paid 0.00397300",
+      "WEIR flows 1 nonempty 1 paths 394 cycle 7 newSet 7 paidSet 10 win 0 completed 10 arcs 790 gain 0.00000000 paid 0.00000000",
+      "WEIR flows 1 nonempty 1 paths 7326 cycle 39 newSet 37 paidSet 10 win 0 completed 10 arcs 2276 gain 0.00000000 paid 0.00000000",
+      "WEIR flows 1 nonempty 1 paths 4108 cycle 3 newSet 3 paidSet 6 win 0 completed 6 arcs 8235 gain 0.00000000 paid 0.00000000",
+      "WEIR flows 1 nonempty 1 paths 986 cycle 8 newSet 8 paidSet 10 win 0 completed 10 arcs 803 gain 0.00000000 paid 0.00000000"
+    ],
+    "raypack-hold": [
+      "RAYPACK offers 8 windows 627 rays 1 menus 3 empty 0 decode 3 complete 3 max 6 wins 0 adopt 0 states 146 gain 0.000000000 cpu 0.00000000\nWEIR flows 1 nonempty 1 paths 391 cycle 2 newSet 2 paidSet 3 win 0 completed 3 arcs 476 gain 0.00000000 paid 0.00000000",
+      "RAYPACK offers 43 windows 14452 rays 1 menus 3 empty 0 decode 3 complete 3 max 6 wins 0 adopt 0 states 138 gain 0.000000000 cpu 0.00000000\nWEIR flows 1 nonempty 1 paths 8791 cycle 26 newSet 24 paidSet 10 win 0 completed 10 arcs 15145 gain 0.00000000 paid 0.00000000",
+      "RAYPACK offers 10 windows 504 rays 1 menus 3 empty 0 decode 3 complete 3 max 4 wins 0 adopt 0 states 42 gain 0.000000000 cpu 0.00000000\nWEIR flows 1 nonempty 1 paths 494 cycle 10 newSet 9 paidSet 10 win 0 completed 10 arcs 2196 gain 0.00000000 paid 0.00000000",
+      "RAYPACK offers 32 windows 3280 rays 1 menus 3 empty 0 decode 3 complete 3 max 8 wins 0 adopt 0 states 314 gain 0.000000000 cpu 0.00000000\nWEIR flows 1 nonempty 1 paths 6615 cycle 41 newSet 40 paidSet 10 win 0 completed 10 arcs 1227 gain 0.00000000 paid 0.00000000",
+      "RAYPACK offers 377 windows 15681 rays 4 menus 12 empty 0 decode 12 complete 12 max 22 wins 0 adopt 0 states 5382 gain 0.000000000 cpu 0.00000000\nWEIR flows 1 nonempty 1 paths 4347 cycle 2 newSet 2 paidSet 3 win 0 completed 3 arcs 192 gain 0.00000000 paid 0.00000000",
+      "RAYPACK offers 8 windows 1533 rays 1 menus 3 empty 0 decode 3 complete 3 max 4 wins 0 adopt 0 states 50 gain 0.000000000 cpu 0.00000000\nWEIR flows 1 nonempty 1 paths 588 cycle 6 newSet 5 paidSet 10 win 0 completed 10 arcs 70531 gain 0.00000000 paid 0.00399900"
+    ],
+    "raypack-live": [
+      "RAYPACK offers 8 windows 614 rays 1 menus 3 empty 0 decode 3 complete 3 max 6 wins 0 adopt 0 states 174 gain 0.000000000 cpu 0.00000000\nWEIR flows 1 nonempty 1 paths 451 cycle 2 newSet 2 paidSet 3 win 0 completed 3 arcs 428 gain 0.00000000 paid 0.00000000",
+      "RAYPACK offers 67 windows 14403 rays 1 menus 3 empty 0 decode 3 complete 3 max 8 wins 0 adopt 0 states 104 gain 0.000000000 cpu 0.00000000\nWEIR flows 1 nonempty 1 paths 7635 cycle 25 newSet 24 paidSet 10 win 0 completed 10 arcs 22569 gain 0.00000000 paid 0.00400100",
+      "RAYPACK offers 10 windows 507 rays 1 menus 3 empty 0 decode 3 complete 3 max 4 wins 0 adopt 0 states 42 gain 0.000000000 cpu 0.00000000\nWEIR flows 1 nonempty 1 paths 415 cycle 4 newSet 4 paidSet 9 win 0 completed 9 arcs 704 gain 0.00000000 paid 0.00000000",
+      "RAYPACK offers 34 windows 3225 rays 2 menus 3 empty 3 decode 3 complete 3 max 7 wins 0 adopt 0 states 272 gain 0.000000000 cpu 0.00000000\nWEIR flows 1 nonempty 1 paths 7041 cycle 33 newSet 29 paidSet 10 win 0 completed 10 arcs 1561 gain 0.00000000 paid 0.00000000",
+      "RAYPACK offers 392 windows 15460 rays 3 menus 9 empty 0 decode 9 complete 9 max 22 wins 0 adopt 0 states 3958 gain 0.000000000 cpu 0.00000000\nWEIR flows 1 nonempty 1 paths 3990 cycle 3 newSet 3 paidSet 5 win 0 completed 5 arcs 523 gain 0.00000000 paid 0.00000000",
+      "RAYPACK offers 8 windows 1516 rays 1 menus 3 empty 0 decode 3 complete 3 max 5 wins 0 adopt 0 states 108 gain 0.000000000 cpu 0.00000000\nWEIR flows 1 nonempty 1 paths 1160 cycle 17 newSet 15 paidSet 10 win 0 completed 10 arcs 1228 gain 0.00000000 paid 0.00000000"
+    ]
+  }
+}

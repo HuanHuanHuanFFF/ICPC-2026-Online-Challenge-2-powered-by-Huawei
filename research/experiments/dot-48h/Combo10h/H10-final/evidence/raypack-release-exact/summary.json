@@ -1,0 +1,11 @@
+{
+  "n": 12,
+  "legal": 12,
+  "exact": 8,
+  "max_cpu": 4.527973000000001,
+  "min_cpu": 4.522545000000002,
+  "source": "src/RayPack-submit.cpp",
+  "source_sha256": "41a747a94db2f81611ef4caa314655826411c3d079b8d0e08bfc6ac287cb0842",
+  "source_bytes": 61099,
+  "source_bytes_crlf": 62343
+}

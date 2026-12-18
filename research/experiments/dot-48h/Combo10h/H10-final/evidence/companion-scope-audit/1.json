@@ -1,0 +1,49 @@
+{
+  "index": 1,
+  "input": "inputs/h10-independent/pinned-cross-1.in",
+  "sha": "58dcbb7f75df0e8ee54d44b58480e2426141e168d33f9e9fb58f9b857d0ec162",
+  "base": {
+    "valid": true,
+    "score": 36.42829848571939,
+    "cost": 12077769175337,
+    "budget": 14005265863912,
+    "quality_milli": 62072000,
+    "risk_milli": 43379
+  },
+  "donor": {
+    "valid": true,
+    "score": 36.420241950166336,
+    "cost": 12141242890429,
+    "budget": 14005265863912,
+    "quality_milli": 62569000,
+    "risk_milli": 45211
+  },
+  "long": {
+    "valid": true,
+    "score": 36.49230392803464,
+    "cost": 12028353089321,
+    "budget": 14005265863912,
+    "quality_milli": 62082000,
+    "risk_milli": 44346
+  },
+  "big": {
+    "valid": true,
+    "score": 36.42829848571939,
+    "cost": 12077769175337,
+    "budget": 14005265863912,
+    "quality_milli": 62072000,
+    "risk_milli": 43379
+  },
+  "top3": {
+    "valid": true,
+    "score": 36.42829848571939,
+    "cost": 12077769175337,
+    "budget": 14005265863912,
+    "quality_milli": 62072000,
+    "risk_milli": 43379
+  },
+  "l_near_cut": 4,
+  "new_near_cut": 445,
+  "trace": "SCOPE 1704 1285 1185 0 1285 0 0 0.0000000000 429 426 425 424 38.294812",
+  "small_trace": "COMPCASE 0 3 3 0 0 0 0 0.000000000 0.02436900"
+}

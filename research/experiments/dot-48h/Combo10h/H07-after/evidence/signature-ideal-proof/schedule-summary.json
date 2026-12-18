@@ -1,0 +1,431 @@
+{
+  "cases": 12,
+  "single_cannot_activate": 12,
+  "fixed_case_output": 12,
+  "fixed_case_global_optimum": 8,
+  "blind_case_global_optimum": 8,
+  "all_legal_at_exact_B": true,
+  "details": [
+    {
+      "n": 122,
+      "free": 4,
+      "common_edges": 0,
+      "B": 7625,
+      "in_sha256": "197bf2c8e26b590596795116faa3c6b89a7b8325da4f363dbcad652c134125ee",
+      "old_max": 36.00835996345905,
+      "optimum": 36.787944117144235,
+      "metrics": {
+        "one/fixed": {
+          "activated": false,
+          "p": 0,
+          "literals": 0,
+          "signed": 0,
+          "score": 36.00835996345905,
+          "best": false
+        },
+        "compound/fixed": {
+          "activated": true,
+          "p": 61,
+          "literals": 2,
+          "signed": 0,
+          "score": 36.787944117144235,
+          "best": true
+        },
+        "compound/blind": {
+          "activated": true,
+          "p": 61,
+          "literals": 2,
+          "signed": 0,
+          "score": 36.787944117144235,
+          "best": true
+        }
+      }
+    },
+    {
+      "n": 129,
+      "free": 4,
+      "common_edges": 0,
+      "B": 8514,
+      "in_sha256": "877287a6f7dd1c526f7193475fdc76920fc434f9d355881ef33dea7495223617",
+      "old_max": 36.0339178822426,
+      "optimum": 36.787944117144235,
+      "metrics": {
+        "one/fixed": {
+          "activated": false,
+          "p": 0,
+          "literals": 0,
+          "signed": 0,
+          "score": 35.83474114094783,
+          "best": false
+        },
+        "compound/fixed": {
+          "activated": true,
+          "p": 64,
+          "literals": 2,
+          "signed": 0,
+          "score": 36.787944117144235,
+          "best": true
+        },
+        "compound/blind": {
+          "activated": true,
+          "p": 64,
+          "literals": 2,
+          "signed": 0,
+          "score": 36.787944117144235,
+          "best": true
+        }
+      }
+    },
+    {
+      "n": 136,
+      "free": 6,
+      "common_edges": 0,
+      "B": 9452,
+      "in_sha256": "79e4d5cf5e24c635e10b73b98e7a89a25e0c43897dd5cf2ac710e366cb059e21",
+      "old_max": 35.35268551709137,
+      "optimum": 36.787944117144235,
+      "metrics": {
+        "one/fixed": {
+          "activated": false,
+          "p": 0,
+          "literals": 0,
+          "signed": 0,
+          "score": 35.077504356930866,
+          "best": false
+        },
+        "compound/fixed": {
+          "activated": true,
+          "p": 68,
+          "literals": 2,
+          "signed": 4,
+          "score": 36.12427190734536,
+          "best": false
+        },
+        "compound/blind": {
+          "activated": true,
+          "p": 68,
+          "literals": 2,
+          "signed": 2,
+          "score": 36.12427190734536,
+          "best": false
+        }
+      }
+    },
+    {
+      "n": 143,
+      "free": 4,
+      "common_edges": 0,
+      "B": 10439,
+      "in_sha256": "1021fbb58eed15db460d9d77217b3d5f2bc50bf33bbcf0d60fa274736a6c9af1",
+      "old_max": 36.097993830069576,
+      "optimum": 36.787944117144235,
+      "metrics": {
+        "one/fixed": {
+          "activated": false,
+          "p": 0,
+          "literals": 0,
+          "signed": 0,
+          "score": 35.89280415361615,
+          "best": false
+        },
+        "compound/fixed": {
+          "activated": true,
+          "p": 71,
+          "literals": 2,
+          "signed": 0,
+          "score": 36.787944117144235,
+          "best": true
+        },
+        "compound/blind": {
+          "activated": true,
+          "p": 71,
+          "literals": 2,
+          "signed": 0,
+          "score": 36.787944117144235,
+          "best": true
+        }
+      }
+    },
+    {
+      "n": 150,
+      "free": 4,
+      "common_edges": 0,
+      "B": 11475,
+      "in_sha256": "c3fab88bd27b33c24ac57ceb9d557934050866ebfe4d84bd40964195faa95b3c",
+      "old_max": 36.145071738220054,
+      "optimum": 36.787944117144235,
+      "metrics": {
+        "one/fixed": {
+          "activated": false,
+          "p": 0,
+          "literals": 0,
+          "signed": 0,
+          "score": 36.145071738220054,
+          "best": false
+        },
+        "compound/fixed": {
+          "activated": true,
+          "p": 75,
+          "literals": 2,
+          "signed": 0,
+          "score": 36.787944117144235,
+          "best": true
+        },
+        "compound/blind": {
+          "activated": true,
+          "p": 75,
+          "literals": 2,
+          "signed": 0,
+          "score": 36.787944117144235,
+          "best": true
+        }
+      }
+    },
+    {
+      "n": 157,
+      "free": 6,
+      "common_edges": 1,
+      "B": 12560,
+      "in_sha256": "86c06d414ec06cd312975a79e053dde8328dce1d376e23ae6218c058dd24479b",
+      "old_max": 35.60891817444208,
+      "optimum": 36.787944117144235,
+      "metrics": {
+        "one/fixed": {
+          "activated": false,
+          "p": 0,
+          "literals": 0,
+          "signed": 0,
+          "score": 35.424476492316394,
+          "best": false
+        },
+        "compound/fixed": {
+          "activated": true,
+          "p": 78,
+          "literals": 2,
+          "signed": 4,
+          "score": 36.19259438370057,
+          "best": false
+        },
+        "compound/blind": {
+          "activated": true,
+          "p": 78,
+          "literals": 2,
+          "signed": 3,
+          "score": 35.84472336298251,
+          "best": false
+        }
+      }
+    },
+    {
+      "n": 164,
+      "free": 4,
+      "common_edges": 0,
+      "B": 13694,
+      "in_sha256": "5d84f2effe394cb4b879eb63aa544db6ca79a0bc3f470f214a3e01ff35cae5f6",
+      "old_max": 36.18017438926138,
+      "optimum": 36.787944117144235,
+      "metrics": {
+        "one/fixed": {
+          "activated": false,
+          "p": 0,
+          "literals": 0,
+          "signed": 0,
+          "score": 36.18017438926138,
+          "best": false
+        },
+        "compound/fixed": {
+          "activated": true,
+          "p": 82,
+          "literals": 2,
+          "signed": 0,
+          "score": 36.787944117144235,
+          "best": true
+        },
+        "compound/blind": {
+          "activated": true,
+          "p": 82,
+          "literals": 2,
+          "signed": 0,
+          "score": 36.787944117144235,
+          "best": true
+        }
+      }
+    },
+    {
+      "n": 171,
+      "free": 4,
+      "common_edges": 0,
+      "B": 14877,
+      "in_sha256": "8e298628bf0edfad7fceaba7789d2bbbbd7c532294e74a807691475c5631e74a",
+      "old_max": 36.18591672812102,
+      "optimum": 36.787944117144235,
+      "metrics": {
+        "one/fixed": {
+          "activated": false,
+          "p": 0,
+          "literals": 0,
+          "signed": 0,
+          "score": 36.01880592262704,
+          "best": false
+        },
+        "compound/fixed": {
+          "activated": true,
+          "p": 85,
+          "literals": 2,
+          "signed": 0,
+          "score": 36.787944117144235,
+          "best": true
+        },
+        "compound/blind": {
+          "activated": true,
+          "p": 85,
+          "literals": 2,
+          "signed": 0,
+          "score": 36.787944117144235,
+          "best": true
+        }
+      }
+    },
+    {
+      "n": 178,
+      "free": 6,
+      "common_edges": 0,
+      "B": 16109,
+      "in_sha256": "f901e1b80a9fff4849a70da78c38e6c51e6d30ab14620901dc9ad7e5fcb599bd",
+      "old_max": 35.73233301231735,
+      "optimum": 36.787944117144235,
+      "metrics": {
+        "one/fixed": {
+          "activated": false,
+          "p": 0,
+          "literals": 0,
+          "signed": 0,
+          "score": 35.557426688905494,
+          "best": false
+        },
+        "compound/fixed": {
+          "activated": true,
+          "p": 89,
+          "literals": 2,
+          "signed": 4,
+          "score": 36.26528286836055,
+          "best": false
+        },
+        "compound/blind": {
+          "activated": true,
+          "p": 89,
+          "literals": 2,
+          "signed": 2,
+          "score": 36.240590210937704,
+          "best": false
+        }
+      }
+    },
+    {
+      "n": 185,
+      "free": 4,
+      "common_edges": 0,
+      "B": 17390,
+      "in_sha256": "4bcc7729a637ecfb3c64c2460be1a27afe43cf0dbd1d002e9705d49c74f30e0a",
+      "old_max": 36.27526843641567,
+      "optimum": 36.787944117144235,
+      "metrics": {
+        "one/fixed": {
+          "activated": false,
+          "p": 0,
+          "literals": 0,
+          "signed": 0,
+          "score": 36.08524192927304,
+          "best": false
+        },
+        "compound/fixed": {
+          "activated": true,
+          "p": 92,
+          "literals": 2,
+          "signed": 0,
+          "score": 36.787944117144235,
+          "best": true
+        },
+        "compound/blind": {
+          "activated": true,
+          "p": 92,
+          "literals": 2,
+          "signed": 0,
+          "score": 36.787944117144235,
+          "best": true
+        }
+      }
+    },
+    {
+      "n": 192,
+      "free": 4,
+      "common_edges": 0,
+      "B": 18720,
+      "in_sha256": "479312b30a89519f3eb52401501bb6566276fc344d65c6b9332c01410db9c965",
+      "old_max": 36.267360002278984,
+      "optimum": 36.787944117144235,
+      "metrics": {
+        "one/fixed": {
+          "activated": false,
+          "p": 0,
+          "literals": 0,
+          "signed": 0,
+          "score": 36.267360002278984,
+          "best": false
+        },
+        "compound/fixed": {
+          "activated": true,
+          "p": 96,
+          "literals": 2,
+          "signed": 0,
+          "score": 36.787944117144235,
+          "best": true
+        },
+        "compound/blind": {
+          "activated": true,
+          "p": 96,
+          "literals": 2,
+          "signed": 0,
+          "score": 36.787944117144235,
+          "best": true
+        }
+      }
+    },
+    {
+      "n": 199,
+      "free": 6,
+      "common_edges": 1,
+      "B": 20099,
+      "in_sha256": "a992478f345eb1679c45c2b1240c6771201a84fef532243216cbeb4e58e1060a",
+      "old_max": 35.87003901616644,
+      "optimum": 36.787944117144235,
+      "metrics": {
+        "one/fixed": {
+          "activated": false,
+          "p": 0,
+          "literals": 0,
+          "signed": 0,
+          "score": 35.65297929288912,
+          "best": false
+        },
+        "compound/fixed": {
+          "activated": true,
+          "p": 99,
+          "literals": 2,
+          "signed": 5,
+          "score": 36.31519539780296,
+          "best": false
+        },
+        "compound/blind": {
+          "activated": true,
+          "p": 99,
+          "literals": 2,
+          "signed": 4,
+          "score": 36.31519539780296,
+          "best": false
+        }
+      }
+    }
+  ],
+  "scope": "manufactured four/six flexible tasks in an otherwise fixed word; deliberately no single literal can exclude all 3 archived prefixes at chosen cut; not production frequency"
+}

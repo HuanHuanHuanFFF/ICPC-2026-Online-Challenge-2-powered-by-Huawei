@@ -1,0 +1,20 @@
+{
+  "corpus": 28,
+  "changed_median": 352.5,
+  "peak_active_median": 24.0,
+  "full_width_median": 24.0,
+  "max_displacement_median": 66.5,
+  "driver_move_lb_median": 168.0,
+  "aligned_ordered_representable": 0,
+  "aligned_reversible_representable": 0,
+  "best_required_dimer_break_median": 138.5,
+  "relaxed_pair_retained_median": 0.6498341968911917,
+  "full_parent_slot_width_le11": 2,
+  "genuine_small_oracle_union_candidates": 946,
+  "legal_small_oracle_unions": 329,
+  "winning_small_oracle_unions": 0,
+  "graphs_with_winner": 0,
+  "graphs_with_single_winner": 0,
+  "captures": 0.0,
+  "explain": "For any complete target respecting original equal tiling (even if every dimer may reverse) invariance requires each actual pair remain adjacent at the correct parity and freezing exterior endpoints. These are representation results, not a local basin or global score bound."
+}

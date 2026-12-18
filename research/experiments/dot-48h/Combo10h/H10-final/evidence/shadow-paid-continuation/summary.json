@@ -1,0 +1,46 @@
+{
+  "kind": "shadow",
+  "results": [
+    {
+      "spent": 0.093,
+      "eligible": 6,
+      "retained": 6,
+      "initial_below": 6,
+      "better": 0,
+      "equal": 0,
+      "inferior": 6,
+      "positive_with_structure": 0,
+      "mean": -0.03973513918841457,
+      "largest": -0.016483108243718902,
+      "min": -0.07224957744717031
+    },
+    {
+      "spent": 0.42,
+      "eligible": 6,
+      "retained": 6,
+      "initial_below": 6,
+      "better": 0,
+      "equal": 0,
+      "inferior": 6,
+      "positive_with_structure": 0,
+      "mean": -0.04092081399290315,
+      "largest": -0.016483108243718902,
+      "min": -0.07224957744717031
+    },
+    {
+      "spent": 0.96,
+      "eligible": 6,
+      "retained": 6,
+      "initial_below": 6,
+      "better": 0,
+      "equal": 0,
+      "inferior": 6,
+      "positive_with_structure": 0,
+      "mean": -0.03231094822778798,
+      "largest": -0.016483108243718902,
+      "min": -0.04487933982953507
+    }
+  ],
+  "input_frozen_sha256": "7ddf973693c3600104dbe7dbdd7ece7273beb07d0bd2ab1d3b5446ece8a20b43",
+  "executable_sha256": "0a97d3f1549fcb44bf114765c62987742cc46adbd823195e63e31542de01d8fe"
+}

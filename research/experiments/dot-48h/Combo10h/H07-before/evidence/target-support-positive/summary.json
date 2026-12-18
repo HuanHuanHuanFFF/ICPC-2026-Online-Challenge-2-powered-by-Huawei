@@ -1,0 +1,24 @@
+{
+  "exact": {
+    "count": 28,
+    "hits": 2,
+    "exact_word": 2,
+    "full": 28,
+    "max_width": 11,
+    "median_time": 0.0011495,
+    "max_time": 0.003597,
+    "mean_extra": -0.05870023521715341,
+    "skipped": 172
+  },
+  "paid": {
+    "count": 28,
+    "hits": 2,
+    "exact_word": 2,
+    "full": 28,
+    "max_width": 11,
+    "median_time": 0.0010645,
+    "max_time": 0.002318,
+    "mean_extra": -0.05870023521715341,
+    "skipped": 172
+  }
+}

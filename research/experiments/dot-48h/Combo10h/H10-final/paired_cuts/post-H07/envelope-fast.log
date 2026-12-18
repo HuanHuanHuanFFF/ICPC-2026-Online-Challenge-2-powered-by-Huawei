@@ -1,0 +1,11 @@
+tiny legal words 4796 wins over Smith mandatory 208 best (514, [4, 14, 1, 1, 7, 2], [15, 7, 12, 13, 6, 15], [(1, 4), (1, 3), (2, 4), (3, 4), (5, 5), (3, 6)], {(0, 1)}, 290, 804, 855)
+braidband-0.in 186 smith_gap 119524019384 env_gap 149625424651 gain -30101405267
+braidband-3.in 411 smith_gap 909609650500 env_gap 964918589296 gain -55308938796
+hinged-1.in 253 smith_gap 1672689859351 env_gap 1989402710083 gain -316712850732
+hinged-4.in 498 smith_gap 6761728496177 env_gap 8019977526819 gain -1258249030642
+lowq-2.in 336 smith_gap 309215783094 env_gap 352103810685 gain -42888027591
+multishell-0.in 186 smith_gap 129938827009 env_gap 168015299802 gain -38076472793
+multishell-3.in 411 smith_gap 1457284415977 env_gap 1662962344521 gain -205677928544
+riskfork-1.in 253 smith_gap 464870660780 env_gap 600349609957 gain -135478949177
+riskfork-4.in 498 smith_gap 2434817645207 env_gap 2900374204862 gain -465556559655
+tiltedfee-2.in 336 smith_gap 4807222034039 env_gap 4327065718077 gain 480156315962

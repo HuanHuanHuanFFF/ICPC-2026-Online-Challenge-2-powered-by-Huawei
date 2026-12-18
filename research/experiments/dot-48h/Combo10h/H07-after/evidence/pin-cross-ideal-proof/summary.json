@@ -1,0 +1,24 @@
+{
+  "n": 130,
+  "actual_fixed": 65,
+  "former_prefix_count": 64,
+  "exchanged": 9,
+  "old": {
+    "valid": true,
+    "score": 35.66990682854952,
+    "cost": 8645,
+    "budget": 8645,
+    "quality_milli": 12634000,
+    "risk_milli": 0
+  },
+  "new": {
+    "valid": true,
+    "score": 36.787944117144235,
+    "cost": 8645,
+    "budget": 8645,
+    "quality_milli": 13030000,
+    "risk_milli": 0
+  },
+  "trace": "PINCROSS offers 1 tried 2 made 2 selected 1 retained 0\nPINCROSS pick 64 74 9",
+  "maximum_quality_certificate": "all n-1 adjacency arcs have score 100; all tasks O=p=q=1 so cost is fixed; risks zero"
+}

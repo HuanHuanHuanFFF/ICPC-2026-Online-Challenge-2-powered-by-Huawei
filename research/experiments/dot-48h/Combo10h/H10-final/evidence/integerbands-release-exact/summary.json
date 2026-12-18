@@ -1,0 +1,11 @@
+{
+  "n": 12,
+  "legal": 12,
+  "exact": 8,
+  "max_cpu": 4.527203,
+  "min_cpu": 4.522655,
+  "source": "src/IntegerSmithBands-submit.cpp",
+  "source_sha256": "fd1fff9fac51b0ebdf9f27b97114ef8c37c938cd80bab9a9f3022e650ead9340",
+  "source_bytes": 64137,
+  "source_bytes_crlf": 64355
+}

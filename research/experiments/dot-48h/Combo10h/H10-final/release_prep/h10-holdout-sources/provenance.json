@@ -1,0 +1,22 @@
+{
+  "Flex": {
+    "parent": "src/CycleWeirFlex-live.cpp",
+    "source_sha256": "fe16d3a41f862366e6b93108bf18f18a72bbfea989e3a82156f6948da24a387d",
+    "test_source_sha256": "c1cf9e2f7ec534d021f5c0be041bf795e8e63d080c2a7abdfb87f13f4b814d38"
+  },
+  "Companion": {
+    "parent": "src/CompanionIncubate-live.cpp",
+    "source_sha256": "323c35c352e322b892fd035f430c547a9cafb7b0093c718ad8f89f44bbd4d831",
+    "test_source_sha256": "61e0c322b585cbd34c43645ba23f5c5500c2b4e8497f103a8e421309efe59b34"
+  },
+  "Corridor": {
+    "parent": "src/CorridorWeave-live.cpp",
+    "source_sha256": "6493e38948d60d187166b73f7c334baa48f9b67e7e6ffd831ed4a4b02e0322c2",
+    "test_source_sha256": "69b54bb4584dd63485adc3ce62d15c2ee79fab7288db2d96a529bbf7f7e98bf9"
+  },
+  "Taxed": {
+    "parent": "src/TaxedFrontier-live.cpp",
+    "source_sha256": "f43215ed67b9110d30f3d138497b0a90c340f6017fd232ede7b3aea043061bb1",
+    "test_source_sha256": "2acc8a8df11cb62d1d0aed0fa524bf8f1d04e9adbe5cbf37f9de63f735f7c7ce"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "cases": 6,
+  "long_beats_flex": 3,
+  "candidates": {
+    "new": {
+      "mean_prefix_exchange_to_long_minus_flex": 0.5461309523809524,
+      "closer_prefix_count": 1,
+      "mean_common_directed_edges_to_long_minus_flex": -20.166666666666668,
+      "more_edges_count": 1,
+      "mean_score_minus_flex": -0.02258269318551953
+    },
+    "pin": {
+      "mean_prefix_exchange_to_long_minus_flex": 0.3566468253968253,
+      "closer_prefix_count": 1,
+      "mean_common_directed_edges_to_long_minus_flex": -10,
+      "more_edges_count": 1,
+      "mean_score_minus_flex": 0.011282797391347188
+    }
+  },
+  "baseline_ids": {
+    "flex": {
+      "path": "bin/cycleweirflex-release",
+      "sha256": "ba53c9c6e98f9332f36e6647946c7f905973e56a677ba456dcc1c01b0e369ca5",
+      "limit": 4.52
+    },
+    "new": {
+      "path": "bin/newidealsweepv2-release",
+      "sha256": "a3f4542b1fc3d92c22ccc7487d8c79950f675999d63215188dd3b887e9c510be",
+      "limit": 4.52
+    },
+    "pin": {
+      "path": "bin/pincrossideal-release",
+      "sha256": "f840b805d460157e4e1fe0d99dcb8c59d90af0f86dc8e7611582255360edddb5",
+      "limit": 4.52
+    },
+    "long": {
+      "path": "bin/flexownreference25",
+      "sha256": "8baa01b99484a741601b1d73099a1121ac4f24e15a433b95e2d71879eb1db37f",
+      "limit": 25.0
+    }
+  }
+}

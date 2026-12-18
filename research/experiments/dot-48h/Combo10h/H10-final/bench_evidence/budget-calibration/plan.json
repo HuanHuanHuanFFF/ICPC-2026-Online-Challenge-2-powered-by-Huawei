@@ -1,0 +1,53 @@
+{
+  "manifest_sha": "d37a808287c515f93f26041f0aff27895dbd4aeb90fae3c8f25d53764bf06ee8",
+  "source_sha": "724f5f443f3c49252b75e7be71e87c3f1646c1a93eff05173bd896822a0efd6b",
+  "instrumented_sha": "8334f56077061939d611c40d123f92e3bbe5532a55d81f7316bf1a366d5fd3ee",
+  "binary_sha": "ae6b13e9577566b65ab7e0fa79156cc8d7ec779f616740d2ca5a0b9c70b002b8",
+  "cases": [
+    {
+      "family": "wide-dag",
+      "seed": 7312331037,
+      "n": 363,
+      "path": "inputs/h10-independent/wide-dag-1.in",
+      "sha256": "77bea8de821b7acc0db770ef150404c8b60cf765a89cd48321bcbe05eef8263e",
+      "reference_hash": "164a086212414922a6f28277d0e0783dd69d935d47163a6b855f1dff84969c35",
+      "budget": 8560913217803,
+      "known_feasible_cost": 8543825566670
+    },
+    {
+      "family": "pinned-cross",
+      "seed": 4082730471,
+      "n": 446,
+      "path": "inputs/h10-independent/pinned-cross-1.in",
+      "sha256": "58dcbb7f75df0e8ee54d44b58480e2426141e168d33f9e9fb58f9b857d0ec162",
+      "reference_hash": "1cb22c1e18eab4daef3de3bd92f4ab62ae6952378e203b276018d6fd0f2d5abb",
+      "budget": 14005265863912,
+      "known_feasible_cost": 13977311241430
+    },
+    {
+      "family": "fee-twist",
+      "seed": 7730313819,
+      "n": 418,
+      "path": "inputs/h10-independent/fee-twist-1.in",
+      "sha256": "edd31ce111ddacb444d04ef5540bc7d8c46f323fe28414d97572727fc1e4449d",
+      "reference_hash": "a88d06674ac87bc555cd314465fd9865a63d5d14da775671c7c302bbffc06ca5",
+      "budget": 9360563001666,
+      "known_feasible_cost": 9341879243180
+    },
+    {
+      "family": "risk-balance",
+      "seed": 4598971867,
+      "n": 482,
+      "path": "inputs/h10-independent/risk-balance-1.in",
+      "sha256": "7b8ec496243d7c8cef4816de48f47adc79003f46750762107323dd382050cf94",
+      "reference_hash": "8446bbe5f273acba8657ffbae6c8d2e809a19c1c84ffa899bb6eb8f4a8853054",
+      "budget": 14716256405634,
+      "known_feasible_cost": 14686882640354
+    }
+  ],
+  "seeds": [
+    14536031621304249141,
+    8516557902728936393
+  ],
+  "limit_per_input_upper": 40
+}

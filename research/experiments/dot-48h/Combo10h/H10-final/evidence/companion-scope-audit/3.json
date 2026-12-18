@@ -1,0 +1,49 @@
+{
+  "index": 3,
+  "input": "inputs/h10-independent/risk-balance-1.in",
+  "sha": "7b8ec496243d7c8cef4816de48f47adc79003f46750762107323dd382050cf94",
+  "base": {
+    "valid": true,
+    "score": 39.679287078310466,
+    "cost": 12256416783096,
+    "budget": 14716256405634,
+    "quality_milli": 68270000,
+    "risk_milli": 15488
+  },
+  "donor": {
+    "valid": true,
+    "score": 39.60923121545421,
+    "cost": 12312851421870,
+    "budget": 14716256405634,
+    "quality_milli": 68310000,
+    "risk_milli": 14747
+  },
+  "long": {
+    "valid": true,
+    "score": 39.74398405883592,
+    "cost": 12290805639146,
+    "budget": 14716256405634,
+    "quality_milli": 68409000,
+    "risk_milli": 14522
+  },
+  "big": {
+    "valid": true,
+    "score": 39.679287078310466,
+    "cost": 12256416783096,
+    "budget": 14716256405634,
+    "quality_milli": 68270000,
+    "risk_milli": 15488
+  },
+  "top3": {
+    "valid": true,
+    "score": 39.679287078310466,
+    "cost": 12256416783096,
+    "budget": 14716256405634,
+    "quality_milli": 68270000,
+    "risk_milli": 15488
+  },
+  "l_near_cut": 7,
+  "new_near_cut": 481,
+  "trace": "SCOPE 1830 1139 912 0 1139 0 0 0.0000000000 461 459 456 454 37.226136",
+  "small_trace": "COMPCASE 0 3 3 0 0 0 0 0.000000000 0.02585700"
+}

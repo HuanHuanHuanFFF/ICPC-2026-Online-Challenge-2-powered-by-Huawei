@@ -1,0 +1,65 @@
+{
+  "random_count": 225,
+  "wide": [
+    225,
+    225,
+    225,
+    225
+  ],
+  "tight": [
+    220,
+    217,
+    213,
+    209
+  ],
+  "smith_example": {
+    "0": {
+      "get": {
+        "valid": true,
+        "score": 36.787944117144235,
+        "cost": 4386564,
+        "budget": 4386564,
+        "quality_milli": 9091000,
+        "risk_milli": 0
+      },
+      "trace": "TEETER domains 1 tried 1 done 1 geoFail 0 budgetFail 0 timeFail 0 L 91 R 0 totalCPU 0.00046400 runCPU 0.00007800",
+      "sameAscending": true
+    },
+    "1": {
+      "get": {
+        "valid": true,
+        "score": 36.787944117144235,
+        "cost": 4386564,
+        "budget": 4386564,
+        "quality_milli": 9091000,
+        "risk_milli": 0
+      },
+      "trace": "TEETER domains 1 tried 1 done 1 geoFail 0 budgetFail 0 timeFail 0 L 0 R 91 totalCPU 0.00031600 runCPU 0.00010300",
+      "sameAscending": true
+    },
+    "2": {
+      "get": {
+        "valid": true,
+        "score": 36.787944117144235,
+        "cost": 4386564,
+        "budget": 4386564,
+        "quality_milli": 9091000,
+        "risk_milli": 0
+      },
+      "trace": "TEETER domains 1 tried 1 done 1 geoFail 0 budgetFail 0 timeFail 0 L 91 R 0 totalCPU 0.00027700 runCPU 0.00009300",
+      "sameAscending": true
+    },
+    "3": {
+      "get": {
+        "valid": true,
+        "score": 36.787944117144235,
+        "cost": 4386564,
+        "budget": 4386564,
+        "quality_milli": 9091000,
+        "risk_milli": 0
+      },
+      "trace": "TEETER domains 1 tried 1 done 1 geoFail 0 budgetFail 0 timeFail 0 L 1 R 90 totalCPU 0.00029300 runCPU 0.00010100",
+      "sameAscending": true
+    }
+  }
+}

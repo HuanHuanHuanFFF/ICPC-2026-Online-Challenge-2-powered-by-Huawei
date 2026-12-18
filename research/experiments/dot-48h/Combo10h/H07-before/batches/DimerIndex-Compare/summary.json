@@ -1,0 +1,44 @@
+{
+  "input_count": 12,
+  "phase": 0,
+  "manifest": {
+    "bin/gallery-quay-base": "e9b6bdd36bf0b3f4d04e1662beead57b3d1dac2019c25b352bdf3ecf6f0bc743",
+    "bin/dimer-live": "d393efb5299edd4114d4d4878c0e968789ca64d49f4c9ba4b5b0a4109dcdd01f",
+    "bin/index-live": "b20830811d13c919ee413ad9881bdc566b407add522bc22208e0d135f8926a02"
+  },
+  "summary": [
+    [
+      "bin/dimer-live",
+      "bin/gallery-quay-base",
+      12,
+      1,
+      6,
+      -0.018644815103587103,
+      -0.005309232267842745,
+      -0.09891643881393009,
+      0.05087463303547679
+    ],
+    [
+      "bin/index-live",
+      "bin/gallery-quay-base",
+      12,
+      4,
+      3,
+      -0.01052296308675249,
+      0.0,
+      -0.12014018490484091,
+      0.05087463303547679
+    ],
+    [
+      "bin/index-live",
+      "bin/dimer-live",
+      12,
+      3,
+      3,
+      0.00812185201683461,
+      0.0,
+      -0.024325381554838543,
+      0.07786332575322774
+    ]
+  ]
+}

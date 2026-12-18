@@ -1,0 +1,72 @@
+{
+  "input_count": 6,
+  "phase": 2,
+  "manifest": {
+    "bin/cycleweirflex-live": "136baf2bb6d6806ff41b3d6202c58e0f4734873df8bcfc49bacef65212d2e443",
+    "bin/dependentswap-hold": "7ffcb183798a2fa091f84756e1f849f2f8aa863181a537d73eaa777cc81b3fde",
+    "bin/dependentswap-live": "eb07556d918074ecbf5f5627167b5efa2e801eb4fc2b82756667297b3d3bb284"
+  },
+  "summary": [
+    [
+      "bin/dependentswap-hold",
+      "bin/cycleweirflex-live",
+      6,
+      2,
+      2,
+      0.0005305863300944699,
+      0.0,
+      -0.09100013588387412,
+      0.07176562020956823
+    ],
+    [
+      "bin/dependentswap-live",
+      "bin/cycleweirflex-live",
+      6,
+      3,
+      1,
+      0.005322285519379595,
+      0.007358911052412154,
+      -0.034486298025882434,
+      0.035701830242530264
+    ],
+    [
+      "bin/dependentswap-live",
+      "bin/dependentswap-hold",
+      6,
+      3,
+      1,
+      0.004791699189285126,
+      0.005039597346806701,
+      -0.05576526141476279,
+      0.05651383785799169
+    ]
+  ],
+  "legal": 18,
+  "max_cpu": 4.525618000000001,
+  "trace": {
+    "cycleweirflex-live": [
+      "WEIR flows 1 nonempty 1 paths 373 cycle 2 newSet 2 paidSet 3 win 0 completed 3 arcs 500 gain 0.00000000 paid 0.00000000",
+      "WEIR flows 1 nonempty 1 paths 7542 cycle 13 newSet 13 paidSet 10 win 0 completed 10 arcs 8960 gain 0.00000000 paid 0.00000000",
+      "WEIR flows 1 nonempty 1 paths 508 cycle 3 newSet 3 paidSet 5 win 0 completed 5 arcs 505 gain 0.00000000 paid 0.00000000",
+      "WEIR flows 1 nonempty 1 paths 7552 cycle 51 newSet 48 paidSet 10 win 0 completed 10 arcs 1574 gain 0.00000000 paid 0.00000000",
+      "WEIR flows 1 nonempty 1 paths 4225 cycle 3 newSet 3 paidSet 6 win 0 completed 6 arcs 5565 gain 0.00000000 paid 0.00000000",
+      "WEIR flows 1 nonempty 1 paths 1109 cycle 13 newSet 11 paidSet 10 win 0 completed 10 arcs 1433 gain 0.00000000 paid 0.00000000"
+    ],
+    "dependentswap-hold": [
+      "DEPSWAP generated 1073 blocked 8 incompatible_multiples 0 complete 1 oneWin 0 bothWin 0 adopt 0 tested 21 joint 21 over 0 adjacent 19 cross 21 gain 0.000000000 cpu 0.00000000\nWEIR flows 1 nonempty 1 paths 363 cycle 2 newSet 2 paidSet 3 win 0 completed 3 arcs 476 gain 0.00000000 paid 0.00000000",
+      "DEPSWAP generated 14825 blocked 1100 incompatible_multiples 137 complete 1 oneWin 0 bothWin 0 adopt 0 tested 63955 joint 63925 over 0 adjacent 2124 cross 63925 gain 0.000000000 cpu 0.00399500\nWEIR flows 1 nonempty 1 paths 7085 cycle 14 newSet 14 paidSet 10 win 0 completed 10 arcs 42380 gain 0.00000000 paid 0.00581600",
+      "DEPSWAP generated 903 blocked 9 incompatible_multiples 0 complete 1 oneWin 0 bothWin 0 adopt 0 tested 41 joint 41 over 0 adjacent 31 cross 41 gain 0.000000000 cpu 0.00000000\nWEIR flows 1 nonempty 1 paths 489 cycle 7 newSet 7 paidSet 10 win 0 completed 10 arcs 821 gain 0.00000000 paid 0.00000000",
+      "DEPSWAP generated 3821 blocked 177 incompatible_multiples 4 complete 1 oneWin 0 bothWin 0 adopt 0 tested 2784 joint 2778 over 0 adjacent 431 cross 2778 gain 0.000000000 cpu 0.00000000\nWEIR flows 1 nonempty 1 paths 6780 cycle 38 newSet 35 paidSet 10 win 0 completed 10 arcs 4868 gain 0.00000000 paid 0.00407800",
+      "DEPSWAP generated 15915 blocked 1786 incompatible_multiples 196 complete 1 oneWin 0 bothWin 0 adopt 0 tested 101498 joint 101464 over 0 adjacent 3810 cross 101332 gain 0.000000000 cpu 0.00800100\nWEIR flows 1 nonempty 1 paths 4097 cycle 7 newSet 6 paidSet 10 win 0 completed 10 arcs 4956 gain 0.00000000 paid 0.00000000",
+      "DEPSWAP generated 2006 blocked 37 incompatible_multiples 7 complete 1 oneWin 0 bothWin 0 adopt 0 tested 236 joint 233 over 0 adjacent 170 cross 233 gain 0.000000000 cpu 0.00000000\nWEIR flows 1 nonempty 1 paths 1157 cycle 15 newSet 13 paidSet 10 win 0 completed 10 arcs 640 gain 0.00000000 paid 0.00000000"
+    ],
+    "dependentswap-live": [
+      "DEPSWAP generated 1077 blocked 9 incompatible_multiples 0 complete 1 oneWin 0 bothWin 0 adopt 0 tested 24 joint 24 over 0 adjacent 23 cross 24 gain 0.000000000 cpu 0.00000000\nWEIR flows 1 nonempty 1 paths 363 cycle 2 newSet 2 paidSet 3 win 0 completed 3 arcs 476 gain 0.00000000 paid 0.00000000",
+      "DEPSWAP generated 14919 blocked 967 incompatible_multiples 110 complete 1 oneWin 0 bothWin 0 adopt 0 tested 53106 joint 53068 over 0 adjacent 1982 cross 53068 gain 0.000000000 cpu 0.00400200\nWEIR flows 1 nonempty 1 paths 8443 cycle 15 newSet 15 paidSet 10 win 0 completed 10 arcs 38077 gain 0.00000000 paid 0.00399700",
+      "DEPSWAP generated 907 blocked 8 incompatible_multiples 0 complete 1 oneWin 0 bothWin 0 adopt 0 tested 37 joint 37 over 0 adjacent 27 cross 37 gain 0.000000000 cpu 0.00000000\nWEIR flows 1 nonempty 1 paths 428 cycle 6 newSet 6 paidSet 10 win 0 completed 10 arcs 823 gain 0.00000000 paid 0.00000000",
+      "DEPSWAP generated 3749 blocked 196 incompatible_multiples 3 complete 1 oneWin 0 bothWin 0 adopt 0 tested 3037 joint 3037 over 0 adjacent 642 cross 3037 gain 0.000000000 cpu 0.00000000\nWEIR flows 1 nonempty 1 paths 6937 cycle 47 newSet 43 paidSet 10 win 0 completed 10 arcs 602 gain 0.00000000 paid 0.00000000",
+      "DEPSWAP generated 15847 blocked 1891 incompatible_multiples 233 complete 1 oneWin 0 bothWin 0 adopt 0 tested 106927 joint 106863 over 0 adjacent 5077 cross 106691 gain 0.000000000 cpu 0.00800000\nWEIR flows 1 nonempty 1 paths 4535 cycle 10 newSet 9 paidSet 10 win 0 completed 10 arcs 8428 gain 0.00000000 paid 0.00000000",
+      "DEPSWAP generated 2027 blocked 60 incompatible_multiples 0 complete 1 oneWin 0 bothWin 0 adopt 0 tested 387 joint 382 over 0 adjacent 169 cross 382 gain 0.000000000 cpu 0.00000000\nWEIR flows 1 nonempty 1 paths 1140 cycle 2 newSet 2 paidSet 3 win 0 completed 3 arcs 80 gain 0.00000000 paid 0.00000000"
+    ]
+  }
+}

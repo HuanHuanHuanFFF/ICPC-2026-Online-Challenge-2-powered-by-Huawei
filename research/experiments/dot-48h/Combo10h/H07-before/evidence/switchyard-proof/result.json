@@ -1,0 +1,48 @@
+{
+  "source_domains": 168,
+  "noncontiguous_gaps_count": 290,
+  "exact_moves": 12449,
+  "legal": 737,
+  "large": {
+    "base": {
+      "valid": true,
+      "score": 22.224110558943586,
+      "cost": 16198,
+      "budget": 16198,
+      "quality_milli": 5492000,
+      "risk_milli": 0
+    },
+    "goal": {
+      "valid": true,
+      "score": 36.787944117144235,
+      "cost": 16198,
+      "budget": 16198,
+      "quality_milli": 9091000,
+      "risk_milli": 0
+    },
+    "actual": {
+      "0": {
+        "result": {
+          "valid": true,
+          "score": 36.787944117144235,
+          "cost": 16198,
+          "budget": 16198,
+          "quality_milli": 9091000,
+          "risk_milli": 0
+        },
+        "trace": "SWITCH group 30 gaps 29 tried 1193732 ok 1193732 legal 1193732 kept 15 record 15 gain 0.50399243 paid 0.17503700"
+      },
+      "1": {
+        "result": {
+          "valid": true,
+          "score": 36.787944117144235,
+          "cost": 16198,
+          "budget": 16198,
+          "quality_milli": 9091000,
+          "risk_milli": 0
+        },
+        "trace": "SWITCH group 30 gaps 29 tried 1053170 ok 1053170 legal 1053170 kept 15 record 15 gain 0.50399243 paid 0.17501800"
+      }
+    }
+  }
+}

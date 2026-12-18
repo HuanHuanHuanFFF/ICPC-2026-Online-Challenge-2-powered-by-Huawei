@@ -1,0 +1,9 @@
+{
+  "total": 42,
+  "valid": 42,
+  "affine_bound": 42,
+  "closed": 42,
+  "bound_gap_median": 1e-11,
+  "beat_direct": 2,
+  "beat_late": 0
+}

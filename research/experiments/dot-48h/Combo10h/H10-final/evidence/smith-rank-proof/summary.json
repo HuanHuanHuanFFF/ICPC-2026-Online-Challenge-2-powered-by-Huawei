@@ -1,0 +1,20 @@
+{
+  "domains": 440,
+  "legal_orders": 71622,
+  "task_windows_verified": 482921,
+  "strictly_tighter_than_pair_only": 208,
+  "simple_witness": {
+    "n": 4,
+    "min_cost": 20,
+    "budget": 21,
+    "first_ratio_task_rank_interval": [
+      1,
+      2
+    ],
+    "pair_only_interval": [
+      1,
+      4
+    ]
+  },
+  "scope": "safe individual necessary interval, not a sufficient joint condition"
+}

@@ -1,0 +1,78 @@
+{
+  "input_count": 12,
+  "phase": 0,
+  "manifest": {
+    "bin/gallery-quay-base": "e9b6bdd36bf0b3f4d04e1662beead57b3d1dac2019c25b352bdf3ecf6f0bc743",
+    "bin/dimer-live": "d393efb5299edd4114d4d4878c0e968789ca64d49f4c9ba4b5b0a4109dcdd01f",
+    "bin/switchyard-live": "ab7b12209404ec5f990e5d2fcce470c65154a803f4f15003c61a465ccf1a3c88",
+    "bin/matchbook-live": "d69aba528dd0d61a5b6813f5b67445eae62269fc7e782a2a104724ab1bf9d35c"
+  },
+  "summary": [
+    [
+      "bin/dimer-live",
+      "bin/gallery-quay-base",
+      12,
+      3,
+      4,
+      -0.018504416204833635,
+      0.0,
+      -0.14976450061104885,
+      0.01591897678908083
+    ],
+    [
+      "bin/switchyard-live",
+      "bin/gallery-quay-base",
+      12,
+      1,
+      6,
+      -0.011348665394358193,
+      -0.00442623207151982,
+      -0.06979773060411532,
+      0.039426749350230494
+    ],
+    [
+      "bin/switchyard-live",
+      "bin/dimer-live",
+      12,
+      3,
+      4,
+      0.0071557508104754435,
+      0.0,
+      -0.03318585307696509,
+      0.12491628535347132
+    ],
+    [
+      "bin/matchbook-live",
+      "bin/gallery-quay-base",
+      12,
+      3,
+      5,
+      -0.004181044659619104,
+      0.0,
+      -0.03550222915979617,
+      0.034185047628724874
+    ],
+    [
+      "bin/matchbook-live",
+      "bin/dimer-live",
+      12,
+      4,
+      4,
+      0.014323371545214533,
+      0.0,
+      -0.03870932721832787,
+      0.11426227145125267
+    ],
+    [
+      "bin/matchbook-live",
+      "bin/switchyard-live",
+      12,
+      3,
+      5,
+      0.0071676207347390886,
+      0.0,
+      -0.015235911053082418,
+      0.059209409724019224
+    ]
+  ]
+}

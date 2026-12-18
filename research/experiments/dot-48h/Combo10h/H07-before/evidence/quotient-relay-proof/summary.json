@@ -1,0 +1,56 @@
+{
+  "n": 420,
+  "strict_gain_vs_all_pairs": 76,
+  "requires_lower_than_best_original_ab": 40,
+  "witness": {
+    "analysis": {
+      "parentScores": [
+        21.46802832035629,
+        19.088518728977096,
+        25.063627736688236
+      ],
+      "bestDirectPair": 25.398685154839225,
+      "afterAllRelay": 27.331834811356188,
+      "afterAllIncludingDirect": 27.331834811356188,
+      "onlyHighIntermediates": 25.398685154839225,
+      "limited": 27.331834811356188,
+      "bestOnly": 25.063627736688236,
+      "example": [
+        [
+          5,
+          2,
+          3,
+          8,
+          4,
+          11,
+          7,
+          6,
+          9,
+          10,
+          1
+        ],
+        20.919978048689195
+      ],
+      "proofCPU": "QUOTIENTRELAY calls 1 quotient 1 visit 13 complete 1 pockets 4 relays 4 wins 1 fromLower 1 solo 0 peak 0.08663443 cpu 0.00003300"
+    },
+    "actual": {
+      "valid": true,
+      "score": 27.331834811356188,
+      "cost": 77,
+      "budget": 77,
+      "quality_milli": 819000,
+      "risk_milli": 614
+    },
+    "trace": "QUOTIENTRELAY calls 1 quotient 1 visit 13 complete 1 pockets 2 relays 2 wins 1 fromLower 1 solo 0 peak 0.08663443 cpu 0.00002400",
+    "bestOnly": {
+      "valid": true,
+      "score": 25.063627736688236,
+      "cost": 77,
+      "budget": 77,
+      "quality_milli": 751000,
+      "risk_milli": 592
+    },
+    "bestOnlyTrace": "QUOTIENTRELAY calls 1 quotient 1 visit 13 complete 1 pockets 2 relays 1 wins 0 fromLower 0 solo 0 peak 0.00000000 cpu 0.00002200"
+  },
+  "five_distance_bins_gain": 70
+}

@@ -1,0 +1,11 @@
+{
+  "n": 12,
+  "legal": 12,
+  "exact": 8,
+  "max_cpu": 4.527083,
+  "min_cpu": 4.521530000000006,
+  "source": "src/DependentSwap-submit.cpp",
+  "source_sha256": "ba72c051e42be495cc591598af32e990adc566961b0bcc6e034bdff1e330ef69",
+  "source_bytes": 59850,
+  "source_bytes_crlf": 61044
+}

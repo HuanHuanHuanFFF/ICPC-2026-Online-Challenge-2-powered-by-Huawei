@@ -1,0 +1,63 @@
+{
+  "tiny": {
+    "domains": 218,
+    "words": 27211,
+    "legal": 20511,
+    "gains": 190
+  },
+  "triad": {
+    "old": {
+      "valid": true,
+      "score": 29.667696868664702,
+      "cost": 14805,
+      "budget": 14805,
+      "quality_milli": 7250000,
+      "risk_milli": 0
+    },
+    "target": {
+      "valid": true,
+      "score": 36.787944117144235,
+      "cost": 14805,
+      "budget": 14805,
+      "quality_milli": 8990000,
+      "risk_milli": 0
+    },
+    "best_solo": -0.1595917486728169,
+    "number_solo": 150,
+    "actual": {
+      "0": {
+        "out": {
+          "valid": true,
+          "score": 36.787944117144235,
+          "cost": 14805,
+          "budget": 14805,
+          "quality_milli": 8990000,
+          "risk_milli": 0
+        },
+        "trace": "TROTOR runs 1 tiles 30 opts 180 labels 1050 capped 0 kept 1 expired 0 steps 30 best 0.21511138 paid 0.00003000"
+      },
+      "1": {
+        "out": {
+          "valid": true,
+          "score": 36.787944117144235,
+          "cost": 14805,
+          "budget": 14805,
+          "quality_milli": 8990000,
+          "risk_milli": 0
+        },
+        "trace": "TROTOR runs 1 tiles 30 opts 180 labels 1050 capped 0 kept 1 expired 0 steps 30 best 0.21511138 paid 0.00002800"
+      },
+      "2": {
+        "out": {
+          "valid": true,
+          "score": 36.787944117144235,
+          "cost": 14805,
+          "budget": 14805,
+          "quality_milli": 8990000,
+          "risk_milli": 0
+        },
+        "trace": "TROTOR runs 1 tiles 30 opts 180 labels 1050 capped 0 kept 1 expired 0 steps 30 best 0.21511138 paid 0.00010300"
+      }
+    }
+  }
+}

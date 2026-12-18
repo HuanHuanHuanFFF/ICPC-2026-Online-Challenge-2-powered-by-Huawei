@@ -1,0 +1,180 @@
+{
+  "paired": {
+    "root": {
+      "valid": true,
+      "score": 36.74297840969987,
+      "cost": 59170,
+      "budget": 59170,
+      "quality_milli": 24514000,
+      "risk_milli": 0
+    },
+    "goal": {
+      "valid": true,
+      "score": 36.787944117144235,
+      "cost": 59170,
+      "budget": 59170,
+      "quality_milli": 24544000,
+      "risk_milli": 0
+    },
+    "single": [
+      {
+        "valid": true,
+        "score": 36.62157099960011,
+        "cost": 59170,
+        "budget": 59170,
+        "quality_milli": 24433000,
+        "risk_milli": 0
+      },
+      {
+        "valid": true,
+        "score": 36.62157099960011,
+        "cost": 59170,
+        "budget": 59170,
+        "quality_milli": 24433000,
+        "risk_milli": 0
+      }
+    ],
+    "arms": {
+      "0": {
+        "score": {
+          "valid": true,
+          "score": 36.74297840969987,
+          "cost": 59170,
+          "budget": 59170,
+          "quality_milli": 24514000,
+          "risk_milli": 0
+        },
+        "log": "ARBRELAY raw 0 proposedPair 0 put 0 joined 0 span 0 lost 0 width 0 sinks 0 forks 0 gain 0 cpu 0.00000000"
+      },
+      "1": {
+        "score": {
+          "valid": true,
+          "score": 36.74297840969987,
+          "cost": 59170,
+          "budget": 59170,
+          "quality_milli": 24514000,
+          "risk_milli": 0
+        },
+        "log": "ARBRELAY raw 0 proposedPair 0 put 0 joined 0 span 0 lost 0 width 2 sinks 1 forks 250 gain 0 cpu 0.00221200"
+      },
+      "2": {
+        "score": {
+          "valid": true,
+          "score": 36.74297840969987,
+          "cost": 59170,
+          "budget": 59170,
+          "quality_milli": 24514000,
+          "risk_milli": 0
+        },
+        "log": "ARBRELAY raw 0 proposedPair 0 put 0 joined 0 span 0 lost 0 width 2 sinks 1 forks 250 gain 0 cpu 0.00059800"
+      },
+      "3": {
+        "score": {
+          "valid": true,
+          "score": 36.787944117144235,
+          "cost": 59170,
+          "budget": 59170,
+          "quality_milli": 24544000,
+          "risk_milli": 0
+        },
+        "log": "ARBRELAY raw 2 proposedPair 2 put 1 joined 1 span 112 lost 0 width 3 sinks 1 forks 467 gain 1 cpu 0.00049900"
+      },
+      "4": {
+        "score": {
+          "valid": true,
+          "score": 36.787944117144235,
+          "cost": 59170,
+          "budget": 59170,
+          "quality_milli": 24544000,
+          "risk_milli": 0
+        },
+        "log": "ARBRELAY raw 2 proposedPair 2 put 1 joined 1 span 112 lost 0 width 3 sinks 1 forks 467 gain 1 cpu 0.00040300"
+      }
+    }
+  },
+  "single": {
+    "root": {
+      "valid": true,
+      "score": 36.77431390442947,
+      "cost": 174243,
+      "budget": 174243,
+      "quality_milli": 48564000,
+      "risk_milli": 0
+    },
+    "goal": {
+      "valid": true,
+      "score": 36.787944117144235,
+      "cost": 174243,
+      "budget": 174243,
+      "quality_milli": 48582000,
+      "risk_milli": 0
+    },
+    "single": [
+      {
+        "valid": true,
+        "score": 36.787944117144235,
+        "cost": 174243,
+        "budget": 174243,
+        "quality_milli": 48582000,
+        "risk_milli": 0
+      }
+    ],
+    "arms": {
+      "0": {
+        "score": {
+          "valid": true,
+          "score": 36.77431390442947,
+          "cost": 174243,
+          "budget": 174243,
+          "quality_milli": 48564000,
+          "risk_milli": 0
+        },
+        "log": "ARBRELAY raw 0 proposedPair 0 put 0 joined 0 span 0 lost 0 width 0 sinks 0 forks 0 gain 0 cpu 0.00000000"
+      },
+      "1": {
+        "score": {
+          "valid": true,
+          "score": 36.77431390442947,
+          "cost": 174243,
+          "budget": 174243,
+          "quality_milli": 48564000,
+          "risk_milli": 0
+        },
+        "log": "ARBRELAY raw 0 proposedPair 0 put 0 joined 0 span 0 lost 0 width 0 sinks 0 forks 0 gain 0 cpu 0.00000000"
+      },
+      "2": {
+        "score": {
+          "valid": true,
+          "score": 36.77431390442947,
+          "cost": 174243,
+          "budget": 174243,
+          "quality_milli": 48564000,
+          "risk_milli": 0
+        },
+        "log": "ARBRELAY raw 0 proposedPair 0 put 0 joined 0 span 0 lost 0 width 0 sinks 0 forks 0 gain 0 cpu 0.00000000"
+      },
+      "3": {
+        "score": {
+          "valid": true,
+          "score": 36.787944117144235,
+          "cost": 174243,
+          "budget": 174243,
+          "quality_milli": 48582000,
+          "risk_milli": 0
+        },
+        "log": "ARBRELAY raw 1 proposedPair 0 put 1 joined 0 span 398 lost 0 width 3 sinks 1 forks 882 gain 1 cpu 0.00375700"
+      },
+      "4": {
+        "score": {
+          "valid": true,
+          "score": 36.787944117144235,
+          "cost": 174243,
+          "budget": 174243,
+          "quality_milli": 48582000,
+          "risk_milli": 0
+        },
+        "log": "ARBRELAY raw 1 proposedPair 0 put 1 joined 0 span 398 lost 0 width 3 sinks 1 forks 882 gain 1 cpu 0.00101600"
+      }
+    }
+  }
+}

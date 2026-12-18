@@ -1,0 +1,140 @@
+{
+  "title": "H10 independent prespecified synthetic cases",
+  "seeds": [
+    3134462063,
+    7312331037,
+    9873710363,
+    4082730471,
+    5980183007,
+    7730313819,
+    2500609607,
+    4598971867,
+    1396710289,
+    9710231009,
+    8012041081,
+    6029151139
+  ],
+  "cases": [
+    {
+      "family": "wide-dag",
+      "seed": 3134462063,
+      "n": 358,
+      "path": "inputs/h10-independent/wide-dag-0.in",
+      "sha256": "15eb59658cbe94b5712b7108a821d295f999c01fe44a618959bdddb7a7b8493e",
+      "reference_hash": "63d1c4465842325b4ea2fe824531a984e68373b9d6ef512bdde6e115fac1bdc6",
+      "budget": 8008802346975,
+      "known_feasible_cost": 8008802346975
+    },
+    {
+      "family": "wide-dag",
+      "seed": 7312331037,
+      "n": 363,
+      "path": "inputs/h10-independent/wide-dag-1.in",
+      "sha256": "77bea8de821b7acc0db770ef150404c8b60cf765a89cd48321bcbe05eef8263e",
+      "reference_hash": "164a086212414922a6f28277d0e0783dd69d935d47163a6b855f1dff84969c35",
+      "budget": 8560913217803,
+      "known_feasible_cost": 8543825566670
+    },
+    {
+      "family": "pinned-cross",
+      "seed": 9873710363,
+      "n": 441,
+      "path": "inputs/h10-independent/pinned-cross-0.in",
+      "sha256": "93c635b3c2d86fb8d287b39d34eceb7dd86a7b930f528f8ebe725962786105c6",
+      "reference_hash": "55dcb176deb4108a3c3780adcffc1c25a1c8864c86805e91ac05b80458fed897",
+      "budget": 13376960151653,
+      "known_feasible_cost": 13376960151653
+    },
+    {
+      "family": "pinned-cross",
+      "seed": 4082730471,
+      "n": 446,
+      "path": "inputs/h10-independent/pinned-cross-1.in",
+      "sha256": "58dcbb7f75df0e8ee54d44b58480e2426141e168d33f9e9fb58f9b857d0ec162",
+      "reference_hash": "1cb22c1e18eab4daef3de3bd92f4ab62ae6952378e203b276018d6fd0f2d5abb",
+      "budget": 14005265863912,
+      "known_feasible_cost": 13977311241430
+    },
+    {
+      "family": "fee-twist",
+      "seed": 5980183007,
+      "n": 413,
+      "path": "inputs/h10-independent/fee-twist-0.in",
+      "sha256": "69549a7d8cd67591bdb3ca7b50b6413ac0a20bd49f72f14c6158a500ef2923f0",
+      "reference_hash": "ab28641250854bca178d60c7391da8aadfdd0f13ebd286ecff51ce23cfd33170",
+      "budget": 9148620277713,
+      "known_feasible_cost": 9148620277713
+    },
+    {
+      "family": "fee-twist",
+      "seed": 7730313819,
+      "n": 418,
+      "path": "inputs/h10-independent/fee-twist-1.in",
+      "sha256": "edd31ce111ddacb444d04ef5540bc7d8c46f323fe28414d97572727fc1e4449d",
+      "reference_hash": "a88d06674ac87bc555cd314465fd9865a63d5d14da775671c7c302bbffc06ca5",
+      "budget": 9360563001666,
+      "known_feasible_cost": 9341879243180
+    },
+    {
+      "family": "risk-balance",
+      "seed": 2500609607,
+      "n": 477,
+      "path": "inputs/h10-independent/risk-balance-0.in",
+      "sha256": "93ea6f66b126cd1af0379cc6e12ff2c1f89cebcb10bbf2ca4a0c0e3de675ac15",
+      "reference_hash": "5ab20e7ed0600aaff2b60f16160330b036ac37f1f75bc39f8bc7f8844c931824",
+      "budget": 14348961520088,
+      "known_feasible_cost": 14348961520088
+    },
+    {
+      "family": "risk-balance",
+      "seed": 4598971867,
+      "n": 482,
+      "path": "inputs/h10-independent/risk-balance-1.in",
+      "sha256": "7b8ec496243d7c8cef4816de48f47adc79003f46750762107323dd382050cf94",
+      "reference_hash": "8446bbe5f273acba8657ffbae6c8d2e809a19c1c84ffa899bb6eb8f4a8853054",
+      "budget": 14716256405634,
+      "known_feasible_cost": 14686882640354
+    },
+    {
+      "family": "mixed-tilt",
+      "seed": 1396710289,
+      "n": 486,
+      "path": "inputs/h10-independent/mixed-tilt-0.in",
+      "sha256": "402ee635adf6c81ce492484203b29f3f4b4226db226d7344c1d64819050838ff",
+      "reference_hash": "13386441bf2b119231fbf6cdce21cac8241f0da1ce380f06d6f63a976f36c254",
+      "budget": 12366643531610,
+      "known_feasible_cost": 12366643531610
+    },
+    {
+      "family": "mixed-tilt",
+      "seed": 9710231009,
+      "n": 491,
+      "path": "inputs/h10-independent/mixed-tilt-1.in",
+      "sha256": "5d159e3ab050a6b3e770f202bbf02ba3a36183c00253120c3e06bbeefbc05a2d",
+      "reference_hash": "434ed097757d01cdebe4929df4ec7c55e0174f88438a12d5e80e8f67eb3fb864",
+      "budget": 12360088986807,
+      "known_feasible_cost": 12335418150506
+    },
+    {
+      "family": "narrow-zip",
+      "seed": 8012041081,
+      "n": 396,
+      "path": "inputs/h10-independent/narrow-zip-0.in",
+      "sha256": "8c726dfff5ae6cfa1cba13f468503cf2530ddc9304fcc3886d6f16edd512b6b5",
+      "reference_hash": "fd3f16639bab15358857bad752013511a85657becbee18c60af69fef3c650d4d",
+      "budget": 43331633667,
+      "known_feasible_cost": 43331633655
+    },
+    {
+      "family": "narrow-zip",
+      "seed": 6029151139,
+      "n": 401,
+      "path": "inputs/h10-independent/narrow-zip-1.in",
+      "sha256": "0eb027d0c1d061a012e4902d59f01911c8b1b5e4866b4fc96506d5ba07f10084",
+      "reference_hash": "51b56ed28d0032d2fc1561778762da7b5676d68f86a3e63dff92ed880e3cd631",
+      "budget": 41153034906,
+      "known_feasible_cost": 41153034722
+    }
+  ],
+  "heldout": "Do not use these inputs to select per-case algorithm behavior or to tune test constants."
+}

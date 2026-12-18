@@ -1,0 +1,21 @@
+{
+  "input_count": 6,
+  "phase": 2,
+  "manifest": {
+    "bin/cycleweirflex-release": "ba53c9c6e98f9332f36e6647946c7f905973e56a677ba456dcc1c01b0e369ca5",
+    "bin/nestedsweep-release": "8e3f90510c2da7f39f50a7cd5ead2fcb2afa50d7df2100b38135b6aa6f0c8786"
+  },
+  "summary": [
+    [
+      "bin/nestedsweep-release",
+      "bin/cycleweirflex-release",
+      6,
+      2,
+      2,
+      0.008432944257082298,
+      0.0,
+      -0.05328390279829165,
+      0.13015925746859835
+    ]
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "domains": 120,
+  "products": 25920,
+  "legal_products": 5145,
+  "honestly_improved": 48,
+  "also_global_in_given_docks": 116,
+  "joint_only": {
+    "n": 36,
+    "docks": 3,
+    "single_count": 10,
+    "base": {
+      "valid": true,
+      "score": 24.282540036599162,
+      "cost": 702,
+      "budget": 702,
+      "quality_milli": 2334000,
+      "risk_milli": 0
+    },
+    "joint": {
+      "valid": true,
+      "score": 25.156461785988334,
+      "cost": 702,
+      "budget": 702,
+      "quality_milli": 2418000,
+      "risk_milli": 0
+    },
+    "fixed": [
+      1,
+      0,
+      8,
+      7,
+      3,
+      1
+    ],
+    "blind": [
+      1,
+      9,
+      51,
+      42,
+      3,
+      1
+    ]
+  },
+  "scope": "all true physical products checked; heuristic joint generation; exact scope result only for the separately enumerated two-lane witness"
+}

@@ -1,0 +1,44 @@
+{
+  "tiny": {
+    "domains": 160,
+    "orders": 44786,
+    "valid": 811,
+    "improved": 46
+  },
+  "long_gaps": {
+    "root": {
+      "valid": true,
+      "score": 34.05509670491885,
+      "cost": 25331,
+      "budget": 25331,
+      "quality_milli": 13558000,
+      "risk_milli": 0
+    },
+    "target": {
+      "valid": true,
+      "score": 36.787944117144235,
+      "cost": 25331,
+      "budget": 25331,
+      "quality_milli": 14646000,
+      "risk_milli": 0
+    },
+    "predeclared_scope": {
+      "valid": true,
+      "score": 36.787944117144235,
+      "cost": 25331,
+      "budget": 25331,
+      "quality_milli": 14646000,
+      "risk_milli": 0
+    },
+    "predeclared_trace": "ISLAND scopes 1 complete 1 states 510 arcs 9225 dominate 5172 capped 0 best 1 gain 0.0771905 time 0.00106400",
+    "automatic": {
+      "valid": true,
+      "score": 36.787944117144235,
+      "cost": 25331,
+      "budget": 25331,
+      "quality_milli": 14646000,
+      "risk_milli": 0
+    },
+    "automatic_trace": "ISLAND scopes 4 complete 4 states 1528 arcs 25634 dominate 13925 capped 0 best 4 gain 0.0771905 time 0.00129400"
+  }
+}

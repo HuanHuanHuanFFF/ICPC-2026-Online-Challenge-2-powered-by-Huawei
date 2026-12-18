@@ -1,0 +1,34 @@
+[
+  {
+    "case": "inputs/in-spec-exact/open.in",
+    "n": 183,
+    "B": 1325278505751,
+    "total_edges": 0,
+    "in_sha256": "e66c8afbf4cc9c05286435c7a225ceaf8c402b704476ba18523e04b3413ebb7d",
+    "cert": "positive p, unconstrained adjacent interchange minimized by nondecreasing O/p; that order permitted by every DAG arc and window, and its true cost equals B"
+  },
+  {
+    "case": "inputs/in-spec-exact/narrowdag.in",
+    "n": 391,
+    "B": 5030563024851,
+    "total_edges": 3300,
+    "in_sha256": "4172e85e6bd7d638e1b3f2478834d3b0d1dd9c03042360374a89f90240b25415",
+    "cert": "positive p, unconstrained adjacent interchange minimized by nondecreasing O/p; that order permitted by every DAG arc and window, and its true cost equals B"
+  },
+  {
+    "case": "inputs/in-spec-exact/ties.in",
+    "n": 479,
+    "B": 3311429975,
+    "total_edges": 3300,
+    "in_sha256": "e633ba42011b1c215e34c1de4427b29705c315c4c768723afb8a6ed61854f126",
+    "cert": "positive p, unconstrained adjacent interchange minimized by nondecreasing O/p; that order permitted by every DAG arc and window, and its true cost equals B"
+  },
+  {
+    "case": "inputs/in-spec-exact/uniformarea.in",
+    "n": 500,
+    "B": 6533107212870,
+    "total_edges": 0,
+    "in_sha256": "1a1093b827a0dd3a50baefdbd2f794b8d71ec21ff999fa48ca31ad2ec9c3160e",
+    "cert": "positive p, unconstrained adjacent interchange minimized by nondecreasing O/p; that order permitted by every DAG arc and window, and its true cost equals B"
+  }
+]

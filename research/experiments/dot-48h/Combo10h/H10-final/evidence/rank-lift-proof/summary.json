@@ -1,0 +1,78 @@
+{
+  "small_requested": 270,
+  "narrowing_possible": 270,
+  "physical_permutations": 1776276,
+  "budget_words_preserved": 364,
+  "interval_improvements": 1055,
+  "wide": [
+    {
+      "kind": "one-adjacent-cross",
+      "input_sha256": "21df154f934265e9330b38725693ec93d6669d070eb9640cf52c76220c6adb7a",
+      "n": 499,
+      "original_width": 499,
+      "final_width": 3,
+      "budget": 20833750,
+      "actual": 20833750,
+      "certified": true,
+      "all_cuts_mutable": true,
+      "trace": [
+        "RANKEQUIV",
+        "1",
+        "1",
+        "0",
+        "499",
+        "3",
+        "20833749",
+        "1",
+        "5",
+        "0.00804700"
+      ]
+    },
+    {
+      "kind": "equal-ratio-bands",
+      "input_sha256": "806cbae37b65fbe5804083db31876fe596eda362f554700a8ed3a4aa71b6999f",
+      "n": 480,
+      "original_width": 480,
+      "final_width": 4,
+      "budget": 410836087,
+      "actual": 410836080,
+      "certified": true,
+      "all_cuts_mutable": false,
+      "trace": [
+        "RANKEQUIV",
+        "1",
+        "1",
+        "0",
+        "480",
+        "4",
+        "410836080",
+        "7",
+        "12",
+        "0.00756900"
+      ]
+    },
+    {
+      "kind": "singleton-regions",
+      "input_sha256": "fb0bf11e077ea4c2a07b05fdc114c67aeace4f4aee9878b2fe9f7e1c6e5e6561",
+      "n": 497,
+      "original_width": 497,
+      "final_width": 1,
+      "budget": 20584746,
+      "actual": 20584746,
+      "certified": true,
+      "all_cuts_mutable": false,
+      "trace": [
+        "RANKEQUIV",
+        "1",
+        "1",
+        "1",
+        "497",
+        "1",
+        "20584746",
+        "0",
+        "0",
+        "0.00039800"
+      ]
+    }
+  ]
+}

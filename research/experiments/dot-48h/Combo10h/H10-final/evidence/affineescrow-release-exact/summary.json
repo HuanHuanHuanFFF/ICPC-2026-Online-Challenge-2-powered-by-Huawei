@@ -1,0 +1,11 @@
+{
+  "n": 8,
+  "legal": 8,
+  "exact": 4,
+  "max_cpu": 4.524882,
+  "min_cpu": 4.522187,
+  "source": "src/AffineEscrow-submit.cpp",
+  "source_sha256": "b11c806690b999635ad9e4d0d13a082a418d5c5e45f4b172fdb23aa2cbee3570",
+  "source_bytes": 62001,
+  "source_bytes_crlf": 62235
+}

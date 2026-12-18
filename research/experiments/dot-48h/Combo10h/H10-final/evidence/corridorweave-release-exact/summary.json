@@ -1,0 +1,11 @@
+{
+  "n": 12,
+  "legal": 12,
+  "exact": 8,
+  "max_cpu": 4.551486000000001,
+  "min_cpu": 4.521298000000005,
+  "source": "src/CorridorWeave-submit.cpp",
+  "source_sha256": "02f76d912bdf2839688d3462b6fedb924c5c4bbb26dbc347b04ba3ca5e52180b",
+  "source_bytes": 62994,
+  "source_bytes_crlf": 63211
+}

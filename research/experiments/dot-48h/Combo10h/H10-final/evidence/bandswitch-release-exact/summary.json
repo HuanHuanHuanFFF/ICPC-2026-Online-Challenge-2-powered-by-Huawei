@@ -1,0 +1,11 @@
+{
+  "n": 12,
+  "legal": 12,
+  "exact": 8,
+  "max_cpu": 4.526552,
+  "min_cpu": 4.521428999999998,
+  "source": "src/BandSwitch-submit.cpp",
+  "source_sha256": "c2e3ea8ec56338a82d63d38b2bfaa225dd4bde0680eaf436465238732e471793",
+  "source_bytes": 60909,
+  "source_bytes_crlf": 61090
+}

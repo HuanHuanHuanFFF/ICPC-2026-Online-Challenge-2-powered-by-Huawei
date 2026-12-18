@@ -1,0 +1,11 @@
+{
+  "n": 8,
+  "legal": 8,
+  "exact": 4,
+  "max_cpu": 4.526698999999999,
+  "min_cpu": 4.522361999999999,
+  "source": "src/ForcedProjection-submit.cpp",
+  "source_sha256": "b7843e2ca908e7d593bde3b6b2c1e2652698cb0ebbead75d4963d60afc8c3543",
+  "source_bytes": 63777,
+  "source_bytes_crlf": 64016
+}

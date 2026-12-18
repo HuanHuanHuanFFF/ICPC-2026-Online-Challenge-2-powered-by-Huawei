@@ -1,0 +1,11 @@
+{
+  "n": 8,
+  "legal": 8,
+  "exact": 4,
+  "max_cpu": 4.525899000000001,
+  "min_cpu": 4.521406000000002,
+  "source": "src/SignaturePlane-submit.cpp",
+  "source_sha256": "d6468878375171fbed2f9c81dcb2e2774e0c01de06abd90c89834c7b8e0b152f",
+  "source_bytes": 62290,
+  "source_bytes_crlf": 62523
+}

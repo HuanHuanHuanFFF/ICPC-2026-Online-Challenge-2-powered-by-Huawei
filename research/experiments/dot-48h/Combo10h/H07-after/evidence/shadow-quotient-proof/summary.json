@@ -1,0 +1,36 @@
+{
+  "small": {
+    "cases": 470,
+    "profiles": 2466,
+    "valid": 523,
+    "donor_invalid": 470,
+    "invalid_donor_but_useful": 34
+  },
+  "blind": {
+    "old": {
+      "valid": true,
+      "score": 32.4175363560275,
+      "cost": 5150,
+      "budget": 5150,
+      "quality_milli": 8812000,
+      "risk_milli": 0
+    },
+    "actual": {
+      "valid": true,
+      "score": 36.787944117144235,
+      "cost": 5150,
+      "budget": 5150,
+      "quality_milli": 10000000,
+      "risk_milli": 0
+    },
+    "target": {
+      "valid": true,
+      "score": 36.787944117144235,
+      "cost": 5150,
+      "budget": 5150,
+      "quality_milli": 10000000,
+      "risk_milli": 0
+    },
+    "trace": "SHADOW calls 1 seen 12 individuallyLegal 4 individuallyBad 8 donors 4 over 0 badGeometry 0 take 1 reused 1 peak 0.12647066 cpu 0.00012700\nSHADOWEXACT groups 16 full 4 profiles 36 natural 1"
+  }
+}

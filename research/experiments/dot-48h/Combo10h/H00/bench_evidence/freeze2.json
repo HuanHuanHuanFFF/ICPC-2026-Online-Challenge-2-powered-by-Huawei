@@ -1,0 +1,258 @@
+[
+  {
+    "file": "choicefork-0.in",
+    "sha256": "c90888b7ce4a9d92b4c9f866774b50eafb655acb56dd5a3340f334f8c27e2863",
+    "seed": 83002987,
+    "group": "holdout2",
+    "family": "choicefork",
+    "n": 241
+  },
+  {
+    "file": "choicefork-1.in",
+    "sha256": "aa9e7dee0ec44b445eff278c10c4b4d6fc07fa9fc031a9d3b84f3e07a695b16c",
+    "seed": 83003544,
+    "group": "holdout2",
+    "family": "choicefork",
+    "n": 299
+  },
+  {
+    "file": "choicefork-2.in",
+    "sha256": "091437946d9852118b72287ceb9bb36e0b363df7f88d5d62f6e6c87257431786",
+    "seed": 83004101,
+    "group": "holdout2",
+    "family": "choicefork",
+    "n": 351
+  },
+  {
+    "file": "choicefork-3.in",
+    "sha256": "b46358f5817aca9d09e5222d9ff632102ebe031656ef5e415dd9864e22bc8019",
+    "seed": 83004658,
+    "group": "holdout2",
+    "family": "choicefork",
+    "n": 386
+  },
+  {
+    "file": "choicefork-4.in",
+    "sha256": "ee32edb556c4eb0996d885c1e32b256a388f1451409396ca44e0df5dacdb7687",
+    "seed": 83005215,
+    "group": "holdout2",
+    "family": "choicefork",
+    "n": 421
+  },
+  {
+    "file": "choicefork-5.in",
+    "sha256": "0a2ab13c998b722c6e6ac0d5b68e912c8a8a7f39686ab08f1172835ed0d1bd74",
+    "seed": 83005772,
+    "group": "holdout2",
+    "family": "choicefork",
+    "n": 460
+  },
+  {
+    "file": "choicefork-6.in",
+    "sha256": "6be61b6e1e86f093bb9d7e6999168a11dce5e47f9d9ecaf577ac3f5ccd0ad68e",
+    "seed": 83006329,
+    "group": "holdout2",
+    "family": "choicefork",
+    "n": 487
+  },
+  {
+    "file": "choicefork-7.in",
+    "sha256": "497751a680fc760cc79fb7f40e7a47ce1ea18f245ba41911b84daf9368a0ac9a",
+    "seed": 83006886,
+    "group": "holdout2",
+    "family": "choicefork",
+    "n": 500
+  },
+  {
+    "file": "turnlocked-0.in",
+    "sha256": "ea5bf3cb40a15876e09e18486be0f4d043eec1bd5cafc522676d4b43b3a3501c",
+    "seed": 83007798,
+    "group": "holdout2",
+    "family": "turnlocked",
+    "n": 241
+  },
+  {
+    "file": "turnlocked-1.in",
+    "sha256": "ae9f0b9bfa7fb45c4778bb5a8b60d7856cdd91e3071c4fb45bcea76b332b4c9c",
+    "seed": 83008355,
+    "group": "holdout2",
+    "family": "turnlocked",
+    "n": 299
+  },
+  {
+    "file": "turnlocked-2.in",
+    "sha256": "6c00ae348a0e725b3824093f19729768b9cb9703a2fbcd8bad5e333df5f97664",
+    "seed": 83008912,
+    "group": "holdout2",
+    "family": "turnlocked",
+    "n": 351
+  },
+  {
+    "file": "turnlocked-3.in",
+    "sha256": "97dbd509a1637b5d623487661054bfd1fdeb90cde03903e0b40df2166ec0bf2a",
+    "seed": 83009469,
+    "group": "holdout2",
+    "family": "turnlocked",
+    "n": 386
+  },
+  {
+    "file": "turnlocked-4.in",
+    "sha256": "0ef3ceff8cfdd72f02ddbc9ae65ce88e6733b31db51922a8e99650a92d4790de",
+    "seed": 83010026,
+    "group": "holdout2",
+    "family": "turnlocked",
+    "n": 421
+  },
+  {
+    "file": "turnlocked-5.in",
+    "sha256": "ce15c2ae7d0416ede0244cef24a327cce82358ab47a7efdd891faf60adf46f92",
+    "seed": 83010583,
+    "group": "holdout2",
+    "family": "turnlocked",
+    "n": 460
+  },
+  {
+    "file": "turnlocked-6.in",
+    "sha256": "50203d0eaf23c470819c86eb449595a330abb011759bd97f955b8f4773d833b7",
+    "seed": 83011140,
+    "group": "holdout2",
+    "family": "turnlocked",
+    "n": 487
+  },
+  {
+    "file": "turnlocked-7.in",
+    "sha256": "d0b20e1e0310b1c7f98a3cc9dba72faa336f35ad353f9bd934717b13a579c95b",
+    "seed": 83011697,
+    "group": "holdout2",
+    "family": "turnlocked",
+    "n": 500
+  },
+  {
+    "file": "twinfront-0.in",
+    "sha256": "a0fb0705d52ad8a281f1104be8a91e6c3b7fe2a0976c076e667f3fc1a719917d",
+    "seed": 83012609,
+    "group": "holdout2",
+    "family": "twinfront",
+    "n": 241
+  },
+  {
+    "file": "twinfront-1.in",
+    "sha256": "d05ae11133ff97d42872deee04be22ad0e1e2ba036d4b03129d45246867ed405",
+    "seed": 83013166,
+    "group": "holdout2",
+    "family": "twinfront",
+    "n": 299
+  },
+  {
+    "file": "twinfront-2.in",
+    "sha256": "c8741eaebfc9b9289db80f9c1aa1896cad310387787ed63a987a7edf9f817166",
+    "seed": 83013723,
+    "group": "holdout2",
+    "family": "twinfront",
+    "n": 351
+  },
+  {
+    "file": "twinfront-3.in",
+    "sha256": "f553d35fd0bbd70f26927253d55ed7cd81f889c203c9d254855be15c5dc88c87",
+    "seed": 83014280,
+    "group": "holdout2",
+    "family": "twinfront",
+    "n": 386
+  },
+  {
+    "file": "twinfront-4.in",
+    "sha256": "edf262869323745b52bd7f3b407122e916349db91a1b1f5a8fb49151ecee1213",
+    "seed": 83014837,
+    "group": "holdout2",
+    "family": "twinfront",
+    "n": 421
+  },
+  {
+    "file": "twinfront-5.in",
+    "sha256": "87a483d25778f550316cafd98711c1dd9ed0bb9221cf342cf775ae3854aa4e79",
+    "seed": 83015394,
+    "group": "holdout2",
+    "family": "twinfront",
+    "n": 460
+  },
+  {
+    "file": "twinfront-6.in",
+    "sha256": "25b549c39519681244061502a12d53af9c9cc7edfe788e939d70579fde2e5fd5",
+    "seed": 83015951,
+    "group": "holdout2",
+    "family": "twinfront",
+    "n": 487
+  },
+  {
+    "file": "twinfront-7.in",
+    "sha256": "4f92964874439866a4386af787728036ec75335adf95926a3df9d91dd5d1314a",
+    "seed": 83016508,
+    "group": "holdout2",
+    "family": "twinfront",
+    "n": 500
+  },
+  {
+    "file": "phaseescape-0.in",
+    "sha256": "56f1ba49e435c76e31d9eb4a75065d731c6038f6b2069ea17f7bb40172b8df63",
+    "seed": 83017420,
+    "group": "holdout2",
+    "family": "phaseescape",
+    "n": 241
+  },
+  {
+    "file": "phaseescape-1.in",
+    "sha256": "3d37816e72fab319fc0a8180beec2d2a70e0fda73209bd2aa0aaf2c72b59ac0a",
+    "seed": 83017977,
+    "group": "holdout2",
+    "family": "phaseescape",
+    "n": 299
+  },
+  {
+    "file": "phaseescape-2.in",
+    "sha256": "44aa33bc45c1637dd9327af0268db4162ce8b2336173d7d336744418c822c988",
+    "seed": 83018534,
+    "group": "holdout2",
+    "family": "phaseescape",
+    "n": 351
+  },
+  {
+    "file": "phaseescape-3.in",
+    "sha256": "a789c8edd9ceaad2278251067d4c668b77ff2ac8df9b6ffa51ff1c7782ee7e68",
+    "seed": 83019091,
+    "group": "holdout2",
+    "family": "phaseescape",
+    "n": 386
+  },
+  {
+    "file": "phaseescape-4.in",
+    "sha256": "8071c89b7cb4bed8f9970a5f943fefed6fa94bc6d89d9c188175501999622070",
+    "seed": 83019648,
+    "group": "holdout2",
+    "family": "phaseescape",
+    "n": 421
+  },
+  {
+    "file": "phaseescape-5.in",
+    "sha256": "906a075306d73fd7d2cf4727cb4d374bcbf00c9d32f56a6a29bc9b22d8536d4b",
+    "seed": 83020205,
+    "group": "holdout2",
+    "family": "phaseescape",
+    "n": 460
+  },
+  {
+    "file": "phaseescape-6.in",
+    "sha256": "09659a01c965d4eac73fa2e9d88e652c8aacf990a2a1919fc3f552bd280a7763",
+    "seed": 83020762,
+    "group": "holdout2",
+    "family": "phaseescape",
+    "n": 487
+  },
+  {
+    "file": "phaseescape-7.in",
+    "sha256": "d3b1f67aa055c135f2892f1c8f292ed8a6f4f0c3e23feffdf1f89a1c5bddcd31",
+    "seed": 83021319,
+    "group": "holdout2",
+    "family": "phaseescape",
+    "n": 500
+  }
+]

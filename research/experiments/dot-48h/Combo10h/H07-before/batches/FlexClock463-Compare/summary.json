@@ -1,0 +1,21 @@
+{
+  "input_count": 12,
+  "phase": 1,
+  "manifest": {
+    "bin/cycleweirflex-release": "ba53c9c6e98f9332f36e6647946c7f905973e56a677ba456dcc1c01b0e369ca5",
+    "bin/flexclock463-release": "210e5419a7fb2c5b782eba7fc04b438eac28ec0dfa0a9fdffa35b00e30b31882"
+  },
+  "summary": [
+    [
+      "bin/flexclock463-release",
+      "bin/cycleweirflex-release",
+      12,
+      2,
+      4,
+      -0.015034134436425836,
+      0.0,
+      -0.1517684943513231,
+      0.09628055005008207
+    ]
+  ]
+}

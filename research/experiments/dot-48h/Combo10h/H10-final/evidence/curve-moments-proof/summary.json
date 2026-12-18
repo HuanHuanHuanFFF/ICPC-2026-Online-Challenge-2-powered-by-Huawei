@@ -1,0 +1,53 @@
+{
+  "algebra_checks": 16000,
+  "n": 60,
+  "positions": [
+    13,
+    14,
+    43,
+    44
+  ],
+  "cut": 30,
+  "original_moments": [
+    [
+      18000,
+      10800
+    ],
+    [
+      19200,
+      25200
+    ]
+  ],
+  "changed_moments": [
+    [
+      25200,
+      18000
+    ],
+    [
+      12000,
+      18000
+    ]
+  ],
+  "cross_fee": 453600000,
+  "full_fee": 843463200,
+  "baseline": {
+    "valid": true,
+    "score": 36.10152183624125,
+    "cost": 843463200,
+    "budget": 843463200,
+    "quality_milli": 6732000,
+    "risk_milli": 0
+  },
+  "target": {
+    "valid": true,
+    "score": 36.787944117144235,
+    "cost": 843463200,
+    "budget": 843463200,
+    "quality_milli": 6860000,
+    "risk_milli": 0
+  },
+  "near_only": "MOMENTCASE 0 6 0 0 0",
+  "curve": "CURVECASE 1 6 1 1 7200 7200",
+  "true_optimal_in_given_four_slots": true,
+  "scope": "cross fee level-set equality does not imply equal full cost in general; this witness uses deliberate cancellation of within-region deltas"
+}

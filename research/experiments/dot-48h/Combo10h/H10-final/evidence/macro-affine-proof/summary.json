@@ -1,0 +1,40 @@
+{
+  "domains": 192,
+  "affine_exact": 128,
+  "nonaffine": 64,
+  "profiles": 32086,
+  "legal_profiles": 227,
+  "wide": {
+    "n": 46,
+    "blocks": 9,
+    "length": 3,
+    "moved": 27,
+    "Cmin": 52944016664,
+    "original": {
+      "valid": true,
+      "score": 35.91397000624151,
+      "cost": 52944016664,
+      "budget": 52944020444,
+      "quality_milli": 4438000,
+      "risk_milli": 0
+    },
+    "goal": {
+      "valid": true,
+      "score": 36.787944117144235,
+      "cost": 52944020444,
+      "budget": 52944020444,
+      "quality_milli": 4546000,
+      "risk_milli": 0
+    },
+    "delta": 0.8739741109027221,
+    "blind": [
+      0,
+      0,
+      8,
+      8,
+      27
+    ],
+    "certified_nonlinear_in_given_blocks": true
+  },
+  "scope": "equal-length, disjoint nonadjacent macro sites retaining their internal task order, no dependency across selected macro task sets"
+}

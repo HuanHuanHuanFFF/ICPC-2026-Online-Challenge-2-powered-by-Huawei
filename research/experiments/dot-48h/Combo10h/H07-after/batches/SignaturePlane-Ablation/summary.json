@@ -1,0 +1,44 @@
+{
+  "input_count": 6,
+  "phase": 2,
+  "manifest": {
+    "bin/cycleweirflex-release": "ba53c9c6e98f9332f36e6647946c7f905973e56a677ba456dcc1c01b0e369ca5",
+    "bin/signature-live-single": "ad886945428a790bc942b707d717453da00fdb4408219abf83da3f633ed1804a",
+    "bin/signature-live": "d8266241ec7dcfa3ccec4487f590be4f432858927146b28575863b73294cec3e"
+  },
+  "summary": [
+    [
+      "bin/signature-live-single",
+      "bin/cycleweirflex-release",
+      6,
+      0,
+      4,
+      -0.023958882690293965,
+      -0.014472197853626412,
+      -0.07568985924705629,
+      0.0
+    ],
+    [
+      "bin/signature-live",
+      "bin/cycleweirflex-release",
+      6,
+      0,
+      4,
+      -0.04106385634775892,
+      -0.01912397779790176,
+      -0.1800077352024232,
+      0.0
+    ],
+    [
+      "bin/signature-live",
+      "bin/signature-live-single",
+      6,
+      1,
+      3,
+      -0.017104973657464956,
+      -0.0015672405139142143,
+      -0.1043178759553669,
+      0.012249434160064965
+    ]
+  ]
+}

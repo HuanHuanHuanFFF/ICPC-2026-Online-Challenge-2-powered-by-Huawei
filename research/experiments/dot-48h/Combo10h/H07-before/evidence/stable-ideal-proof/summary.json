@@ -1,0 +1,134 @@
+[
+  {
+    "n": 4,
+    "cut": 2,
+    "old": {
+      "valid": true,
+      "score": 0.8470908184868738,
+      "cost": 19,
+      "budget": 19,
+      "quality_milli": 7000,
+      "risk_milli": 0
+    },
+    "target": {
+      "valid": true,
+      "score": 36.787944117144235,
+      "cost": 19,
+      "budget": 19,
+      "quality_milli": 304000,
+      "risk_milli": 0
+    },
+    "exhausted": 24,
+    "feasible": 4,
+    "arms": [
+      {
+        "arm": 0,
+        "result": {
+          "valid": true,
+          "score": 0.8470908184868738,
+          "cost": 19,
+          "budget": 19,
+          "quality_milli": 7000,
+          "risk_milli": 0
+        },
+        "trace": "STABLEIDEAL tries 0 pairs 0 priced 0 evaluated 0 decoded 0 new 0 hardSaved 0 accepted 0 lift 0.00000000 paid 0.00000000\nSTABLE preselected 2 decoded 0"
+      },
+      {
+        "arm": 1,
+        "result": {
+          "valid": true,
+          "score": 36.787944117144235,
+          "cost": 19,
+          "budget": 19,
+          "quality_milli": 304000,
+          "risk_milli": 0
+        },
+        "trace": "STABLEIDEAL tries 1 pairs 1 priced 1 evaluated 1 decoded 1 new 1 hardSaved 0 accepted 0 lift 0.00000000 paid 0.00003600\nSTABLE preselected 2 decoded 1"
+      },
+      {
+        "arm": 2,
+        "result": {
+          "valid": true,
+          "score": 36.787944117144235,
+          "cost": 19,
+          "budget": 19,
+          "quality_milli": 304000,
+          "risk_milli": 0
+        },
+        "trace": "STABLEIDEAL tries 1 pairs 1 priced 1 evaluated 1 decoded 1 new 1 hardSaved 0 accepted 0 lift 0.00000000 paid 0.00003500\nSTABLE preselected 2 decoded 1"
+      }
+    ]
+  },
+  {
+    "n": 160,
+    "cut": 86,
+    "old": {
+      "valid": true,
+      "score": 35.654069127232255,
+      "cost": 463,
+      "budget": 463,
+      "quality_milli": 15565000,
+      "risk_milli": 0
+    },
+    "target": {
+      "valid": true,
+      "score": 36.787944117144235,
+      "cost": 463,
+      "budget": 463,
+      "quality_milli": 16060000,
+      "risk_milli": 0
+    },
+    "exhausted": 24,
+    "feasible": 4,
+    "arms": [
+      {
+        "arm": 0,
+        "result": {
+          "valid": true,
+          "score": 35.654069127232255,
+          "cost": 463,
+          "budget": 463,
+          "quality_milli": 15565000,
+          "risk_milli": 0
+        },
+        "trace": "STABLEIDEAL tries 0 pairs 0 priced 0 evaluated 0 decoded 0 new 0 hardSaved 0 accepted 0 lift 0.00000000 paid 0.00000000\nSTABLE preselected 86 decoded 0"
+      },
+      {
+        "arm": 1,
+        "result": {
+          "valid": true,
+          "score": 36.787944117144235,
+          "cost": 463,
+          "budget": 463,
+          "quality_milli": 16060000,
+          "risk_milli": 0
+        },
+        "trace": "STABLEIDEAL tries 1 pairs 1 priced 1 evaluated 1 decoded 1 new 1 hardSaved 0 accepted 0 lift 0.00000000 paid 0.00010300\nSTABLE preselected 86 decoded 1"
+      },
+      {
+        "arm": 2,
+        "result": {
+          "valid": true,
+          "score": 36.787944117144235,
+          "cost": 463,
+          "budget": 463,
+          "quality_milli": 16060000,
+          "risk_milli": 0
+        },
+        "trace": "STABLEIDEAL tries 1 pairs 1 priced 1 evaluated 1 decoded 1 new 1 hardSaved 0 accepted 0 lift 0.00000000 paid 0.00010200\nSTABLE preselected 86 decoded 1"
+      },
+      {
+        "arm": "blind",
+        "result": {
+          "valid": true,
+          "score": 36.787944117144235,
+          "cost": 463,
+          "budget": 463,
+          "quality_milli": 16060000,
+          "risk_milli": 0
+        },
+        "trace": "STABLEBLIND 1 86 88 1 1 1"
+      }
+    ]
+  }
+]

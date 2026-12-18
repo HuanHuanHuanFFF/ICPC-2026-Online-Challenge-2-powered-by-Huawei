@@ -1,0 +1,41 @@
+{
+  "domains": 280,
+  "physical_permutations": 2833752,
+  "legal_windows_and_DAG": 20961,
+  "within_budget": 299,
+  "packed_domains": 142,
+  "with_multiple_packing_terms": 78,
+  "new_gated_arcs": 1165,
+  "max_pack": 888,
+  "deterministic_example": {
+    "n": 7,
+    "base": 2257,
+    "compulsory": 242,
+    "packed": 38,
+    "residual": 43,
+    "triangles": 2,
+    "found": true,
+    "absolute_min": 2560,
+    "sha256": "4f8b6f281cc90257163efe9c372e8216848ba5743fc88affcc53b25928ebdbd6"
+  },
+  "wide": [
+    {
+      "n": 81,
+      "base": 2335338,
+      "compulsory": 378,
+      "packed": 189,
+      "true_min": 2335905,
+      "exact_finite_domain": 134217728,
+      "sha256": "a2209fa5698dca273477ecc617a388548fd07753d91ada3e22de786ba9873a3a"
+    },
+    {
+      "n": 498,
+      "base": 570799051,
+      "compulsory": 2324,
+      "packed": 1162,
+      "true_min": 570802537,
+      "exact_finite_domain": 93536104789177786765035829293842113257979682750464,
+      "sha256": "80dd6fd3748c18d7af1855b4349e84d58bc30ff7fdc161a82a0ccac46bc62308"
+    }
+  ]
+}

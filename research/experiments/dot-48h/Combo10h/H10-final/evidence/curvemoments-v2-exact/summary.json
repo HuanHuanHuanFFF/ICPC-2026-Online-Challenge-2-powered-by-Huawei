@@ -1,0 +1,11 @@
+{
+  "n": 12,
+  "legal": 12,
+  "exact": 8,
+  "max_cpu": 4.531208000000001,
+  "min_cpu": 4.521002999999999,
+  "source": "src/CurveMomentsV2-submit.cpp",
+  "source_sha256": "98eda64af4cdb8b56303dd04339f99f782b0b06c54ec47ad4929dff10288d20b",
+  "source_bytes": 59940,
+  "source_bytes_crlf": 60165
+}

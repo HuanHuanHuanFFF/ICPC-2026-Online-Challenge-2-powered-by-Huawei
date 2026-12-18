@@ -1,0 +1,11 @@
+{
+  "n": 8,
+  "legal": 8,
+  "exact": 4,
+  "max_cpu": 4.526505000000002,
+  "min_cpu": 4.521616,
+  "source": "src/AffineLease-submit.cpp",
+  "source_sha256": "45d00424f70632bdee73725eaffbb148865da3b2c0bc7cb2e125c488f3dbd5cb",
+  "source_bytes": 60074,
+  "source_bytes_crlf": 60298
+}

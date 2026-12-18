@@ -1,0 +1,28 @@
+{
+  "n": 160,
+  "exchanged": 20,
+  "root": {
+    "valid": true,
+    "score": 35.654069127232255,
+    "cost": 13040,
+    "budget": 13040,
+    "quality_milli": 15565000,
+    "risk_milli": 0
+  },
+  "passive": {
+    "valid": false,
+    "score": 0.0,
+    "reason": "position window",
+    "item": 25,
+    "position": 5
+  },
+  "actual": {
+    "valid": true,
+    "score": 36.787944117144235,
+    "cost": 13040,
+    "budget": 13040,
+    "quality_milli": 16060000,
+    "risk_milli": 0
+  },
+  "trace": "IDEALINTERLEAVE attempts 1 decoded 1 dp 3052 geometry 1 candidates 16 feasible 1 timecut 0 discord 0 cpu 0.00014900"
+}
