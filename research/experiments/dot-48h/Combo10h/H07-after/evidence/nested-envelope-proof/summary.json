@@ -1,0 +1,44 @@
+{
+  "small": {
+    "has_upper": 208,
+    "certificate": 175,
+    "cases": 236,
+    "profiles": 68540,
+    "legal": 7568,
+    "had_feasible": 208,
+    "also_best_nonlinear": 204
+  },
+  "wide": {
+    "n": 160,
+    "old": {
+      "valid": true,
+      "score": 35.42729412924986,
+      "cost": 13040,
+      "budget": 13040,
+      "quality_milli": 15466000,
+      "risk_milli": 0
+    },
+    "expected": {
+      "valid": true,
+      "score": 36.787944117144235,
+      "cost": 13040,
+      "budget": 13040,
+      "quality_milli": 16060000,
+      "risk_milli": 0
+    },
+    "records": [
+      {
+        "mode": "provided",
+        "result": {
+          "valid": true,
+          "score": 36.787944117144235,
+          "cost": 13040,
+          "budget": 13040,
+          "quality_milli": 16060000,
+          "risk_milli": 0
+        },
+        "trace": "NESTBOUND cuts 1 certificates 1 gains 0 over 0 stopped 0 lastGap 0.000000000010\nNESTSELECT 1 46 106"
+      }
+    ]
+  }
+}

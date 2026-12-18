@@ -1,0 +1,44 @@
+{
+  "input_count": 6,
+  "phase": 2,
+  "manifest": {
+    "bin/signature-live": "d8266241ec7dcfa3ccec4487f590be4f432858927146b28575863b73294cec3e",
+    "bin/prefixsalvage-hold": "892eaee2dd767f14cd6b5464b5076bf29976af2c4b08d2b1c72aca4056d0103d",
+    "bin/prefixsalvage-live": "1acc97bc402b6b366b0a7a83a15edee668107a7d756078835795502bd149ce3a"
+  },
+  "summary": [
+    [
+      "bin/prefixsalvage-hold",
+      "bin/signature-live",
+      6,
+      0,
+      4,
+      -0.017547413105537164,
+      -0.008674206325370193,
+      -0.06222931242664487,
+      0.0
+    ],
+    [
+      "bin/prefixsalvage-live",
+      "bin/signature-live",
+      6,
+      0,
+      4,
+      -0.017624842206659014,
+      -0.0177301216398682,
+      -0.04059081019674693,
+      0.0
+    ],
+    [
+      "bin/prefixsalvage-live",
+      "bin/prefixsalvage-hold",
+      6,
+      2,
+      2,
+      -7.742910112185086e-05,
+      0.0,
+      -0.022476950994352762,
+      0.021638502229897938
+    ]
+  ]
+}

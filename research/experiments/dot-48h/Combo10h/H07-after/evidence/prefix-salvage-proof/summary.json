@@ -1,0 +1,37 @@
+{
+  "cases": 440,
+  "profiles": 4259,
+  "nontrivial_improvements": 268,
+  "legal_splice_despite_overbudget_donor": 31,
+  "overbudget_donor_and_strict_gain": 8,
+  "wide": {
+    "n": 116,
+    "anchor": 23,
+    "original": {
+      "valid": true,
+      "score": 34.593208814700965,
+      "cost": 6902,
+      "budget": 6902,
+      "quality_milli": 10923000,
+      "risk_milli": 0
+    },
+    "donor": {
+      "valid": true,
+      "score": 30.830805439083946,
+      "cost": 6902,
+      "budget": 6902,
+      "quality_milli": 9735000,
+      "risk_milli": 0
+    },
+    "salvaged": {
+      "valid": true,
+      "score": 36.787944117144235,
+      "cost": 6902,
+      "budget": 6902,
+      "quality_milli": 11616000,
+      "risk_milli": 0
+    },
+    "evaluated": 1554
+  },
+  "scope": "one fixed receiver and one fixed, geometrically valid donor; all two equal-set cut words only; no performance claim"
+}

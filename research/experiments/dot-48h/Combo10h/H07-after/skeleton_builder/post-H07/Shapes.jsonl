@@ -1,0 +1,24 @@
+{"case": "choicefork-4", "profile": 0, "prior": true, "lift": false}
+{"case": "choicefork-4", "profile": 1, "prior": true, "lift": false}
+{"case": "turnlocked-3", "profile": 0, "prior": true, "lift": false}
+{"case": "turnlocked-3", "profile": 1, "prior": true, "lift": true, "delta": 0.016065411879651492, "moved": 3, "maxshift": 26, "far": 0}
+{"case": "phaseescape-5", "profile": 0, "prior": true, "lift": true, "delta": 0.01930193455535445, "moved": 3, "maxshift": 24, "far": 0}
+{"case": "phaseescape-5", "profile": 1, "prior": true, "lift": true, "delta": 0.018411330672268633, "moved": 4, "maxshift": 45, "far": 0}
+{"case": "switchchains-0", "profile": 0, "prior": true, "lift": false}
+{"case": "switchchains-0", "profile": 1, "prior": true, "lift": false}
+{"case": "riskdirection-4", "profile": 0, "prior": true, "lift": true, "delta": 0.040629441304183445, "moved": 6, "maxshift": 97, "far": 2}
+{"case": "riskdirection-4", "profile": 1, "prior": true, "lift": true, "delta": 0.07332405305659861, "moved": 7, "maxshift": 73, "far": 2}
+{"case": "exactbudget-2", "profile": 0, "prior": true, "lift": true, "delta": 0.003666357663231423, "moved": 3, "maxshift": 5, "far": 0}
+{"case": "exactbudget-2", "profile": 1, "prior": true, "lift": false}
+{"case": "leftpin-4", "profile": 0, "prior": true, "lift": false}
+{"case": "leftpin-4", "profile": 1, "prior": true, "lift": false}
+{"case": "rightpin-4", "profile": 0, "prior": true, "lift": true, "delta": 0.11071546771660579, "moved": 7, "maxshift": 129, "far": 2}
+{"case": "rightpin-4", "profile": 1, "prior": true, "lift": true, "delta": 0.04762929497003654, "moved": 7, "maxshift": 102, "far": 2}
+{"case": "switchchains-5", "profile": 0, "prior": true, "lift": false}
+{"case": "switchchains-5", "profile": 1, "prior": true, "lift": false}
+{"case": "jointbridge-3", "profile": 0, "prior": true, "lift": true, "delta": 0.02631786487985366, "moved": 3, "maxshift": 22, "far": 0}
+{"case": "jointbridge-3", "profile": 1, "prior": true, "lift": false}
+{"case": "skewfee-5", "profile": 0, "prior": true, "lift": false}
+{"case": "skewfee-5", "profile": 1, "prior": true, "lift": false}
+{"case": "riskdirection-5", "profile": 0, "prior": true, "lift": true, "delta": 0.10994011618007349, "moved": 3, "maxshift": 45, "far": 0}
+{"case": "riskdirection-5", "profile": 1, "prior": true, "lift": true, "delta": 0.014314846662923486, "moved": 5, "maxshift": 44, "far": 0}

@@ -1,0 +1,73 @@
+{
+  "input_graphs": 6,
+  "archived_parents": 48,
+  "same_pairs": 42,
+  "outputs": 168,
+  "condition": "one paid 4.52s run each; strongest in archive vs each other archived parent, compared also to final incumbent",
+  "limits": "not universal paired-parent sufficiency or causal terminal gains; no teacher, future target or hidden data in generator",
+  "decoders": {
+    "cut": {
+      "cases": 42,
+      "valid": 42,
+      "beats_stronger": 2,
+      "beats_late": 0,
+      "margins": [
+        0.0165521627,
+        0.0045651843
+      ],
+      "gaps_from_late": [
+        -0.0132072017,
+        -0.0251941801
+      ],
+      "scope": "up to six affine projections, selected by true budget and score"
+    },
+    "front": {
+      "cases": 42,
+      "valid": 42,
+      "beats_stronger": 2,
+      "beats_late": 0,
+      "margins": [
+        0.0165521627,
+        0.0045651843
+      ],
+      "gaps_from_late": [
+        -0.0132072017,
+        -0.0251941801
+      ],
+      "scope": "uncapped true-cost C/G/R frontier if completed",
+      "exact": 42
+    },
+    "gauge": {
+      "cases": 42,
+      "valid": 42,
+      "beats_stronger": 2,
+      "beats_late": 0,
+      "margins": [
+        0.0081596915,
+        0.0045651843
+      ],
+      "gaps_from_late": [
+        -0.0215996729,
+        -0.0251941801
+      ],
+      "scope": "one affine projection at cost multiplier 3, conditioning depth at most 8",
+      "covered_affine": 42
+    },
+    "quotient": {
+      "cases": 42,
+      "valid": 42,
+      "beats_stronger": 2,
+      "beats_late": 0,
+      "margins": [
+        0.0165521627,
+        0.0045651843
+      ],
+      "gaps_from_late": [
+        -0.0132072017,
+        -0.0251941801
+      ],
+      "scope": "exact binary solver capped at 21 components",
+      "full": 38
+    }
+  }
+}

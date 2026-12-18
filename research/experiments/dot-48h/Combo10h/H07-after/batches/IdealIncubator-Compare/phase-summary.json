@@ -1,0 +1,32 @@
+{
+  "clone": {
+    "total": 12,
+    "legal": 12,
+    "entered": 12.0,
+    "started_below_parked_root": 0.0,
+    "beat_parked_root_during_phase": 8.0,
+    "different_prefix_at_n_over_2_from_parked": 5.0,
+    "phase_cpu_median": 0.901497,
+    "mean_initial_log_score_gap": 0.0
+  },
+  "global": {
+    "total": 12,
+    "legal": 12,
+    "entered": 12.0,
+    "started_below_parked_root": 12.0,
+    "beat_parked_root_during_phase": 10.0,
+    "different_prefix_at_n_over_2_from_parked": 7.0,
+    "phase_cpu_median": 0.8997580000000001,
+    "mean_initial_log_score_gap": -0.4118904291666667
+  },
+  "live": {
+    "total": 12,
+    "legal": 12,
+    "entered": 12.0,
+    "started_below_parked_root": 12.0,
+    "beat_parked_root_during_phase": 9.0,
+    "different_prefix_at_n_over_2_from_parked": 6.0,
+    "phase_cpu_median": 0.901377,
+    "mean_initial_log_score_gap": -0.41137208583333335
+  }
+}
