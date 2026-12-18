@@ -1,0 +1,188 @@
+{
+  "graphs": 10,
+  "rotating_repeats_each": 7,
+  "disclaimer": "Same frozen six named prior-only tickets per graph and all output hashes. Includes each backend base build+fee original prework and candidate scalar/fee. Shared process time not official wall time or paid end.",
+  "data": [
+    {
+      "i": 0,
+      "name": "wide-dag-0.in",
+      "states": 27348,
+      "arcs": 64873,
+      "costs": [
+        0.074681,
+        0.017447,
+        0.01067
+      ],
+      "warm_speedup": 4.280449360921648,
+      "sparse_speedup": 6.999156513589503,
+      "tickets": 6,
+      "real_paid": 6
+    },
+    {
+      "i": 1,
+      "name": "wide-dag-1.in",
+      "states": 22112,
+      "arcs": 49275,
+      "costs": [
+        0.07624,
+        0.013644,
+        0.008044
+      ],
+      "warm_speedup": 5.587804163002052,
+      "sparse_speedup": 9.477871705619094,
+      "tickets": 6,
+      "real_paid": 6
+    },
+    {
+      "i": 2,
+      "name": "pinned-cross-0.in",
+      "states": 123298,
+      "arcs": 270168,
+      "costs": [
+        0.161709,
+        0.061836,
+        0.055852
+      ],
+      "warm_speedup": 2.615127110421114,
+      "sparse_speedup": 2.8953126119028862,
+      "tickets": 6,
+      "real_paid": 3
+    },
+    {
+      "i": 3,
+      "name": "pinned-cross-1.in",
+      "states": 184311,
+      "arcs": 414295,
+      "costs": [
+        0.182164,
+        0.083801,
+        0.08365
+      ],
+      "warm_speedup": 2.1737688094414147,
+      "sparse_speedup": 2.1776927674835624,
+      "tickets": 6,
+      "real_paid": 4
+    },
+    {
+      "i": 4,
+      "name": "fee-twist-0.in",
+      "states": 143824,
+      "arcs": 393676,
+      "costs": [
+        0.141419,
+        0.060784,
+        0.054519
+      ],
+      "warm_speedup": 2.3265826533298237,
+      "sparse_speedup": 2.5939397274344724,
+      "tickets": 6,
+      "real_paid": 6
+    },
+    {
+      "i": 5,
+      "name": "fee-twist-1.in",
+      "states": 28483,
+      "arcs": 66257,
+      "costs": [
+        0.102934,
+        0.02212,
+        0.011159
+      ],
+      "warm_speedup": 4.653435804701627,
+      "sparse_speedup": 9.224303252979658,
+      "tickets": 6,
+      "real_paid": 6
+    },
+    {
+      "i": 6,
+      "name": "risk-balance-0.in",
+      "states": 27343,
+      "arcs": 58093,
+      "costs": [
+        0.131246,
+        0.025544,
+        0.01196
+      ],
+      "warm_speedup": 5.138036329470717,
+      "sparse_speedup": 10.973745819397994,
+      "tickets": 6,
+      "real_paid": 5
+    },
+    {
+      "i": 7,
+      "name": "risk-balance-1.in",
+      "states": 30629,
+      "arcs": 76010,
+      "costs": [
+        0.139389,
+        0.02799,
+        0.012974
+      ],
+      "warm_speedup": 4.9799571275455525,
+      "sparse_speedup": 10.743718205642054,
+      "tickets": 6,
+      "real_paid": 5
+    },
+    {
+      "i": 8,
+      "name": "mixed-tilt-0.in",
+      "states": 131397,
+      "arcs": 354307,
+      "costs": [
+        0.163644,
+        0.041444,
+        0.033934
+      ],
+      "warm_speedup": 3.9485570890840656,
+      "sparse_speedup": 4.822419991748689,
+      "tickets": 6,
+      "real_paid": 5
+    },
+    {
+      "i": 9,
+      "name": "mixed-tilt-1.in",
+      "states": 88466,
+      "arcs": 248842,
+      "costs": [
+        0.159891,
+        0.045653,
+        0.033721
+      ],
+      "warm_speedup": 3.502310910564476,
+      "sparse_speedup": 4.741585362237181,
+      "tickets": 6,
+      "real_paid": 6
+    }
+  ],
+  "common_arms": [
+    "cold_path_rebuild",
+    "warm_exact_delete",
+    "sparse_no_dense_chart"
+  ],
+  "mean_cpu": [
+    0.1333317,
+    0.0400263,
+    0.0316483
+  ],
+  "median_cpu": [
+    0.140404,
+    0.034717,
+    0.0233475
+  ],
+  "geomean_speedups": [
+    3.7297049783458607,
+    5.5348265616526975
+  ],
+  "range_speedups": [
+    [
+      2.1737688094414147,
+      5.587804163002052
+    ],
+    [
+      2.1776927674835624,
+      10.973745819397994
+    ]
+  ],
+  "exact_total_original_states": 807211,
+  "exact_total_original_arcs": 1995796
+}

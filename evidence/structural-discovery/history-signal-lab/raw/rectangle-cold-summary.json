@@ -1,0 +1,70 @@
+{
+  "meet_join": {
+    "n": 270,
+    "legal": 270,
+    "modes": [
+      {
+        "mode": "0",
+        "count": 45,
+        "max_delta": 0.01131714756230195,
+        "strictly_beats": 12,
+        "graphs": 10,
+        "min_delta": 0.0
+      },
+      {
+        "mode": "1",
+        "count": 45,
+        "max_delta": 0.01131714756230195,
+        "strictly_beats": 12,
+        "graphs": 10,
+        "min_delta": 0.0
+      },
+      {
+        "mode": "2",
+        "count": 45,
+        "max_delta": 0.01131714756230195,
+        "strictly_beats": 12,
+        "graphs": 10,
+        "min_delta": 0.0
+      },
+      {
+        "mode": "3",
+        "count": 135,
+        "max_delta": -0.003135949614268441,
+        "strictly_beats": 0,
+        "graphs": 10,
+        "min_delta": -0.08383013323109623
+      }
+    ]
+  },
+  "single_donor_annex": {
+    "n": 240,
+    "legal": 35,
+    "modes": [
+      {
+        "mode": "0",
+        "count": 17,
+        "max_delta": -0.02642705112727839,
+        "strictly_beats": 0,
+        "graphs": 8,
+        "min_delta": -0.71098739742893
+      },
+      {
+        "mode": "1",
+        "count": 16,
+        "max_delta": -0.03904327138525332,
+        "strictly_beats": 0,
+        "graphs": 5,
+        "min_delta": -0.5423239022623534
+      },
+      {
+        "mode": "2",
+        "count": 2,
+        "max_delta": -0.05656483430058756,
+        "strictly_beats": 0,
+        "graphs": 1,
+        "min_delta": -0.05656483430058756
+      }
+    ]
+  }
+}

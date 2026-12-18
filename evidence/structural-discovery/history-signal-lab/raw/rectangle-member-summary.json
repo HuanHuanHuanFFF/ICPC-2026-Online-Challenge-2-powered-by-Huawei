@@ -1,0 +1,168 @@
+{
+  "rows": 333,
+  "distinct_roots": 10,
+  "num_tickets": 91,
+  "modes": {
+    "0": {
+      "total": 91,
+      "geometry": 70,
+      "legal": 70,
+      "completed": 91,
+      "top": -0.022091087453006253,
+      "all_different_graphs": 10,
+      "true_new_novel": 205,
+      "u_median": 1.0,
+      "cpu": 3.651648351648511e-05
+    },
+    "1": {
+      "total": 31,
+      "geometry": 13,
+      "legal": 13,
+      "completed": 31,
+      "top": -0.10848190465316776,
+      "all_different_graphs": 6,
+      "true_new_novel": 73,
+      "u_median": 4,
+      "cpu": 3.2483870967736816e-05
+    },
+    "2": {
+      "total": 31,
+      "geometry": 25,
+      "legal": 25,
+      "completed": 31,
+      "top": -1.62785451341869,
+      "all_different_graphs": 8,
+      "true_new_novel": 2950,
+      "u_median": 64,
+      "cpu": 0.0008611290322580721
+    },
+    "3": {
+      "total": 60,
+      "geometry": 52,
+      "legal": 52,
+      "completed": 7,
+      "top": -0.011010983559181398,
+      "all_different_graphs": 10,
+      "true_new_novel": 168,
+      "u_median": 3.0,
+      "cpu": 0.02926618333333333
+    },
+    "4": {
+      "total": 60,
+      "geometry": 0,
+      "legal": 0,
+      "completed": 60,
+      "top": null,
+      "all_different_graphs": 0,
+      "true_new_novel": 0,
+      "u_median": null,
+      "cpu": 0.01794616666666667
+    },
+    "5": {
+      "total": 60,
+      "geometry": 54,
+      "legal": 54,
+      "completed": 6,
+      "top": -0.011878543650908568,
+      "all_different_graphs": 10,
+      "true_new_novel": 176,
+      "u_median": 2.0,
+      "cpu": 0.020762533333333333
+    }
+  },
+  "paid_native_not_done": true,
+  "main_vs_endpoint": {
+    "n": 52,
+    "mean": 0.02334534930751886,
+    "wins": 40,
+    "tie": 8,
+    "lo": -0.21663235417729965,
+    "hi": 0.12431516332817694
+  },
+  "main_vs_naive": {
+    "n": 50,
+    "mean": 0.03134782173193486,
+    "wins": 44,
+    "tie": 4,
+    "lo": -0.21483957686128008,
+    "hi": 0.11836987729816428
+  },
+  "required_counts": {
+    "2": 22,
+    "3": 25,
+    "1": 13
+  },
+  "true_legal_candidates_by_required_counts": {
+    "2": 18,
+    "3": 24,
+    "1": 10
+  },
+  "future_scope_audit": {
+    "n": 10,
+    "unchanged": 7,
+    "improved": 3,
+    "improved_outside_consensus": 3,
+    "raw": [
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        2,
+        1,
+        0,
+        0
+      ],
+      [
+        3,
+        1,
+        0,
+        0
+      ],
+      [
+        4,
+        -1,
+        275,
+        0.00859646086624366
+      ],
+      [
+        5,
+        1,
+        0,
+        0
+      ],
+      [
+        6,
+        1,
+        0,
+        0
+      ],
+      [
+        7,
+        1,
+        0,
+        0
+      ],
+      [
+        8,
+        -1,
+        483,
+        0.005794148656164566
+      ],
+      [
+        9,
+        -1,
+        485,
+        0.02192206095885041
+      ]
+    ]
+  }
+}

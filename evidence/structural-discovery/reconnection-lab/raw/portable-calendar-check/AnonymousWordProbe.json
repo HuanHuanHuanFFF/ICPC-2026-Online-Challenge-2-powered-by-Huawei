@@ -1,0 +1,20 @@
+{
+  "cpu": 0.19608,
+  "peakKiB": 10416,
+  "returncode": 0,
+  "wall": 0.5974407199973939,
+  "shaInput": "1a20b13483468438bf35766c84ee19db85dca9ea66f54966eb589b7e58c29a56",
+  "shaBin": "3148cb788d2eb5a6cff240844acda46861acb7944bcebcc2f4365e7971f24d59",
+  "arguments": [],
+  "outSHA": "b3d1145bb982658483fbb6b6637c9403cf10d0414a80fb2c77d130e7971238ef",
+  "all_outputs": [
+    {
+      "valid": true,
+      "score": 32.9923625812484,
+      "cost": 100128250,
+      "budget": 100128250,
+      "quality_milli": 45200000,
+      "risk_milli": 0
+    }
+  ]
+}

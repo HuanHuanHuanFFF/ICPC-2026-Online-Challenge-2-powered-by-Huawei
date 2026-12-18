@@ -1,0 +1,81 @@
+{
+  "rows": 260,
+  "same_request_pairs": 52,
+  "modes": {
+    "0": {
+      "n": 52,
+      "legal": 52,
+      "improve_born": 0,
+      "improve_born_outside": 0,
+      "outside": 0,
+      "max_delta": -0.011010983559181398,
+      "wins_root": 0,
+      "mean_gain_from_low": 0.0
+    },
+    "1": {
+      "n": 52,
+      "legal": 52,
+      "improve_born": 1,
+      "improve_born_outside": 1,
+      "outside": 1,
+      "max_delta": -0.011010983559181398,
+      "wins_root": 0,
+      "mean_gain_from_low": 0.0006148574285604378
+    },
+    "2": {
+      "n": 52,
+      "legal": 52,
+      "improve_born": 4,
+      "improve_born_outside": 4,
+      "outside": 10,
+      "max_delta": -0.011878543650908568,
+      "wins_root": 0,
+      "mean_gain_from_low": -0.023254505898520413
+    },
+    "3": {
+      "n": 52,
+      "legal": 52,
+      "improve_born": 0,
+      "improve_born_outside": 0,
+      "outside": 0,
+      "max_delta": -0.011010983559181398,
+      "wins_root": 0,
+      "mean_gain_from_low": 0.0
+    },
+    "4": {
+      "n": 52,
+      "legal": 52,
+      "improve_born": 1,
+      "improve_born_outside": 1,
+      "outside": 1,
+      "max_delta": -0.011010983559181398,
+      "wins_root": 0,
+      "mean_gain_from_low": 0.0006148574285604378
+    }
+  },
+  "regraft_vs_more_donor": {
+    "n": 52,
+    "mean": 0.0006148574285604378,
+    "wins": 1,
+    "ties": 51,
+    "worst": 0.0,
+    "best": 0.03197258628514277
+  },
+  "regraft_vs_endpoint_regraft": {
+    "n": 52,
+    "mean": 0.023869363327080853,
+    "wins": 40,
+    "ties": 8,
+    "worst": -0.21663235417729965,
+    "best": 0.12431516332817694
+  },
+  "third_vs_second": {
+    "n": 52,
+    "mean": 0.0,
+    "wins": 0,
+    "ties": 52,
+    "worst": 0.0,
+    "best": 0.0
+  },
+  "comparison_is_cold_and_same_named_request": true
+}
