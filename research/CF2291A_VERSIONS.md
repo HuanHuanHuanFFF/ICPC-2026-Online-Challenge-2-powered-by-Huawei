@@ -193,6 +193,15 @@
 |[V204](solvers/CF2291A-Offline-ThresholdQuay-Codex-V204.cpp)|Offline|ThresholdQuay|Codex|—|
 |[V205](solvers/CF2291A-Offline-TwinQuay-Codex-V205.cpp)|Offline|TwinQuay|Codex|—|
 |[V206](solvers/CF2291A-Offline-LatticeQuay-Codex-V206.cpp)|Offline|LatticeQuay|Codex|—|
+|[V207](solvers/CF2291A-Offline-HallQuay-Codex-V207.cpp)|Offline|HallQuay|Codex|—|
+|[V208](solvers/CF2291A-Offline-PortCurrent-Codex-V208.cpp)|Offline|PortCurrent|Codex|—|
+|[V209](solvers/CF2291A-Offline-PrefixCurrent-Codex-V209.cpp)|Offline|PrefixCurrent|Codex|—|
+|[V210](solvers/CF2291A-Offline-CalendarCurrent-Codex-V210.cpp)|Offline|CalendarCurrent|Codex|—|
+|[V211](solvers/CF2291A-Offline-FactorCurrent-Codex-V211.cpp)|Offline|FactorCurrent|Codex|—|
+|[V213](solvers/CF2291A-Offline-RefitCurrent-Codex-V213.cpp)|Offline|RefitCurrent|Codex|—|
+|[V213.1](solvers/CF2291A-Offline-RefitClock-Codex-V213.1.cpp)|Offline|RefitClock|Codex|—|
+|[V214](solvers/CF2291A-Offline-LinkCurrent-Codex-V214.cpp)|Offline|LinkCurrent|Codex|—|
+|[V215](solvers/CF2291A-Offline-LatchCurrent-Codex-V215.cpp)|Offline|LatchCurrent|Codex|—|
 
 ## 四路研究 · V23 至 V61
 

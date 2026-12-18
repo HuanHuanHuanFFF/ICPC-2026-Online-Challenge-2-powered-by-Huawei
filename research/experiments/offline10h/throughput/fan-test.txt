@@ -1,0 +1,28 @@
+max 2 2 1 1
+max 2 3 2 2
+max 2 4 4 4
+max 2 5 6 6
+max 2 6 9 9
+max 2 7 12 12
+max 2 8 16 16
+max 2 9 20 20
+max 2 10 25 25
+max 2 11 30 30
+max 2 12 36 36
+max 2 13 42 42
+max 2 14 49 49
+max 3 3 4 4
+max 3 4 7 7
+max 3 5 12 12
+max 3 6 17 17
+max 3 7 24 24
+max 3 8 31 31
+max 3 9 40 40
+max 3 10 49 49
+max 4 4 10 10
+max 4 5 16 16
+max 4 6 25 25
+max 4 7 34 34
+max 4 8 46 46
+words 208620 spans 8450316 triples 31719634 perms 1386990 legal 68993 windowChecks 5354962
+costRows 3876788 costTrials 42766755

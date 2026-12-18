@@ -4,6 +4,8 @@
 
 ## 从这里继续
 
+2026-12-17 本机 10 小时离线研究见[最终复盘](research/experiments/offline10h/H10.md)、[给 dot 的候选和实测](research/experiments/offline10h/TO_DOT.md)、[52.573 秒突破的四种组合](research/experiments/offline10h/wait52.html)与[复现入口](research/experiments/offline10h/REPRODUCE.md)。私有研究分支为 `local/cf2291a-offline-research`。
+
 2026-12-16 的本地研究、云端快照和未实交候选见[离线研究状态](research/experiments/offline5h/STATUS.md)。下文保留 R17 截面的线上记录。
 
 截至 2026-12-15 第 17 轮结束，初测峰值为 [V166](research/solvers/CF2291A-KDA-FlameRepairValue-AstraC-V166.cpp) [实交 402246421](https://codeforces.com/contest/2291/submission/402246421)，**910.740**。最后正分为 [V166.3](research/solvers/CF2291A-Fusion-FanIn-Codex-V166.3.cpp) [实交 402281833](https://codeforces.com/contest/2291/submission/402281833)，**910.608**。终测尚无结果。下一轮提交前重新核对线上状态。

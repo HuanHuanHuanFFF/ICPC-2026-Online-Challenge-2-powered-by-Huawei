@@ -1,0 +1,2 @@
+case,n,m,k,paths,states,cuts,complete,upper,one_bound,single_gap,replay_nodes,solver_nodes,seconds,cpu,peak_ws,sha256
+new42x8-pins,457,330,8,1211025059462220,84736,86,1,12483668828225,12482290662479,1378165746,80,240875,1.658,1.703125,149078016,c2414cdf78a6d7a8ba50d702c232d06f5c8f7a2b05077693e471df198a4fe74c

@@ -1,0 +1,15 @@
+cmd,sha,out,err,excerpt,pid,start,os_lifetime,stop,wall,cpu,peak_ws,exit
+archive_frontier_audit.py --n 500 --case edge,4846622255a87d83292e28258566145e225f193f4c9db453f8936d47ef2aa51d,94215c5177ba546480b426651a8f3404ec1953888467954437a5209bb8ae748b,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,"{'cut': 3, 'rows': 4, 'columns': 8, 'accepted': 11, 'cover': 3}
+{'cut': 497, 'rows': 16, 'columns': 4, 'accepted': 45, 'cover': 3}
+{'n': 500, 'r': 497, 'archive_cost': 5153818, 'B': 5194068, 'spurious_cost': 5194078, 'joined': 7}",46508,2026-12-17T01:04:15.907+00:00,0.1123286,2026-12-17T01:04:16.017+00:00,0.1149093999993056,0.09375,19132416,0
+archive_seven_audit.py --n 500 --r 497,e1f30081e69c466dafb177ed940bba59bc20f37ba21f7846bf361f11284a673a,45851c620e647326a641fc28d0d5bf33da40b4472695e1d6ea377eb5e2ba7663,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,"{'cut': 3, 'heads': 4, 'tails': 12, 'accepted': 25, 'local': 3}
+{'cut': 497, 'heads': 12, 'tails': 4, 'accepted': 25, 'local': 3}
+{'n': 500, 'r': 497, 'structural': 480, 'in_language': 246, 'P': 22617981, 'B': 22629833, 'wrong_join_cost': 22629853, 'minimum_on_two_cuts': 7}",23192,2026-12-17T01:04:16.075+00:00,0.2661945,2026-12-17T01:04:16.339+00:00,0.2687061000033282,0.21875,19173376,0
+archive_seven_audit.py --n 500 --r 4,e1f30081e69c466dafb177ed940bba59bc20f37ba21f7846bf361f11284a673a,54342d6c9f2d2ad7147fc47a3210d2c383c8e8264c0150a07f91e035b9a7fe8d,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,"{'cut': 3, 'heads': 4, 'tails': 12, 'accepted': 25, 'local': 3}
+{'cut': 4, 'heads': 12, 'tails': 4, 'accepted': 25, 'local': 3}
+{'n': 500, 'r': 4, 'structural': 480, 'in_language': 242, 'P': 123870, 'B': 123890, 'wrong_join_cost': 123910, 'minimum_on_two_cuts': 7}",36248,2026-12-17T01:04:16.399+00:00,0.1748517,2026-12-17T01:04:16.572+00:00,0.1774147999822162,0.171875,18956288,0
+archive_rank_audit.py --q 5,5e4eb3a60dc6b13c7c10711117d9fa7cddf6d8d25803cbf30122e0a43fff92ec,f22e237b0e9a8e13adc4d44b9a979a9701a42a7dacbb1e7355e65200e6790d28,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,"{'N': 6529, 'U': 17265, 'row_shift_sum': 8384}
+{'q': 5, 'n': 384, 'r': 192, 'B': 2435551, 'C_donor': 2435520, 'cut_words': 36864, 'accepted': 5740, 'nfa': 32, 'GF2_rank': 112, 'unambiguous': 112, 'deterministic': 112}",42132,2026-12-17T01:04:16.633+00:00,2.429308,2026-12-17T01:04:19.060+00:00,2.431978899985552,2.390625,19779584,0
+archive_sharp_audit.py --s 491,f2355c4c2f65aabef33ff564aadd202f96bd407c60796a072a91bf2e589ad1d4,c8a3276291699e2f7b3e7ca73e02d164ae6eb6be1dc93b5b236df01846cbcdc3,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,"{'cut': 5, 'past': 12, 'future': 8, 'incidence': 96, 'accepted': 37, 'local': 5}
+{'cut': 497, 'past': 24, 'future': 4, 'incidence': 96, 'accepted': 37, 'local': 3}
+{'n': 500, 'r': 495, 'budget': 34429880, 'archive_fee': 34417716, 'joint_minimum': 9, 'false_join_excess': 4}",32044,2026-12-17T01:04:19.118+00:00,0.1661607,2026-12-17T01:04:19.283+00:00,0.16840960003901273,0.15625,19218432,0
