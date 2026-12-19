@@ -1,0 +1,53 @@
+{
+  "GaleBarge": {
+    "actual_input_source_sha": "1f530676f841925e1b7d2f4e32ca1070b8981ae4b12101cf8dc2fe3106e30de3",
+    "path": "solvers/submitted/402677798-GaleBarge.cpp",
+    "receipt": {
+      "id": "402677798",
+      "memory_kb": "54704",
+      "name": "GaleBarge",
+      "observed_utc": "2026-12-18T09:53:35Z",
+      "points": "911.967",
+      "sha256": "1f530676f841925e1b7d2f4e32ca1070b8981ae4b12101cf8dc2fe3106e30de3",
+      "time_ms": "4500",
+      "verdict": "PARTIAL"
+    },
+    "status": "source-keyed in both local archived receipt tables; not claimed independent observations"
+  },
+  "SprayLive": {
+    "catalog_row_status": "unverified-on-CF",
+    "local_source": "solvers/search-dynamics/SprayLive-57e57c49.cpp",
+    "note": "Neither a filename, an exact Git/source fingerprint alone, nor score correspondence proves a submission source identity.",
+    "receipt_in_checked_tables": false,
+    "recorded_highest": {
+      "cases": 25,
+      "evidence": "private prior overall handoff prose, not a newly fetched verdict",
+      "ms": 4484,
+      "score": 912.021,
+      "submission": "402711035"
+    },
+    "sha256": "57e57c4907f46a109b696a0bb55d507ad53c7594861d2bf982c43d841056f4a7",
+    "source_keyed_to_402711035": false
+  },
+  "catalog_sha": "0b778ed615b4ce8d9fa7922cac1e27ac4109d8c0fd9a05416a4679cbc2db2712",
+  "handoff_sha": "3929e30808cc5da8532e93c1a649de1b8144b34140502a56c2c3e75a65594d9e",
+  "latest_positive": {
+    "global_status": "unknown from these bounded local receipts; may postdate highest, do not identify with it",
+    "latest_in_early_receipt_table_by_submission_id": {
+      "id": "402685696",
+      "memory_kb": "54700",
+      "name": "EveningGale",
+      "observed_utc": "2026-12-18T11:15:16Z",
+      "points": "911.413",
+      "sha256": "cfe81adc39a6df56f588122d8175db5de8b78843eaf6600030112c801d7bf294",
+      "time_ms": "4515",
+      "verdict": "PARTIAL"
+    },
+    "max_id_in_receipt_table": "402686971"
+  },
+  "local_recommendation_basis": "Gale is byte-authenticated baseline if online tie required. A newer source in this workspace is not an official positive until an actual receipt.",
+  "no_CF_site_access": true,
+  "private_evidence_only": true,
+  "receipt_sha": "3402f0d5a68ec7b852a072d1bd12486c27b10b701c9e1cf099a8eb942272dd44",
+  "second_table_sha": "3402f0d5a68ec7b852a072d1bd12486c27b10b701c9e1cf099a8eb942272dd44"
+}

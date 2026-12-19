@@ -1,0 +1,23 @@
+{
+  "src": "solvers/search-dynamics/shoulder-credit/ElasticShoulder.cpp",
+  "sha256": "9237c39ba6d67ff470856d9a313e23f2cd60d756dd301ad01cb37960f2826be3",
+  "lf_bytes": 60667,
+  "crlf_bytes": 61009,
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "target": "x86_64",
+  "flags": [
+    "g++",
+    "-std=gnu++23",
+    "-O2",
+    "-pipe",
+    "-static",
+    "-s",
+    "-DONLINE_JUDGE"
+  ],
+  "build_returncode": 0,
+  "build_wall_seconds": 7.703513050000765,
+  "build_user_seconds": 6.670959,
+  "build_rss_kib": 332764,
+  "stderr": "",
+  "binary_sha256": "95190725e3eb70c9c7111b8af7bdb5038c041986954a5137b2d1270b77669c24"
+}

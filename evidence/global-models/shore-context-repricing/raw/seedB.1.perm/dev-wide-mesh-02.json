@@ -1,0 +1,11 @@
+{
+ "graph": "dev-wide-mesh-02",
+ "parent": "18ce3fedac1290b33afc12a38b705c5f270929f463f66ac1e47397115872ca98",
+ "input": "1d62e3364ec0007712baff875e6bf8bce8cade28092c9fadf2fc199b5c40fd1a",
+ "source": "f54a83442887befd00526d9af8e1f0283198e78ca89ceb571334bbb913d2a2b9",
+ "binary": "7183ec2a6db0037986f46b1dc7f60c7c820f393a1c55bf29d27d089515414721",
+ "rows": 96,
+ "literal_good_winners": 57,
+ "gain": 0.0,
+ "cpu": 0.17111399999999988
+}

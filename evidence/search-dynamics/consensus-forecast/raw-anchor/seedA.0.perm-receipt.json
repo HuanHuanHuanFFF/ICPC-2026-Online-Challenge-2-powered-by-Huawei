@@ -1,0 +1,15 @@
+{
+ "checked_true_outputs": 105,
+ "queries": 390,
+ "graphs": 7,
+ "root_shas": {
+  "dev-wide-mesh-01": "51c04802c9b87fc786f954cec20845649cf1d5d74cd5c025a9c7f70dce6026b4",
+  "dev-chain-braid-01": "ff6945a31f2e846fa5ee04348214a8769d1af9878a5e44728f109ae0f80d9f52",
+  "dev-window-pins-01": "61a653601b586b19155e797e140a739e50b798907f5cc9d06096272982e9cdca",
+  "dev-fee-front-01": "6fbb673afef78ab28fb6e5cb58a949f8827df0bcb08b5c68326464d953991a35",
+  "dev-directed-affinity-01": "0093c7c1a7f1b583041812911fe25a3f1e4b95185e2fbb61cd32bb45a0fcea1a",
+  "dev-risk-coupled-01": "c4a44e1bd41101e96a0b6364e3fe9fe7e12b1d921e98f6d1fa7002887de18c17",
+  "dev-wide-mesh-02": "b3276fc9dc9b203dc1781d76348a3b8a52fa076493db7cabe55191ae0138b2c3"
+ },
+ "source_sha": "c7098372a20b4b969e25efa8d9e080486dcae6c4402368a90e78ab1435d385ad"
+}

@@ -1,0 +1,8 @@
+{
+ "base_sha256": "1f530676f841925e1b7d2f4e32ca1070b8981ae4b12101cf8dc2fe3106e30de3",
+ "binary_sha256": "8f09fd5a798e099195047b2e5340158c0babf7780202b177124aba43d162d29b",
+ "diagnostic_source_sha256": "263abbc55fb191ce53e4a38655144392a739874567b57e32b12392be97afd685",
+ "epsilon": "native 4.52 pseudo-seconds = 4200000 RNG + 24*clock-query work ticks, event counts recorded; actual CPU differs by case",
+ "flags": "-std=gnu++23 -O2 -pipe",
+ "generator_sha256": "6d79d94c92b437d205cd540577b504a0ea9c4795eb877a812cab80bca6260f57"
+}

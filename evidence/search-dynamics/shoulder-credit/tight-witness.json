@@ -1,0 +1,58 @@
+{
+  "seed": 4281640,
+  "root": [
+    9,
+    8,
+    10,
+    7,
+    1,
+    3,
+    5,
+    6,
+    4,
+    11,
+    2
+  ],
+  "root_checked": {
+    "legal": true,
+    "reason": "ok",
+    "score": "21.505852127897134130870343",
+    "C": 651703,
+    "B": 651703,
+    "budget_slack": 0,
+    "G_milli": 487000,
+    "R_milli": 5376,
+    "Q_milli": 254000,
+    "order_sha256": "33a7683cd43b5ebd1e9e6839ab8f88e1257c3fa02f555d6f8f52d6ce5272569f"
+  },
+  "four": {
+    "i": 7,
+    "j": 10,
+    "k": 0,
+    "geometry": 4,
+    "budgeted": 0
+  },
+  "six": {
+    "i": 7,
+    "j": 10,
+    "k": 3,
+    "geometry": 40,
+    "budgeted": 28,
+    "score": 27.953406642534283,
+    "C": 612327,
+    "word": [
+      9,
+      8,
+      5,
+      2,
+      1,
+      3,
+      6,
+      11,
+      4,
+      7,
+      10
+    ]
+  },
+  "convention": "All jobs and slots 1-based in this witness."
+}

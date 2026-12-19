@@ -1,0 +1,22 @@
+{
+ "graph": "dev-chain-braid-01",
+ "root_sha": "64c1719e894a97f6bf8ce24372b5034c01cc053072420780d02caa4e1934b1b8",
+ "root_score": "30.281137158112591814105618",
+ "input_sha256": "56772a198e930db90b4ceece255fcd8bdd75add1772b651d509f16be4f07f66f",
+ "source_sha": "9d7d9664003936a4da3b07a602a88f2f0fb9fd01007821b15a33e8c4b45a0452",
+ "binary_sha": "f974a87e6bc3934ff59e67dc5021bf2e2de788379a524e6d1a6f82962dd2a62f",
+ "CPU_seconds": 0.6468280000000002,
+ "wall_seconds": 0.6479934019989742,
+ "rows": {
+  "r0": 14118,
+  "r1": 9539,
+  "sets": 26927,
+  "geom": 26576,
+  "uncpos": 0,
+  "affpos": 0,
+  "truewins": 0,
+  "feequeries": 0
+ },
+ "best_true_gain": null,
+ "note": "Offline single-core survey, allowing every absent contact with zero/one minimum outside recruitment; counts domains not base-solver time. A positive tangent is not a true gain. Complete by head, recompute via all_arcs.cpp."
+}

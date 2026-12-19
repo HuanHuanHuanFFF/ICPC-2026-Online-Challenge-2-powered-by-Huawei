@@ -1,0 +1,432 @@
+{
+ "entry_runs": 420,
+ "raw": [
+  {
+   "actual_arcs": 0,
+   "admissible": 0,
+   "directed_pair_brute_bounds": 0,
+   "input_sha256": "ecc0f52d84e77b3bcf301bc3637a05c2ffab33546ed743bab63dc0cd449aa6a1",
+   "legal_orders": 1,
+   "n": 1,
+   "original_orders": 1,
+   "seed": 383822100
+  },
+  {
+   "actual_arcs": 1,
+   "admissible": 1,
+   "directed_pair_brute_bounds": 2,
+   "input_sha256": "3a55f662c5f467cf6d80e9d3e836e2cf810185b60633c775f16e9356e11ea87d",
+   "legal_orders": 1,
+   "n": 2,
+   "original_orders": 2,
+   "seed": 383822101
+  },
+  {
+   "actual_arcs": 5,
+   "admissible": 5,
+   "directed_pair_brute_bounds": 6,
+   "input_sha256": "2715aa7069a8a789d69b87befebd25eaf3958a8f0bf803004cc74c12d2639410",
+   "legal_orders": 3,
+   "n": 3,
+   "original_orders": 6,
+   "seed": 383822102
+  },
+  {
+   "actual_arcs": 3,
+   "admissible": 7,
+   "directed_pair_brute_bounds": 12,
+   "input_sha256": "17237a84f1393558cccd3f0c47b17cf951e53d58358ba8c3645005d2d5d66bc3",
+   "legal_orders": 1,
+   "n": 4,
+   "original_orders": 24,
+   "seed": 383822103
+  },
+  {
+   "actual_arcs": 20,
+   "admissible": 20,
+   "directed_pair_brute_bounds": 20,
+   "input_sha256": "c795b7bbc5a9b828c83b0689d5ff78b75fe53ab49a03cdc754c17fe68e4822c1",
+   "legal_orders": 86,
+   "n": 5,
+   "original_orders": 120,
+   "seed": 383822104
+  },
+  {
+   "actual_arcs": 9,
+   "admissible": 16,
+   "directed_pair_brute_bounds": 30,
+   "input_sha256": "3b7939e39c599172580472e1df2216de7196bed42ebc9af682fa101c240b8410",
+   "legal_orders": 2,
+   "n": 6,
+   "original_orders": 720,
+   "seed": 383822105
+  },
+  {
+   "actual_arcs": 6,
+   "admissible": 25,
+   "directed_pair_brute_bounds": 42,
+   "input_sha256": "ac4a7dedc3a94590f2b43305c03b1cb877663d1eb6af6145fce885cdfa9d21ae",
+   "legal_orders": 1,
+   "n": 7,
+   "original_orders": 5040,
+   "seed": 383822106
+  },
+  {
+   "actual_arcs": 40,
+   "admissible": 42,
+   "directed_pair_brute_bounds": 56,
+   "input_sha256": "f26ba0a0461b24853cfcdc482c98c8e8d8e1e9c0cb315cc79de9e5471feb27a2",
+   "legal_orders": 70,
+   "n": 8,
+   "original_orders": 40320,
+   "seed": 383822107
+  },
+  {
+   "actual_arcs": 17,
+   "admissible": 17,
+   "directed_pair_brute_bounds": 20,
+   "input_sha256": "aed5bc70dee2c61a963fd216467178a5125e9eb037ac455023d2cd46bc1ad338",
+   "legal_orders": 25,
+   "n": 5,
+   "original_orders": 120,
+   "seed": 383822108
+  },
+  {
+   "actual_arcs": 9,
+   "admissible": 23,
+   "directed_pair_brute_bounds": 30,
+   "input_sha256": "f4aa3ccd0350c7b67457bd503a46ef1c60e655908aed1f047d4f0688db8ce19d",
+   "legal_orders": 3,
+   "n": 6,
+   "original_orders": 720,
+   "seed": 383822109
+  },
+  {
+   "actual_arcs": 18,
+   "admissible": 25,
+   "directed_pair_brute_bounds": 42,
+   "input_sha256": "2479ac1c1d12ad5f0f9d9464a475a2277e4917ad14f45954fee19920c987336e",
+   "legal_orders": 10,
+   "n": 7,
+   "original_orders": 5040,
+   "seed": 383822110
+  },
+  {
+   "actual_arcs": 0,
+   "admissible": 0,
+   "directed_pair_brute_bounds": 0,
+   "input_sha256": "0c1521bfcf8b65b65358def8f433eeca46a13a3ee7016e3b034c7b17331be2fb",
+   "legal_orders": 1,
+   "n": 1,
+   "original_orders": 1,
+   "seed": 383822111
+  },
+  {
+   "actual_arcs": 2,
+   "admissible": 2,
+   "directed_pair_brute_bounds": 2,
+   "input_sha256": "693f0bdb8169e3511f97a43a5591dbf124bd862ef0c4314622287ff99737eee5",
+   "legal_orders": 2,
+   "n": 2,
+   "original_orders": 2,
+   "seed": 383822112
+  },
+  {
+   "actual_arcs": 2,
+   "admissible": 4,
+   "directed_pair_brute_bounds": 6,
+   "input_sha256": "4bf35a2a77a6e9d49f70cff520ccbdb3e50e0cbc4c2d2da269d6fc9607d13d03",
+   "legal_orders": 1,
+   "n": 3,
+   "original_orders": 6,
+   "seed": 383822113
+  },
+  {
+   "actual_arcs": 3,
+   "admissible": 4,
+   "directed_pair_brute_bounds": 12,
+   "input_sha256": "fc97c3f75bb80412534b3272870033b38d6bfa7185be50588551e53cda65d6de",
+   "legal_orders": 1,
+   "n": 4,
+   "original_orders": 24,
+   "seed": 383822114
+  },
+  {
+   "actual_arcs": 4,
+   "admissible": 13,
+   "directed_pair_brute_bounds": 20,
+   "input_sha256": "aca43e9e5b5e0b17931bc3c2cd3ea0d8c6ff727c521968d56f1a6462218ae6f9",
+   "legal_orders": 1,
+   "n": 5,
+   "original_orders": 120,
+   "seed": 383822115
+  },
+  {
+   "actual_arcs": 23,
+   "admissible": 24,
+   "directed_pair_brute_bounds": 30,
+   "input_sha256": "3e6c388f7191912001cff31a31c997dbc24e71be08937a2f2412dc5cc548fac6",
+   "legal_orders": 42,
+   "n": 6,
+   "original_orders": 720,
+   "seed": 383822116
+  },
+  {
+   "actual_arcs": 6,
+   "admissible": 17,
+   "directed_pair_brute_bounds": 42,
+   "input_sha256": "2855acbddec051105eb27ba5ec4f13dc0311e48ddb960bb55c9d4065b0b8972c",
+   "legal_orders": 1,
+   "n": 7,
+   "original_orders": 5040,
+   "seed": 383822117
+  },
+  {
+   "actual_arcs": 33,
+   "admissible": 44,
+   "directed_pair_brute_bounds": 56,
+   "input_sha256": "cfdd287d00199f0690bbd0d89568370418e2a38211646a7fb6093188f8a439ff",
+   "legal_orders": 54,
+   "n": 8,
+   "original_orders": 40320,
+   "seed": 383822118
+  },
+  {
+   "actual_arcs": 19,
+   "admissible": 19,
+   "directed_pair_brute_bounds": 20,
+   "input_sha256": "125f33857ec1929f4b512a9c286ff565406ebccc59ad2f65a402d568becd42e8",
+   "legal_orders": 14,
+   "n": 5,
+   "original_orders": 120,
+   "seed": 383822119
+  },
+  {
+   "actual_arcs": 15,
+   "admissible": 15,
+   "directed_pair_brute_bounds": 30,
+   "input_sha256": "b8153f155a2f7f8fa61de9f7b6817425c3aaf86b654de585b1988c80988740f3",
+   "legal_orders": 12,
+   "n": 6,
+   "original_orders": 720,
+   "seed": 383822120
+  },
+  {
+   "actual_arcs": 37,
+   "admissible": 37,
+   "directed_pair_brute_bounds": 42,
+   "input_sha256": "a6603803a0c1b159411112fe7f92a6eac0bb8ec95a6fc64a7ec5d301afc3d98b",
+   "legal_orders": 96,
+   "n": 7,
+   "original_orders": 5040,
+   "seed": 383822121
+  },
+  {
+   "actual_arcs": 0,
+   "admissible": 0,
+   "directed_pair_brute_bounds": 0,
+   "input_sha256": "2e45f88c02e7e295282fb75efc6274b306b510b91ec4ee78ec64f235e4362174",
+   "legal_orders": 1,
+   "n": 1,
+   "original_orders": 1,
+   "seed": 383822122
+  },
+  {
+   "actual_arcs": 1,
+   "admissible": 1,
+   "directed_pair_brute_bounds": 2,
+   "input_sha256": "8e7d40f2dc3c7e0266ba5b4048378f8dd4b3dba9361f15f03dbc3f5e50d7c5d3",
+   "legal_orders": 1,
+   "n": 2,
+   "original_orders": 2,
+   "seed": 383822123
+  },
+  {
+   "actual_arcs": 6,
+   "admissible": 6,
+   "directed_pair_brute_bounds": 6,
+   "input_sha256": "5565940699617e9a566d14e96dd350302bc25505d28d5412f11759d782e08828",
+   "legal_orders": 6,
+   "n": 3,
+   "original_orders": 6,
+   "seed": 383822124
+  },
+  {
+   "actual_arcs": 6,
+   "admissible": 10,
+   "directed_pair_brute_bounds": 12,
+   "input_sha256": "3742a9a898c7c9b359c4aa771ffeba9830f62ea06df158d7ca5b5c0282cb18c5",
+   "legal_orders": 2,
+   "n": 4,
+   "original_orders": 24,
+   "seed": 383822125
+  },
+  {
+   "actual_arcs": 8,
+   "admissible": 9,
+   "directed_pair_brute_bounds": 20,
+   "input_sha256": "c506239a668253bd92f9bc27273bbe1f5f8d34d40f54985ef07c7c082cd6f603",
+   "legal_orders": 3,
+   "n": 5,
+   "original_orders": 120,
+   "seed": 383822126
+  },
+  {
+   "actual_arcs": 24,
+   "admissible": 24,
+   "directed_pair_brute_bounds": 30,
+   "input_sha256": "634d461a0872b91d3dfe037b66e2223f04ee26374f5ba845f0ccd9f39f0db6db",
+   "legal_orders": 18,
+   "n": 6,
+   "original_orders": 720,
+   "seed": 383822127
+  },
+  {
+   "actual_arcs": 37,
+   "admissible": 37,
+   "directed_pair_brute_bounds": 42,
+   "input_sha256": "645e274bd49490f91bca716ec299ebfc6e5beaad51269027383ae8c564ebea5c",
+   "legal_orders": 250,
+   "n": 7,
+   "original_orders": 5040,
+   "seed": 383822128
+  },
+  {
+   "actual_arcs": 10,
+   "admissible": 18,
+   "directed_pair_brute_bounds": 56,
+   "input_sha256": "55938c852d28211d7559da977cda76d95454c74f3ada61898faded8e9983f9f9",
+   "legal_orders": 2,
+   "n": 8,
+   "original_orders": 40320,
+   "seed": 383822129
+  },
+  {
+   "actual_arcs": 12,
+   "admissible": 20,
+   "directed_pair_brute_bounds": 20,
+   "input_sha256": "c5e73365eca9c89bc0a0b40547915604127a038877217efb4f6e278e9825762f",
+   "legal_orders": 6,
+   "n": 5,
+   "original_orders": 120,
+   "seed": 383822130
+  },
+  {
+   "actual_arcs": 12,
+   "admissible": 14,
+   "directed_pair_brute_bounds": 30,
+   "input_sha256": "84e8ebebf609f068acb761848c8973f40d90fc8317df7affcd84cbb8872ced92",
+   "legal_orders": 5,
+   "n": 6,
+   "original_orders": 720,
+   "seed": 383822131
+  },
+  {
+   "actual_arcs": 16,
+   "admissible": 17,
+   "directed_pair_brute_bounds": 42,
+   "input_sha256": "15eb6fe17b3e1fd2cbad1d746cb3e3e664a00cee490e1c9f3749240c14c50285",
+   "legal_orders": 6,
+   "n": 7,
+   "original_orders": 5040,
+   "seed": 383822132
+  },
+  {
+   "actual_arcs": 0,
+   "admissible": 0,
+   "directed_pair_brute_bounds": 0,
+   "input_sha256": "a7403c48adf1ddf5ffcc278a8edf0307d525fa1ccaf4b442d2bb1f5c41dcb03e",
+   "legal_orders": 1,
+   "n": 1,
+   "original_orders": 1,
+   "seed": 383822133
+  },
+  {
+   "actual_arcs": 1,
+   "admissible": 1,
+   "directed_pair_brute_bounds": 2,
+   "input_sha256": "735614812efd4817c4680056a67ea59df81e434bea7b4eb4eb357aff94cd2703",
+   "legal_orders": 1,
+   "n": 2,
+   "original_orders": 2,
+   "seed": 383822134
+  },
+  {
+   "actual_arcs": 2,
+   "admissible": 3,
+   "directed_pair_brute_bounds": 6,
+   "input_sha256": "5b572a262b9470757092b5848cb705e51a69d571e89a10a13316b031807e8307",
+   "legal_orders": 1,
+   "n": 3,
+   "original_orders": 6,
+   "seed": 383822135
+  },
+  {
+   "actual_arcs": 12,
+   "admissible": 12,
+   "directed_pair_brute_bounds": 12,
+   "input_sha256": "21f4d76b16dff966d903697d69b3743e655e0dc75d3762a4cd25ac204b657550",
+   "legal_orders": 21,
+   "n": 4,
+   "original_orders": 24,
+   "seed": 383822136
+  },
+  {
+   "actual_arcs": 13,
+   "admissible": 15,
+   "directed_pair_brute_bounds": 20,
+   "input_sha256": "4f21d11eca5be6947e85ba67ae33a34fe807cd0b62cdeeb6ff2f515b1f030230",
+   "legal_orders": 5,
+   "n": 5,
+   "original_orders": 120,
+   "seed": 383822137
+  },
+  {
+   "actual_arcs": 5,
+   "admissible": 16,
+   "directed_pair_brute_bounds": 30,
+   "input_sha256": "824b6bc995c6bd34edd0fd1b1abd566730ff5326dd04547669f2897a00467a27",
+   "legal_orders": 1,
+   "n": 6,
+   "original_orders": 720,
+   "seed": 383822138
+  },
+  {
+   "actual_arcs": 6,
+   "admissible": 22,
+   "directed_pair_brute_bounds": 42,
+   "input_sha256": "b1e0ba83f80dd36d718234d43992fca24cca7712132d2180440276e4580f21df",
+   "legal_orders": 1,
+   "n": 7,
+   "original_orders": 5040,
+   "seed": 383822139
+  },
+  {
+   "actual_arcs": 51,
+   "admissible": 51,
+   "directed_pair_brute_bounds": 56,
+   "input_sha256": "0e6eecc7ef6d492a7599ce5e6eb75f071b3cbbd937d82e274b16b77f281b31a3",
+   "legal_orders": 3803,
+   "n": 8,
+   "original_orders": 40320,
+   "seed": 383822140
+  },
+  {
+   "actual_arcs": 6,
+   "admissible": 10,
+   "directed_pair_brute_bounds": 20,
+   "input_sha256": "f5d68b55f53b7992876955a729da959095dfae8ad307159814f1321b873bb715",
+   "legal_orders": 2,
+   "n": 5,
+   "original_orders": 120,
+   "seed": 383822141
+  }
+ ],
+ "totals": {
+  "actual_arcs": 500,
+  "admissible": 646,
+  "directed_pair_brute_bounds": 968,
+  "legal_orders": 4564,
+  "original_orders": 202692
+ }
+}

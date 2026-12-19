@@ -1,0 +1,154 @@
+{
+  "arms": {
+    "active": {
+      "exe": "/tmp/cf2291a-closedloop-bench/debt/active",
+      "source": "/workspace/scratch/3843f850f58b/CF2291A-main/solvers/search-dynamics/shoulder-credit/DebtHarbor.cpp",
+      "exe_sha256": "f04f83b67ba7c5469cee638ebeebd593886708918e21dddc45dd87f559689499",
+      "source_sha256": "780b2488b0e5e17b8d6cc1b8fec16ece4ef7894acd835a216253cafad0d0ab90",
+      "source_bytes_lf_crlf": [
+        64630,
+        64987
+      ],
+      "compiler_cmd": [
+        "g++",
+        "-std=gnu++23",
+        "-O2",
+        "-pipe",
+        "-static",
+        "-s",
+        "-DONLINE_JUDGE",
+        "/workspace/scratch/3843f850f58b/CF2291A-main/solvers/search-dynamics/shoulder-credit/DebtHarbor.cpp",
+        "-o",
+        "/tmp/cf2291a-closedloop-bench/debt/active"
+      ],
+      "local_wall_s": 7.3507740429995465
+    },
+    "discard": {
+      "exe": "/tmp/cf2291a-closedloop-bench/debt/discard",
+      "source": "/tmp/cf2291a-closedloop-bench/debt/MatchedCompoundDiscard.cpp",
+      "exe_sha256": "1c925eb5130ef05722f83947f54d7d8f77b603360890d4258b13f0915ecf1bd8",
+      "source_sha256": "4f5ae6ce13338e7fcb69aeb5c996acd8d84b725aefba5c2f79299d41097d2de1",
+      "source_bytes_lf_crlf": [
+        64670,
+        65027
+      ],
+      "compiler_cmd": [
+        "g++",
+        "-std=gnu++23",
+        "-O2",
+        "-pipe",
+        "-static",
+        "-s",
+        "-DONLINE_JUDGE",
+        "/tmp/cf2291a-closedloop-bench/debt/MatchedCompoundDiscard.cpp",
+        "-o",
+        "/tmp/cf2291a-closedloop-bench/debt/discard"
+      ],
+      "local_wall_s": 6.848882018999575
+    },
+    "single": {
+      "exe": "/tmp/cf2291a-closedloop-bench/debt/single",
+      "source": "/tmp/cf2291a-closedloop-bench/debt/MatchedSingleWinner.cpp",
+      "exe_sha256": "0e86902e5a6259b84e4ca8c9094b993f99fe823ac75e4e8af22a8a69e7cd5ee5",
+      "source_sha256": "7a140dff85d1278e76f636841c38e3856e0843281caa0483f78488d194a2fff3",
+      "source_bytes_lf_crlf": [
+        64670,
+        65027
+      ],
+      "compiler_cmd": [
+        "g++",
+        "-std=gnu++23",
+        "-O2",
+        "-pipe",
+        "-static",
+        "-s",
+        "-DONLINE_JUDGE",
+        "/tmp/cf2291a-closedloop-bench/debt/MatchedSingleWinner.cpp",
+        "-o",
+        "/tmp/cf2291a-closedloop-bench/debt/single"
+      ],
+      "local_wall_s": 7.938238172002457
+    },
+    "observer": {
+      "exe": "/tmp/cf2291a-closedloop-bench/debt/observer",
+      "source": "/tmp/cf2291a-closedloop-bench/debt/ObservedBoth.cpp",
+      "exe_sha256": "1aa5abe126ef73c04ab98b836bd2bf61d733cedeba66db1b300af350f244efd9",
+      "source_sha256": "47693be1e5c0712e6181840120a6daf91d3de0766b773cff72c70455d47185ad",
+      "source_bytes_lf_crlf": [
+        75411,
+        76024
+      ],
+      "compiler_cmd": [
+        "g++",
+        "-std=gnu++23",
+        "-O2",
+        "-pipe",
+        "-static",
+        "-s",
+        "-DONLINE_JUDGE",
+        "/tmp/cf2291a-closedloop-bench/debt/ObservedBoth.cpp",
+        "-o",
+        "/tmp/cf2291a-closedloop-bench/debt/observer"
+      ],
+      "local_wall_s": 7.481039138001506
+    },
+    "native1": {
+      "source": "/workspace/scratch/3843f850f58b/CF2291A-main/solvers/submitted/402677798-GaleBarge.cpp",
+      "source_sha256": "1f530676f841925e1b7d2f4e32ca1070b8981ae4b12101cf8dc2fe3106e30de3",
+      "source_bytes_lf_crlf": [
+        64574,
+        64974
+      ],
+      "exe": "/tmp/cf2291a-closedloop-bench/gale",
+      "exe_sha256": "9d005daf16ab73178a0a17d7686ef883cd57c0ac5e0c69a78ea9f659c23cb1e0",
+      "compile_cmd": [
+        "g++",
+        "-std=gnu++23",
+        "-O2",
+        "-pipe",
+        "-static",
+        "-s",
+        "-DONLINE_JUDGE",
+        "/workspace/scratch/3843f850f58b/CF2291A-main/solvers/submitted/402677798-GaleBarge.cpp",
+        "-o",
+        "/tmp/cf2291a-closedloop-bench/gale"
+      ],
+      "local_compile_elapsed_s": 7.5723,
+      "stderr": ""
+    },
+    "native2": {
+      "source": "/workspace/scratch/3843f850f58b/CF2291A-main/solvers/submitted/402677798-GaleBarge.cpp",
+      "source_sha256": "1f530676f841925e1b7d2f4e32ca1070b8981ae4b12101cf8dc2fe3106e30de3",
+      "source_bytes_lf_crlf": [
+        64574,
+        64974
+      ],
+      "exe": "/tmp/cf2291a-closedloop-bench/gale",
+      "exe_sha256": "9d005daf16ab73178a0a17d7686ef883cd57c0ac5e0c69a78ea9f659c23cb1e0",
+      "compile_cmd": [
+        "g++",
+        "-std=gnu++23",
+        "-O2",
+        "-pipe",
+        "-static",
+        "-s",
+        "-DONLINE_JUDGE",
+        "/workspace/scratch/3843f850f58b/CF2291A-main/solvers/submitted/402677798-GaleBarge.cpp",
+        "-o",
+        "/tmp/cf2291a-closedloop-bench/gale"
+      ],
+      "local_compile_elapsed_s": 7.5723,
+      "stderr": ""
+    }
+  },
+  "release_sha256": "780b2488b0e5e17b8d6cc1b8fec16ece4ef7894acd835a216253cafad0d0ab90",
+  "builder_sha256": "4663fbafd5bbff24ea5769639b59d7130f20b70c82319faeedd5129755e8adee",
+  "producer_builder_sha256": "b229d120a0851916b8e66d0ad2aa8b73669bd09c330c1f2df1ff7bfaa631a964",
+  "repay_sha256": "2fd0ae89fcf51f672efa50c11155a110767db85eee4586fbc4fe8667a9a05dd1",
+  "primary": [
+    "active-single",
+    "active-discard",
+    "active-nativeMean"
+  ],
+  "interpretation": "A1=best part-alone state, A2=best among parts and explicitly repaid intermediate+repair. Both comparator binaries force evaluation and consumption of A2 before choosing A1 or original."
+}

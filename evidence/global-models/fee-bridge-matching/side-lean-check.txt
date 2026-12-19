@@ -1,0 +1,3 @@
+'CF2291A.ExchangeSide.exact_side' depends on axioms: [propext, Quot.sound]
+'CF2291A.ExchangeSide.allowance_obstruction' depends on axioms: [propext, Quot.sound]
+'CF2291A.ExchangeSide.native_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

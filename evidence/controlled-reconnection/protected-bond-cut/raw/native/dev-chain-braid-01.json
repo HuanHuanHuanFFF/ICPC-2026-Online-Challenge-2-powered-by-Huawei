@@ -1,0 +1,16 @@
+{
+ "graph": "dev-chain-braid-01",
+ "input": "56772a198e930db90b4ceece255fcd8bdd75add1772b651d509f16be4f07f66f",
+ "parent_sha": "64c1719e894a97f6bf8ce24372b5034c01cc053072420780d02caa4e1934b1b8",
+ "source_sha": "a15b0ae1b4e71d6434340f63413ffc3693b6f316321edf1daad0a281583616ae",
+ "binary_sha": "eae7d1b0f4324635134dfa4f499abf2ad30b89708bd33922814e1e15e4727dc2",
+ "rows": 5268,
+ "geometric_cut_available": 2036,
+ "native_windows": 1495,
+ "affordable_real_scores": 1495,
+ "distinct_legal_scored_orders": 298,
+ "wins": 0,
+ "best": null,
+ "cpu": 0.465561,
+ "wall": 0.7040172630004236
+}

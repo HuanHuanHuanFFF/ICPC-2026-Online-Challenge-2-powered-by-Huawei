@@ -1,0 +1,11 @@
+{
+ "graph": "dev-fee-front-01",
+ "parent": "6fbb673afef78ab28fb6e5cb58a949f8827df0bcb08b5c68326464d953991a35",
+ "input": "aa4126bb167c39a3a951ff242b7b3acb9d784624df3e46e00e4b6ae25e234a2e",
+ "source": "f54a83442887befd00526d9af8e1f0283198e78ca89ceb571334bbb913d2a2b9",
+ "binary": "7183ec2a6db0037986f46b1dc7f60c7c820f393a1c55bf29d27d089515414721",
+ "rows": 96,
+ "literal_good_winners": 28,
+ "gain": 0.0,
+ "cpu": 0.33740400000000004
+}

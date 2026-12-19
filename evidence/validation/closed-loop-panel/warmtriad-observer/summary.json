@@ -1,0 +1,1283 @@
+{
+  "actual_per_run": {
+    "active-observer": [
+      {
+        "actually_in_child": [
+          [
+            128,
+            239
+          ],
+          [
+            312,
+            36
+          ],
+          [
+            448,
+            25
+          ]
+        ],
+        "adopt": 0,
+        "all_better_than_root": null,
+        "all_new": 6,
+        "all_new_survivors": 0,
+        "arm": "active-observer",
+        "case": "dev-wide-mesh-01",
+        "created": true,
+        "entry": true,
+        "gate_mismatch_outside_roundoff_band": false,
+        "gate_near_float_rounding": false,
+        "independent_chosen_log_vs_reported_six_error": 3.765876499528531e-13,
+        "nontrivial": true,
+        "old_38_module_visits": 1,
+        "old_queue_stats": {
+          "cutoff": 0,
+          "fullFeasible": 43,
+          "fullTried": 720,
+          "offerCPU": 0.011999,
+          "partialFeasible": 33,
+          "partialTried": 48,
+          "plusFull": 0,
+          "plusPartial": 0,
+          "rings": 14749,
+          "unmarkedFull": 34,
+          "unmarkedPartial": 22
+        },
+        "other_targets_in_final": [],
+        "positive": false,
+        "positive_above_nominal_gate": false,
+        "raw_child_minus_root": -0.014038412938965905,
+        "requested_edges": [
+          [
+            448,
+            25
+          ],
+          [
+            312,
+            36
+          ],
+          [
+            128,
+            239
+          ]
+        ],
+        "root_log_from_original_components": "17.0676127865020896216275107699238260436165431453763314257005374290356928",
+        "target_count": 3,
+        "target_survivors": 0,
+        "those_in_final": [],
+        "true_log_objective_delta": "-0.00036200681671281130966656163279564767343512722272321543599069018498590038",
+        "unmarked_full_above_root_logged": false,
+        "unmarked_two_above_root_logged": false
+      },
+      {
+        "actually_in_child": [
+          [
+            147,
+            44
+          ],
+          [
+            214,
+            58
+          ]
+        ],
+        "adopt": 0,
+        "all_better_than_root": null,
+        "all_new": 6,
+        "all_new_survivors": 1,
+        "arm": "active-observer",
+        "case": "dev-chain-braid-01",
+        "created": true,
+        "entry": true,
+        "gate_mismatch_outside_roundoff_band": false,
+        "gate_near_float_rounding": false,
+        "independent_chosen_log_vs_reported_six_error": 3.552713678800501e-14,
+        "nontrivial": true,
+        "old_38_module_visits": 1,
+        "old_queue_stats": {
+          "cutoff": 0,
+          "fullFeasible": 2,
+          "fullTried": 720,
+          "offerCPU": 0.003997,
+          "partialFeasible": 2,
+          "partialTried": 26,
+          "plusFull": 0,
+          "plusPartial": 0,
+          "rings": 26940,
+          "unmarkedFull": 2,
+          "unmarkedPartial": 2
+        },
+        "other_targets_in_final": [],
+        "positive": false,
+        "positive_above_nominal_gate": false,
+        "raw_child_minus_root": -0.044236533632549424,
+        "requested_edges": [
+          [
+            214,
+            58
+          ],
+          [
+            147,
+            44
+          ],
+          [
+            420,
+            178
+          ]
+        ],
+        "root_log_from_original_components": "16.9062705449832992604670911323353990494130305484302276183673816689369864",
+        "target_count": 2,
+        "target_survivors": 1,
+        "those_in_final": [
+          [
+            214,
+            58
+          ]
+        ],
+        "true_log_objective_delta": "-0.00152768059526716464215815677913669627546290383605496502329717976271028988",
+        "unmarked_full_above_root_logged": false,
+        "unmarked_two_above_root_logged": false
+      },
+      {
+        "actually_in_child": [
+          [
+            146,
+            207
+          ],
+          [
+            248,
+            261
+          ]
+        ],
+        "adopt": 1,
+        "all_better_than_root": null,
+        "all_new": 5,
+        "all_new_survivors": 0,
+        "arm": "active-observer",
+        "case": "dev-window-pins-01",
+        "created": true,
+        "entry": true,
+        "gate_mismatch_outside_roundoff_band": false,
+        "gate_near_float_rounding": false,
+        "independent_chosen_log_vs_reported_six_error": 4.476419235288631e-13,
+        "nontrivial": true,
+        "old_38_module_visits": 1,
+        "old_queue_stats": {
+          "cutoff": 0,
+          "fullFeasible": 130,
+          "fullTried": 720,
+          "offerCPU": 0.004001,
+          "partialFeasible": 25,
+          "partialTried": 48,
+          "plusFull": 1,
+          "plusPartial": 2,
+          "rings": 30757,
+          "unmarkedFull": 95,
+          "unmarkedPartial": 15
+        },
+        "other_targets_in_final": [],
+        "positive": true,
+        "positive_above_nominal_gate": true,
+        "raw_child_minus_root": 0.0009913064324820198,
+        "requested_edges": [
+          [
+            146,
+            207
+          ],
+          [
+            248,
+            261
+          ],
+          [
+            91,
+            342
+          ]
+        ],
+        "root_log_from_original_components": "16.5900669523147081906181614454200308621875296654665619433628010527570486",
+        "target_count": 2,
+        "target_survivors": 0,
+        "those_in_final": [],
+        "true_log_objective_delta": "0.000035055131739578862158751111221768608124707922880583837303351236293766288",
+        "unmarked_full_above_root_logged": false,
+        "unmarked_two_above_root_logged": true
+      },
+      {
+        "actually_in_child": [
+          [
+            394,
+            245
+          ],
+          [
+            448,
+            272
+          ]
+        ],
+        "adopt": 0,
+        "all_better_than_root": null,
+        "all_new": 5,
+        "all_new_survivors": 1,
+        "arm": "active-observer",
+        "case": "dev-fee-front-01",
+        "created": true,
+        "entry": true,
+        "gate_mismatch_outside_roundoff_band": false,
+        "gate_near_float_rounding": false,
+        "independent_chosen_log_vs_reported_six_error": 3.197442310920451e-13,
+        "nontrivial": true,
+        "old_38_module_visits": 1,
+        "old_queue_stats": {
+          "cutoff": 0,
+          "fullFeasible": 12,
+          "fullTried": 720,
+          "offerCPU": 0.043997,
+          "partialFeasible": 15,
+          "partialTried": 36,
+          "plusFull": 0,
+          "plusPartial": 0,
+          "rings": 14230,
+          "unmarkedFull": 11,
+          "unmarkedPartial": 12
+        },
+        "other_targets_in_final": [],
+        "positive": false,
+        "positive_above_nominal_gate": false,
+        "raw_child_minus_root": -0.012373461412170883,
+        "requested_edges": [
+          [
+            98,
+            58
+          ],
+          [
+            448,
+            272
+          ],
+          [
+            394,
+            245
+          ]
+        ],
+        "root_log_from_original_components": "16.9298673323637689372652608265372611917141699021620852383232921428794428",
+        "target_count": 2,
+        "target_survivors": 1,
+        "those_in_final": [
+          [
+            394,
+            245
+          ]
+        ],
+        "true_log_objective_delta": "-0.000407139619449546882528801231026230283980353215498359868416273927960078830",
+        "unmarked_full_above_root_logged": false,
+        "unmarked_two_above_root_logged": false
+      },
+      {
+        "actually_in_child": [
+          [
+            120,
+            297
+          ],
+          [
+            261,
+            174
+          ]
+        ],
+        "adopt": 0,
+        "all_better_than_root": null,
+        "all_new": 5,
+        "all_new_survivors": 0,
+        "arm": "active-observer",
+        "case": "dev-directed-affinity-01",
+        "created": true,
+        "entry": true,
+        "gate_mismatch_outside_roundoff_band": false,
+        "gate_near_float_rounding": false,
+        "independent_chosen_log_vs_reported_six_error": 1.7053025658242404e-13,
+        "nontrivial": true,
+        "old_38_module_visits": 1,
+        "old_queue_stats": {
+          "cutoff": 0,
+          "fullFeasible": 94,
+          "fullTried": 720,
+          "offerCPU": 0.016,
+          "partialFeasible": 30,
+          "partialTried": 47,
+          "plusFull": 0,
+          "plusPartial": 0,
+          "rings": 16844,
+          "unmarkedFull": 84,
+          "unmarkedPartial": 25
+        },
+        "other_targets_in_final": [],
+        "positive": false,
+        "positive_above_nominal_gate": false,
+        "raw_child_minus_root": -0.007900353576950181,
+        "requested_edges": [
+          [
+            261,
+            174
+          ],
+          [
+            77,
+            185
+          ],
+          [
+            120,
+            297
+          ]
+        ],
+        "root_log_from_original_components": "16.7624799202879945130045996814061249874062426059124832793987802378046624",
+        "target_count": 2,
+        "target_survivors": 0,
+        "those_in_final": [],
+        "true_log_objective_delta": "-0.000222870134824453900296168199887878192038210072569711799196173032697485940",
+        "unmarked_full_above_root_logged": false,
+        "unmarked_two_above_root_logged": false
+      },
+      {
+        "actually_in_child": [
+          [
+            107,
+            137
+          ],
+          [
+            333,
+            49
+          ]
+        ],
+        "adopt": 0,
+        "all_better_than_root": null,
+        "all_new": 5,
+        "all_new_survivors": 1,
+        "arm": "active-observer",
+        "case": "dev-risk-coupled-01",
+        "created": true,
+        "entry": true,
+        "gate_mismatch_outside_roundoff_band": false,
+        "gate_near_float_rounding": false,
+        "independent_chosen_log_vs_reported_six_error": 1.5276668818842154e-13,
+        "nontrivial": true,
+        "old_38_module_visits": 1,
+        "old_queue_stats": {
+          "cutoff": 0,
+          "fullFeasible": 63,
+          "fullTried": 720,
+          "offerCPU": 0.011997,
+          "partialFeasible": 28,
+          "partialTried": 45,
+          "plusFull": 0,
+          "plusPartial": 0,
+          "rings": 30825,
+          "unmarkedFull": 47,
+          "unmarkedPartial": 19
+        },
+        "other_targets_in_final": [],
+        "positive": false,
+        "positive_above_nominal_gate": false,
+        "raw_child_minus_root": -0.004305044133268154,
+        "requested_edges": [
+          [
+            157,
+            160
+          ],
+          [
+            333,
+            49
+          ],
+          [
+            107,
+            137
+          ]
+        ],
+        "root_log_from_original_components": "16.4335540316403734550529910538611787659433632900657745819988530016695895",
+        "target_count": 2,
+        "target_survivors": 1,
+        "those_in_final": [
+          [
+            333,
+            49
+          ]
+        ],
+        "true_log_objective_delta": "-0.000223805494524721720318094042711720045768635099510297206080553697795329452",
+        "unmarked_full_above_root_logged": false,
+        "unmarked_two_above_root_logged": false
+      }
+    ],
+    "noop-observer": [
+      {
+        "adopt": 0,
+        "all_better_than_root": null,
+        "arm": "noop-observer",
+        "case": "dev-wide-mesh-01",
+        "created": false,
+        "entry": true,
+        "nontrivial": false,
+        "old_38_module_visits": 1,
+        "old_queue_stats": {
+          "cutoff": 0,
+          "fullFeasible": 0,
+          "fullTried": 0,
+          "offerCPU": 0.0,
+          "partialFeasible": 0,
+          "partialTried": 0,
+          "plusFull": 0,
+          "plusPartial": 0,
+          "rings": 0,
+          "unmarkedFull": 0,
+          "unmarkedPartial": 0
+        },
+        "positive": false,
+        "root_log_from_original_components": "17.0764184432042095468829490758371282589058175072332063566488656080560647",
+        "unmarked_full_above_root_logged": false,
+        "unmarked_two_above_root_logged": false
+      },
+      {
+        "adopt": 0,
+        "all_better_than_root": null,
+        "arm": "noop-observer",
+        "case": "dev-chain-braid-01",
+        "created": false,
+        "entry": true,
+        "nontrivial": false,
+        "old_38_module_visits": 1,
+        "old_queue_stats": {
+          "cutoff": 0,
+          "fullFeasible": 0,
+          "fullTried": 0,
+          "offerCPU": 0.0,
+          "partialFeasible": 0,
+          "partialTried": 0,
+          "plusFull": 0,
+          "plusPartial": 0,
+          "rings": 0,
+          "unmarkedFull": 0,
+          "unmarkedPartial": 0
+        },
+        "positive": false,
+        "root_log_from_original_components": "16.9058277626249087974359603953326734033239986421767817218006556132031425",
+        "unmarked_full_above_root_logged": false,
+        "unmarked_two_above_root_logged": false
+      },
+      {
+        "adopt": 0,
+        "all_better_than_root": null,
+        "arm": "noop-observer",
+        "case": "dev-window-pins-01",
+        "created": false,
+        "entry": true,
+        "nontrivial": false,
+        "old_38_module_visits": 1,
+        "old_queue_stats": {
+          "cutoff": 0,
+          "fullFeasible": 0,
+          "fullTried": 0,
+          "offerCPU": 0.0,
+          "partialFeasible": 0,
+          "partialTried": 0,
+          "plusFull": 0,
+          "plusPartial": 0,
+          "rings": 0,
+          "unmarkedFull": 0,
+          "unmarkedPartial": 0
+        },
+        "positive": false,
+        "root_log_from_original_components": "16.5901115600117450676944127032794276860809799087994062744294227399871510",
+        "unmarked_full_above_root_logged": false,
+        "unmarked_two_above_root_logged": false
+      },
+      {
+        "adopt": 0,
+        "all_better_than_root": null,
+        "arm": "noop-observer",
+        "case": "dev-fee-front-01",
+        "created": false,
+        "entry": true,
+        "nontrivial": false,
+        "old_38_module_visits": 1,
+        "old_queue_stats": {
+          "cutoff": 0,
+          "fullFeasible": 0,
+          "fullTried": 0,
+          "offerCPU": 0.0,
+          "partialFeasible": 0,
+          "partialTried": 0,
+          "plusFull": 0,
+          "plusPartial": 0,
+          "rings": 0,
+          "unmarkedFull": 0,
+          "unmarkedPartial": 0
+        },
+        "positive": false,
+        "root_log_from_original_components": "16.9276234171427518239165507931733376632541570787696908983698971914961448",
+        "unmarked_full_above_root_logged": false,
+        "unmarked_two_above_root_logged": false
+      },
+      {
+        "adopt": 0,
+        "all_better_than_root": null,
+        "arm": "noop-observer",
+        "case": "dev-directed-affinity-01",
+        "created": false,
+        "entry": true,
+        "nontrivial": false,
+        "old_38_module_visits": 1,
+        "old_queue_stats": {
+          "cutoff": 0,
+          "fullFeasible": 0,
+          "fullTried": 0,
+          "offerCPU": 0.0,
+          "partialFeasible": 0,
+          "partialTried": 0,
+          "plusFull": 0,
+          "plusPartial": 0,
+          "rings": 0,
+          "unmarkedFull": 0,
+          "unmarkedPartial": 0
+        },
+        "positive": false,
+        "root_log_from_original_components": "16.7523479127736232886668712531952932754160684051385684764182484598123580",
+        "unmarked_full_above_root_logged": false,
+        "unmarked_two_above_root_logged": false
+      },
+      {
+        "adopt": 0,
+        "all_better_than_root": null,
+        "arm": "noop-observer",
+        "case": "dev-risk-coupled-01",
+        "created": false,
+        "entry": true,
+        "nontrivial": false,
+        "old_38_module_visits": 1,
+        "old_queue_stats": {
+          "cutoff": 0,
+          "fullFeasible": 0,
+          "fullTried": 0,
+          "offerCPU": 0.0,
+          "partialFeasible": 0,
+          "partialTried": 0,
+          "plusFull": 0,
+          "plusPartial": 0,
+          "rings": 0,
+          "unmarkedFull": 0,
+          "unmarkedPartial": 0
+        },
+        "positive": false,
+        "root_log_from_original_components": "16.4323544081782117272833510734548169247404150002580002057419420450729955",
+        "unmarked_full_above_root_logged": false,
+        "unmarked_two_above_root_logged": false
+      }
+    ],
+    "paid-observer": [
+      {
+        "actually_in_child": [
+          [
+            102,
+            425
+          ],
+          [
+            222,
+            324
+          ]
+        ],
+        "adopt": 0,
+        "all_better_than_root": null,
+        "all_new": 6,
+        "all_new_survivors": 1,
+        "arm": "paid-observer",
+        "case": "dev-wide-mesh-01",
+        "created": true,
+        "entry": true,
+        "gate_mismatch_outside_roundoff_band": false,
+        "gate_near_float_rounding": false,
+        "independent_chosen_log_vs_reported_six_error": 7.105427357601002e-14,
+        "nontrivial": true,
+        "old_38_module_visits": 1,
+        "old_queue_stats": {
+          "cutoff": 0,
+          "fullFeasible": 39,
+          "fullTried": 720,
+          "offerCPU": 0.007998,
+          "partialFeasible": 27,
+          "partialTried": 48,
+          "plusFull": 0,
+          "plusPartial": 0,
+          "rings": 14570,
+          "unmarkedFull": 31,
+          "unmarkedPartial": 21
+        },
+        "other_targets_in_final": [],
+        "positive": false,
+        "positive_above_nominal_gate": false,
+        "raw_child_minus_root": -0.04098080196526155,
+        "requested_edges": [
+          [
+            102,
+            425
+          ],
+          [
+            248,
+            396
+          ],
+          [
+            222,
+            324
+          ]
+        ],
+        "root_log_from_original_components": "17.0830753270599206174974028163611990365668375599919175780807281228870903",
+        "target_count": 2,
+        "target_survivors": 1,
+        "those_in_final": [
+          [
+            102,
+            425
+          ]
+        ],
+        "true_log_objective_delta": "-0.00104090548299379426651732001259851733313001558279919101032153738529635207",
+        "unmarked_full_above_root_logged": false,
+        "unmarked_two_above_root_logged": false
+      },
+      {
+        "actually_in_child": [
+          [
+            39,
+            343
+          ],
+          [
+            419,
+            303
+          ],
+          [
+            474,
+            341
+          ]
+        ],
+        "adopt": 0,
+        "all_better_than_root": null,
+        "all_new": 6,
+        "all_new_survivors": 1,
+        "arm": "paid-observer",
+        "case": "dev-chain-braid-01",
+        "created": true,
+        "entry": true,
+        "gate_mismatch_outside_roundoff_band": false,
+        "gate_near_float_rounding": false,
+        "independent_chosen_log_vs_reported_six_error": 3.552713678800501e-13,
+        "nontrivial": true,
+        "old_38_module_visits": 1,
+        "old_queue_stats": {
+          "cutoff": 0,
+          "fullFeasible": 1,
+          "fullTried": 720,
+          "offerCPU": 0.004001,
+          "partialFeasible": 1,
+          "partialTried": 25,
+          "plusFull": 0,
+          "plusPartial": 0,
+          "rings": 27103,
+          "unmarkedFull": 1,
+          "unmarkedPartial": 1
+        },
+        "other_targets_in_final": [],
+        "positive": false,
+        "positive_above_nominal_gate": false,
+        "raw_child_minus_root": -0.08401745782774128,
+        "requested_edges": [
+          [
+            474,
+            341
+          ],
+          [
+            419,
+            303
+          ],
+          [
+            39,
+            343
+          ]
+        ],
+        "root_log_from_original_components": "16.9119050610803377636890421501840165775243520484238989902129542512036340",
+        "target_count": 3,
+        "target_survivors": 0,
+        "those_in_final": [],
+        "true_log_objective_delta": "-0.00288714813398323623322330830722399785914452163956552482880216729904772846",
+        "unmarked_full_above_root_logged": false,
+        "unmarked_two_above_root_logged": false
+      },
+      {
+        "actually_in_child": [
+          [
+            163,
+            337
+          ],
+          [
+            195,
+            22
+          ],
+          [
+            198,
+            60
+          ]
+        ],
+        "adopt": 0,
+        "all_better_than_root": null,
+        "all_new": 6,
+        "all_new_survivors": 0,
+        "arm": "paid-observer",
+        "case": "dev-window-pins-01",
+        "created": true,
+        "entry": true,
+        "gate_mismatch_outside_roundoff_band": false,
+        "gate_near_float_rounding": false,
+        "independent_chosen_log_vs_reported_six_error": 9.947598300641403e-14,
+        "nontrivial": true,
+        "old_38_module_visits": 1,
+        "old_queue_stats": {
+          "cutoff": 0,
+          "fullFeasible": 89,
+          "fullTried": 720,
+          "offerCPU": 0.004009,
+          "partialFeasible": 25,
+          "partialTried": 48,
+          "plusFull": 0,
+          "plusPartial": 0,
+          "rings": 30533,
+          "unmarkedFull": 70,
+          "unmarkedPartial": 17
+        },
+        "other_targets_in_final": [],
+        "positive": false,
+        "positive_above_nominal_gate": false,
+        "raw_child_minus_root": -0.022353362368733087,
+        "requested_edges": [
+          [
+            163,
+            337
+          ],
+          [
+            198,
+            60
+          ],
+          [
+            195,
+            22
+          ]
+        ],
+        "root_log_from_original_components": "16.5817379637728931096004300303566931542082835555304523524634357087635646",
+        "target_count": 3,
+        "target_survivors": 0,
+        "those_in_final": [],
+        "true_log_objective_delta": "-0.000797415234794602512222518684865024951540927456837970894934899997472672139",
+        "unmarked_full_above_root_logged": false,
+        "unmarked_two_above_root_logged": false
+      },
+      {
+        "actually_in_child": [
+          [
+            371,
+            449
+          ],
+          [
+            464,
+            297
+          ],
+          [
+            474,
+            58
+          ]
+        ],
+        "adopt": 0,
+        "all_better_than_root": null,
+        "all_new": 7,
+        "all_new_survivors": 1,
+        "arm": "paid-observer",
+        "case": "dev-fee-front-01",
+        "created": true,
+        "entry": true,
+        "gate_mismatch_outside_roundoff_band": false,
+        "gate_near_float_rounding": false,
+        "independent_chosen_log_vs_reported_six_error": 2.3092638912203256e-13,
+        "nontrivial": true,
+        "old_38_module_visits": 1,
+        "old_queue_stats": {
+          "cutoff": 0,
+          "fullFeasible": 5,
+          "fullTried": 720,
+          "offerCPU": 0.027998,
+          "partialFeasible": 7,
+          "partialTried": 29,
+          "plusFull": 0,
+          "plusPartial": 0,
+          "rings": 14018,
+          "unmarkedFull": 4,
+          "unmarkedPartial": 5
+        },
+        "other_targets_in_final": [],
+        "positive": false,
+        "positive_above_nominal_gate": false,
+        "raw_child_minus_root": -0.0044990792949164415,
+        "requested_edges": [
+          [
+            464,
+            297
+          ],
+          [
+            474,
+            58
+          ],
+          [
+            371,
+            449
+          ]
+        ],
+        "root_log_from_original_components": "16.9243160758456990490942112368029925195545152993376804285034428251889259",
+        "target_count": 3,
+        "target_survivors": 1,
+        "those_in_final": [
+          [
+            474,
+            58
+          ]
+        ],
+        "true_log_objective_delta": "-0.00014884374893269445799933399135483066359561892214595114613732123511127782",
+        "unmarked_full_above_root_logged": false,
+        "unmarked_two_above_root_logged": false
+      },
+      {
+        "actually_in_child": [
+          [
+            16,
+            23
+          ],
+          [
+            160,
+            112
+          ],
+          [
+            225,
+            357
+          ]
+        ],
+        "adopt": 0,
+        "all_better_than_root": null,
+        "all_new": 6,
+        "all_new_survivors": 0,
+        "arm": "paid-observer",
+        "case": "dev-directed-affinity-01",
+        "created": true,
+        "entry": true,
+        "gate_mismatch_outside_roundoff_band": false,
+        "gate_near_float_rounding": false,
+        "independent_chosen_log_vs_reported_six_error": 3.801403636316536e-13,
+        "nontrivial": true,
+        "old_38_module_visits": 1,
+        "old_queue_stats": {
+          "cutoff": 0,
+          "fullFeasible": 64,
+          "fullTried": 720,
+          "offerCPU": 0.008077,
+          "partialFeasible": 29,
+          "partialTried": 46,
+          "plusFull": 0,
+          "plusPartial": 0,
+          "rings": 16815,
+          "unmarkedFull": 59,
+          "unmarkedPartial": 23
+        },
+        "other_targets_in_final": [],
+        "positive": false,
+        "positive_above_nominal_gate": false,
+        "raw_child_minus_root": -0.017443868597986523,
+        "requested_edges": [
+          [
+            16,
+            23
+          ],
+          [
+            160,
+            112
+          ],
+          [
+            225,
+            357
+          ]
+        ],
+        "root_log_from_original_components": "16.7646404405930755609614365650169731581922813177747197335627136691496642",
+        "target_count": 3,
+        "target_survivors": 0,
+        "those_in_final": [],
+        "true_log_objective_delta": "-0.000491097918454378348229902742561645374712830711069504573999238951868699203",
+        "unmarked_full_above_root_logged": false,
+        "unmarked_two_above_root_logged": false
+      },
+      {
+        "actually_in_child": [
+          [
+            124,
+            93
+          ],
+          [
+            198,
+            289
+          ]
+        ],
+        "adopt": 0,
+        "all_better_than_root": null,
+        "all_new": 5,
+        "all_new_survivors": 0,
+        "arm": "paid-observer",
+        "case": "dev-risk-coupled-01",
+        "created": true,
+        "entry": true,
+        "gate_mismatch_outside_roundoff_band": false,
+        "gate_near_float_rounding": false,
+        "independent_chosen_log_vs_reported_six_error": 3.765876499528531e-13,
+        "nontrivial": true,
+        "old_38_module_visits": 1,
+        "old_queue_stats": {
+          "cutoff": 0,
+          "fullFeasible": 51,
+          "fullTried": 720,
+          "offerCPU": 0.012,
+          "partialFeasible": 26,
+          "partialTried": 48,
+          "plusFull": 0,
+          "plusPartial": 0,
+          "rings": 30884,
+          "unmarkedFull": 39,
+          "unmarkedPartial": 18
+        },
+        "other_targets_in_final": [],
+        "positive": false,
+        "positive_above_nominal_gate": false,
+        "raw_child_minus_root": -0.0017874930157155688,
+        "requested_edges": [
+          [
+            124,
+            93
+          ],
+          [
+            198,
+            289
+          ],
+          [
+            273,
+            23
+          ]
+        ],
+        "root_log_from_original_components": "16.4318829562574981554944561679820871102528696345965271202050062796186007",
+        "target_count": 2,
+        "target_survivors": 0,
+        "those_in_final": [],
+        "true_log_objective_delta": "-0.00009307538512162754008369006184333933072996377438624967583222010508550767",
+        "unmarked_full_above_root_logged": false,
+        "unmarked_two_above_root_logged": false
+      }
+    ]
+  },
+  "actual_ring_links": {
+    "active-observer": {
+      "adopted": 1,
+      "all_new": 32,
+      "all_new_survivors": 3,
+      "all_selected_target_links": 13,
+      "all_selected_target_links_in_final": 3,
+      "created": 6,
+      "entry": 6,
+      "full_three_selected": 1,
+      "gate_mismatch_outside_roundoff_band": 0,
+      "max_chosen_log_error": 4.476419235288631e-13,
+      "mean_raw_immediate": -0.013643749876903755,
+      "near_gate_numeric_band": 0,
+      "old_38_hit_runs": 6,
+      "old_38_total_visits": 6,
+      "positive": 1,
+      "positive_above_threshold": 1,
+      "roots_with_any_positive_full_triad_in_scan": 1,
+      "roots_with_any_positive_two_link_in_scan": 1,
+      "roots_with_positive_fully_unmarked_full": 0,
+      "roots_with_positive_fully_unmarked_two": 1,
+      "runs": 6,
+      "surviving_target_links_in_adopted": 0,
+      "target_links_in_adopted": 2,
+      "two_selected": 5
+    },
+    "noop-observer": {
+      "adopted": 0,
+      "all_new": 0,
+      "all_new_survivors": 0,
+      "all_selected_target_links": 0,
+      "all_selected_target_links_in_final": 0,
+      "created": 0,
+      "entry": 6,
+      "full_three_selected": 0,
+      "gate_mismatch_outside_roundoff_band": 0,
+      "max_chosen_log_error": null,
+      "mean_raw_immediate": null,
+      "near_gate_numeric_band": 0,
+      "old_38_hit_runs": 6,
+      "old_38_total_visits": 6,
+      "positive": 0,
+      "positive_above_threshold": 0,
+      "roots_with_any_positive_full_triad_in_scan": 0,
+      "roots_with_any_positive_two_link_in_scan": 0,
+      "roots_with_positive_fully_unmarked_full": 0,
+      "roots_with_positive_fully_unmarked_two": 0,
+      "runs": 6,
+      "surviving_target_links_in_adopted": 0,
+      "target_links_in_adopted": 0,
+      "two_selected": 0
+    },
+    "paid-observer": {
+      "adopted": 0,
+      "all_new": 36,
+      "all_new_survivors": 3,
+      "all_selected_target_links": 16,
+      "all_selected_target_links_in_final": 2,
+      "created": 6,
+      "entry": 6,
+      "full_three_selected": 4,
+      "gate_mismatch_outside_roundoff_band": 0,
+      "max_chosen_log_error": 3.801403636316536e-13,
+      "mean_raw_immediate": -0.02851367717839241,
+      "near_gate_numeric_band": 0,
+      "old_38_hit_runs": 6,
+      "old_38_total_visits": 6,
+      "positive": 0,
+      "positive_above_threshold": 0,
+      "roots_with_any_positive_full_triad_in_scan": 0,
+      "roots_with_any_positive_two_link_in_scan": 0,
+      "roots_with_positive_fully_unmarked_full": 0,
+      "roots_with_positive_fully_unmarked_two": 0,
+      "runs": 6,
+      "surviving_target_links_in_adopted": 0,
+      "target_links_in_adopted": 0,
+      "two_selected": 2
+    }
+  },
+  "complete": true,
+  "completed": 18,
+  "contrasts": {},
+  "legacy_scorer_sha256": "916f5bf2f991f96a8b5dff2ec0bb9d94c9f7c37287999983d87dce09d0a5da72",
+  "legacy_second_score_max_abs_diff": 7.105427357601002e-15,
+  "max_intermediate_score_error": 7.105427357601002e-15,
+  "num_complete_blocks": 6,
+  "observed": {
+    "active-observer": {
+      "adopt": 1,
+      "alive": 1,
+      "arm": 18,
+      "cutoff": 0,
+      "fina": 100.948104566844,
+      "four": 100.684533846147,
+      "fullFeasible": 344,
+      "fullTried": 4320,
+      "geometry4": 13187,
+      "geometry6": 38104,
+      "guard": 0,
+      "has4": 6,
+      "has6": 6,
+      "legal4": 5825,
+      "legal6": 22810,
+      "lifted": 0,
+      "nominee": 13,
+      "offerCPU": 0.09199099999999999,
+      "oldfallback": 0,
+      "partialFeasible": 133,
+      "partialTried": 250,
+      "plusFull": 1,
+      "plusPartial": 2,
+      "records": 6,
+      "requests": 4320,
+      "rings": 134345,
+      "sites": 250,
+      "six": 100.68714312056198,
+      "span1free": 100.68714312056198,
+      "span1pin": 100.684533846147,
+      "span6free": -6e+90,
+      "span6pin": -6e+90,
+      "unmarkedFull": 273,
+      "unmarkedPartial": 95,
+      "unseenAll": 100.682166091372,
+      "unseenTwo": 100.68714312056198,
+      "winspan": 6
+    },
+    "noop-observer": {
+      "adopt": 0,
+      "alive": 0,
+      "arm": 0,
+      "cutoff": 0,
+      "fina": 100.956751342035,
+      "four": -6e+90,
+      "fullFeasible": 0,
+      "fullTried": 0,
+      "geometry4": 0,
+      "geometry6": 0,
+      "guard": 0,
+      "has4": 0,
+      "has6": 0,
+      "legal4": 0,
+      "legal6": 0,
+      "lifted": 0,
+      "nominee": 0,
+      "offerCPU": 0.0,
+      "oldfallback": 0,
+      "partialFeasible": 0,
+      "partialTried": 0,
+      "plusFull": 0,
+      "plusPartial": 0,
+      "records": 6,
+      "requests": 0,
+      "rings": 0,
+      "sites": 0,
+      "six": -6e+90,
+      "span1free": -6e+90,
+      "span1pin": -6e+90,
+      "span6free": -6e+90,
+      "span6pin": -6e+90,
+      "unmarkedFull": 0,
+      "unmarkedPartial": 0,
+      "unseenAll": -6e+90,
+      "unseenTwo": -6e+90,
+      "winspan": 0
+    },
+    "paid-observer": {
+      "adopt": 0,
+      "alive": 1,
+      "arm": 6,
+      "cutoff": 0,
+      "fina": 100.954840920008,
+      "four": 100.691737376679,
+      "fullFeasible": 249,
+      "fullTried": 4320,
+      "geometry4": 10607,
+      "geometry6": 26231,
+      "guard": 0,
+      "has4": 6,
+      "has6": 6,
+      "legal4": 4001,
+      "legal6": 15894,
+      "lifted": 0,
+      "nominee": 16,
+      "offerCPU": 0.064083,
+      "oldfallback": 0,
+      "partialFeasible": 115,
+      "partialTried": 244,
+      "plusFull": 0,
+      "plusPartial": 0,
+      "records": 6,
+      "requests": 4320,
+      "rings": 133923,
+      "sites": 244,
+      "six": 100.692099338705,
+      "span1free": 100.692099338705,
+      "span1pin": 100.691737376679,
+      "span6free": -6e+90,
+      "span6pin": -6e+90,
+      "unmarkedFull": 204,
+      "unmarkedPartial": 85,
+      "unseenAll": 100.69138923775598,
+      "unseenTwo": 100.69175119978199,
+      "winspan": 6
+    }
+  },
+  "raw_sha256": "9386a4e45faf1d1f2686047f34a439e7beb34a7e090043b283e09a8984623ad2",
+  "rechecked_original_words": 48,
+  "rescored_rows": 18,
+  "resources": {
+    "active-observer": {
+      "cpu_ms": {
+        "WTL": [
+          6,
+          0,
+          0
+        ],
+        "max": 4530.433,
+        "mean": 4525.662833333334,
+        "median": 4525.048,
+        "min": 4522.27,
+        "n": 6,
+        "sample_sd": 2.839460541487797
+      },
+      "legal": 6,
+      "max_rss_kib": 29080,
+      "n": 6,
+      "wall_ms": {
+        "WTL": [
+          6,
+          0,
+          0
+        ],
+        "max": 4540.309,
+        "mean": 4531.0886666666665,
+        "median": 4529.975,
+        "min": 4525.509,
+        "n": 6,
+        "sample_sd": 5.96170789846899
+      },
+      "within_clock_and_process_limits": 6
+    },
+    "noop-observer": {
+      "cpu_ms": {
+        "WTL": [
+          6,
+          0,
+          0
+        ],
+        "max": 4530.715,
+        "mean": 4524.469666666667,
+        "median": 4523.3795,
+        "min": 4522.288,
+        "n": 6,
+        "sample_sd": 3.185363003908257
+      },
+      "legal": 6,
+      "max_rss_kib": 29080,
+      "n": 6,
+      "wall_ms": {
+        "WTL": [
+          6,
+          0,
+          0
+        ],
+        "max": 4532.245,
+        "mean": 4528.155,
+        "median": 4528.5085,
+        "min": 4523.495,
+        "n": 6,
+        "sample_sd": 3.100497830994195
+      },
+      "within_clock_and_process_limits": 6
+    },
+    "paid-observer": {
+      "cpu_ms": {
+        "WTL": [
+          6,
+          0,
+          0
+        ],
+        "max": 4525.315,
+        "mean": 4524.502333333333,
+        "median": 4524.4475,
+        "min": 4523.861,
+        "n": 6,
+        "sample_sd": 0.5093948043184078
+      },
+      "legal": 6,
+      "max_rss_kib": 29076,
+      "n": 6,
+      "wall_ms": {
+        "WTL": [
+          6,
+          0,
+          0
+        ],
+        "max": 4527.714,
+        "mean": 4526.521833333333,
+        "median": 4526.4130000000005,
+        "min": 4525.465,
+        "n": 6,
+        "sample_sd": 0.8432215406798761
+      },
+      "within_clock_and_process_limits": 6
+    }
+  },
+  "run_plan_sha256": "7ed1d96bdbf28d630026e125bb85a44cbe0afe5dd7ba800b023411658761db72",
+  "scheduled": 18,
+  "scope": "Target identities reconstructed independently using original root order and the selected three gap indices; a target is counted selected only if that actual adjacency is in the child, and alive only when also present in the final word. Separate clock roots across arms. Diagnostics assess feasibility and source behavior, not exact release score."
+}

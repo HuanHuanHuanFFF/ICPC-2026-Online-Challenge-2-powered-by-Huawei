@@ -1,0 +1,149 @@
+{
+  "complete": true,
+  "completed": 12,
+  "contrasts": {},
+  "legacy_scorer_sha256": "916f5bf2f991f96a8b5dff2ec0bb9d94c9f7c37287999983d87dce09d0a5da72",
+  "legacy_second_score_max_abs_diff": 3.552713678800501e-15,
+  "mean_original_point_difference_on_jointly_legal": 0.00884465563587907,
+  "num_complete_blocks": 6,
+  "observed": {},
+  "paired_classification": {
+    "both_fail": 0,
+    "both_pass": 6,
+    "candidate_only_failure": 0,
+    "native_only_failure": 0
+  },
+  "per_case": {
+    "dev-chain-braid-01-cheap-plus-one": {
+      "baseline_limit": true,
+      "baseline_reason": "ok",
+      "baseline_slack": 93223290,
+      "candidate_limit": true,
+      "candidate_reason": "ok",
+      "candidate_slack": 20326332,
+      "classification": "both_pass",
+      "delta": -0.004769344203037207
+    },
+    "dev-directed-affinity-01-cheap-plus-one": {
+      "baseline_limit": true,
+      "baseline_reason": "ok",
+      "baseline_slack": 4404036230,
+      "candidate_limit": true,
+      "candidate_reason": "ok",
+      "candidate_slack": 5905068758,
+      "classification": "both_pass",
+      "delta": 0.043303613541361585
+    },
+    "dev-fee-front-01-cheap-plus-one": {
+      "baseline_limit": true,
+      "baseline_reason": "ok",
+      "baseline_slack": 1916852,
+      "candidate_limit": true,
+      "candidate_reason": "ok",
+      "candidate_slack": 4055370,
+      "classification": "both_pass",
+      "delta": 0.003911970037478341
+    },
+    "dev-risk-coupled-01-cheap-plus-one": {
+      "baseline_limit": true,
+      "baseline_reason": "ok",
+      "baseline_slack": 20902599,
+      "candidate_limit": true,
+      "candidate_reason": "ok",
+      "candidate_slack": 14441386,
+      "classification": "both_pass",
+      "delta": 0.007205639787205342
+    },
+    "dev-wide-mesh-01-cheap-plus-one": {
+      "baseline_limit": true,
+      "baseline_reason": "ok",
+      "baseline_slack": 2805667918,
+      "candidate_limit": true,
+      "candidate_reason": "ok",
+      "candidate_slack": 15075117535,
+      "classification": "both_pass",
+      "delta": 0.0072692403618823676
+    },
+    "dev-window-pins-01-cheap-plus-one": {
+      "baseline_limit": true,
+      "baseline_reason": "ok",
+      "baseline_slack": 38025859,
+      "candidate_limit": true,
+      "candidate_reason": "ok",
+      "candidate_slack": 542822490,
+      "classification": "both_pass",
+      "delta": -0.003853185709616014
+    }
+  },
+  "raw_sha256": "5cff51341f84e9262b8deb830e9ac0f647ff92bb187bf32cbcfd561924f38893",
+  "rescored_rows": 12,
+  "resources": {
+    "candidate": {
+      "cpu_ms": {
+        "WTL": [
+          6,
+          0,
+          0
+        ],
+        "max": 4525.264,
+        "mean": 4523.228666666667,
+        "median": 4523.063,
+        "min": 4521.731,
+        "n": 6,
+        "sample_sd": 1.566560776563414
+      },
+      "legal": 6,
+      "max_rss_kib": 29076,
+      "n": 6,
+      "wall_ms": {
+        "WTL": [
+          6,
+          0,
+          0
+        ],
+        "max": 4556.209,
+        "mean": 4545.4275,
+        "median": 4543.125,
+        "min": 4536.775,
+        "n": 6,
+        "sample_sd": 7.839622382487734
+      },
+      "within_clock_and_process_limits": 6
+    },
+    "native": {
+      "cpu_ms": {
+        "WTL": [
+          6,
+          0,
+          0
+        ],
+        "max": 4525.984,
+        "mean": 4524.031666666667,
+        "median": 4524.2384999999995,
+        "min": 4522.06,
+        "n": 6,
+        "sample_sd": 1.686283092089242
+      },
+      "legal": 6,
+      "max_rss_kib": 29076,
+      "n": 6,
+      "wall_ms": {
+        "WTL": [
+          6,
+          0,
+          0
+        ],
+        "max": 4558.156,
+        "mean": 4545.9445,
+        "median": 4543.916,
+        "min": 4533.483,
+        "n": 6,
+        "sample_sd": 10.05785300648203
+      },
+      "within_clock_and_process_limits": 6
+    }
+  },
+  "run_plan_sha256": "c42cbdbcb11c0c02fe4a5d9c3373402ea6820cc68ca3e2a727c6cd66fa62e0c5",
+  "scheduled": 12,
+  "scope": "Siblings of old seen development cases, known certificate C=B-1. Not independent holdout; marginal failure counts are descriptive."
+}

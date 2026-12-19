@@ -1,0 +1,158 @@
+[
+ {
+  "draw": 0,
+  "family": "wide-mesh",
+  "id": "train-wide-mesh-0",
+  "input_sha256": "4358450ff419fc274f361b78207253a462be3695f981deea5293bd2d5ca28c02",
+  "n": 448,
+  "ood_family": false,
+  "seed": "8918419132123596362",
+  "teacher_seeds": [
+   "4233933971064488870",
+   "9473261656518559729"
+  ]
+ },
+ {
+  "draw": 1,
+  "family": "wide-mesh",
+  "id": "train-wide-mesh-1",
+  "input_sha256": "b6afb4e59e841c6aaeef541b0175665cfd6948b71dbbf2e15e1b03be2575cf36",
+  "n": 435,
+  "ood_family": false,
+  "seed": "2331465715365960925",
+  "teacher_seeds": [
+   "17892240499346752220",
+   "17198619380417334305"
+  ]
+ },
+ {
+  "draw": 2,
+  "family": "wide-mesh",
+  "id": "train-wide-mesh-2",
+  "input_sha256": "cf4f5a9abe867a020ddf1ebcbce8fcf2c0e2a05ab5a3d913756d4d2c1014d847",
+  "n": 422,
+  "ood_family": false,
+  "seed": "807744819700913437",
+  "teacher_seeds": [
+   "2647669988683389055",
+   "3876029348501978699"
+  ]
+ },
+ {
+  "draw": 0,
+  "family": "chain-braid",
+  "id": "train-chain-braid-0",
+  "input_sha256": "c971b4de65722d40e2a9c53390fcc19123a986ef49a5af121b1067bcf989b614",
+  "n": 480,
+  "ood_family": false,
+  "seed": "9018222623383397876",
+  "teacher_seeds": [
+   "10032268773507844569",
+   "12843459629748054477"
+  ]
+ },
+ {
+  "draw": 1,
+  "family": "chain-braid",
+  "id": "train-chain-braid-1",
+  "input_sha256": "292f72f9d725e162b06c8e3e35ea114b18c2c96813bb7d7ff92b0b4206de706b",
+  "n": 467,
+  "ood_family": false,
+  "seed": "17752823016320728837",
+  "teacher_seeds": [
+   "11306970847968672330",
+   "12160260901606245980"
+  ]
+ },
+ {
+  "draw": 2,
+  "family": "chain-braid",
+  "id": "train-chain-braid-2",
+  "input_sha256": "6b90a7113ad33935a61cd99fd19449fca2faeb1238f1dc8c372b52a9de6b248d",
+  "n": 454,
+  "ood_family": false,
+  "seed": "231056221398285574",
+  "teacher_seeds": [
+   "9929958174071840042",
+   "4603337240347304744"
+  ]
+ },
+ {
+  "draw": 0,
+  "family": "window-pins",
+  "id": "train-window-pins-0",
+  "input_sha256": "505a0c6d0e9b9448b7378eb495e2798f4a2ddd804ccd6d72b7803c6deabd3748",
+  "n": 384,
+  "ood_family": false,
+  "seed": "16757815207644181386",
+  "teacher_seeds": [
+   "12962016931805415921",
+   "3484872096107722245"
+  ]
+ },
+ {
+  "draw": 1,
+  "family": "window-pins",
+  "id": "train-window-pins-1",
+  "input_sha256": "535fb567ba7f0de396d5bf8a97cf02e6b4942f40c34a2184d0c91fcef961642b",
+  "n": 371,
+  "ood_family": false,
+  "seed": "4818209950853723097",
+  "teacher_seeds": [
+   "13318813293377303659",
+   "7774725658856325380"
+  ]
+ },
+ {
+  "draw": 2,
+  "family": "window-pins",
+  "id": "train-window-pins-2",
+  "input_sha256": "0dd9de9cf7d1659e3c2bc13906518cde6100cf8b8ae5f771e2131109457839d8",
+  "n": 358,
+  "ood_family": false,
+  "seed": "6914862674728174101",
+  "teacher_seeds": [
+   "5044129927059242779",
+   "2239408342151778307"
+  ]
+ },
+ {
+  "draw": 0,
+  "family": "fee-front",
+  "id": "train-fee-front-0",
+  "input_sha256": "ce59787e0dbb0ec4dcfdf076a4d256dc6ef87d6ff896a8053378dd59024952dd",
+  "n": 478,
+  "ood_family": false,
+  "seed": "10583748765462258161",
+  "teacher_seeds": [
+   "10841796648107522431",
+   "11678402908805777218"
+  ]
+ },
+ {
+  "draw": 1,
+  "family": "fee-front",
+  "id": "train-fee-front-1",
+  "input_sha256": "63d66772db4c35b95383f15ef0dea38d3d417a19c6a089e236dbdb9c14aa30c5",
+  "n": 465,
+  "ood_family": false,
+  "seed": "6954059523225486091",
+  "teacher_seeds": [
+   "3077662337791994537",
+   "5533536602795998974"
+  ]
+ },
+ {
+  "draw": 2,
+  "family": "fee-front",
+  "id": "train-fee-front-2",
+  "input_sha256": "504371b0bf0529085dd7dfc895db2ed211c0d57e72c6440e9d9d3b56cd70333f",
+  "n": 452,
+  "ood_family": false,
+  "seed": "12028063648041713081",
+  "teacher_seeds": [
+   "1167604294845366061",
+   "12104423982541891669"
+  ]
+ }
+]

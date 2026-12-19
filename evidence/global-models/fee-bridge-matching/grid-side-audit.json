@@ -1,0 +1,24 @@
+{
+  "grid": {
+    "cases": 108,
+    "native_geo": 203,
+    "paid": 114,
+    "positive": 100,
+    "positive_cases": 14,
+    "positive_tangents": 99,
+    "quartet_matchings": 7479
+  },
+  "side": {
+    "identities": 10001,
+    "native_500": {
+      "Dx": 4960000,
+      "Dxy": -19080000,
+      "Dy": 15960000,
+      "middle_p": 149,
+      "p_left": 2000,
+      "p_right": 5000,
+      "slack_correction": -232040000000
+    },
+    "two_unpaid_at_a_slack": 2
+  }
+}

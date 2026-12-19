@@ -1,0 +1,87 @@
+{
+  "all_checked": true,
+  "distinct_original_or_pressure_inputs": 12,
+  "exact_source_compilation_or_search_replayed": false,
+  "maximum_forward_decimal_vs_independent_suffix_float_score_difference": 7.105427357601002e-15,
+  "native_clock_accepted_panels": {
+    "debt-main-r0": {
+      "captured_observer_words": 0,
+      "final": 30,
+      "judge_legal": 30,
+      "resource_ok": 30
+    },
+    "debt-main-r1": {
+      "captured_observer_words": 0,
+      "final": 30,
+      "judge_legal": 30,
+      "resource_ok": 30
+    },
+    "debt-observer": {
+      "captured_observer_words": 90,
+      "final": 18,
+      "judge_legal": 18,
+      "resource_ok": 18
+    },
+    "elastic-development-A": {
+      "captured_observer_words": 0,
+      "final": 60,
+      "judge_legal": 60,
+      "resource_ok": 60
+    },
+    "elastic-diagnostic": {
+      "captured_observer_words": 53,
+      "final": 18,
+      "judge_legal": 18,
+      "resource_ok": 18
+    },
+    "near-hard-budget": {
+      "captured_observer_words": 0,
+      "final": 12,
+      "judge_legal": 12,
+      "resource_ok": 12
+    },
+    "shoulder-development-A": {
+      "captured_observer_words": 0,
+      "final": 48,
+      "judge_legal": 48,
+      "resource_ok": 48
+    },
+    "shoulder-diagnostic": {
+      "captured_observer_words": 35,
+      "final": 12,
+      "judge_legal": 12,
+      "resource_ok": 12
+    },
+    "third-development": {
+      "captured_observer_words": 0,
+      "final": 48,
+      "judge_legal": 48,
+      "resource_ok": 48
+    },
+    "third-diagnostic": {
+      "captured_observer_words": 0,
+      "final": 6,
+      "judge_legal": 6,
+      "resource_ok": 6
+    },
+    "warmtriad-main-r0": {
+      "captured_observer_words": 0,
+      "final": 24,
+      "judge_legal": 24,
+      "resource_ok": 24
+    },
+    "warmtriad-main-r1": {
+      "captured_observer_words": 0,
+      "final": 24,
+      "judge_legal": 24,
+      "resource_ok": 24
+    },
+    "warmtriad-observer": {
+      "captured_observer_words": 48,
+      "final": 18,
+      "judge_legal": 18,
+      "resource_ok": 18
+    }
+  },
+  "scope": "Only complete published timed release/control panels with original per-run words; no old/new hidden development reserve opened. Known decimal scores exactly match stored forward checker; full stochastic paths need not rerun identically."
+}

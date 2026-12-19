@@ -1,0 +1,128 @@
+{
+  "matched_word_pairs": 288,
+  "methods": {
+    "Debt": {
+      "contrasts": {
+        "active-discard": {
+          "fee": -0.0022241317023715527,
+          "quality": 0.0020657212808006587,
+          "risk": 0.024564058352056228,
+          "total": 0.024405647930485348
+        },
+        "active-native": {
+          "fee": -0.0070447924887622115,
+          "quality": -0.013624782126269852,
+          "risk": 0.026436365261215428,
+          "total": 0.005766790646183424
+        },
+        "active-single": {
+          "fee": 0.010294215034362527,
+          "quality": -0.027945260043560273,
+          "risk": 0.021662910180534165,
+          "total": 0.004011865171336559
+        },
+        "discard-native": {
+          "fee": -0.004788412979765118,
+          "quality": -0.0157118525817699,
+          "risk": 0.001861408277233046,
+          "total": -0.018638857284301924
+        },
+        "single-native": {
+          "fee": -0.017345562943921766,
+          "quality": 0.014345438475471121,
+          "risk": 0.004755049943297583,
+          "total": 0.0017549254748468652
+        }
+      },
+      "raw_sha_by_panel": {
+        "debt-main-r0": "cc34745a3a48a0ded3ec7e269dd628ae23ed2e6c816036c9e6bfe1e6f3869bb3",
+        "debt-main-r1": "1ce6d1c2a2943942fe40b2de1fb84a6eb296ef85978599fc1d95caa05b53a3a7"
+      }
+    },
+    "Elastic": {
+      "contrasts": {
+        "active-discard": {
+          "fee": -0.03257571749373619,
+          "quality": -0.01002080869604634,
+          "risk": 0.012763853927715533,
+          "total": -0.029832672262065724
+        },
+        "active-native": {
+          "fee": -0.03702560303943398,
+          "quality": -0.02394316457692174,
+          "risk": 0.04082954919982735,
+          "total": -0.02013921841652803
+        },
+        "active-rigid": {
+          "fee": 0.004693413886901941,
+          "quality": -0.06584322915242051,
+          "risk": 0.037797409302613744,
+          "total": -0.023352405962903926
+        },
+        "discard-native": {
+          "fee": -0.004426984126391199,
+          "quality": -0.014025619445887965,
+          "risk": 0.02814605741781779,
+          "total": 0.009693453845537695
+        }
+      },
+      "raw_sha_by_panel": {
+        "elastic-development-A": "a5d392e154671c6efd2920d807c2281139b953b813a27a8805fadfd64c93b0d2"
+      }
+    },
+    "Shoulder": {
+      "contrasts": {
+        "active-discard": {
+          "fee": 0.00895419825417425,
+          "quality": 0.03539689772035145,
+          "risk": -0.024375000790379513,
+          "total": 0.01997609518414715
+        },
+        "active-native": {
+          "fee": -0.0045009631846899285,
+          "quality": -0.022758752785765873,
+          "risk": 0.023255368611588632,
+          "total": -0.004004347358866234
+        },
+        "discard-native": {
+          "fee": -0.013441223012895893,
+          "quality": -0.05813175973362369,
+          "risk": 0.047592540203506215,
+          "total": -0.023980442543013385
+        }
+      },
+      "raw_sha_by_panel": {
+        "shoulder-development-A": "6b429749bff1d5cb516a82f90deedb535075ce5eae27ff480c35b2786a416a00"
+      }
+    },
+    "Third": {
+      "contrasts": {
+        "active-discard": {
+          "fee": 0.008129148431821689,
+          "quality": 0.03399750487559169,
+          "risk": -0.020703821422710808,
+          "total": 0.021422831884702436
+        },
+        "active-native": {
+          "fee": 0.000398136984812543,
+          "quality": 0.06882565342956663,
+          "risk": -0.06838648716024918,
+          "total": 0.0008373032541295622
+        },
+        "discard-native": {
+          "fee": -0.007715823920654322,
+          "quality": 0.03484997961856386,
+          "risk": -0.04771968432848211,
+          "total": -0.020585528630572874
+        }
+      },
+      "raw_sha_by_panel": {
+        "third-development": "b6b02fb3902a7711b2446dffad773a5805a53e1c4789708a21d312e32ad7767f"
+      }
+    }
+  },
+  "perfamily_csv_sha256": "c3480355e24b60d4adeb53174a74d7846af4f9d2ec9a853cbb5d433e780d41b1",
+  "physical_graphs": 6,
+  "purpose": "Retrospective accounting of already-observed output differences only; no source selection or ranking. For each actual matched pair multiply the separate log intrinsic-quality, negative C/B and negative risk changes by the log-mean of the two positive true scores. Components then sum exactly to the original point change in real arithmetic. Average over each native reference separately, then blocks, then graphs; finite panel, not causal mediation or official family inference.",
+  "raw_csv_sha256": "b7f639c3dbccd7b88f5218810aa766a5075d33b30bbfcadd281f4551c773c1e5"
+}

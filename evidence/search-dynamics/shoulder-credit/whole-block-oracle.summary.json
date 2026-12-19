@@ -1,0 +1,12 @@
+{
+  "cases": 192,
+  "zero_slack": 36,
+  "rotation_geom": 36458,
+  "rotation_legal": 24267,
+  "rotation_tangent": 13961,
+  "rotation_strict": 13930,
+  "interchange_geom": 63006,
+  "interchange_legal": 41324,
+  "interchange_tangent": 24913,
+  "interchange_strict": 24845
+}

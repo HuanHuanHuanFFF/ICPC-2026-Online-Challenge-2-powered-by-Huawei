@@ -1,0 +1,477 @@
+{
+  "mid": {
+    "cases": 12,
+    "positive_full": 6,
+    "mean_full": 0.0023011507328278094,
+    "max_full": 0.011963310667475469,
+    "strict_extra": 1,
+    "mean_extra": 1.6390983363478995e-05,
+    "max_extra": 0.00019669180036174794,
+    "cases_table": [
+      {
+        "case": "dev-wide-mesh-02",
+        "stage": "mid",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-directed-affinity-02",
+        "stage": "mid",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-fee-front-02",
+        "stage": "mid",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-fee-front-01",
+        "stage": "mid",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-wide-mesh-01",
+        "stage": "mid",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-risk-coupled-02",
+        "stage": "mid",
+        "num": 3,
+        "headroom": 0.0007801226562094143,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-window-pins-01",
+        "stage": "mid",
+        "num": 3,
+        "headroom": 0.010892277317012145,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-risk-coupled-01",
+        "stage": "mid",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-directed-affinity-01",
+        "stage": "mid",
+        "num": 2,
+        "headroom": 0.00017898435559260406,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-chain-braid-02",
+        "stage": "mid",
+        "num": 2,
+        "headroom": 0.0036024219972823346,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-window-pins-02",
+        "stage": "mid",
+        "num": 3,
+        "headroom": 0.011963310667475469,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-chain-braid-01",
+        "stage": "mid",
+        "num": 2,
+        "headroom": 0.00019669180036174794,
+        "extra": 0.00019669180036174794
+      }
+    ]
+  },
+  "seedA": {
+    "cases": 12,
+    "positive_full": 0,
+    "mean_full": 0.0,
+    "max_full": 0.0,
+    "strict_extra": 0,
+    "mean_extra": 0.0,
+    "max_extra": 0.0,
+    "cases_table": [
+      {
+        "case": "dev-wide-mesh-02",
+        "stage": "seedA",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-directed-affinity-02",
+        "stage": "seedA",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-fee-front-02",
+        "stage": "seedA",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-fee-front-01",
+        "stage": "seedA",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-wide-mesh-01",
+        "stage": "seedA",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-risk-coupled-02",
+        "stage": "seedA",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-window-pins-01",
+        "stage": "seedA",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-risk-coupled-01",
+        "stage": "seedA",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-directed-affinity-01",
+        "stage": "seedA",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-chain-braid-02",
+        "stage": "seedA",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-window-pins-02",
+        "stage": "seedA",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-chain-braid-01",
+        "stage": "seedA",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      }
+    ]
+  },
+  "seedB": {
+    "cases": 12,
+    "positive_full": 0,
+    "mean_full": 0.0,
+    "max_full": 0.0,
+    "strict_extra": 0,
+    "mean_extra": 0.0,
+    "max_extra": 0.0,
+    "cases_table": [
+      {
+        "case": "dev-wide-mesh-02",
+        "stage": "seedB",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-directed-affinity-02",
+        "stage": "seedB",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-fee-front-02",
+        "stage": "seedB",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-fee-front-01",
+        "stage": "seedB",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-wide-mesh-01",
+        "stage": "seedB",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-risk-coupled-02",
+        "stage": "seedB",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-window-pins-01",
+        "stage": "seedB",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-risk-coupled-01",
+        "stage": "seedB",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-directed-affinity-01",
+        "stage": "seedB",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-chain-braid-02",
+        "stage": "seedB",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-window-pins-02",
+        "stage": "seedB",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-chain-braid-01",
+        "stage": "seedB",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      }
+    ]
+  },
+  "native": {
+    "cases": 12,
+    "positive_full": 1,
+    "mean_full": 9.587058880811128e-05,
+    "max_full": 0.0011504470656973353,
+    "strict_extra": 0,
+    "mean_extra": 0.0,
+    "max_extra": 0.0,
+    "cases_table": [
+      {
+        "case": "dev-wide-mesh-02",
+        "stage": "native",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-directed-affinity-02",
+        "stage": "native",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-fee-front-02",
+        "stage": "native",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-fee-front-01",
+        "stage": "native",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-wide-mesh-01",
+        "stage": "native",
+        "num": 2,
+        "headroom": 0.0011504470656973353,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-risk-coupled-02",
+        "stage": "native",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-window-pins-01",
+        "stage": "native",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-risk-coupled-01",
+        "stage": "native",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-directed-affinity-01",
+        "stage": "native",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-chain-braid-02",
+        "stage": "native",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-window-pins-02",
+        "stage": "native",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-chain-braid-01",
+        "stage": "native",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      }
+    ]
+  },
+  "repeat": {
+    "cases": 12,
+    "positive_full": 0,
+    "mean_full": 0.0,
+    "max_full": 0.0,
+    "strict_extra": 0,
+    "mean_extra": 0.0,
+    "max_extra": 0.0,
+    "cases_table": [
+      {
+        "case": "dev-wide-mesh-02",
+        "stage": "repeat",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-directed-affinity-02",
+        "stage": "repeat",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-fee-front-02",
+        "stage": "repeat",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-fee-front-01",
+        "stage": "repeat",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-wide-mesh-01",
+        "stage": "repeat",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-risk-coupled-02",
+        "stage": "repeat",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-window-pins-01",
+        "stage": "repeat",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-risk-coupled-01",
+        "stage": "repeat",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-directed-affinity-01",
+        "stage": "repeat",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-chain-braid-02",
+        "stage": "repeat",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-window-pins-02",
+        "stage": "repeat",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-chain-braid-01",
+        "stage": "repeat",
+        "num": 1,
+        "headroom": 0.0,
+        "extra": 0.0
+      }
+    ]
+  }
+}

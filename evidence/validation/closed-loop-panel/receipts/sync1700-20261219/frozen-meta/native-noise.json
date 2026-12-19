@@ -1,0 +1,913 @@
+{
+  "graphs": 6,
+  "mean_conditional_free_pool_gain": {
+    "16": 0.06958683649343496,
+    "2": 0.027009436013141652,
+    "4": 0.04533012728027922,
+    "8": 0.058567338352834376
+  },
+  "mean_within_graph_sd": 0.04744890812412439,
+  "n_calls": 96,
+  "native_binary_sha256": "9d005daf16ab73178a0a17d7686ef883cd57c0ac5e0c69a78ea9f659c23cb1e0",
+  "normal_original_panel_null": {
+    "1": {
+      "abs_quantiles_50_80_95_99": [
+        0.022142452729154865,
+        0.042355490067325384,
+        0.06415212995185667,
+        0.08362168556574368
+      ],
+      "mean_absolute": 0.026221320455903828,
+      "n_reassignments": 30000,
+      "signed_2.5_97.5": [
+        -0.06447078276053848,
+        0.06390932768865731
+      ]
+    },
+    "2": {
+      "abs_quantiles_50_80_95_99": [
+        0.015624731352566812,
+        0.029594260380557458,
+        0.04534564296221788,
+        0.058289573277880535
+      ],
+      "mean_absolute": 0.018416235173744334,
+      "n_reassignments": 30000,
+      "signed_2.5_97.5": [
+        -0.04525656906650136,
+        0.045414307452375034
+      ]
+    },
+    "4": {
+      "abs_quantiles_50_80_95_99": [
+        0.011267743118594945,
+        0.021151373429277125,
+        0.032017714411188315,
+        0.041284400311747994
+      ],
+      "mean_absolute": 0.01315245307316398,
+      "n_reassignments": 30000,
+      "signed_2.5_97.5": [
+        -0.03166721641045515,
+        0.03234849062847308
+      ]
+    }
+  },
+  "per_graph": {
+    "dev-chain-braid-01": {
+      "expected_free_max_over_mean": {
+        "16": 0.12206217694994592,
+        "2": 0.051667510333537336,
+        "4": 0.0805687104346049,
+        "8": 0.10142850978206752
+      },
+      "n": 16,
+      "sd": 0.09377246457647295,
+      "span": 0.3503515709366667,
+      "unique_words": 16
+    },
+    "dev-directed-affinity-01": {
+      "expected_free_max_over_mean": {
+        "16": 0.13327408240529337,
+        "2": 0.039438660020685745,
+        "4": 0.0717293156176666,
+        "8": 0.10079203843033469
+      },
+      "n": 16,
+      "sd": 0.06765844653117702,
+      "span": 0.26595696747523334,
+      "unique_words": 16
+    },
+    "dev-fee-front-01": {
+      "expected_free_max_over_mean": {
+        "16": 0.027513797649277194,
+        "2": 0.012277229257961153,
+        "4": 0.020990552440387944,
+        "8": 0.025863866459836515
+      },
+      "n": 16,
+      "sd": 0.02088273298871263,
+      "span": 0.06673445394823574,
+      "unique_words": 16
+    },
+    "dev-risk-coupled-01": {
+      "expected_free_max_over_mean": {
+        "16": 0.004616989314360609,
+        "2": 0.002126255679677058,
+        "4": 0.0035308893774441685,
+        "8": 0.00423661854959434
+      },
+      "n": 16,
+      "sd": 0.0036835014508444838,
+      "span": 0.010714927501052074,
+      "unique_words": 16
+    },
+    "dev-wide-mesh-01": {
+      "expected_free_max_over_mean": {
+        "16": 0.0959702665535005,
+        "2": 0.03885782985568653,
+        "4": 0.06822695334161466,
+        "8": 0.08706543286908186
+      },
+      "n": 16,
+      "sd": 0.06617212130518267,
+      "span": 0.21083111852475156,
+      "unique_words": 16
+    },
+    "dev-window-pins-01": {
+      "expected_free_max_over_mean": {
+        "16": 0.03408370608823219,
+        "2": 0.01768913093130209,
+        "4": 0.026934342469957073,
+        "8": 0.03201756402609135
+      },
+      "n": 16,
+      "sd": 0.03252418189235656,
+      "span": 0.09588303572621726,
+      "unique_words": 16
+    }
+  },
+  "raw_native": {
+    "dev-chain-braid-01": [
+      {
+        "arm": "native2",
+        "cohort": "third-development",
+        "rep": 0,
+        "score": 30.267699149393703,
+        "started_utc": "2026-12-19T07:50:52.821589+00:00",
+        "word": "8881e8416e057039c257f9a189512f091ea22cf3bd42a30bf4255fd5a6afb0fe"
+      },
+      {
+        "arm": "native1",
+        "cohort": "third-development",
+        "rep": 0,
+        "score": 30.238703762120515,
+        "started_utc": "2026-12-19T07:51:06.476641+00:00",
+        "word": "d23eb4fe2e077d2107fc409f051ec4d98f60eba873fe1ca445216b0a3e7b13be"
+      },
+      {
+        "arm": "native2",
+        "cohort": "third-development",
+        "rep": 1,
+        "score": 29.99712143913231,
+        "started_utc": "2026-12-19T07:52:43.500531+00:00",
+        "word": "30c7a29bc872750feca0e92e7d122e3efb0d52203588754d8c768335691f9382"
+      },
+      {
+        "arm": "native1",
+        "cohort": "third-development",
+        "rep": 1,
+        "score": 30.15345467179331,
+        "started_utc": "2026-12-19T07:52:48.036465+00:00",
+        "word": "e95e71605e8fe76e1e6209ad94467d2225358ccdac75583a27ea053ea701165b"
+      },
+      {
+        "arm": "native2",
+        "cohort": "shoulder-development-A",
+        "rep": 0,
+        "score": 30.29854158868284,
+        "started_utc": "2026-12-19T07:56:07.988558+00:00",
+        "word": "a128c1430af713a36cab4a1015452d49786ea667c9c1d507885142b143b46175"
+      },
+      {
+        "arm": "native1",
+        "cohort": "shoulder-development-A",
+        "rep": 0,
+        "score": 30.347473010068978,
+        "started_utc": "2026-12-19T07:56:21.595972+00:00",
+        "word": "1bac8ba3877a5291db3bd2ee77447123d408beb008b445dc32fd9535b001a15c"
+      },
+      {
+        "arm": "native2",
+        "cohort": "shoulder-development-A",
+        "rep": 1,
+        "score": 30.184304733420944,
+        "started_utc": "2026-12-19T07:57:58.410533+00:00",
+        "word": "9e0bdf24bced1c0f909d20c8adca79edae193fe36e488c2ed31f0b79a9d14074"
+      },
+      {
+        "arm": "native1",
+        "cohort": "shoulder-development-A",
+        "rep": 1,
+        "score": 30.258930558659074,
+        "started_utc": "2026-12-19T07:58:02.951635+00:00",
+        "word": "b6ff21b829a3e504f14356ea0c879871f2a2a8f04d8c516a2cf6e210d5ca00d6"
+      },
+      {
+        "arm": "native2",
+        "cohort": "elastic-development-A",
+        "rep": 0,
+        "score": 30.317649754595504,
+        "started_utc": "2026-12-19T08:01:44.928081+00:00",
+        "word": "a5100b7b839f6d8bda518783a311de615e52e1833412ed0e1f4fdddfdbed02b4"
+      },
+      {
+        "arm": "native1",
+        "cohort": "elastic-development-A",
+        "rep": 0,
+        "score": 30.172220931081334,
+        "started_utc": "2026-12-19T08:02:03.114405+00:00",
+        "word": "d8b6b1c9ddabd7bc09523cf15f73cfe71f230063fabf87cd9936240434f2422e"
+      },
+      {
+        "arm": "native2",
+        "cohort": "elastic-development-A",
+        "rep": 1,
+        "score": 30.1840691968684,
+        "started_utc": "2026-12-19T08:04:03.161772+00:00",
+        "word": "533251b61a60d2b06a00aac4693f3ee3fb3175d274d37f076e4f7175c630b070"
+      },
+      {
+        "arm": "native1",
+        "cohort": "elastic-development-A",
+        "rep": 1,
+        "score": 30.28918927665359,
+        "started_utc": "2026-12-19T08:04:07.707023+00:00",
+        "word": "0b6dc44baeec7686f3f2fb6bbf7f6fe932e3bc538f063b0dd3c1e30f79a22417"
+      },
+      {
+        "arm": "native2",
+        "cohort": "debt-main-r0",
+        "rep": 0,
+        "score": 30.068592464405057,
+        "started_utc": "2026-12-19T08:08:55.307225+00:00",
+        "word": "cb9940d1d0ef63e0f09e7a83f8e46acd473994ebea3cda870a215cce741c7230"
+      },
+      {
+        "arm": "native1",
+        "cohort": "debt-main-r0",
+        "rep": 0,
+        "score": 30.277626714436433,
+        "started_utc": "2026-12-19T08:09:13.587307+00:00",
+        "word": "d9fdfbb21fbd0b8324b7aae3a023b0825a083313e65cf955fdfcd76c66caea5c"
+      },
+      {
+        "arm": "native2",
+        "cohort": "debt-main-r1",
+        "rep": 1,
+        "score": 30.283555956472664,
+        "started_utc": "2026-12-19T08:14:48.440906+00:00",
+        "word": "0a7361ccf47d0eaa65582b4abc28928f6544b0e048c000497edc24a0ef61d462"
+      },
+      {
+        "arm": "native1",
+        "cohort": "debt-main-r1",
+        "rep": 1,
+        "score": 30.267440122119865,
+        "started_utc": "2026-12-19T08:14:52.986201+00:00",
+        "word": "9d9fe314673127d858fb9f4718b4f8085a05f06b5279e4c5f91360294985f66b"
+      }
+    ],
+    "dev-directed-affinity-01": [
+      {
+        "arm": "native2",
+        "cohort": "third-development",
+        "rep": 0,
+        "score": 37.39803816656186,
+        "started_utc": "2026-12-19T07:51:57.295997+00:00",
+        "word": "60a56587bf10a7613551a0f28c9122dcd11406f25073aed17da05fb769570e8a"
+      },
+      {
+        "arm": "native1",
+        "cohort": "third-development",
+        "rep": 0,
+        "score": 37.4403065137942,
+        "started_utc": "2026-12-19T07:52:01.849266+00:00",
+        "word": "cd7b2e469b3aecc431e8bd5520a1c471bc287f8602e3a98522e381147a36cb04"
+      },
+      {
+        "arm": "native2",
+        "cohort": "third-development",
+        "rep": 1,
+        "score": 37.37469492000232,
+        "started_utc": "2026-12-19T07:53:38.616989+00:00",
+        "word": "9d1c2b4e9e8cb3dc8c66812d24dfc87b93e57af1d04bf15fbbc418289ed1d020"
+      },
+      {
+        "arm": "native1",
+        "cohort": "third-development",
+        "rep": 1,
+        "score": 37.4956499699014,
+        "started_utc": "2026-12-19T07:53:52.260219+00:00",
+        "word": "24d09f68f216f78b243f43e0767b97ea8fd71dcda1c68069aa6857f5020dffda"
+      },
+      {
+        "arm": "native2",
+        "cohort": "shoulder-development-A",
+        "rep": 0,
+        "score": 37.35803512720833,
+        "started_utc": "2026-12-19T07:57:12.176333+00:00",
+        "word": "2aed89bd8a49dbbc587e63e26c0298e6bc1c91750ccdaa92476d76f4e6edc492"
+      },
+      {
+        "arm": "native1",
+        "cohort": "shoulder-development-A",
+        "rep": 0,
+        "score": 37.466777141588295,
+        "started_utc": "2026-12-19T07:57:16.734425+00:00",
+        "word": "158e2c7a158007ce71cd7693c57c7b0abaf3b4be4b23983c92b2034fbcbd2b81"
+      },
+      {
+        "arm": "native2",
+        "cohort": "shoulder-development-A",
+        "rep": 1,
+        "score": 37.487690596173685,
+        "started_utc": "2026-12-19T07:58:54.077319+00:00",
+        "word": "b8eec8ccf4d1f03e68c4282576601624a28b48c3dff855b090076690e647089c"
+      },
+      {
+        "arm": "native1",
+        "cohort": "shoulder-development-A",
+        "rep": 1,
+        "score": 37.3525695042273,
+        "started_utc": "2026-12-19T07:59:07.712676+00:00",
+        "word": "1f3e2978ed4d349b8d9a0c742d7ca477feebb6ee0eb2ac73844925ec4494a626"
+      },
+      {
+        "arm": "native1",
+        "cohort": "elastic-development-A",
+        "rep": 0,
+        "score": 37.381823897133536,
+        "started_utc": "2026-12-19T08:02:58.752360+00:00",
+        "word": "df5251b9a5bc1b7f47cc415dc6e70b605766eb97c1a19c4bf6a8c66393cbb7c1"
+      },
+      {
+        "arm": "native2",
+        "cohort": "elastic-development-A",
+        "rep": 0,
+        "score": 37.5626463728132,
+        "started_utc": "2026-12-19T08:03:03.286676+00:00",
+        "word": "b20526cf96e18301c4173225a466bb011d96786f3290e8a1c317b5dee16a8997"
+      },
+      {
+        "arm": "native2",
+        "cohort": "elastic-development-A",
+        "rep": 1,
+        "score": 37.506293827348635,
+        "started_utc": "2026-12-19T08:05:26.143895+00:00",
+        "word": "e2778aae74518cc4fd10810959e426b57d0c9729dec279135eb6af7eff612c3f"
+      },
+      {
+        "arm": "native1",
+        "cohort": "elastic-development-A",
+        "rep": 1,
+        "score": 37.296689405337965,
+        "started_utc": "2026-12-19T08:05:30.675525+00:00",
+        "word": "2eaf52d52a836b8d105b96f381af111fe1da96ea2d20130492fe6661aa561263"
+      },
+      {
+        "arm": "native1",
+        "cohort": "debt-main-r0",
+        "rep": 0,
+        "score": 37.45154025163664,
+        "started_utc": "2026-12-19T08:10:08.995485+00:00",
+        "word": "bf672e537c1b01b9d1e665c37ead6b0c117d86a88db2fdada90ab742ccdd0e5c"
+      },
+      {
+        "arm": "native2",
+        "cohort": "debt-main-r0",
+        "rep": 0,
+        "score": 37.44506363063233,
+        "started_utc": "2026-12-19T08:10:13.555057+00:00",
+        "word": "df8b068ed1936e3c845957b4177b89a227eff21f5884a21b801ce945ccfbf5b7"
+      },
+      {
+        "arm": "native2",
+        "cohort": "debt-main-r1",
+        "rep": 1,
+        "score": 37.43275738067183,
+        "started_utc": "2026-12-19T08:16:10.857193+00:00",
+        "word": "a435f9efab28374a205d77e8e5a81e180dbf7720a397de8bbe843a7d0e88ea96"
+      },
+      {
+        "arm": "native1",
+        "cohort": "debt-main-r1",
+        "rep": 1,
+        "score": 37.419379941494945,
+        "started_utc": "2026-12-19T08:16:15.402401+00:00",
+        "word": "6e3264b3ef130ee32fb84f1e1e6eeaf794029030b846645e44c120fa657d8590"
+      }
+    ],
+    "dev-fee-front-01": [
+      {
+        "arm": "native1",
+        "cohort": "third-development",
+        "rep": 0,
+        "score": 32.10691252772004,
+        "started_utc": "2026-12-19T07:51:34.137618+00:00",
+        "word": "d712aa7d285ce36ec5e2bf6d18fad04183095cb70b04c5ffee03a7e36035dbf5"
+      },
+      {
+        "arm": "native2",
+        "cohort": "third-development",
+        "rep": 0,
+        "score": 32.13847329396951,
+        "started_utc": "2026-12-19T07:51:38.688133+00:00",
+        "word": "aa8ff766317604388350895dc839dd363e675b6ede7e61681fcf4445b3738831"
+      },
+      {
+        "arm": "native2",
+        "cohort": "third-development",
+        "rep": 1,
+        "score": 32.155432814677305,
+        "started_utc": "2026-12-19T07:53:29.343808+00:00",
+        "word": "7d5dfa62a46cfcc8ddc60daf30f0b2fd0bad44bb80553280f308b7c3bb35c606"
+      },
+      {
+        "arm": "native1",
+        "cohort": "third-development",
+        "rep": 1,
+        "score": 32.140383561069505,
+        "started_utc": "2026-12-19T07:53:33.907390+00:00",
+        "word": "a5c20dc73a48113b192e204c47519205bbcfd5ea21b61ba41e7b22f3136ec399"
+      },
+      {
+        "arm": "native1",
+        "cohort": "shoulder-development-A",
+        "rep": 0,
+        "score": 32.15049716205981,
+        "started_utc": "2026-12-19T07:56:49.166436+00:00",
+        "word": "684e1b0146ece29506228c6f6cc059616da208e454c4be7e9b80361abcc898d9"
+      },
+      {
+        "arm": "native2",
+        "cohort": "shoulder-development-A",
+        "rep": 0,
+        "score": 32.13335447889174,
+        "started_utc": "2026-12-19T07:56:53.716116+00:00",
+        "word": "fc5a0eb510355ce0b38831dc13af6182c96b475a4c1a13acee9f17d69a61b90f"
+      },
+      {
+        "arm": "native2",
+        "cohort": "shoulder-development-A",
+        "rep": 1,
+        "score": 32.15470632949706,
+        "started_utc": "2026-12-19T07:58:44.462650+00:00",
+        "word": "abfda5c2555243fa17913b651e61cb232b3ce48e5d38f33ddfa6228626639ba5"
+      },
+      {
+        "arm": "native1",
+        "cohort": "shoulder-development-A",
+        "rep": 1,
+        "score": 32.10402037736059,
+        "started_utc": "2026-12-19T07:58:49.011735+00:00",
+        "word": "7e05ffff1026c86929ef7af8dcb350c3c9faee790ab86dd2cb1cee38fabbf506"
+      },
+      {
+        "arm": "native1",
+        "cohort": "elastic-development-A",
+        "rep": 0,
+        "score": 32.14214164895933,
+        "started_utc": "2026-12-19T08:02:40.299105+00:00",
+        "word": "96e6d6635f8e33e9893d512ce793ea946a322c43b1be51b0b11d546bd8814133"
+      },
+      {
+        "arm": "native2",
+        "cohort": "elastic-development-A",
+        "rep": 0,
+        "score": 32.10426510653766,
+        "started_utc": "2026-12-19T08:02:44.879162+00:00",
+        "word": "87ffd5e90bbe36b60989a5d2d9a905eace53e29d5a7000e9fd982a4d12f1f585"
+      },
+      {
+        "arm": "native2",
+        "cohort": "elastic-development-A",
+        "rep": 1,
+        "score": 32.118331863120545,
+        "started_utc": "2026-12-19T08:04:58.333142+00:00",
+        "word": "dd25d149d074038c906f34dd1066d386ac1d6cddbfb484c21004b950d3a15853"
+      },
+      {
+        "arm": "native1",
+        "cohort": "elastic-development-A",
+        "rep": 1,
+        "score": 32.09010898084983,
+        "started_utc": "2026-12-19T08:05:02.891897+00:00",
+        "word": "9f97e9f6498f7065b5b968a930cabcc12f1379c3419506ddeffca762ebfdb64e"
+      },
+      {
+        "arm": "native1",
+        "cohort": "debt-main-r0",
+        "rep": 0,
+        "score": 32.12364550267242,
+        "started_utc": "2026-12-19T08:09:50.446991+00:00",
+        "word": "a7e317d54d2899861994c47c0cf2533c9e2b136f8234daa35ae7fc1a89001d01"
+      },
+      {
+        "arm": "native2",
+        "cohort": "debt-main-r0",
+        "rep": 0,
+        "score": 32.15684343479806,
+        "started_utc": "2026-12-19T08:09:55.036199+00:00",
+        "word": "84b950ea65d1cd7912a0f02561bf4e001156141e29fd9e9c7ba38bd99a9e4d75"
+      },
+      {
+        "arm": "native2",
+        "cohort": "debt-main-r1",
+        "rep": 1,
+        "score": 32.117148234514495,
+        "started_utc": "2026-12-19T08:15:43.376930+00:00",
+        "word": "2ef51d051d16908f9afc1c5e1fa5d1f1e952e451195340c409fcc77b6806bd47"
+      },
+      {
+        "arm": "native1",
+        "cohort": "debt-main-r1",
+        "rep": 1,
+        "score": 32.13300887768263,
+        "started_utc": "2026-12-19T08:15:47.924396+00:00",
+        "word": "dbad160f1da8f258bfee585c092dcdc14fc701a2131ceed3c41e47616ceef09e"
+      }
+    ],
+    "dev-risk-coupled-01": [
+      {
+        "arm": "native1",
+        "cohort": "third-development",
+        "rep": 0,
+        "score": 19.401257157978165,
+        "started_utc": "2026-12-19T07:52:06.631665+00:00",
+        "word": "be3a0f471a1ec697afd93b6093d8cb93fedbf838c97964eb4a93d0f92ca40d32"
+      },
+      {
+        "arm": "native2",
+        "cohort": "third-development",
+        "rep": 0,
+        "score": 19.403326369724628,
+        "started_utc": "2026-12-19T07:52:20.279476+00:00",
+        "word": "03447ee899a5506f03ca9adcee3115590a7f6dbd2e0b8c35290ccd145525568b"
+      },
+      {
+        "arm": "native1",
+        "cohort": "third-development",
+        "rep": 1,
+        "score": 19.403811841543394,
+        "started_utc": "2026-12-19T07:54:06.101965+00:00",
+        "word": "967c81bb3360b7ab4e3150b1aef22aeb6e00acb733c24c5b38c5938bf79643e0"
+      },
+      {
+        "arm": "native2",
+        "cohort": "third-development",
+        "rep": 1,
+        "score": 19.408966239324656,
+        "started_utc": "2026-12-19T07:54:10.647996+00:00",
+        "word": "b9e8c1aba4ba2b50df2af8e717b5b27232d3c8ecd588b02872a5e908ec883052"
+      },
+      {
+        "arm": "native1",
+        "cohort": "shoulder-development-A",
+        "rep": 0,
+        "score": 19.4079808330393,
+        "started_utc": "2026-12-19T07:57:21.563378+00:00",
+        "word": "b2f6f1a8ca0f7490ffc66607c952f67fc0bef4b216a0ce171a4f42b02bc7e610"
+      },
+      {
+        "arm": "native2",
+        "cohort": "shoulder-development-A",
+        "rep": 0,
+        "score": 19.41052352739773,
+        "started_utc": "2026-12-19T07:57:35.216416+00:00",
+        "word": "673d15f35137339606a2d07286807e2cc59aeeabbf76dbf7e1eb01fa1b37531d"
+      },
+      {
+        "arm": "native1",
+        "cohort": "shoulder-development-A",
+        "rep": 1,
+        "score": 19.40342548133159,
+        "started_utc": "2026-12-19T07:59:22.072024+00:00",
+        "word": "064f7c7df22278ada8aed00bd4891581dcced575fffe6ef1fb41d8508ea1e176"
+      },
+      {
+        "arm": "native2",
+        "cohort": "shoulder-development-A",
+        "rep": 1,
+        "score": 19.41044962473012,
+        "started_utc": "2026-12-19T07:59:26.618495+00:00",
+        "word": "466801ddbb569ca01aa5f15ffb034c91db17d9dc850bd63b39e1bb76fc6d804e"
+      },
+      {
+        "arm": "native2",
+        "cohort": "elastic-development-A",
+        "rep": 0,
+        "score": 19.407733945532854,
+        "started_utc": "2026-12-19T08:03:30.764599+00:00",
+        "word": "160de18f36b1185a9eee981d87fc75a2d1135e374d7f01ed8078c6e3dd62c8dc"
+      },
+      {
+        "arm": "native1",
+        "cohort": "elastic-development-A",
+        "rep": 0,
+        "score": 19.41152833511828,
+        "started_utc": "2026-12-19T08:03:35.299526+00:00",
+        "word": "b8ef5321664c3b30579ca0c050a9f915539aac0edbaef80537dfd1b8b52e7037"
+      },
+      {
+        "arm": "native2",
+        "cohort": "elastic-development-A",
+        "rep": 1,
+        "score": 19.40799434591259,
+        "started_utc": "2026-12-19T08:05:35.435100+00:00",
+        "word": "6428eb07a8c70beafed77d64a5c2ab377023c2693f8009cf4cbc9cfc8b5a8656"
+      },
+      {
+        "arm": "native1",
+        "cohort": "elastic-development-A",
+        "rep": 1,
+        "score": 19.40081340761723,
+        "started_utc": "2026-12-19T08:05:53.585148+00:00",
+        "word": "825f4030c0a1628004c1c9a9be71d54c8ec5ed539d02d25a0b6bf48ef85e9383"
+      },
+      {
+        "arm": "native2",
+        "cohort": "debt-main-r0",
+        "rep": 0,
+        "score": 19.410312420613764,
+        "started_utc": "2026-12-19T08:10:41.146100+00:00",
+        "word": "e85a524aca4a21b05ec5c15d44349f04cda69ef67869e7e0bde1f998fc071d46"
+      },
+      {
+        "arm": "native1",
+        "cohort": "debt-main-r0",
+        "rep": 0,
+        "score": 19.403081845159964,
+        "started_utc": "2026-12-19T08:10:45.708220+00:00",
+        "word": "8aa20247a32122f51e1f4fb2ea10331209d70464a5b9062dcdd69fa9f960d49e"
+      },
+      {
+        "arm": "native2",
+        "cohort": "debt-main-r1",
+        "rep": 1,
+        "score": 19.408272958739882,
+        "started_utc": "2026-12-19T08:16:20.139754+00:00",
+        "word": "c44e3a1d945d354f359e1481bda628f78761dadfab07719113b6706ab441ef05"
+      },
+      {
+        "arm": "native1",
+        "cohort": "debt-main-r1",
+        "rep": 1,
+        "score": 19.411103199098587,
+        "started_utc": "2026-12-19T08:16:38.372246+00:00",
+        "word": "e4bc102da00e4fcc30a84f41b72110cf7f4b4f5a6505648cabd68442b5c4a389"
+      }
+    ],
+    "dev-wide-mesh-01": [
+      {
+        "arm": "native1",
+        "cohort": "third-development",
+        "rep": 0,
+        "score": 41.438100668470874,
+        "started_utc": "2026-12-19T07:50:34.370783+00:00",
+        "word": "41ffaa3005a0c628cc3071f0a26c0ad7f61da88684c459ac3b5aedf6ba227079"
+      },
+      {
+        "arm": "native2",
+        "cohort": "third-development",
+        "rep": 0,
+        "score": 41.2967171905333,
+        "started_utc": "2026-12-19T07:50:38.935459+00:00",
+        "word": "4fdc1e29e137e7417233583259e026089560720702b14a34f48561633f04b884"
+      },
+      {
+        "arm": "native1",
+        "cohort": "third-development",
+        "rep": 1,
+        "score": 41.37878933800274,
+        "started_utc": "2026-12-19T07:52:24.995394+00:00",
+        "word": "16fa728556470e26a3bbfd48d23e7a3490d3e4844e0cdb4292aacf43fb3c5fb5"
+      },
+      {
+        "arm": "native2",
+        "cohort": "third-development",
+        "rep": 1,
+        "score": 41.24129394826476,
+        "started_utc": "2026-12-19T07:52:38.594648+00:00",
+        "word": "111c3f90cab1fd74fa3aa2b68ca82fb56146e2205278ea9022147b9fcf37a4f1"
+      },
+      {
+        "arm": "native1",
+        "cohort": "shoulder-development-A",
+        "rep": 0,
+        "score": 41.30873293100104,
+        "started_utc": "2026-12-19T07:55:49.597830+00:00",
+        "word": "b1607707ab6615b110f528dbf990ea83a4d387d63b53403c5a0545f4e3443763"
+      },
+      {
+        "arm": "native2",
+        "cohort": "shoulder-development-A",
+        "rep": 0,
+        "score": 41.43936660425975,
+        "started_utc": "2026-12-19T07:55:54.137778+00:00",
+        "word": "e154fb324fad036e33090f4e9afb7b152b09273a20f228514cffa0042ace2224"
+      },
+      {
+        "arm": "native1",
+        "cohort": "shoulder-development-A",
+        "rep": 1,
+        "score": 41.36126813771196,
+        "started_utc": "2026-12-19T07:57:39.958351+00:00",
+        "word": "3d610137de972e007770d5844760a46f883628e61f7a73a571c311457c096fc5"
+      },
+      {
+        "arm": "native2",
+        "cohort": "shoulder-development-A",
+        "rep": 1,
+        "score": 41.45212506678951,
+        "started_utc": "2026-12-19T07:57:53.607006+00:00",
+        "word": "e3faf452941dfc097e19289e110153f33b755f358f7fd007d579ce57804e4214"
+      },
+      {
+        "arm": "native1",
+        "cohort": "elastic-development-A",
+        "rep": 0,
+        "score": 41.343802867707325,
+        "started_utc": "2026-12-19T08:01:22.038011+00:00",
+        "word": "3b6c36a486783116a6b7fb044159ab1c234c71f2d77ca4d05bdf59571b1424a4"
+      },
+      {
+        "arm": "native2",
+        "cohort": "elastic-development-A",
+        "rep": 0,
+        "score": 41.36422258654257,
+        "started_utc": "2026-12-19T08:01:26.570525+00:00",
+        "word": "64cb1acd1de5b4147367f9595a125bb4f47055363a2dcb15b6fa47c8028837ea"
+      },
+      {
+        "arm": "native1",
+        "cohort": "elastic-development-A",
+        "rep": 1,
+        "score": 41.26915741112041,
+        "started_utc": "2026-12-19T08:03:40.102124+00:00",
+        "word": "a0b868a70feef90053e420ffa2b65e0b95a08e5b7feaea4777b1e587fd11b48e"
+      },
+      {
+        "arm": "native2",
+        "cohort": "elastic-development-A",
+        "rep": 1,
+        "score": 41.34818941690199,
+        "started_utc": "2026-12-19T08:03:58.244110+00:00",
+        "word": "6c68b6fe68064fffd060ed34a8360d9f1aefb77cbf1f5d33c202b155027abdf7"
+      },
+      {
+        "arm": "native1",
+        "cohort": "debt-main-r0",
+        "rep": 0,
+        "score": 41.432194975398765,
+        "started_utc": "2026-12-19T08:08:31.951778+00:00",
+        "word": "636f29a96f3297ee41d64a2251537cefbdb2897881ac3e0e1f4d66723a262e0a"
+      },
+      {
+        "arm": "native2",
+        "cohort": "debt-main-r0",
+        "rep": 0,
+        "score": 41.360758707191444,
+        "started_utc": "2026-12-19T08:08:36.489221+00:00",
+        "word": "30095db00b5365ec4b4acfe3a4d3a3d30868c6460850c3035edaf4a41ace3cce"
+      },
+      {
+        "arm": "native1",
+        "cohort": "debt-main-r1",
+        "rep": 1,
+        "score": 41.397020013199864,
+        "started_utc": "2026-12-19T08:14:25.231093+00:00",
+        "word": "b0fd32adedd67b8f77757cd056a8f3789fc8e283e269333ca1df09c3bba5c368"
+      },
+      {
+        "arm": "native2",
+        "cohort": "debt-main-r1",
+        "rep": 1,
+        "score": 41.266736940679884,
+        "started_utc": "2026-12-19T08:14:43.452348+00:00",
+        "word": "fb5d06d21591cc7e79d6b30b999865ec82742690e0bc2d38837c91bf8959c476"
+      }
+    ],
+    "dev-window-pins-01": [
+      {
+        "arm": "native1",
+        "cohort": "third-development",
+        "rep": 0,
+        "score": 29.514778540487363,
+        "started_utc": "2026-12-19T07:51:20.241007+00:00",
+        "word": "f50e74f9356fff9d97ecc5de7df629594149776b1ecdadb343913bea4e4fd9c9"
+      },
+      {
+        "arm": "native2",
+        "cohort": "third-development",
+        "rep": 0,
+        "score": 29.533391340809374,
+        "started_utc": "2026-12-19T07:51:24.786441+00:00",
+        "word": "b1f4a4682ebf3624be61e7737940a2f8d2516bed5933a48a3703ca05802afe82"
+      },
+      {
+        "arm": "native2",
+        "cohort": "third-development",
+        "rep": 1,
+        "score": 29.51295058278534,
+        "started_utc": "2026-12-19T07:53:06.358489+00:00",
+        "word": "ab13c6306a92393292c57bc2c91e369dad5414cf00117d8475f29fbf1d540edf"
+      },
+      {
+        "arm": "native1",
+        "cohort": "third-development",
+        "rep": 1,
+        "score": 29.539847976107787,
+        "started_utc": "2026-12-19T07:53:10.905796+00:00",
+        "word": "0f46614c965344223cd1ac8b6ca6c17df37b592506119261710a2a7a67585cfe"
+      },
+      {
+        "arm": "native1",
+        "cohort": "shoulder-development-A",
+        "rep": 0,
+        "score": 29.539454024119312,
+        "started_utc": "2026-12-19T07:56:35.317958+00:00",
+        "word": "5e1d607a1f84f1a30316006ca60e735ff5e0ab46e670137d5e6f2f5a0e5dac9b"
+      },
+      {
+        "arm": "native2",
+        "cohort": "shoulder-development-A",
+        "rep": 0,
+        "score": 29.45301163754309,
+        "started_utc": "2026-12-19T07:56:39.860840+00:00",
+        "word": "ab32270b9944cae7414aedb97e1081a6f1835b0eace6db8bc82f06095019d069"
+      },
+      {
+        "arm": "native2",
+        "cohort": "shoulder-development-A",
+        "rep": 1,
+        "score": 29.44396494038157,
+        "started_utc": "2026-12-19T07:58:21.258187+00:00",
+        "word": "b66d66e2d752218908bca28ae2743e764011a7c0120bc4fc2fd80b23d2ff1326"
+      },
+      {
+        "arm": "native1",
+        "cohort": "shoulder-development-A",
+        "rep": 1,
+        "score": 29.47837351173334,
+        "started_utc": "2026-12-19T07:58:25.799987+00:00",
+        "word": "3115d2f8792388fc30e2acc2ac2858491e1b8f3db1405d20ca3d0e61947ec7c9"
+      },
+      {
+        "arm": "native1",
+        "cohort": "elastic-development-A",
+        "rep": 0,
+        "score": 29.51236313296261,
+        "started_utc": "2026-12-19T08:02:21.646183+00:00",
+        "word": "3812fb6ce3586ce6521e6b5ad46897dc3c8658923cbdde9b2607598028b46dfe"
+      },
+      {
+        "arm": "native2",
+        "cohort": "elastic-development-A",
+        "rep": 0,
+        "score": 29.50708329257795,
+        "started_utc": "2026-12-19T08:02:26.182073+00:00",
+        "word": "7ab4180d95b703573023dab3f65b43b8da445907e05000fa3ea944b7fe64f69b"
+      },
+      {
+        "arm": "native2",
+        "cohort": "elastic-development-A",
+        "rep": 1,
+        "score": 29.445842062249014,
+        "started_utc": "2026-12-19T08:04:30.639243+00:00",
+        "word": "3a92cd29f36f7f0f9b79828def7513c4caba3a64a444be9ac017e2d49f354fd5"
+      },
+      {
+        "arm": "native1",
+        "cohort": "elastic-development-A",
+        "rep": 1,
+        "score": 29.51351465943027,
+        "started_utc": "2026-12-19T08:04:35.168908+00:00",
+        "word": "8d06f20a47a4d1b016ee5e97f18026cb2afe66cdaa80574a4b48634763e916a1"
+      },
+      {
+        "arm": "native1",
+        "cohort": "debt-main-r0",
+        "rep": 0,
+        "score": 29.51118959265737,
+        "started_utc": "2026-12-19T08:09:31.936583+00:00",
+        "word": "8d98764ce255497a9a28bb86689e874bf6b256a117b0f4f8c747f88b4300a8ea"
+      },
+      {
+        "arm": "native2",
+        "cohort": "debt-main-r0",
+        "rep": 0,
+        "score": 29.528596127666898,
+        "started_utc": "2026-12-19T08:09:36.483830+00:00",
+        "word": "05ecb6a858c66dd417aee5a0687770882fbf0b1ae187bb0144a86e5ce25695f0"
+      },
+      {
+        "arm": "native2",
+        "cohort": "debt-main-r1",
+        "rep": 1,
+        "score": 29.529897144353384,
+        "started_utc": "2026-12-19T08:15:15.843196+00:00",
+        "word": "d12a952941582b50ee7e58e72f4c7555cd1b2f7cfa1b35311bb6c77180141bd3"
+      },
+      {
+        "arm": "native1",
+        "cohort": "debt-main-r1",
+        "rep": 1,
+        "score": 29.527969754448186,
+        "started_utc": "2026-12-19T08:15:20.388973+00:00",
+        "word": "ebb2456bd039c7bc92130e2b07eefdc41a589c7f10e23d848d00098faf40160a"
+      }
+    ]
+  },
+  "scope": "Finite cloud host, identical binaries, fixed six development cases. Confidence about six fixed inputs under synthetic regrouping only; no official distribution or free restart claim."
+}

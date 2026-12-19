@@ -1,0 +1,405 @@
+{
+  "n": 44,
+  "raw_archive_sha": "0606ba8b2432b1ddb58e5565bfed64198148340e999fa7f0d9b0b0b3939f374a",
+  "independently_legal_and_within_limits": 44,
+  "second_scorer_max_diff": 7.105427357601002e-15,
+  "no_rank_on_unbalanced_partial": true,
+  "checks": [
+    {
+      "case": "dev-chain-braid-01",
+      "name": "GaleBarge",
+      "original_source": "1f530676f841925e1b7d2f4e32ca1070b8981ae4b12101cf8dc2fe3106e30de3",
+      "output_sha": "64c1719e894a97f6bf8ce24372b5034c01cc053072420780d02caa4e1934b1b8",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 30.281137158112593
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "name": "TideglassBarge",
+      "original_source": "6d5968c602bdbb5402df0a456b37bc320e3740b3ce43f9ac417ced80eb0af751",
+      "output_sha": "0df4665eea774066f2e782530f3a566dafeeeb29022f980713de5d5a20696bdd",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 30.27726735527561
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "name": "DuoRivetLite",
+      "original_source": "ec9d60f863e013e372cfcb9d14ad722eafd333af33733dd406fa62ce3730ba4a",
+      "output_sha": "a68047705d64b3a85ec514c712c6e16b4f80a090269694c43a5b2037a685e7c2",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 30.13377176741369
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "name": "SwiftDock",
+      "original_source": "69d3e9d4d5cf2c7e557247013f10c0c39590f044b44c5298608c1ec9cd1a1817",
+      "output_sha": "a53613a6235320c6593bfedec1de699d8f0e4b00267002363ab6eef0ae6b2856",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 30.233868848880636
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "name": "ChalkSwift",
+      "original_source": "f80593491b1694bf1fafd4b0d23ae243eed86a8678c51f4f3e738979451afd18",
+      "output_sha": "3248825a7f23f9b57784d6d4cf49c6d89dd67ddae1de48ea2256be0b3b706bd5",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 30.37837081370072
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "name": "EveningGale",
+      "original_source": "cfe81adc39a6df56f588122d8175db5de8b78843eaf6600030112c801d7bf294",
+      "output_sha": "819a8d3b21fe7db114e037bb022685c4555d3238c3350a55162033e9ab146d61",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 30.33766320736178
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "name": "BreezeDock",
+      "original_source": "550919fec8f77773c2224641d03d1f7b483e92ae0037ba762cccbca1e7012b6a",
+      "output_sha": "eaf534f9d5b83d67b9556750f886ddd141745841200092b62cbb443fba23fc18",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 30.24597553040161
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "name": "WakeBarge",
+      "original_source": "bacc7d11cfeb5615e101ca1733adf20f59ef201889da1e569954c29d12fb5475",
+      "output_sha": "57c7b3698d6fce9433938c478eda9e00c8fcd65fd989d4ef56116deee123595d",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 30.21810822777507
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "name": "RelicPlain",
+      "original_source": "e720289202f4d3227ac91ffb1e80de9f6630bfed5ad9a7b664de79e078856a9e",
+      "output_sha": "c849803193939422ded9778d76cea1f33efa1b48f0173ec7f3e03d3d96d137a8",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 30.225701672032187
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "name": "SkiffDock",
+      "original_source": "208a1e7e5fba4245af03f3a2488d6309fb08b8687ce6699d4d781e61acfdd8b2",
+      "output_sha": "0d42a711cd2649c7ec38376bdcada34fb4e677057b56c62b5c0842dd26872dab",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 29.879492941663358
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "name": "PortagePocket",
+      "original_source": "3736db764f157ba87cfb6e2d8c7e01ed03f4f5b3d62c2076eb67dd0b3b4841cc",
+      "output_sha": "c70b8e7dc5d465aa16098130e5768dec817c112f18526e319f18ce21a7bf0420",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 30.14364474688625
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "name": "BraidedBarge",
+      "original_source": "fe17c51f2f1740daec3261e70a0a98ff2ad9c3f5559c9f15f79477fc7281b1c0",
+      "output_sha": "ca880e4eb8b14a0845855b0a3a4cbc6ebad72b0a6af4debb3eaac31c058ec186",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 30.252450791387282
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "name": "ChalkHot",
+      "original_source": "43e64b1d01da43f2d97d9d91abcacd1af6c88b243466b886f550d0e054811340",
+      "output_sha": "095d9b529646e80723cc57cd3030c426e830867da26c857f9d02de0395afeeb1",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 30.244784904059944
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "name": "GapQuiltLite",
+      "original_source": "05a0e4113f9977ad56a58cbf75dcda6e305cd383424f7a4ba1ffcde2e4ab83ba",
+      "output_sha": "cf0a8c37fca66a7c2c937d29d2be05ff133cc3df127c834d888c35a4770a52aa",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 30.293993897410687
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "name": "QuarrySpliceSwift",
+      "original_source": "a53dc33695be58b198167b27648cca6b21d0e6792b2c202382b36c77eca5ec21",
+      "output_sha": "b23199dc4e411b7ab125ff6eb76d7b838f52403d981d0453e0ab4819172a0d44",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 30.295582904611784
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "name": "DrydockBreeze",
+      "original_source": "da6a6f765a15fc05b005262dc373d69d9b18371db14089b9d4720d8d53f158a2",
+      "output_sha": "5281d114f2fbf6e81e832e7a2f506604c66b24854f1eeda5ab4df1721af92082",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 30.266822288036057
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "name": "TrioMedianSwift",
+      "original_source": "1e5f3eb1ea77b208492a4bb5740ea89106a7ebfc21a71cdf0a698777a4a690e4",
+      "output_sha": "050f30d2e5e5114d54c40fb38e2163023d9aed195a2217a9401d93c85536b11a",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 30.25790366467634
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "name": "KeystonePocket",
+      "original_source": "ec26a130c658c12f30516a4fd58fc2cb7682b6428940b00f9d0bb10398e7b788",
+      "output_sha": "851ddf8b4717cc292283e2d7382340d1141828fe2179dbe3239a487b841cacd4",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 30.266201667052066
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "name": "ClockHaven",
+      "original_source": "5a3aac0b6b4e6ee87cf3020b2fdc9daf61a5a2909ca1c269bb067c7bf1585b51",
+      "output_sha": "4b3942dce3e36119cd871dd956f1b4e4b27c0286695eecc20b104dcb2731e16e",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 30.129205163886535
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "name": "TrioCircuitSwift",
+      "original_source": "a43af769a63ae1b11ea04f48155a6e714b46b13850e52bf37dca619082651487",
+      "output_sha": "ba6221c5481137772ccd6e5016a60b91f821d11481b8b89a305a027280a09f2d",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 30.198874294954194
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "name": "PocketCutSwift",
+      "original_source": "51bc0c137881b11dac6a172262015b74d91aa90003ab3f6249a88bf83ce6fdb2",
+      "output_sha": "110de8ebe01012d8700969261fd3b86045e982a252b5643f77598e3d6bad7e29",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 30.26541753411327
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "name": "SwiftDock",
+      "original_source": "69d3e9d4d5cf2c7e557247013f10c0c39590f044b44c5298608c1ec9cd1a1817",
+      "output_sha": "903088c18dfbc17bd1eb51ceb1e432d93674885fa2b43d4ffd3216f6e42dcf28",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 37.33945702853713
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "name": "ChalkSwift",
+      "original_source": "f80593491b1694bf1fafd4b0d23ae243eed86a8678c51f4f3e738979451afd18",
+      "output_sha": "f1ef108447c03e762aa098b9a6575f5b816a5f59fd5d14076bdb1a34a6fec321",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 37.26008588117144
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "name": "EveningGale",
+      "original_source": "cfe81adc39a6df56f588122d8175db5de8b78843eaf6600030112c801d7bf294",
+      "output_sha": "484aed12ffa904cb3d438e4346a52f590816bac8603f59407fcbe875a3b227fd",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 37.408854503659
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "name": "BreezeDock",
+      "original_source": "550919fec8f77773c2224641d03d1f7b483e92ae0037ba762cccbca1e7012b6a",
+      "output_sha": "172a00486931b7daf265f4f2a76b0a7bd2079530d632bb725d83132a4cf3a485",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 37.48127048637213
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "name": "WakeBarge",
+      "original_source": "bacc7d11cfeb5615e101ca1733adf20f59ef201889da1e569954c29d12fb5475",
+      "output_sha": "5ba67a62cdc88c8d5cbf55c72e245d5bbfb8caddf4021ef81f888d9387306e06",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 37.40608727775625
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "name": "RelicPlain",
+      "original_source": "e720289202f4d3227ac91ffb1e80de9f6630bfed5ad9a7b664de79e078856a9e",
+      "output_sha": "237f5692ea1393de9aa889bea767b4134712cfe73d77614d5d2d1bfc51062d31",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 37.42670873889761
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "name": "SkiffDock",
+      "original_source": "208a1e7e5fba4245af03f3a2488d6309fb08b8687ce6699d4d781e61acfdd8b2",
+      "output_sha": "3d515b5cbe58db8fba40cf85dbadab226548f411c043ff366b8264fc9e46c625",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 37.386204668792224
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "name": "PortagePocket",
+      "original_source": "3736db764f157ba87cfb6e2d8c7e01ed03f4f5b3d62c2076eb67dd0b3b4841cc",
+      "output_sha": "ed2443a0636d36202e27fba3b5be33721f7f43d6aee265461a6def977042ec01",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 37.554579636796106
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "name": "BraidedBarge",
+      "original_source": "fe17c51f2f1740daec3261e70a0a98ff2ad9c3f5559c9f15f79477fc7281b1c0",
+      "output_sha": "ebfb01f5e504946be26cddb74f7d03ac843b25f7969ce367aeae03d239452b93",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 37.53405383341098
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "name": "ChalkHot",
+      "original_source": "43e64b1d01da43f2d97d9d91abcacd1af6c88b243466b886f550d0e054811340",
+      "output_sha": "f3d3396acf5785a2b228686c9af7d5092c270ed3a7d4a8ce946dd560b303f78f",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 37.46566193860096
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "name": "GapQuiltLite",
+      "original_source": "05a0e4113f9977ad56a58cbf75dcda6e305cd383424f7a4ba1ffcde2e4ab83ba",
+      "output_sha": "a36d17a443c7e595f31adcb40fb927d84af2fdf8da42e39896a1fe02a1630022",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 37.43921147147486
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "name": "QuarrySpliceSwift",
+      "original_source": "a53dc33695be58b198167b27648cca6b21d0e6792b2c202382b36c77eca5ec21",
+      "output_sha": "98d694f1f5e2f64ec92971e1aba41617a4aa1a167f2b7dae73654525baee648a",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 37.532113960603716
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "name": "DrydockBreeze",
+      "original_source": "da6a6f765a15fc05b005262dc373d69d9b18371db14089b9d4720d8d53f158a2",
+      "output_sha": "51d2f52b6d28761b1f0f7448aabdaf54279abe21e090f7165159709ef9978650",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 37.40313165365574
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "name": "TrioMedianSwift",
+      "original_source": "1e5f3eb1ea77b208492a4bb5740ea89106a7ebfc21a71cdf0a698777a4a690e4",
+      "output_sha": "fb4c36d191b703cd526a2080ee25bc659ad26460a067e0ee84a4e48fe33d07e7",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 37.402647892791904
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "name": "KeystonePocket",
+      "original_source": "ec26a130c658c12f30516a4fd58fc2cb7682b6428940b00f9d0bb10398e7b788",
+      "output_sha": "b7b1f67ed4c537e7c674d5c7bedcb06717391b1294c31a891c0e327d75e389b2",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 37.49227566134116
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "name": "ClockHaven",
+      "original_source": "5a3aac0b6b4e6ee87cf3020b2fdc9daf61a5a2909ca1c269bb067c7bf1585b51",
+      "output_sha": "13b2c163383cfb385c97dffca0c5d926d0f3997b3c48117b66b888011f3a8128",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 37.507250419388555
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "name": "TrioCircuitSwift",
+      "original_source": "a43af769a63ae1b11ea04f48155a6e714b46b13850e52bf37dca619082651487",
+      "output_sha": "f454b87cb9e285d5d29fca7a4ff400c4740914d5683c225ab711afcd08854723",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 37.60416080269294
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "name": "PocketCutSwift",
+      "original_source": "51bc0c137881b11dac6a172262015b74d91aa90003ab3f6249a88bf83ce6fdb2",
+      "output_sha": "9a0d9ed9edc192b008a98bfdeb713148caff5a54a69c64a7bbddd2d8e1004f79",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 37.50215131358915
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "name": "GaleBarge",
+      "original_source": "1f530676f841925e1b7d2f4e32ca1070b8981ae4b12101cf8dc2fe3106e30de3",
+      "output_sha": "6ac39f901d2043c1d843c51de0dca49c8dd4837ce650b794ed5c432616186bc6",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 37.37122612743256
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "name": "TideglassBarge",
+      "original_source": "6d5968c602bdbb5402df0a456b37bc320e3740b3ce43f9ac417ced80eb0af751",
+      "output_sha": "283a14571b9bf9104415f2c502db2904fa703c8c9614fc3b589b32a21b1bc5d4",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 37.36145109442756
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "name": "DuoRivetLite",
+      "original_source": "ec9d60f863e013e372cfcb9d14ad722eafd333af33733dd406fa62ce3730ba4a",
+      "output_sha": "35b68996e317a124a76f2e14147820f4912c29ec2c3361f3b0ee1acb616dc387",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 37.342872771250086
+    },
+    {
+      "case": "dev-fee-front-01",
+      "name": "BreezeDock",
+      "original_source": "550919fec8f77773c2224641d03d1f7b483e92ae0037ba762cccbca1e7012b6a",
+      "output_sha": "3a977ab0e9f92f24a11fea1651caa8e02dfd1b4c04c5d218815bbd24fe0b1476",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 32.09474481708736
+    },
+    {
+      "case": "dev-fee-front-01",
+      "name": "WakeBarge",
+      "original_source": "bacc7d11cfeb5615e101ca1733adf20f59ef201889da1e569954c29d12fb5475",
+      "output_sha": "4150508f0ffff2e5035d937921cccb0c326a281925f8f01033aa7adaf06d5c4d",
+      "legal": true,
+      "within_process_limits": true,
+      "checked_original_score": 32.15795359117476
+    }
+  ]
+}

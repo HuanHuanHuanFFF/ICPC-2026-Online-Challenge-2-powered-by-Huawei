@@ -1,0 +1,225 @@
+{
+  "cohorts": {
+    "blind": {
+      "cycle_gain_mean": 0.07421123530043364,
+      "cycle_geometry": 27792743,
+      "cycle_geometry_positive_tangent": 1738,
+      "cycle_paid": 3529877,
+      "cycle_paid_positive_tangent": 1433,
+      "cycle_positive": 1429,
+      "cycle_positive_graphs": 12,
+      "four_port_cert_max": 2.4649358884090757,
+      "four_port_upper_positive_pivots": 255,
+      "hinge_32x32_no_witness_but_tail_unchecked": 4,
+      "hinge_affordable_positive_tangent": 65,
+      "hinge_debt_fraction_range": [
+        0.9635569517245542,
+        1.7681714099362233
+      ],
+      "hinge_eligible_unary_pivots": 125499,
+      "hinge_gain_mean": 0.01943795868108579,
+      "hinge_pivots_both_sides": 40286,
+      "hinge_pivots_with_compatible_double_rebate": 37761,
+      "hinge_pivots_with_positive_top_sum": 101,
+      "hinge_positive_conditional_wings": 383000,
+      "hinge_positive_graphs": 9,
+      "hinge_true_positive": 64,
+      "same_end_positive_graphs": 8,
+      "same_end_positives": 32
+    },
+    "mid": {
+      "cycle_gain_mean": 0.0004534415782140491,
+      "cycle_geometry": 28683849,
+      "cycle_geometry_positive_tangent": 1,
+      "cycle_paid": 3317499,
+      "cycle_paid_positive_tangent": 1,
+      "cycle_positive": 1,
+      "cycle_positive_graphs": 1,
+      "four_port_cert_max": 0.615125292480122,
+      "four_port_upper_positive_pivots": 0,
+      "hinge_32x32_no_witness_but_tail_unchecked": 0,
+      "hinge_affordable_positive_tangent": 0,
+      "hinge_debt_fraction_range": [
+        0.29133041519060693,
+        0.615125292480122
+      ],
+      "hinge_eligible_unary_pivots": 137898,
+      "hinge_gain_mean": 0,
+      "hinge_pivots_both_sides": 7042,
+      "hinge_pivots_with_compatible_double_rebate": 6550,
+      "hinge_pivots_with_positive_top_sum": 0,
+      "hinge_positive_conditional_wings": 89752,
+      "hinge_positive_graphs": 0,
+      "hinge_true_positive": 0,
+      "same_end_positive_graphs": 0,
+      "same_end_positives": 0
+    },
+    "native": {
+      "cycle_gain_mean": 0,
+      "cycle_geometry": 28353840,
+      "cycle_geometry_positive_tangent": 0,
+      "cycle_paid": 2377990,
+      "cycle_paid_positive_tangent": 0,
+      "cycle_positive": 0,
+      "cycle_positive_graphs": 0,
+      "four_port_cert_max": 0.7442203244749218,
+      "four_port_upper_positive_pivots": 0,
+      "hinge_32x32_no_witness_but_tail_unchecked": 0,
+      "hinge_affordable_positive_tangent": 0,
+      "hinge_debt_fraction_range": [
+        0.2481026174374129,
+        0.5555400845295777
+      ],
+      "hinge_eligible_unary_pivots": 138518,
+      "hinge_gain_mean": 0,
+      "hinge_pivots_both_sides": 7039,
+      "hinge_pivots_with_compatible_double_rebate": 6549,
+      "hinge_pivots_with_positive_top_sum": 0,
+      "hinge_positive_conditional_wings": 89964,
+      "hinge_positive_graphs": 0,
+      "hinge_true_positive": 0,
+      "same_end_positive_graphs": 0,
+      "same_end_positives": 0
+    }
+  },
+  "trajectory": {
+    "0": {
+      "cycle": {
+        "max": 0.11053610862500785,
+        "mean": 0.07421123530043364,
+        "positive_graphs": 12
+      },
+      "cycle_strictly_beats_strong_control": 2,
+      "hinge": {
+        "max": 0.04877170049553976,
+        "mean": 0.01943795868108579,
+        "positive_graphs": 9
+      },
+      "pair_exact_2": {
+        "max": 0.20713886093897402,
+        "mean": 0.09748569575333799,
+        "positive_graphs": 12
+      },
+      "strong_control_0_1_2": {
+        "max": 0.20713886093897402,
+        "mean": 0.09748569575333799,
+        "positive_graphs": 12
+      }
+    },
+    "25000": {
+      "cycle": {
+        "max": 0.08157545371658943,
+        "mean": 0.03934458184936209,
+        "positive_graphs": 12
+      },
+      "cycle_strictly_beats_strong_control": 4,
+      "hinge": {
+        "max": 0.027797311317053434,
+        "mean": 0.003103112115567176,
+        "positive_graphs": 3
+      },
+      "pair_exact_2": {
+        "max": 0.10886936062516323,
+        "mean": 0.04726192585924819,
+        "positive_graphs": 12
+      },
+      "strong_control_0_1_2": {
+        "max": 0.10886936062516323,
+        "mean": 0.04728115576739573,
+        "positive_graphs": 12
+      }
+    },
+    "100000": {
+      "cycle": {
+        "max": 0.038461024292635,
+        "mean": 0.008168878526500669,
+        "positive_graphs": 9
+      },
+      "cycle_strictly_beats_strong_control": 6,
+      "hinge": {
+        "max": 0,
+        "mean": 0,
+        "positive_graphs": 0
+      },
+      "pair_exact_2": {
+        "max": 0.029205715303581067,
+        "mean": 0.004796732035337113,
+        "positive_graphs": 4
+      },
+      "strong_control_0_1_2": {
+        "max": 0.029205715303581067,
+        "mean": 0.005806141499361818,
+        "positive_graphs": 6
+      }
+    },
+    "500000": {
+      "cycle": {
+        "max": 0.0006017737878239523,
+        "mean": 6.81249615432648e-05,
+        "positive_graphs": 2
+      },
+      "cycle_strictly_beats_strong_control": 0,
+      "hinge": {
+        "max": 0,
+        "mean": 0,
+        "positive_graphs": 0
+      },
+      "pair_exact_2": {
+        "max": 0.007149081338028527,
+        "mean": 0.0010001857805476654,
+        "positive_graphs": 2
+      },
+      "strong_control_0_1_2": {
+        "max": 0.016059600818796968,
+        "mean": 0.0018053109630624163,
+        "positive_graphs": 3
+      }
+    },
+    "1500000": {
+      "cycle": {
+        "max": 0.005471769362861056,
+        "mean": 0.0007756653617646597,
+        "positive_graphs": 2
+      },
+      "cycle_strictly_beats_strong_control": 2,
+      "hinge": {
+        "max": 0,
+        "mean": 0,
+        "positive_graphs": 0
+      },
+      "pair_exact_2": {
+        "max": 0.005972962551399988,
+        "mean": 0.0004977468792833323,
+        "positive_graphs": 1
+      },
+      "strong_control_0_1_2": {
+        "max": 0.01025116191301885,
+        "mean": 0.0010768335250297164,
+        "positive_graphs": 2
+      }
+    },
+    "3000000": {
+      "cycle": {
+        "max": 0.0033035652991806274,
+        "mean": 0.0005470328010776794,
+        "positive_graphs": 3
+      },
+      "cycle_strictly_beats_strong_control": 3,
+      "hinge": {
+        "max": 0,
+        "mean": 0,
+        "positive_graphs": 0
+      },
+      "pair_exact_2": {
+        "max": 0,
+        "mean": 0,
+        "positive_graphs": 0
+      },
+      "strong_control_0_1_2": {
+        "max": 0.00020322507275215786,
+        "mean": 1.693542272934649e-05,
+        "positive_graphs": 1
+      }
+    }
+  }
+}

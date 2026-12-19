@@ -1,0 +1,22 @@
+// Offline CF2291A diagnostic on an explicitly supplied feasible word. No general exact solver or future data.
+#include <bits/stdc++.h>
+using namespace std;using ll=long long;using Wide=__int128_t;constexpr int MX=503;
+int n,L0,ord[MX],at[MX],o[MX],p[MX],lwin[MX],rwin[MX],S[MX][MX],R[MX][MX],O[MX],P[MX];ll B,fixedC,rootC;int Q,rootG,rootR;vector<int> pred[MX],succ[MX];int hiA[MX][MX],lowB[MX][MX],hiB[MX][MX],slackLeft[MX][MX],slackRight[MX][MX];
+int mm(string a){auto t=a.find('.');if(t==string::npos)return stoi(a)*1000;int mul=1;auto v=a.substr(t+1);while(v.size()<3)v+='0';return (t?stoi(a.substr(0,t)):0)*1000+(v.empty()?0:stoi(v));}
+struct Tot{ll geom=0,examined=0,legal=0,positiveTangent=0;};Tot tally[2];
+int main(int argc,char**argv){if(argc<2||argc>4)return 2;ios::sync_with_stdio(false);cin.tie(nullptr);if(!(cin>>n>>L0>>B)||n<1||n>500)return 2;ll cap=argc>2?atoll(argv[2]):200000000;bool list=argc>3&&string(argv[3])=="all";string v;
+ for(int i=1;i<=n;i++){int q;cin>>v>>o[i]>>p[i]>>q;Q+=mm(v);fixedC+=ll(L0)*p[i]+ll(o[i])*q;}for(int i=1;i<=n;i++)for(int j=1;j<=n;j++){cin>>v;S[i][j]=mm(v);}for(int i=1;i<=n;i++)for(int j=1;j<=n;j++){cin>>v;R[i][j]=mm(v);}int m;cin>>m;for(int i=0;i<m;i++){int x,y;cin>>x>>y;succ[x].push_back(y);pred[y].push_back(x);}for(int i=1;i<=n;i++)cin>>lwin[i]>>rwin[i];if(!cin)return 3;ifstream rt(argv[1]);rootC=fixedC;rootG=Q;
+ for(int k=1;k<=n;k++){int id=0;rt>>id;if(!rt||id<1||id>n||at[id]||!(lwin[id]<=k&&k<=rwin[id]))return 4;ord[k]=id;at[id]=k;rootC+=ll(O[k-1])*p[id];O[k]=O[k-1]+o[id];P[k]=P[k-1]+p[id];if(k>1){rootG+=S[ord[k-1]][id];rootR+=R[ord[k-1]][id];}}
+ if(rootC>B)return 4;for(int x=1;x<=n;x++)for(int y:succ[x])if(at[x]>=at[y])return 4;
+ for(int r=1;r<=n;r++){int early=n+1,sl=n,sr=n;for(int l=r;l;l--){int x=ord[l];sl=min(sl,l-lwin[x]);sr=min(sr,rwin[x]-l);for(int y:succ[x])if(at[y]>r)early=min(early,at[y]);slackLeft[l][r]=sl;slackRight[l][r]=sr;hiA[l][r]=min(early-1,r+sr);}}
+ for(int l=1;l<=n;l++){int late=0;for(int r=l;r<=n;r++){for(int y:pred[ord[r]])if(at[y]<l)late=max(late,at[y]);lowB[l][r]=max(late,l-1-slackLeft[l][r]);}}
+ for(int c=1;c<n;c++){int d=c;for(int a=0;a<c;a++){while(d<n&&lowB[c+1][d+1]<=a)++d;hiB[c][a]=d;}}
+ Wide fG=Wide(B)*500000,fC=Wide(rootG)*500000,fR=Wide(B)*rootG;int topA=-1,topB=-1,topC=-1,topD=-1;long double best=0;ll allscans=0,headers=0;auto check=[&](int a,int b,int c,int d,ll cost,int dg,int dr){auto& z=tally[c>b];++allscans;++z.examined;bool legal=rootC+cost<=B;if(list)cout<<"A "<<a<<' '<<b<<' '<<c<<' '<<d<<' '<<cost<<' '<<dg<<' '<<dr<<' '<<int(legal)<<'\n';if(!legal)return;++z.legal;if(rootG>0&&rootG+dg<=0)return;Wide tangent=Wide(dg)*fG-Wide(cost)*fC-Wide(dr)*fR;if(!(rootG==0&&dg>0)&&tangent<=0)return;if(rootG==0&&dg<=0)return;++z.positiveTangent;cout<<"T "<<a<<' '<<b<<' '<<c<<' '<<d<<' '<<cost<<' '<<dg<<' '<<dr<<'\n';long double objective=rootG?log1pl((long double)dg/rootG)-(long double)cost/B-(long double)dr/500000:1;if(objective>best){best=objective;topA=a;topB=b;topC=c;topD=d;}};
+ auto oldEdge=[&](int tab[][MX],int k){return tab[ord[k]][ord[k+1]];};
+ for(int a=0;a<n;a++)for(int b=a+1;b<n;b++){int upper=hiA[a+1][b];if(upper<=b)continue;int firstO=O[b]-O[a],firstP=P[b]-P[a],x=ord[a],y=ord[a+1],u=ord[b],v0=ord[b+1];
+  int last=min(upper,hiB[b][a]);tally[0].geom+=max(0,last-b);for(int d=b+1;d<=last&&allscans<cap;d++){int h=ord[d],k=ord[d+1];ll dc=ll(O[d]-O[b])*firstP-ll(firstO)*(P[d]-P[b]);int dg=S[x][v0]+S[h][y]+S[u][k]-S[x][y]-S[u][v0]-S[h][k];int dr=R[x][v0]+R[h][y]+R[u][k]-R[x][y]-R[u][v0]-R[h][k];check(a,b,b,d,dc,dg,dr);}
+  for(int c=b+1;c<upper;c++){++headers;int lo=c+max(1,b-a-slackLeft[b+1][c]);int hi=min({upper,hiB[c][a],c+b-a+slackRight[b+1][c]});if(lo>hi)continue;tally[1].geom+=hi-lo+1;if(allscans>=cap)continue;int h=ord[c],k=ord[c+1],mO=O[c]-O[b],mP=P[c]-P[b];ll base=ll(mO)*firstP-ll(firstO)*mP;int fixedG0=S[x][k]+S[h][y]-S[x][y]-S[u][v0]-S[h][k];int fixedR0=R[x][k]+R[h][y]-R[x][y]-R[u][v0]-R[h][k];
+   for(int d=lo;d<=hi&&allscans<cap;d++){int f=ord[d],t=ord[d+1];ll dc=base+ll(O[d]-O[c])*(firstP+mP)-ll(firstO+mO)*(P[d]-P[c]);check(a,b,c,d,dc,fixedG0+S[f][v0]+S[u][t]-S[f][t],fixedR0+R[f][v0]+R[u][t]-R[f][t]);}
+  }}
+ cout<<"ROOT "<<rootC<<' '<<rootG<<' '<<rootR<<' '<<B<<' '<<headers<<'\n';for(int i=0;i<2;i++){auto z=tally[i];cout<<"COUNTS "<<i<<' '<<z.geom<<' '<<z.examined<<' '<<z.legal<<' '<<z.positiveTangent<<'\n';}
+ cout<<"BEST "<<topA<<' '<<topB<<' '<<topC<<' '<<topD<<'\n';return 0;}

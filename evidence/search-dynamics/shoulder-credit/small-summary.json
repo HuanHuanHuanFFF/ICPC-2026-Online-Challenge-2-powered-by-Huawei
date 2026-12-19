@@ -1,0 +1,15 @@
+{
+  "witness_saved": true,
+  "scope": "Synthetic original-input six-slot exact checks only, no score generalization.",
+  "graphs": 240,
+  "exact_budget_graphs": 55,
+  "queries": 4734,
+  "four_valid_words": 3114,
+  "four_geometry_words": 4590,
+  "four_nonempty": 1220,
+  "six_valid_words": 33437,
+  "six_geometry_words": 50754,
+  "six_nonempty": 1426,
+  "six_over_pair_and_root": 1174,
+  "six_affordable_when_four_infeasible": 281
+}

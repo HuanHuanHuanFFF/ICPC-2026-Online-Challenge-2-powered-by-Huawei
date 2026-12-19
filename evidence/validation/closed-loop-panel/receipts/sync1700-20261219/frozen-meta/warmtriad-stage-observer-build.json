@@ -1,0 +1,31 @@
+{
+  "amendment": "One print added after the old actual native .38 call gate opens, before its solver. Do not infer any other native phase from this marker.",
+  "arms": {
+    "observer": {
+      "cli": [
+        "g++",
+        "-std=gnu++23",
+        "-O2",
+        "-pipe",
+        "-static",
+        "-s",
+        "-DONLINE_JUDGE",
+        "/tmp/cf2291a-closedloop-bench/warmtriad/WarmTargetsAndStage.cpp",
+        "-o",
+        "/tmp/cf2291a-closedloop-bench/warmtriad/stage-and-targets-observer"
+      ],
+      "exe": "/tmp/cf2291a-closedloop-bench/warmtriad/stage-and-targets-observer",
+      "exe_sha256": "0abf1827af5671705fbba27978577e1ecd115c37b217a540295d73ec062de154",
+      "local_compile_wall_s": 7.964093509002851,
+      "source": "/tmp/cf2291a-closedloop-bench/warmtriad/WarmTargetsAndStage.cpp",
+      "source_bytes_lf_crlf": [
+        76159,
+        76696
+      ],
+      "source_sha256": "00251fec74fde6a09880331c528fc42680b9d20c1081acd4a3f555a63f6eeaac"
+    }
+  },
+  "builder_sha256": "b9b8cfa6da07a92c59fad86392d39cda97fe140b6cb39978c2b20a843beded24",
+  "parent_observer_source": "WarmTargets.cpp",
+  "prior_observer_sha": "a26db19712461a72219d1335be428f482c7323a85e8fe7d67a96e54327ebab01"
+}

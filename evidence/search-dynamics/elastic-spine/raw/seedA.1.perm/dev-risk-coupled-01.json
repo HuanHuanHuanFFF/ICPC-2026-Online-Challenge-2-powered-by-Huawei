@@ -1,0 +1,12 @@
+{
+ "graph": "dev-risk-coupled-01",
+ "parent": "1be918babb2a0101ee2d858f73536ef081d123144dac904167390f2aa352cfa0",
+ "source": "6ca482239d8a8906bb149ea8f361f67dc705b7051eff102c1659e1d4b700c5dc",
+ "bin": "91eeac1598ec310d842f9fcd133de82620cd32bf95c19db78389cdb6720ad39c",
+ "graph_sha": "d1cdb4948712dae7484a1ff1b901a895bfbf1ffc5893ef6921082df00032014d",
+ "rows": 39,
+ "domains": 39,
+ "true_winning_rows": 1,
+ "gain": 0.0001038162011610666,
+ "cpu": 0.08734799999999995
+}

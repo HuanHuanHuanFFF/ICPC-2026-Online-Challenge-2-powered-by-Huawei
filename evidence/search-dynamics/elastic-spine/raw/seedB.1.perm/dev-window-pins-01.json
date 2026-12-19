@@ -1,0 +1,12 @@
+{
+ "graph": "dev-window-pins-01",
+ "parent": "ec0320d2432e3c87e596637f24ddf4ab43a6384f30252067b950b49b8436b734",
+ "source": "6ca482239d8a8906bb149ea8f361f67dc705b7051eff102c1659e1d4b700c5dc",
+ "bin": "91eeac1598ec310d842f9fcd133de82620cd32bf95c19db78389cdb6720ad39c",
+ "graph_sha": "87ad75854af9edfe53959a996aea3c96297dc58ecb9088089b350d29c47ec431",
+ "rows": 39,
+ "domains": 39,
+ "true_winning_rows": 25,
+ "gain": 0.003472336932066611,
+ "cpu": 0.05065599999999997
+}

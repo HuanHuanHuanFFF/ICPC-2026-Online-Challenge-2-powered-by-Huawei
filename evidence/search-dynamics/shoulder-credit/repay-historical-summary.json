@@ -1,0 +1,363 @@
+{
+  "scope": "Graph-balanced raw original-score differences; multiple seeds are not independent graphs. Fixed declared aC proposals, not a 5s gain.",
+  "failed_roots": [],
+  "rows": 192,
+  "15000000": {
+    "graphs": 12,
+    "paired_seed_groups": 24,
+    "graph_balanced": {
+      "identical_paid_noop": 1,
+      "same_gen": 1,
+      "adopt3": 0.5,
+      "actual_candidate3": 1,
+      "entry3": 0.0018771499413559785,
+      "fallback3": 0,
+      "true_survivor3": 0,
+      "new_edges3": 1.9166666666666667,
+      "new_edges_alive3": 1.1666666666666667,
+      "adopt2": 0.4166666666666667,
+      "actual_candidate2": 1,
+      "entry2": 0.0018607589579924995,
+      "fallback2": 0,
+      "true_survivor2": 0,
+      "new_edges2": 1.5,
+      "new_edges_alive2": 0.8333333333333334,
+      "delta_3_1": -0.0012470071284183721,
+      "delta_2_1": -0.004788478241403826,
+      "delta_3_2": 0.003541471112985454,
+      "delta_3_0": -0.0012470071284183721
+    },
+    "contrasts": {
+      "delta_3_1": {
+        "graph_WTL": [
+          1,
+          6,
+          5
+        ],
+        "graph_mean": -0.0012470071284183721,
+        "median": 0.0,
+        "descriptive_graph_bootstrap": [
+          -0.010311069639855397,
+          0.008921096636985334
+        ],
+        "per_graph": {
+          "dev-chain-braid-01": 0.04249765335582545,
+          "dev-chain-braid-02": -0.014624579154112638,
+          "dev-directed-affinity-01": -0.0017999977891278718,
+          "dev-directed-affinity-02": 0.0,
+          "dev-fee-front-01": 0.0,
+          "dev-fee-front-02": 0.0,
+          "dev-risk-coupled-01": 0.0,
+          "dev-risk-coupled-02": -0.002215225691283962,
+          "dev-wide-mesh-01": 0.0,
+          "dev-wide-mesh-02": 0.0,
+          "dev-window-pins-01": -0.002652517572174773,
+          "dev-window-pins-02": -0.03616941869014667
+        }
+      },
+      "delta_2_1": {
+        "graph_WTL": [
+          0,
+          7,
+          5
+        ],
+        "graph_mean": -0.004788478241403826,
+        "median": 0.0,
+        "descriptive_graph_bootstrap": [
+          -0.01103775782077617,
+          -0.0004420862620291288
+        ],
+        "per_graph": {
+          "dev-chain-braid-01": 0.0,
+          "dev-chain-braid-02": -0.014624579154112638,
+          "dev-directed-affinity-01": -0.0017999977891278718,
+          "dev-directed-affinity-02": 0.0,
+          "dev-fee-front-01": 0.0,
+          "dev-fee-front-02": 0.0,
+          "dev-risk-coupled-01": 0.0,
+          "dev-risk-coupled-02": -0.002215225691283962,
+          "dev-wide-mesh-01": 0.0,
+          "dev-wide-mesh-02": 0.0,
+          "dev-window-pins-01": -0.002652517572174773,
+          "dev-window-pins-02": -0.03616941869014667
+        }
+      },
+      "delta_3_2": {
+        "graph_WTL": [
+          1,
+          11,
+          0
+        ],
+        "graph_mean": 0.003541471112985454,
+        "median": 0.0,
+        "descriptive_graph_bootstrap": [
+          0.0,
+          0.010624413338956362
+        ],
+        "per_graph": {
+          "dev-chain-braid-01": 0.04249765335582545,
+          "dev-chain-braid-02": 0.0,
+          "dev-directed-affinity-01": 0.0,
+          "dev-directed-affinity-02": 0.0,
+          "dev-fee-front-01": 0.0,
+          "dev-fee-front-02": 0.0,
+          "dev-risk-coupled-01": 0.0,
+          "dev-risk-coupled-02": 0.0,
+          "dev-wide-mesh-01": 0.0,
+          "dev-wide-mesh-02": 0.0,
+          "dev-window-pins-01": 0.0,
+          "dev-window-pins-02": 0.0
+        }
+      },
+      "entry3": {
+        "graph_WTL": [
+          6,
+          6,
+          0
+        ],
+        "graph_mean": 0.0018771499413559785,
+        "median": 8.949217779630203e-05,
+        "descriptive_graph_bootstrap": [
+          0.0001820145496091996,
+          0.004126510711371267
+        ],
+        "per_graph": {
+          "dev-chain-braid-01": 0.00019669180036174794,
+          "dev-chain-braid-02": 0.0036024219972823346,
+          "dev-directed-affinity-01": 0.00017898435559260406,
+          "dev-directed-affinity-02": 0.0,
+          "dev-fee-front-01": 0.0,
+          "dev-fee-front-02": 0.0,
+          "dev-risk-coupled-01": 0.0,
+          "dev-risk-coupled-02": 0.0006624942649828824,
+          "dev-wide-mesh-01": 0.0,
+          "dev-wide-mesh-02": 0.0,
+          "dev-window-pins-01": 0.005988210274239236,
+          "dev-window-pins-02": 0.011896996603812937
+        }
+      },
+      "entry2": {
+        "graph_WTL": [
+          5,
+          7,
+          0
+        ],
+        "graph_mean": 0.0018607589579924995,
+        "median": 0.0,
+        "descriptive_graph_bootstrap": [
+          0.00012533107379653075,
+          0.004128878195435466
+        ],
+        "per_graph": {
+          "dev-chain-braid-01": 0.0,
+          "dev-chain-braid-02": 0.0036024219972823346,
+          "dev-directed-affinity-01": 0.00017898435559260406,
+          "dev-directed-affinity-02": 0.0,
+          "dev-fee-front-01": 0.0,
+          "dev-fee-front-02": 0.0,
+          "dev-risk-coupled-01": 0.0,
+          "dev-risk-coupled-02": 0.0006624942649828824,
+          "dev-wide-mesh-01": 0.0,
+          "dev-wide-mesh-02": 0.0,
+          "dev-window-pins-01": 0.005988210274239236,
+          "dev-window-pins-02": 0.011896996603812937
+        }
+      }
+    },
+    "sum_counts": {
+      "identical_paid_noop": 24,
+      "same_gen": 24,
+      "adopt3": 12,
+      "actual_candidate3": 24,
+      "fallback3": 0,
+      "true_survivor3": 0,
+      "new_edges3": 46,
+      "new_edges_alive3": 28,
+      "adopt2": 10,
+      "actual_candidate2": 24,
+      "fallback2": 0,
+      "true_survivor2": 0,
+      "new_edges2": 36,
+      "new_edges_alive2": 20
+    }
+  },
+  "3000000": {
+    "graphs": 12,
+    "paired_seed_groups": 24,
+    "graph_balanced": {
+      "identical_paid_noop": 1,
+      "same_gen": 1,
+      "adopt2": 0.4166666666666667,
+      "actual_candidate2": 1,
+      "entry2": 0.0018607589579924995,
+      "fallback2": 0,
+      "true_survivor2": 0,
+      "new_edges2": 1.5,
+      "new_edges_alive2": 1.25,
+      "adopt3": 0.5,
+      "actual_candidate3": 1,
+      "entry3": 0.0018771499413559785,
+      "fallback3": 0,
+      "true_survivor3": 0,
+      "new_edges3": 1.9166666666666667,
+      "new_edges_alive3": 1.5833333333333333,
+      "delta_3_1": 0.0007138268218640498,
+      "delta_2_1": 0.001100273199611183,
+      "delta_3_2": -0.00038644637774713314,
+      "delta_3_0": 0.0007138268218640498
+    },
+    "contrasts": {
+      "delta_3_1": {
+        "graph_WTL": [
+          3,
+          6,
+          3
+        ],
+        "graph_mean": 0.0007138268218640498,
+        "median": 0.0,
+        "descriptive_graph_bootstrap": [
+          -0.0010626342675319478,
+          0.0030886172592858863
+        ],
+        "per_graph": {
+          "dev-chain-braid-01": -0.0046373565329655975,
+          "dev-chain-braid-02": 0.002867820891875539,
+          "dev-directed-affinity-01": 0.0018198503193467275,
+          "dev-directed-affinity-02": 0.0,
+          "dev-fee-front-01": 0.0,
+          "dev-fee-front-02": 0.0,
+          "dev-risk-coupled-01": 0.0,
+          "dev-risk-coupled-02": -0.0017071839481701545,
+          "dev-wide-mesh-01": 0.0,
+          "dev-wide-mesh-02": 0.0,
+          "dev-window-pins-01": -0.0017073625033621198,
+          "dev-window-pins-02": 0.011930153635644203
+        }
+      },
+      "delta_2_1": {
+        "graph_WTL": [
+          3,
+          7,
+          2
+        ],
+        "graph_mean": 0.001100273199611183,
+        "median": 0.0,
+        "descriptive_graph_bootstrap": [
+          -0.00042681086664186907,
+          0.0035248318697918
+        ],
+        "per_graph": {
+          "dev-chain-braid-01": 0.0,
+          "dev-chain-braid-02": 0.002867820891875539,
+          "dev-directed-affinity-01": 0.0018198503193467275,
+          "dev-directed-affinity-02": 0.0,
+          "dev-fee-front-01": 0.0,
+          "dev-fee-front-02": 0.0,
+          "dev-risk-coupled-01": 0.0,
+          "dev-risk-coupled-02": -0.0017071839481701545,
+          "dev-wide-mesh-01": 0.0,
+          "dev-wide-mesh-02": 0.0,
+          "dev-window-pins-01": -0.0017073625033621198,
+          "dev-window-pins-02": 0.011930153635644203
+        }
+      },
+      "delta_3_2": {
+        "graph_WTL": [
+          0,
+          11,
+          1
+        ],
+        "graph_mean": -0.00038644637774713314,
+        "median": 0.0,
+        "descriptive_graph_bootstrap": [
+          -0.0011593391332413994,
+          0.0
+        ],
+        "per_graph": {
+          "dev-chain-braid-01": -0.0046373565329655975,
+          "dev-chain-braid-02": 0.0,
+          "dev-directed-affinity-01": 0.0,
+          "dev-directed-affinity-02": 0.0,
+          "dev-fee-front-01": 0.0,
+          "dev-fee-front-02": 0.0,
+          "dev-risk-coupled-01": 0.0,
+          "dev-risk-coupled-02": 0.0,
+          "dev-wide-mesh-01": 0.0,
+          "dev-wide-mesh-02": 0.0,
+          "dev-window-pins-01": 0.0,
+          "dev-window-pins-02": 0.0
+        }
+      },
+      "entry3": {
+        "graph_WTL": [
+          6,
+          6,
+          0
+        ],
+        "graph_mean": 0.0018771499413559785,
+        "median": 8.949217779630203e-05,
+        "descriptive_graph_bootstrap": [
+          0.00015811304052348873,
+          0.0041223029547303724
+        ],
+        "per_graph": {
+          "dev-chain-braid-01": 0.00019669180036174794,
+          "dev-chain-braid-02": 0.0036024219972823346,
+          "dev-directed-affinity-01": 0.00017898435559260406,
+          "dev-directed-affinity-02": 0.0,
+          "dev-fee-front-01": 0.0,
+          "dev-fee-front-02": 0.0,
+          "dev-risk-coupled-01": 0.0,
+          "dev-risk-coupled-02": 0.0006624942649828824,
+          "dev-wide-mesh-01": 0.0,
+          "dev-wide-mesh-02": 0.0,
+          "dev-window-pins-01": 0.005988210274239236,
+          "dev-window-pins-02": 0.011896996603812937
+        }
+      },
+      "entry2": {
+        "graph_WTL": [
+          5,
+          7,
+          0
+        ],
+        "graph_mean": 0.0018607589579924995,
+        "median": 0.0,
+        "descriptive_graph_bootstrap": [
+          0.00014024643676258108,
+          0.004128878195435466
+        ],
+        "per_graph": {
+          "dev-chain-braid-01": 0.0,
+          "dev-chain-braid-02": 0.0036024219972823346,
+          "dev-directed-affinity-01": 0.00017898435559260406,
+          "dev-directed-affinity-02": 0.0,
+          "dev-fee-front-01": 0.0,
+          "dev-fee-front-02": 0.0,
+          "dev-risk-coupled-01": 0.0,
+          "dev-risk-coupled-02": 0.0006624942649828824,
+          "dev-wide-mesh-01": 0.0,
+          "dev-wide-mesh-02": 0.0,
+          "dev-window-pins-01": 0.005988210274239236,
+          "dev-window-pins-02": 0.011896996603812937
+        }
+      }
+    },
+    "sum_counts": {
+      "identical_paid_noop": 24,
+      "same_gen": 24,
+      "adopt2": 10,
+      "actual_candidate2": 24,
+      "fallback2": 0,
+      "true_survivor2": 0,
+      "new_edges2": 36,
+      "new_edges_alive2": 30,
+      "adopt3": 12,
+      "actual_candidate3": 24,
+      "fallback3": 0,
+      "true_survivor3": 0,
+      "new_edges3": 46,
+      "new_edges_alive3": 38
+    }
+  }
+}

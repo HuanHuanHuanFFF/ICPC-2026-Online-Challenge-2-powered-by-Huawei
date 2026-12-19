@@ -1,0 +1,45 @@
+{
+ "all_two_chain_interleavings": 48620,
+ "at_most_two_legal": 5,
+ "base": {
+  "B": 10159868410,
+  "C": 10158118144,
+  "G_milli": 0,
+  "Q_milli": 5000000,
+  "R_milli": 0,
+  "budget_slack": 1750266,
+  "legal": true,
+  "order_sha256": "5251cddd8db2833e4f7a4cc0fff1f3f13f857bedb01987337d6f2b9185df1bd1",
+  "reason": "ok",
+  "score": "3.351027524082194773301956"
+ },
+ "best_score_at_most_two": 3.3510275240821947,
+ "blind": {
+  "B": 10159868410,
+  "C": 10159868410,
+  "G_milli": 1000000,
+  "Q_milli": 5000000,
+  "R_milli": 0,
+  "budget_slack": 0,
+  "legal": true,
+  "order_sha256": "f95586a8432020bbea6c2feb2fab7b9505d087dd83d63601911a6f175e7617a1",
+  "reason": "ok",
+  "score": "4.020540340671500782464741"
+ },
+ "geometry_permitted": 48620,
+ "global_best_on_designed_input": {
+  "B": 10159868410,
+  "C": 10159576070,
+  "G_milli": 1000000,
+  "Q_milli": 5000000,
+  "R_milli": 0,
+  "budget_slack": 292340,
+  "legal": true,
+  "order_sha256": "ea6ca7d4a52141528b789d5ef5615f35ac0093d0a6dba53961f94a75c3a849fd",
+  "reason": "ok",
+  "score": "4.020656029342445275806387"
+ },
+ "hard_legal": 48620,
+ "minimum_transpositions_to_any_true_improvement": 9,
+ "scope": "all full original permutations: other names fixed, the only 18 mobile names obey two original total chains"
+}

@@ -1,0 +1,89 @@
+{
+  "seedA": {
+    "cases": 12,
+    "gross_separate": [
+      1,
+      1,
+      1
+    ],
+    "gross_merged": [
+      1,
+      1,
+      1
+    ],
+    "distinct_firsts": 2,
+    "geometry": 5387212,
+    "affordable": 882,
+    "adopt_cases": [
+      0,
+      0,
+      0
+    ],
+    "means": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "over_two": 0,
+    "mean_extra": 0.0,
+    "max_extra": 0.0
+  },
+  "mid": {
+    "cases": 12,
+    "gross_separate": [
+      0,
+      0,
+      0
+    ],
+    "gross_merged": [
+      0,
+      0,
+      0
+    ],
+    "distinct_firsts": 0,
+    "geometry": 0,
+    "affordable": 0,
+    "adopt_cases": [
+      0,
+      0,
+      0
+    ],
+    "means": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "over_two": 0,
+    "mean_extra": 0.0,
+    "max_extra": 0.0
+  },
+  "seedB": {
+    "cases": 12,
+    "gross_separate": [
+      0,
+      0,
+      0
+    ],
+    "gross_merged": [
+      0,
+      0,
+      0
+    ],
+    "distinct_firsts": 0,
+    "geometry": 0,
+    "affordable": 0,
+    "adopt_cases": [
+      0,
+      0,
+      0
+    ],
+    "means": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "over_two": 0,
+    "mean_extra": 0.0,
+    "max_extra": 0.0
+  }
+}

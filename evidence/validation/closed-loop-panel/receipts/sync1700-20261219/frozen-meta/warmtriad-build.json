@@ -1,0 +1,127 @@
+{
+  "arms": {
+    "active": {
+      "source": "/workspace/scratch/3843f850f58b/CF2291A-main/solvers/search-dynamics/shoulder-credit/TriadWake.cpp",
+      "source_sha256": "a7a297a99f2af6b4ef1e08691aade45ed1055781756aab38c504f5d7da30f2dd",
+      "source_bytes_lf_crlf": [
+        65029,
+        65380
+      ],
+      "exe": "/tmp/cf2291a-closedloop-bench/warmtriad/active",
+      "exe_sha256": "87b1cbbd00e7ef8335c912bc8c405cbe9e60835a652ea1262a64beb1667fa1a3",
+      "cli": [
+        "g++",
+        "-std=gnu++23",
+        "-O2",
+        "-pipe",
+        "-static",
+        "-s",
+        "-DONLINE_JUDGE",
+        "/workspace/scratch/3843f850f58b/CF2291A-main/solvers/search-dynamics/shoulder-credit/TriadWake.cpp",
+        "-o",
+        "/tmp/cf2291a-closedloop-bench/warmtriad/active"
+      ],
+      "local_compile_wall_s": 7.4722659649996785
+    },
+    "discard": {
+      "source": "/tmp/cf2291a-closedloop-bench/warmtriad/WarmPaidDiscard.cpp",
+      "source_sha256": "3f5b0c8abe93d14fbe626209e94108a6ae04684a12b624dc4296bb900a8553ca",
+      "source_bytes_lf_crlf": [
+        65118,
+        65469
+      ],
+      "exe": "/tmp/cf2291a-closedloop-bench/warmtriad/discard",
+      "exe_sha256": "096d611fa173e3276ad1442c7a4cd8106fd30e9351bbef1cebcf1d54ac0eea44",
+      "cli": [
+        "g++",
+        "-std=gnu++23",
+        "-O2",
+        "-pipe",
+        "-static",
+        "-s",
+        "-DONLINE_JUDGE",
+        "/tmp/cf2291a-closedloop-bench/warmtriad/WarmPaidDiscard.cpp",
+        "-o",
+        "/tmp/cf2291a-closedloop-bench/warmtriad/discard"
+      ],
+      "local_compile_wall_s": 6.884851926999545
+    },
+    "observer": {
+      "source": "/tmp/cf2291a-closedloop-bench/warmtriad/WarmObserver.cpp",
+      "source_sha256": "b56d994648748cb882ed1680b61459feae69278c51b724864669381c1035ae63",
+      "source_bytes_lf_crlf": [
+        75980,
+        76517
+      ],
+      "exe": "/tmp/cf2291a-closedloop-bench/warmtriad/observer",
+      "exe_sha256": "77b96f5806bbd5e772d1ff9519691fff6b981a6fa46125a5a9823f7c98a27ee0",
+      "cli": [
+        "g++",
+        "-std=gnu++23",
+        "-O2",
+        "-pipe",
+        "-static",
+        "-s",
+        "-DONLINE_JUDGE",
+        "/tmp/cf2291a-closedloop-bench/warmtriad/WarmObserver.cpp",
+        "-o",
+        "/tmp/cf2291a-closedloop-bench/warmtriad/observer"
+      ],
+      "local_compile_wall_s": 7.042172073000984
+    },
+    "native1": {
+      "source": "/workspace/scratch/3843f850f58b/CF2291A-main/solvers/submitted/402677798-GaleBarge.cpp",
+      "source_sha256": "1f530676f841925e1b7d2f4e32ca1070b8981ae4b12101cf8dc2fe3106e30de3",
+      "source_bytes_lf_crlf": [
+        64574,
+        64974
+      ],
+      "exe": "/tmp/cf2291a-closedloop-bench/gale",
+      "exe_sha256": "9d005daf16ab73178a0a17d7686ef883cd57c0ac5e0c69a78ea9f659c23cb1e0",
+      "compile_cmd": [
+        "g++",
+        "-std=gnu++23",
+        "-O2",
+        "-pipe",
+        "-static",
+        "-s",
+        "-DONLINE_JUDGE",
+        "/workspace/scratch/3843f850f58b/CF2291A-main/solvers/submitted/402677798-GaleBarge.cpp",
+        "-o",
+        "/tmp/cf2291a-closedloop-bench/gale"
+      ],
+      "local_compile_elapsed_s": 7.5723,
+      "stderr": ""
+    },
+    "native2": {
+      "source": "/workspace/scratch/3843f850f58b/CF2291A-main/solvers/submitted/402677798-GaleBarge.cpp",
+      "source_sha256": "1f530676f841925e1b7d2f4e32ca1070b8981ae4b12101cf8dc2fe3106e30de3",
+      "source_bytes_lf_crlf": [
+        64574,
+        64974
+      ],
+      "exe": "/tmp/cf2291a-closedloop-bench/gale",
+      "exe_sha256": "9d005daf16ab73178a0a17d7686ef883cd57c0ac5e0c69a78ea9f659c23cb1e0",
+      "compile_cmd": [
+        "g++",
+        "-std=gnu++23",
+        "-O2",
+        "-pipe",
+        "-static",
+        "-s",
+        "-DONLINE_JUDGE",
+        "/workspace/scratch/3843f850f58b/CF2291A-main/solvers/submitted/402677798-GaleBarge.cpp",
+        "-o",
+        "/tmp/cf2291a-closedloop-bench/gale"
+      ],
+      "local_compile_elapsed_s": 7.5723,
+      "stderr": ""
+    }
+  },
+  "source_sha256": "a7a297a99f2af6b4ef1e08691aade45ed1055781756aab38c504f5d7da30f2dd",
+  "runner_builder_sha256": "db547e93a702cc1baa5da09ce19efbfbba5024c6ff467edd27a6357934ff6d30",
+  "producer_sha256": "24d524b2922ace8130c14ee1afbc72c2a1a5b513802c8b16c84d5e3d43a4b7f0",
+  "ring_source_sha256": "207126751c167ae3acfa95f6c47021a333e4a9727c2300bf77e1ed22f951473a",
+  "warm_word_sha256": "8479c45f2ebd47d73aa53b5775c2539dc8690feea4af9512921495671a93f85f",
+  "matched_control": "Same compressed byte source until the materialized valid candidate, two compilation barriers on word/metadata on both sides of threshold, then no adoption. Native stage left intact."
+}

@@ -1,0 +1,7 @@
+{
+  "cases": 180,
+  "true_geom": 176667,
+  "true_affordable": 116272,
+  "certified_strict_feasible": 67620,
+  "safe_skips": 25777
+}

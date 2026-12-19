@@ -1,0 +1,252 @@
+{
+  "arms": {
+    "candidate": {
+      "compiler_cmd": [
+        "g++",
+        "-std=gnu++23",
+        "-O2",
+        "-pipe",
+        "-static",
+        "-s",
+        "-DONLINE_JUDGE",
+        "/workspace/scratch/3843f850f58b/CF2291A-main/solvers/search-dynamics/shoulder-credit/DebtHarbor.cpp",
+        "-o",
+        "/tmp/cf2291a-closedloop-bench/debt/active"
+      ],
+      "exe": "/tmp/cf2291a-closedloop-bench/debt/active",
+      "exe_sha256": "f04f83b67ba7c5469cee638ebeebd593886708918e21dddc45dd87f559689499",
+      "local_wall_s": 7.3507740429995465,
+      "source": "/workspace/scratch/3843f850f58b/CF2291A-main/solvers/search-dynamics/shoulder-credit/DebtHarbor.cpp",
+      "source_bytes_lf_crlf": [
+        64630,
+        64987
+      ],
+      "source_sha256": "780b2488b0e5e17b8d6cc1b8fec16ece4ef7894acd835a216253cafad0d0ab90"
+    },
+    "native": {
+      "compile_cmd": [
+        "g++",
+        "-std=gnu++23",
+        "-O2",
+        "-pipe",
+        "-static",
+        "-s",
+        "-DONLINE_JUDGE",
+        "/workspace/scratch/3843f850f58b/CF2291A-main/solvers/submitted/402677798-GaleBarge.cpp",
+        "-o",
+        "/tmp/cf2291a-closedloop-bench/gale"
+      ],
+      "exe": "/tmp/cf2291a-closedloop-bench/gale",
+      "exe_sha256": "9d005daf16ab73178a0a17d7686ef883cd57c0ac5e0c69a78ea9f659c23cb1e0",
+      "local_compile_elapsed_s": 7.5723,
+      "source": "/workspace/scratch/3843f850f58b/CF2291A-main/solvers/submitted/402677798-GaleBarge.cpp",
+      "source_bytes_lf_crlf": [
+        64574,
+        64974
+      ],
+      "source_sha256": "1f530676f841925e1b7d2f4e32ca1070b8981ae4b12101cf8dc2fe3106e30de3",
+      "stderr": ""
+    }
+  },
+  "candidate_name": "DebtHarbor",
+  "cases": [
+    {
+      "family": "wide-mesh",
+      "id": "dev-wide-mesh-01-cheap-plus-one",
+      "n": 448,
+      "original_case": "dev-wide-mesh-01",
+      "path": "/tmp/cf2291a-validation-1219/matched-budget-pressure/dev-wide-mesh-01-cheap-plus-one.in",
+      "sha256": "c22e963d4920b2422f519032145ecfcc4596dfef6f4d2fd7cd64bd35bffa59a8"
+    },
+    {
+      "family": "chain-braid",
+      "id": "dev-chain-braid-01-cheap-plus-one",
+      "n": 500,
+      "original_case": "dev-chain-braid-01",
+      "path": "/tmp/cf2291a-validation-1219/matched-budget-pressure/dev-chain-braid-01-cheap-plus-one.in",
+      "sha256": "ba02919599edf537bae5da0f405cdd60f46a53d7f9bcc48a651bb7910c1a5f91"
+    },
+    {
+      "family": "window-pins",
+      "id": "dev-window-pins-01-cheap-plus-one",
+      "n": 384,
+      "original_case": "dev-window-pins-01",
+      "path": "/tmp/cf2291a-validation-1219/matched-budget-pressure/dev-window-pins-01-cheap-plus-one.in",
+      "sha256": "4de38fc3b07c54c1fcefd89e9ecdccb18fd4fdb075367f339c2e030edfa5fc11"
+    },
+    {
+      "family": "fee-front",
+      "id": "dev-fee-front-01-cheap-plus-one",
+      "n": 500,
+      "original_case": "dev-fee-front-01",
+      "path": "/tmp/cf2291a-validation-1219/matched-budget-pressure/dev-fee-front-01-cheap-plus-one.in",
+      "sha256": "acea6bbac9ee8cac763e56f884e16548a5b440fd285e8e11cfd22df53a788264"
+    },
+    {
+      "family": "directed-affinity",
+      "id": "dev-directed-affinity-01-cheap-plus-one",
+      "n": 426,
+      "original_case": "dev-directed-affinity-01",
+      "path": "/tmp/cf2291a-validation-1219/matched-budget-pressure/dev-directed-affinity-01-cheap-plus-one.in",
+      "sha256": "0f48763a53153e3fbf07ce1dd857f8c8706ab90ee79275c23fe561875e3aaac6"
+    },
+    {
+      "family": "risk-coupled",
+      "id": "dev-risk-coupled-01-cheap-plus-one",
+      "n": 478,
+      "original_case": "dev-risk-coupled-01",
+      "path": "/tmp/cf2291a-validation-1219/matched-budget-pressure/dev-risk-coupled-01-cheap-plus-one.in",
+      "sha256": "a97665ea48d67a79053ffb52af729a9fb2c9d4500a766a7f658bcc8074a1c69b"
+    }
+  ],
+  "checker_sha256": "9290ce1cbdd4a3bc080266ff7607023111c0d45b4fce1f14f2ad0184b8a98011",
+  "choice_context": "Largest of five completed, family-balanced native-relative development estimates under PRESSURE-SELECTION.md; testing only for risk, generally noisy and not a ranking recommendation.",
+  "created": "2026-12-19T08:16:49.820932+00:00",
+  "external_witnesses_not_given_to_any_solver": [
+    {
+      "B": 11939197074616,
+      "C": 11939197074615,
+      "case": "dev-wide-mesh-01-cheap-plus-one",
+      "certificate_sha": "62e24d2054d5e619c802a01966633f45f238979f997c89df5208010d80432407",
+      "certificate_source": "evidence/validation/paired-continuations/matched-budget-pressure/cheap-certificates/dev-wide-mesh-01.out",
+      "old_reference_above_ceiling": 266021075013,
+      "original_dev_input_sha256": "af15178ac6e61d1d644e5e02cd9ec161132fe3d741412344a785992402a92580"
+    },
+    {
+      "B": 9148854559284,
+      "C": 9148854559283,
+      "case": "dev-chain-braid-01-cheap-plus-one",
+      "certificate_sha": "e68dacb4acb9d2fafaf3e047362c918e9c9facad6e842f12956ee78b63493eef",
+      "certificate_source": "evidence/validation/paired-continuations/matched-budget-pressure/cheap-certificates/dev-chain-braid-01.out",
+      "old_reference_above_ceiling": 90402307886,
+      "original_dev_input_sha256": "56772a198e930db90b4ceece255fcd8bdd75add1772b651d509f16be4f07f66f"
+    },
+    {
+      "B": 8544362026751,
+      "C": 8544362026750,
+      "case": "dev-window-pins-01-cheap-plus-one",
+      "certificate_sha": "925a17254c397e5a29da28d0f4447b126e9ec7fd9b9124545f74fdb1c9fef825",
+      "certificate_source": "evidence/validation/paired-continuations/matched-budget-pressure/cheap-certificates/dev-window-pins-01.out",
+      "old_reference_above_ceiling": 74743382206,
+      "original_dev_input_sha256": "87ad75854af9edfe53959a996aea3c96297dc58ecb9088089b350d29c47ec431"
+    },
+    {
+      "B": 7178084291839,
+      "C": 7178084291838,
+      "case": "dev-fee-front-01-cheap-plus-one",
+      "certificate_sha": "01aece0b4588f6ae36ede8022e6b8d3ac282b0985d9c224c8efa1250a1243cb7",
+      "certificate_source": "evidence/validation/paired-continuations/matched-budget-pressure/cheap-certificates/dev-fee-front-01.out",
+      "old_reference_above_ceiling": 99047622797,
+      "original_dev_input_sha256": "aa4126bb167c39a3a951ff242b7b3acb9d784624df3e46e00e4b6ae25e234a2e"
+    },
+    {
+      "B": 10518809223068,
+      "C": 10518809223067,
+      "case": "dev-directed-affinity-01-cheap-plus-one",
+      "certificate_sha": "5f9a0902cb8d930d912e97a9da0e7153d1ea02a569391406ac9180cefd6652de",
+      "certificate_source": "evidence/validation/paired-continuations/matched-budget-pressure/cheap-certificates/dev-directed-affinity-01.out",
+      "old_reference_above_ceiling": 206114269959,
+      "original_dev_input_sha256": "20d880b823d0416c312ad0746311d7b8b3ffd99b7a4c11c86bb36a4af415495a"
+    },
+    {
+      "B": 11737735719202,
+      "C": 11737735719201,
+      "case": "dev-risk-coupled-01-cheap-plus-one",
+      "certificate_sha": "7d9fe931e59738ebbf69c89f16e9ea22d89bb1d7590ab103b1fae8b920f4f41e",
+      "certificate_source": "evidence/validation/paired-continuations/matched-budget-pressure/cheap-certificates/dev-risk-coupled-01.out",
+      "old_reference_above_ceiling": 77604169255,
+      "original_dev_input_sha256": "d1cdb4948712dae7484a1ff1b901a895bfbf1ffc5893ef6921082df00032014d"
+    }
+  ],
+  "frozen_pressure_manifest_sha256": "4994b598cdbcfbd56895c1a35d9cccd0b57fecdeca2f1621da24255ac3a79ddf",
+  "host": {
+    "affinity": [
+      2
+    ],
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "kernel": "6.18.64",
+    "machine": "x86_64",
+    "page_size": 4096,
+    "python": "3.12.16",
+    "system": "Linux"
+  },
+  "lock": "/tmp/cf2291a-1219-performance.lock",
+  "locked_host_core": 8,
+  "observer": false,
+  "protocol_sha256": "8623662c39e9f6d109ce64edfdf55efbaad64f474ef41d0de34b51e0fe75c8c3",
+  "runner_sha256": "948475f9401ba2ede6fce0faf1a13877dabaca31992fc46d5fef67bb5830f77e",
+  "schedule": [
+    [
+      "dev-wide-mesh-01-cheap-plus-one",
+      0,
+      0,
+      "native"
+    ],
+    [
+      "dev-wide-mesh-01-cheap-plus-one",
+      0,
+      1,
+      "candidate"
+    ],
+    [
+      "dev-chain-braid-01-cheap-plus-one",
+      0,
+      0,
+      "candidate"
+    ],
+    [
+      "dev-chain-braid-01-cheap-plus-one",
+      0,
+      1,
+      "native"
+    ],
+    [
+      "dev-window-pins-01-cheap-plus-one",
+      0,
+      0,
+      "native"
+    ],
+    [
+      "dev-window-pins-01-cheap-plus-one",
+      0,
+      1,
+      "candidate"
+    ],
+    [
+      "dev-fee-front-01-cheap-plus-one",
+      0,
+      0,
+      "candidate"
+    ],
+    [
+      "dev-fee-front-01-cheap-plus-one",
+      0,
+      1,
+      "native"
+    ],
+    [
+      "dev-directed-affinity-01-cheap-plus-one",
+      0,
+      0,
+      "native"
+    ],
+    [
+      "dev-directed-affinity-01-cheap-plus-one",
+      0,
+      1,
+      "candidate"
+    ],
+    [
+      "dev-risk-coupled-01-cheap-plus-one",
+      0,
+      0,
+      "candidate"
+    ],
+    [
+      "dev-risk-coupled-01-cheap-plus-one",
+      0,
+      1,
+      "native"
+    ]
+  ]
+}

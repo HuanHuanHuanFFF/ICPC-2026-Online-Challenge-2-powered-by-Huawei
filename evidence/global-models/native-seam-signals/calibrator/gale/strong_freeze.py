@@ -1,0 +1,7 @@
+#!/usr/bin/env python3
+import argparse,json,hashlib
+from pathlib import Path
+H=Path(__file__).resolve().parent;C=H.parent;p=argparse.ArgumentParser();p.add_argument('--tmp',type=Path,required=True);a=p.parse_args();sha=lambda b:hashlib.sha256(b).hexdigest();names='STRONG-PROTOCOL.md make_third.py third-commitment.json scorer.inc build.py shrink.py compact_symbols.py test_port.py rank-port-check.json strong_panel.py GaleArcModelFull.cpp strong_freeze.py'.split();assert not (H/'strong-freeze.json').exists()and not (H/'third-release.json').exists()and not (H/'third-panel.json.gz').exists();g=json.loads((H/'rank-port-check.json').read_text());assert g['disagreements']==0
+src=(H/'GaleArcModelFull.cpp').read_bytes();assert len(src)+src.count(b'\n')<65536
+out=dict(files={x:sha((H/x).read_bytes())for x in names},primary_model_sha256=sha((C/'model-freeze.json').read_bytes()),base_teacher_sha256=sha((C/'teacher-build.json').read_bytes()),diagnostic_binary_sha256=sha((a.tmp/'strong/strong-fixed').read_bytes()),diagnostic_source_sha256=sha((a.tmp/'strong/strong-fixed.cpp').read_bytes()),ship_LF_bytes=len(src),worst_CRLF_bytes=len(src)+src.count(b'\n'),selection='rank+price is the fixed primary; rank only, price only, fully paid discard and untouched native are descriptive mechanism controls; initial four-family screened train data already known, third cases have not run')
+(H/'strong-freeze.json').write_text(json.dumps(out,sort_keys=True,indent=1)+'\n');print('strong freeze',sha((H/'strong-freeze.json').read_bytes()),'release',sha(src))

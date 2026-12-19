@@ -1,0 +1,12 @@
+{
+ "graph": "dev-directed-affinity-01",
+ "parent": "4691fc0cd67cb3aea01ae72660696a74f691ac4736c88bcbea1bfaf5cc3ae1a0",
+ "source": "6ca482239d8a8906bb149ea8f361f67dc705b7051eff102c1659e1d4b700c5dc",
+ "bin": "91eeac1598ec310d842f9fcd133de82620cd32bf95c19db78389cdb6720ad39c",
+ "graph_sha": "20d880b823d0416c312ad0746311d7b8b3ffd99b7a4c11c86bb36a4af415495a",
+ "rows": 39,
+ "domains": 39,
+ "true_winning_rows": 0,
+ "gain": 0.0,
+ "cpu": 0.17829699999999998
+}

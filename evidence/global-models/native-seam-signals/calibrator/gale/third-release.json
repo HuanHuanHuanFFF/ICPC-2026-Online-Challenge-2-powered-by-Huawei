@@ -1,0 +1,137 @@
+{
+ "cases": [
+  {
+   "family": "wide-mesh",
+   "id": "third-wide-mesh-0",
+   "input_sha256": "e928bbb7c94f6433ca2385a1dee9a124ecc5dd172a9594053c53a92baa33b968",
+   "n": 455,
+   "seed": "7796588917727044143",
+   "teacher_seeds": [
+    "8864167637795718486",
+    "4749742864896642514"
+   ]
+  },
+  {
+   "family": "wide-mesh",
+   "id": "third-wide-mesh-1",
+   "input_sha256": "f08619abe377c2d899b8e1c53662ec5d731bfdc04a2206bafe6054b6f41de73f",
+   "n": 444,
+   "seed": "15529490386656170901",
+   "teacher_seeds": [
+    "12813242639621750093",
+    "12808148506016621239"
+   ]
+  },
+  {
+   "family": "chain-braid",
+   "id": "third-chain-braid-0",
+   "input_sha256": "d148fbb113154e09bae64946292d72afd3ac50d50066085c23d579c58962617d",
+   "n": 485,
+   "seed": "8610285570044660374",
+   "teacher_seeds": [
+    "14904827430044065664",
+    "15704050160066945006"
+   ]
+  },
+  {
+   "family": "chain-braid",
+   "id": "third-chain-braid-1",
+   "input_sha256": "cc7c14d72be9c3950abcc3f3ddace690d9e474a3a1d11d9a2572da6a02a5abcf",
+   "n": 474,
+   "seed": "4602902189957064360",
+   "teacher_seeds": [
+    "7312760109606710666",
+    "4090927292167989376"
+   ]
+  },
+  {
+   "family": "window-pins",
+   "id": "third-window-pins-0",
+   "input_sha256": "4e2e88f4ae5f43978946268d5faaf72541bd414c1cdf4b42463e12f2710e4e3f",
+   "n": 402,
+   "seed": "8509857347896272465",
+   "teacher_seeds": [
+    "427289508678786818",
+    "5265572099824411406"
+   ]
+  },
+  {
+   "family": "window-pins",
+   "id": "third-window-pins-1",
+   "input_sha256": "c0dfaf174ca28a74c6a530d87749a1a0902d2fae4151edca5d148b9b9a933e7b",
+   "n": 391,
+   "seed": "10756301845071808931",
+   "teacher_seeds": [
+    "5052170934658282713",
+    "14395217548819836620"
+   ]
+  },
+  {
+   "family": "fee-front",
+   "id": "third-fee-front-0",
+   "input_sha256": "3444053188635b2f4620bc7e407d1d6100414fd5b86430447fd6c0ff72f15ca3",
+   "n": 493,
+   "seed": "1557345274681254066",
+   "teacher_seeds": [
+    "9082157362959536614",
+    "8267140074486125411"
+   ]
+  },
+  {
+   "family": "fee-front",
+   "id": "third-fee-front-1",
+   "input_sha256": "40019fbe35b53ce0f6ec177b061aaadbdd4070d58910ac3fdff1c0e2cd4cbfde",
+   "n": 482,
+   "seed": "617744334950043511",
+   "teacher_seeds": [
+    "4972267884456745345",
+    "13851045263143693672"
+   ]
+  },
+  {
+   "family": "directed-affinity",
+   "id": "third-directed-affinity-0",
+   "input_sha256": "62935a6067a668c101771174401cf6cf352daff15b3b4c11e883c0a580a1afc2",
+   "n": 441,
+   "seed": "12199623358430963646",
+   "teacher_seeds": [
+    "12496190057489773859",
+    "4148566407913937528"
+   ]
+  },
+  {
+   "family": "directed-affinity",
+   "id": "third-directed-affinity-1",
+   "input_sha256": "20d039ccfd90ed7f114fc27214e5764aaee7bf272f70ebc88a19e4477ef0cfdd",
+   "n": 430,
+   "seed": "2268014871847589322",
+   "teacher_seeds": [
+    "6006442524752368819",
+    "15063137778509989299"
+   ]
+  },
+  {
+   "family": "risk-coupled",
+   "id": "third-risk-coupled-0",
+   "input_sha256": "ab1994f1ac4eb3674fef6a0295f2c76f96bc428363c8fa2d3ed54a20f1f73046",
+   "n": 454,
+   "seed": "9774286800438272311",
+   "teacher_seeds": [
+    "4230331738179074851",
+    "1815893538330685036"
+   ]
+  },
+  {
+   "family": "risk-coupled",
+   "id": "third-risk-coupled-1",
+   "input_sha256": "7d73579d9e1c224a4761b88caba067fdd9b5b27af50bd3a1ad309817f175d1bd",
+   "n": 443,
+   "seed": "367741507829438358",
+   "teacher_seeds": [
+    "4423136963845411549",
+    "15877829748236696419"
+   ]
+  }
+ ],
+ "nonce": "ac09957442a056b252d3b2d77f0e3ce31f929df1f621ada2"
+}

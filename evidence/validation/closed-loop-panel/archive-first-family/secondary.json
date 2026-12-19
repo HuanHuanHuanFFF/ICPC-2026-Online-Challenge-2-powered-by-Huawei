@@ -1,0 +1,50 @@
+{
+  "gaps": {
+    "0-.10": {
+      "total": 36,
+      "co": 13,
+      "discordant": 22,
+      "tie": 1,
+      "same": 0.37142857142857144
+    },
+    ".10-.30": {
+      "total": 82,
+      "co": 42,
+      "discordant": 40,
+      "tie": 0,
+      "same": 0.5121951219512195
+    },
+    ".30-1": {
+      "total": 92,
+      "co": 56,
+      "discordant": 36,
+      "tie": 0,
+      "same": 0.6086956521739131
+    },
+    ">=1": {
+      "total": 0,
+      "co": 0,
+      "discordant": 0,
+      "tie": 0,
+      "same": null
+    }
+  },
+  "top5_overlap": [
+    "BraidedBarge"
+  ],
+  "top5_local": [
+    "QuarrySpliceSwift",
+    "KeystonePocket",
+    "BraidedBarge",
+    "ChalkHot",
+    "EveningGale"
+  ],
+  "top5_official": [
+    "GaleBarge",
+    "PocketCutSwift",
+    "BreezeDock",
+    "RelicPlain",
+    "BraidedBarge"
+  ],
+  "within_single_complete_dev_round": true
+}

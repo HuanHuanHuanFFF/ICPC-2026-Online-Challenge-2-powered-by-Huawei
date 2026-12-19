@@ -1,0 +1,385 @@
+{
+  "cases": 150,
+  "constructed": [
+    {
+      "input_sha256": "cc991ae84d617bc980fd6e4f32015fab8041daf1ae4db918029fe0fe31d75e50",
+      "n": 32,
+      "results": {
+        "four_port_bound_positive_pivots": 1,
+        "four_port_upper_noncombinable_witness": {
+          "pivot": [
+            10,
+            28,
+            1
+          ],
+          "separate_mates": [
+            [
+              4,
+              9,
+              1
+            ],
+            [
+              11,
+              21,
+              1
+            ],
+            null,
+            null
+          ]
+        },
+        "gain": 0.4840518962782136,
+        "geometry_positive_tangent": 1,
+        "least_independent_spokes_hist_1_2_3_4_impossible": [
+          0,
+          1,
+          0,
+          0,
+          2
+        ],
+        "max_four_port_optimistic_fraction": 1.6,
+        "n": 32,
+        "paid_positive_tangent": 1,
+        "paired_seams_same_seat": 1,
+        "pivots": 3,
+        "pivots_with_positive_marginal": 3,
+        "positive": 1,
+        "same_seat_optimistic_positive_slots": 1,
+        "same_seat_positive_sum_tests": 1,
+        "truncated": false,
+        "winner": {
+          "moves": [
+            [
+              10,
+              28,
+              1
+            ],
+            [
+              4,
+              9,
+              1
+            ],
+            [
+              11,
+              21,
+              1
+            ]
+          ],
+          "states": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              -75000,
+              0,
+              1,
+              -0.8067531604636893
+            ],
+            [
+              0,
+              -40000,
+              0,
+              1,
+              -0.430268352247301
+            ],
+            [
+              0,
+              -15000,
+              0,
+              1,
+              -0.16135063209273787
+            ],
+            [
+              0,
+              -40000,
+              0,
+              1,
+              -0.430268352247301
+            ],
+            [
+              0,
+              -15000,
+              0,
+              1,
+              -0.16135063209273787
+            ],
+            [
+              0,
+              -80000,
+              0,
+              1,
+              -0.860536704494602
+            ],
+            [
+              0,
+              45000,
+              0,
+              1,
+              0.4840518962782136
+            ]
+          ]
+        },
+        "zero_debt": 0
+      },
+      "root_sha256": "9513a5d32036872532c3d9803bc90945d929e681acc4dddbaa1c6476b1f4e425"
+    },
+    {
+      "input_sha256": "9664086d851e7d1ee70a8f8661587cb66883064417ee7ffb86fd1abc48d23d8c",
+      "n": 120,
+      "results": {
+        "four_port_bound_positive_pivots": 1,
+        "four_port_upper_noncombinable_witness": {
+          "pivot": [
+            40,
+            105,
+            1
+          ],
+          "separate_mates": [
+            [
+              15,
+              39,
+              1
+            ],
+            [
+              41,
+              80,
+              1
+            ],
+            null,
+            null
+          ]
+        },
+        "gain": 0.12637080040240384,
+        "geometry_positive_tangent": 1,
+        "least_independent_spokes_hist_1_2_3_4_impossible": [
+          0,
+          1,
+          0,
+          0,
+          2
+        ],
+        "max_four_port_optimistic_fraction": 1.6,
+        "n": 120,
+        "paid_positive_tangent": 1,
+        "paired_seams_same_seat": 1,
+        "pivots": 3,
+        "pivots_with_positive_marginal": 3,
+        "positive": 1,
+        "same_seat_optimistic_positive_slots": 1,
+        "same_seat_positive_sum_tests": 1,
+        "truncated": false,
+        "winner": {
+          "moves": [
+            [
+              40,
+              105,
+              1
+            ],
+            [
+              15,
+              39,
+              1
+            ],
+            [
+              41,
+              80,
+              1
+            ]
+          ],
+          "states": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              -75000,
+              0,
+              1,
+              -0.21061800067067307
+            ],
+            [
+              0,
+              -40000,
+              0,
+              1,
+              -0.11232960035769231
+            ],
+            [
+              0,
+              -15000,
+              0,
+              1,
+              -0.04212360013413462
+            ],
+            [
+              0,
+              -40000,
+              0,
+              1,
+              -0.11232960035769231
+            ],
+            [
+              0,
+              -15000,
+              0,
+              1,
+              -0.04212360013413462
+            ],
+            [
+              0,
+              -80000,
+              0,
+              1,
+              -0.22465920071538462
+            ],
+            [
+              0,
+              45000,
+              0,
+              1,
+              0.12637080040240384
+            ]
+          ]
+        },
+        "zero_debt": 0
+      },
+      "root_sha256": "d0a0457aa03ad5b681706725bb84df1693b806e7997ca7f240b5ef446a8913f2"
+    },
+    {
+      "input_sha256": "f303ddcecf634958f23b9f6175f29443b6756fd87598816ff553ad1a8f75a30b",
+      "n": 500,
+      "results": {
+        "four_port_bound_positive_pivots": 1,
+        "four_port_upper_noncombinable_witness": {
+          "pivot": [
+            166,
+            437,
+            1
+          ],
+          "separate_mates": [
+            [
+              62,
+              165,
+              1
+            ],
+            [
+              167,
+              333,
+              1
+            ],
+            null,
+            null
+          ]
+        },
+        "gain": 0.030154052555036257,
+        "geometry_positive_tangent": 1,
+        "least_independent_spokes_hist_1_2_3_4_impossible": [
+          0,
+          1,
+          0,
+          0,
+          2
+        ],
+        "max_four_port_optimistic_fraction": 1.6,
+        "n": 500,
+        "paid_positive_tangent": 1,
+        "paired_seams_same_seat": 1,
+        "pivots": 3,
+        "pivots_with_positive_marginal": 3,
+        "positive": 1,
+        "same_seat_optimistic_positive_slots": 1,
+        "same_seat_positive_sum_tests": 1,
+        "truncated": false,
+        "winner": {
+          "moves": [
+            [
+              166,
+              437,
+              1
+            ],
+            [
+              62,
+              165,
+              1
+            ],
+            [
+              167,
+              333,
+              1
+            ]
+          ],
+          "states": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              -75000,
+              0,
+              1,
+              -0.05025675425839376
+            ],
+            [
+              0,
+              -40000,
+              0,
+              1,
+              -0.02680360227114334
+            ],
+            [
+              0,
+              -15000,
+              0,
+              1,
+              -0.010051350851678752
+            ],
+            [
+              0,
+              -40000,
+              0,
+              1,
+              -0.02680360227114334
+            ],
+            [
+              0,
+              -15000,
+              0,
+              1,
+              -0.010051350851678752
+            ],
+            [
+              0,
+              -80000,
+              0,
+              1,
+              -0.05360720454228668
+            ],
+            [
+              0,
+              45000,
+              0,
+              1,
+              0.030154052555036257
+            ]
+          ]
+        },
+        "zero_debt": 0
+      },
+      "root_sha256": "5e024d1cc2bccf4994ddce3c1f78cf2552f8e7c63668b5556e098932aa0d6a73"
+    }
+  ],
+  "random_positive": 1,
+  "random_tangent": 1
+}

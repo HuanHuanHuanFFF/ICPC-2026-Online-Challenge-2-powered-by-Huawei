@@ -1,0 +1,146 @@
+{
+  "mid": {
+    "cases": 12,
+    "with_gain": 9,
+    "mean_gain": 0.003365582666674527,
+    "max_gain": 0.011896996603812937,
+    "families": {
+      "rotation": {
+        "allcuts": 172900252,
+        "geometry": 1220624,
+        "examined": 1220624,
+        "affordable": 480544,
+        "positive_tangent": 15,
+        "strict": 15
+      },
+      "nonadj": {
+        "allcuts": 19406182984,
+        "geometry": 4847032,
+        "examined": 4847032,
+        "affordable": 1232594,
+        "positive_tangent": 0,
+        "strict": 0
+      }
+    }
+  },
+  "seedA": {
+    "cases": 12,
+    "with_gain": 0,
+    "mean_gain": 0.0,
+    "max_gain": 0.0,
+    "families": {
+      "rotation": {
+        "allcuts": 172900252,
+        "geometry": 1195827,
+        "examined": 1195827,
+        "affordable": 433021,
+        "positive_tangent": 0,
+        "strict": 0
+      },
+      "nonadj": {
+        "allcuts": 19406182984,
+        "geometry": 4799930,
+        "examined": 4799930,
+        "affordable": 916942,
+        "positive_tangent": 0,
+        "strict": 0
+      }
+    }
+  },
+  "seedB": {
+    "cases": 12,
+    "with_gain": 0,
+    "mean_gain": 0.0,
+    "max_gain": 0.0,
+    "families": {
+      "rotation": {
+        "allcuts": 172900252,
+        "geometry": 1180210,
+        "examined": 1180210,
+        "affordable": 397973,
+        "positive_tangent": 0,
+        "strict": 0
+      },
+      "nonadj": {
+        "allcuts": 19406182984,
+        "geometry": 5555183,
+        "examined": 5555183,
+        "affordable": 832493,
+        "positive_tangent": 0,
+        "strict": 0
+      }
+    }
+  },
+  "native": {
+    "cases": 12,
+    "with_gain": 1,
+    "mean_gain": 9.587058880811128e-05,
+    "max_gain": 0.0011504470656973353,
+    "families": {
+      "rotation": {
+        "allcuts": 172900252,
+        "geometry": 1154934,
+        "examined": 1154934,
+        "affordable": 364482,
+        "positive_tangent": 1,
+        "strict": 1
+      },
+      "nonadj": {
+        "allcuts": 19406182984,
+        "geometry": 4835024,
+        "examined": 4835024,
+        "affordable": 728956,
+        "positive_tangent": 0,
+        "strict": 0
+      }
+    }
+  },
+  "repeat": {
+    "cases": 12,
+    "with_gain": 0,
+    "mean_gain": 0.0,
+    "max_gain": 0.0,
+    "families": {
+      "rotation": {
+        "allcuts": 172900252,
+        "geometry": 1198531,
+        "examined": 1198531,
+        "affordable": 531509,
+        "positive_tangent": 0,
+        "strict": 0
+      },
+      "nonadj": {
+        "allcuts": 19406182984,
+        "geometry": 4698986,
+        "examined": 4698986,
+        "affordable": 1499504,
+        "positive_tangent": 0,
+        "strict": 0
+      }
+    }
+  },
+  "warm1": {
+    "cases": 6,
+    "with_gain": 6,
+    "mean_gain": 0.021206571784826284,
+    "max_gain": 0.05271452923690845,
+    "families": {
+      "rotation": {
+        "allcuts": 97176648,
+        "geometry": 670771,
+        "examined": 670771,
+        "affordable": 202757,
+        "positive_tangent": 103,
+        "strict": 102
+      },
+      "nonadj": {
+        "allcuts": 11291519437,
+        "geometry": 2859073,
+        "examined": 2859073,
+        "affordable": 415490,
+        "positive_tangent": 70,
+        "strict": 70
+      }
+    }
+  }
+}

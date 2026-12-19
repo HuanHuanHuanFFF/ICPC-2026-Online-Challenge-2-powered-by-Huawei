@@ -1,0 +1,269 @@
+{
+  "seedA": {
+    "cases": 12,
+    "gain_cases": 0,
+    "beats_one": 0,
+    "mean_extra": 0.0,
+    "max_extra": 0.0,
+    "by_policy": {
+      "all": {
+        "seeds": 457,
+        "any": 0,
+        "overOne": 0,
+        "geometry": 378340156,
+        "affordable": 48114865,
+        "positive_cases": 0,
+        "mean_gain": 0.0,
+        "over_best_one_cases": 0
+      },
+      "feasibleFirst": {
+        "seeds": 391,
+        "any": 0,
+        "overOne": 0,
+        "geometry": 199867147,
+        "affordable": 45378505,
+        "positive_cases": 0,
+        "mean_gain": 0.0,
+        "over_best_one_cases": 0
+      },
+      "feeCredit": {
+        "seeds": 66,
+        "any": 0,
+        "overOne": 0,
+        "geometry": 178473009,
+        "affordable": 2736360,
+        "positive_cases": 0,
+        "mean_gain": 0.0,
+        "over_best_one_cases": 0
+      },
+      "nearScore": {
+        "seeds": 168,
+        "any": 0,
+        "overOne": 0,
+        "geometry": 136187734,
+        "affordable": 17484337,
+        "positive_cases": 0,
+        "mean_gain": 0.0,
+        "over_best_one_cases": 0
+      },
+      "nonadjFirst": {
+        "seeds": 223,
+        "any": 0,
+        "overOne": 0,
+        "geometry": 182212055,
+        "affordable": 22776017,
+        "positive_cases": 0,
+        "mean_gain": 0.0,
+        "over_best_one_cases": 0
+      },
+      "random": {
+        "seeds": 168,
+        "any": 0,
+        "overOne": 0,
+        "geometry": 136110811,
+        "affordable": 16124256,
+        "positive_cases": 0,
+        "mean_gain": 0.0,
+        "over_best_one_cases": 0
+      },
+      "repaySeam": {
+        "seeds": 168,
+        "any": 0,
+        "overOne": 0,
+        "geometry": 136397874,
+        "affordable": 18415539,
+        "positive_cases": 0,
+        "mean_gain": 0.0,
+        "over_best_one_cases": 0
+      },
+      "rotateFirst": {
+        "seeds": 234,
+        "any": 0,
+        "overOne": 0,
+        "geometry": 196128101,
+        "affordable": 25338848,
+        "positive_cases": 0,
+        "mean_gain": 0.0,
+        "over_best_one_cases": 0
+      }
+    }
+  },
+  "mid": {
+    "cases": 12,
+    "gain_cases": 8,
+    "beats_one": 8,
+    "mean_extra": 0.00168531078729058,
+    "max_extra": 0.010506120149678111,
+    "by_policy": {
+      "all": {
+        "seeds": 446,
+        "any": 41,
+        "overOne": 15,
+        "geometry": 373716384,
+        "affordable": 60622182,
+        "positive_cases": 8,
+        "mean_gain": 0.004476694812622621,
+        "over_best_one_cases": 8
+      },
+      "feasibleFirst": {
+        "seeds": 382,
+        "any": 40,
+        "overOne": 15,
+        "geometry": 200162367,
+        "affordable": 56667094,
+        "positive_cases": 8,
+        "mean_gain": 0.004476694812622621,
+        "over_best_one_cases": 8
+      },
+      "feeCredit": {
+        "seeds": 64,
+        "any": 1,
+        "overOne": 0,
+        "geometry": 173554017,
+        "affordable": 3955088,
+        "positive_cases": 1,
+        "mean_gain": 4.973526467052144e-05,
+        "over_best_one_cases": 0
+      },
+      "nearScore": {
+        "seeds": 168,
+        "any": 36,
+        "overOne": 14,
+        "geometry": 138721682,
+        "affordable": 22918119,
+        "positive_cases": 7,
+        "mean_gain": 0.003598442349507162,
+        "over_best_one_cases": 7
+      },
+      "nonadjFirst": {
+        "seeds": 218,
+        "any": 5,
+        "overOne": 2,
+        "geometry": 184059289,
+        "affordable": 29283093,
+        "positive_cases": 4,
+        "mean_gain": 0.0015906693244476244,
+        "over_best_one_cases": 2
+      },
+      "random": {
+        "seeds": 168,
+        "any": 0,
+        "overOne": 0,
+        "geometry": 138640525,
+        "affordable": 20272217,
+        "positive_cases": 0,
+        "mean_gain": 0.0,
+        "over_best_one_cases": 0
+      },
+      "repaySeam": {
+        "seeds": 168,
+        "any": 19,
+        "overOne": 9,
+        "geometry": 138309583,
+        "affordable": 24743918,
+        "positive_cases": 7,
+        "mean_gain": 0.004446361542270812,
+        "over_best_one_cases": 7
+      },
+      "rotateFirst": {
+        "seeds": 228,
+        "any": 36,
+        "overOne": 13,
+        "geometry": 189657095,
+        "affordable": 31339089,
+        "positive_cases": 7,
+        "mean_gain": 0.0034093797516063042,
+        "over_best_one_cases": 6
+      }
+    }
+  },
+  "seedB": {
+    "cases": 12,
+    "gain_cases": 0,
+    "beats_one": 0,
+    "mean_extra": 0.0,
+    "max_extra": 0.0,
+    "by_policy": {
+      "all": {
+        "seeds": 442,
+        "any": 0,
+        "overOne": 0,
+        "geometry": 393732125,
+        "affordable": 43474696,
+        "positive_cases": 0,
+        "mean_gain": 0.0,
+        "over_best_one_cases": 0
+      },
+      "feasibleFirst": {
+        "seeds": 381,
+        "any": 0,
+        "overOne": 0,
+        "geometry": 206669219,
+        "affordable": 41188944,
+        "positive_cases": 0,
+        "mean_gain": 0.0,
+        "over_best_one_cases": 0
+      },
+      "feeCredit": {
+        "seeds": 61,
+        "any": 0,
+        "overOne": 0,
+        "geometry": 187062906,
+        "affordable": 2285752,
+        "positive_cases": 0,
+        "mean_gain": 0.0,
+        "over_best_one_cases": 0
+      },
+      "nearScore": {
+        "seeds": 168,
+        "any": 0,
+        "overOne": 0,
+        "geometry": 154025383,
+        "affordable": 17325454,
+        "positive_cases": 0,
+        "mean_gain": 0.0,
+        "over_best_one_cases": 0
+      },
+      "nonadjFirst": {
+        "seeds": 216,
+        "any": 0,
+        "overOne": 0,
+        "geometry": 194256442,
+        "affordable": 20274933,
+        "positive_cases": 0,
+        "mean_gain": 0.0,
+        "over_best_one_cases": 0
+      },
+      "random": {
+        "seeds": 168,
+        "any": 0,
+        "overOne": 0,
+        "geometry": 155793021,
+        "affordable": 16065532,
+        "positive_cases": 0,
+        "mean_gain": 0.0,
+        "over_best_one_cases": 0
+      },
+      "repaySeam": {
+        "seeds": 168,
+        "any": 0,
+        "overOne": 0,
+        "geometry": 153686818,
+        "affordable": 16928465,
+        "positive_cases": 0,
+        "mean_gain": 0.0,
+        "over_best_one_cases": 0
+      },
+      "rotateFirst": {
+        "seeds": 226,
+        "any": 0,
+        "overOne": 0,
+        "geometry": 199475683,
+        "affordable": 23199763,
+        "positive_cases": 0,
+        "mean_gain": 0.0,
+        "over_best_one_cases": 0
+      }
+    }
+  }
+}

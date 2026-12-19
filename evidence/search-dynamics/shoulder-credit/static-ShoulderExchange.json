@@ -1,0 +1,23 @@
+{
+  "src": "solvers/search-dynamics/shoulder-credit/ShoulderExchange.cpp",
+  "sha256": "b80fd4e6985696b13c6d07802df637644ea1437a45f93e673eead6835e7c20aa",
+  "lf_bytes": 61262,
+  "crlf_bytes": 61605,
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "target": "x86_64",
+  "flags": [
+    "g++",
+    "-std=gnu++23",
+    "-O2",
+    "-pipe",
+    "-static",
+    "-s",
+    "-DONLINE_JUDGE"
+  ],
+  "build_returncode": 0,
+  "build_wall_seconds": 7.074447423001402,
+  "build_user_seconds": 6.660906,
+  "build_rss_kib": 332076,
+  "stderr": "",
+  "binary_sha256": "4df18d8010c38ff17f43941d31d2e01c4e4be09725c7f39c98050ffc8fedd8f7"
+}

@@ -1,0 +1,125 @@
+{
+  "arms": {
+    "active": {
+      "source": "/workspace/scratch/3843f850f58b/CF2291A-main/solvers/search-dynamics/shoulder-credit/ShoulderCredit.cpp",
+      "source_sha256": "c12da70ebf1a259115e1d495cc3e7a63a8bbe37a0e5702e3308c652ade5d2842",
+      "source_bytes_lf_crlf": [
+        65110,
+        65463
+      ],
+      "exe": "/tmp/cf2291a-closedloop-bench/shoulder/active",
+      "exe_sha256": "3a93470c30a640591526bed15761745dc7ebb292422212d330f4d3d05b0c8ec9",
+      "flags": [
+        "g++",
+        "-std=gnu++23",
+        "-O2",
+        "-pipe",
+        "-static",
+        "-s",
+        "-DONLINE_JUDGE",
+        "/workspace/scratch/3843f850f58b/CF2291A-main/solvers/search-dynamics/shoulder-credit/ShoulderCredit.cpp",
+        "-o",
+        "/tmp/cf2291a-closedloop-bench/shoulder/active"
+      ],
+      "compile_elapsed_s": 15.4366
+    },
+    "discard": {
+      "source": "/tmp/cf2291a-closedloop-bench/shoulder/ShoulderCreditMatchedDiscard.cpp",
+      "source_sha256": "dae6f98479e9d98bee321765b221140fc3bf5579fdb0307dd66e89c72165199a",
+      "source_bytes_lf_crlf": [
+        65147,
+        65500
+      ],
+      "exe": "/tmp/cf2291a-closedloop-bench/shoulder/discard",
+      "exe_sha256": "b4fd4160158da7d5f60bc8d69bb2a5139fe5ff18cea7f83fde0a3e043fb1fc2d",
+      "flags": [
+        "g++",
+        "-std=gnu++23",
+        "-O2",
+        "-pipe",
+        "-static",
+        "-s",
+        "-DONLINE_JUDGE",
+        "/tmp/cf2291a-closedloop-bench/shoulder/ShoulderCreditMatchedDiscard.cpp",
+        "-o",
+        "/tmp/cf2291a-closedloop-bench/shoulder/discard"
+      ],
+      "compile_elapsed_s": 17.7338
+    },
+    "observer": {
+      "source": "/tmp/cf2291a-closedloop-bench/shoulder/ShoulderCreditObserver.cpp",
+      "source_sha256": "def3ab0e72600f8c5a8fbce94269d7dbe30bf9341102a12219e01169c29524af",
+      "source_bytes_lf_crlf": [
+        72220,
+        72748
+      ],
+      "exe": "/tmp/cf2291a-closedloop-bench/shoulder/observer",
+      "exe_sha256": "a9ad2956a2197bedd7d4b8784785388f0731ae0fe7cc670594752e0ed6930a45",
+      "flags": [
+        "g++",
+        "-std=gnu++23",
+        "-O2",
+        "-pipe",
+        "-static",
+        "-s",
+        "-DONLINE_JUDGE",
+        "/tmp/cf2291a-closedloop-bench/shoulder/ShoulderCreditObserver.cpp",
+        "-o",
+        "/tmp/cf2291a-closedloop-bench/shoulder/observer"
+      ],
+      "compile_elapsed_s": 15.3596
+    },
+    "native1": {
+      "source": "/workspace/scratch/3843f850f58b/CF2291A-main/solvers/submitted/402677798-GaleBarge.cpp",
+      "source_sha256": "1f530676f841925e1b7d2f4e32ca1070b8981ae4b12101cf8dc2fe3106e30de3",
+      "source_bytes_lf_crlf": [
+        64574,
+        64974
+      ],
+      "exe": "/tmp/cf2291a-closedloop-bench/gale",
+      "exe_sha256": "9d005daf16ab73178a0a17d7686ef883cd57c0ac5e0c69a78ea9f659c23cb1e0",
+      "compile_cmd": [
+        "g++",
+        "-std=gnu++23",
+        "-O2",
+        "-pipe",
+        "-static",
+        "-s",
+        "-DONLINE_JUDGE",
+        "/workspace/scratch/3843f850f58b/CF2291A-main/solvers/submitted/402677798-GaleBarge.cpp",
+        "-o",
+        "/tmp/cf2291a-closedloop-bench/gale"
+      ],
+      "local_compile_elapsed_s": 7.5723,
+      "stderr": ""
+    },
+    "native2": {
+      "source": "/workspace/scratch/3843f850f58b/CF2291A-main/solvers/submitted/402677798-GaleBarge.cpp",
+      "source_sha256": "1f530676f841925e1b7d2f4e32ca1070b8981ae4b12101cf8dc2fe3106e30de3",
+      "source_bytes_lf_crlf": [
+        64574,
+        64974
+      ],
+      "exe": "/tmp/cf2291a-closedloop-bench/gale",
+      "exe_sha256": "9d005daf16ab73178a0a17d7686ef883cd57c0ac5e0c69a78ea9f659c23cb1e0",
+      "compile_cmd": [
+        "g++",
+        "-std=gnu++23",
+        "-O2",
+        "-pipe",
+        "-static",
+        "-s",
+        "-DONLINE_JUDGE",
+        "/workspace/scratch/3843f850f58b/CF2291A-main/solvers/submitted/402677798-GaleBarge.cpp",
+        "-o",
+        "/tmp/cf2291a-closedloop-bench/gale"
+      ],
+      "local_compile_elapsed_s": 7.5723,
+      "stderr": ""
+    }
+  },
+  "builder_sha256": "edd2b4979e8a00d936b8ea8cd883d4536d83af774248f3c6a637388225139d10",
+  "producer_builder_sha256": "757ef840a101ae67aa8d923ab6830db1b7e7652c718132dd3fda4b691aa140c2",
+  "producer_inc_sha256": "e1010e577d905566aa63da5c672148e3abf67a5805b82d88bc64eb9630728bdb",
+  "discard_change": "Only consume complete independently verified seed then shelve and continue from unchanged ah. No hidden budget or extra free initial candidate."
+}

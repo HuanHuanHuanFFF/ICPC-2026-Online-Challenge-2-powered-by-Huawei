@@ -1,0 +1,28 @@
+{
+ "base_source_sha256": "1ef4949ff5038faf2915131bcf82568be7520dac64ce045f919aeed1a9e5122e",
+ "files": {
+  "FROZEN-DESIGN.md": "323c3f71924f674566284e1da2db423ec7fc9785de8a38e10ac42b2e33884357",
+  "audit_features.py": "e15970a18179988e3fe785f9c18b7a6002ec186e385edd6b6cbe4f5f0fb62070",
+  "build_solver.py": "908441ae262b37b58aef8e9842bda61dcdc39039e31975e8e5a49a54024ec65a",
+  "build_teacher.py": "6d79d94c92b437d205cd540577b504a0ea9c4795eb877a812cab80bca6260f57",
+  "evaluate.py": "36441bba6031de40ad8244ff209ebf7b2ceda220f92191419d0ce443f4c46c9c",
+  "features.py": "885090db70adcb754b346d1848cf348a4f99ed2a5ebecc6a42b0a7b6e86afab6",
+  "freeze_model.py": "407dbecbbbbc4d98725d873a9285d6b9a6a9ce13542f0374a7b5b85926f2536e",
+  "labels.py": "2168b8f37ea28001b9431dd98726893b88ea40b9eb8f52e3bbbb293e7da65e51",
+  "micro-check.json": "583037647cdcbe532ccf787f81bec1754ab4579d7acb6771bd009705b536306e",
+  "native-edge-calibrator.cpp": "3e4657e3c5aaa4ad5584c2f11b21d56ed6755108c9ab30cab83fc043793faa15",
+  "prepare.py": "9fdf296ed02524dcc70e767f06955caa63ef8982443d7102aab0954a3f94cda1",
+  "regen.py": "28c1c72c953e40d96e91da7409f22529f99bafa6c7123713640f404e6db89bca",
+  "solver_core.inc": "8954314668344d1a135aa6188bdc5501a2f4c03b493e3aaaacf4434006f978d6",
+  "split-commitment.json": "ce20c51ff8965759cff70894833f1d6b3d266df4d8f6bc1e555d3aafbdccae3e",
+  "teacher-build.json": "2ca3e9bab57f089fa391992957cb4e308cb0e76e289eb96f8fd2d47f44bac701",
+  "train-manifest.json": "0278c6a24d61cfe2e831d93913eb23e8411e18ba8e814ef2fa80f9fbb132bc32",
+  "train-teacher.json.gz": "5729ba74cb0c90148cf770bd095d7a36c5e91190309e7b743e77ec62160047a1",
+  "train.py": "03fa3a2b62ac204d6479c4401223be1643724d2c04c9baddae64bfb97274e609",
+  "weights.json": "3fa59673103a08f6ecc98e0b83851d6af55de1b64430be5ad3821415b7991c8c"
+ },
+ "generator_sha256": "6b41212c67681f631dbf0da4f35b02142c2720e3076af4c2ef446359ed82934e",
+ "independent_judge_sha256": "9290ce1cbdd4a3bc080266ff7607023111c0d45b4fce1f14f2ad0184b8a98011",
+ "release_gate": "model, dictionary, 24 sweeps \u00d7 top8 per tail and paid raw controls fixed before any auxiliary teacher query",
+ "solver_binary_sha256": "1953daf59632d419856950c976c5a599ddc8e8d917fc4f71be5c9f4766069326"
+}

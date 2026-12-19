@@ -1,0 +1,182 @@
+{
+  "archive_rank_transfer": {
+    "complete_six_family_panel": false,
+    "per_case": {
+      "dev-chain-braid-01": 21,
+      "dev-directed-affinity-01": 21,
+      "dev-fee-front-01": 2
+    },
+    "rows": 44,
+    "scope": "Neither two complete cases nor third partial can identify the prespecified six-family transfer ranking.",
+    "sources": 21
+  },
+  "calendar": {
+    "complete_records": 216,
+    "expected": 216,
+    "gzip_trailer_complete": true,
+    "paired_blind_minus_native": {
+      "3000000": {
+        "mean": -0.3336717753067229,
+        "per_graph": {
+          "dev-chain-braid-01": -0.2897140236135094,
+          "dev-chain-braid-02": -0.005236518196838347,
+          "dev-directed-affinity-01": -0.6707770239249413,
+          "dev-directed-affinity-02": -0.5802330789790654,
+          "dev-fee-front-01": -0.3172295867030523,
+          "dev-fee-front-02": -0.3178967221692375,
+          "dev-risk-coupled-01": -0.05709348512314586,
+          "dev-risk-coupled-02": -0.06172366060782153,
+          "dev-wide-mesh-01": -0.737775901684285,
+          "dev-wide-mesh-02": -0.5481203164290965,
+          "dev-window-pins-01": -0.2372243947958322,
+          "dev-window-pins-02": -0.1810365914538489
+        },
+        "wtl": [
+          0,
+          0,
+          12
+        ]
+      },
+      "15000000": {
+        "mean": -0.1176160250120765,
+        "per_graph": {
+          "dev-chain-braid-01": -0.06282592364589472,
+          "dev-chain-braid-02": 0.18037786289507216,
+          "dev-directed-affinity-01": -0.37613843036666833,
+          "dev-directed-affinity-02": -0.2780776965133711,
+          "dev-fee-front-01": -0.09224080401234265,
+          "dev-fee-front-02": -0.13477636319081418,
+          "dev-risk-coupled-01": -0.01738615570069039,
+          "dev-risk-coupled-02": -0.019671925363471843,
+          "dev-wide-mesh-01": -0.2625698384358941,
+          "dev-wide-mesh-02": -0.32264760732459763,
+          "dev-window-pins-01": -0.013013059687389491,
+          "dev-window-pins-02": -0.012422358798855745
+        },
+        "wtl": [
+          1,
+          0,
+          11
+        ]
+      },
+      "45000000": {
+        "mean": -0.05808031235559547,
+        "per_graph": {
+          "dev-chain-braid-01": -0.09707973693317011,
+          "dev-chain-braid-02": 0.14538912855458128,
+          "dev-directed-affinity-01": -0.1944075059863053,
+          "dev-directed-affinity-02": -0.18966539586921036,
+          "dev-fee-front-01": -0.0496711772417342,
+          "dev-fee-front-02": -0.0401983539190797,
+          "dev-risk-coupled-01": -0.013733341327368956,
+          "dev-risk-coupled-02": -0.00871598907843918,
+          "dev-wide-mesh-01": -0.1147990392350593,
+          "dev-wide-mesh-02": -0.14984290246188672,
+          "dev-window-pins-01": 0.002224389600732716,
+          "dev-window-pins-02": 0.013536175629794181
+        },
+        "wtl": [
+          3,
+          0,
+          9
+        ]
+      }
+    },
+    "source_sha256": "f6d6ed61508833d887c81bf8f727c34357e493cc414d52348902f7388153fe25"
+  },
+  "contact_diagnostic_complete_120": 120,
+  "contact_native_complete_48": 48,
+  "mirror": {
+    "expected_rows_each": 24,
+    "observed_rows_by_generation": {
+      "dev-run": 23,
+      "dev-units": 4
+    }
+  },
+  "phase_extension": {
+    "archive_sha256": "0257c6176d6faabef8db74312c40ec354eea0086a533f7f3f8b151f4b69857f2",
+    "arm_counts": {
+      "1": 78,
+      "4": 77,
+      "6": 77
+    },
+    "complete_cases_12seeds": {
+      "4-1": {
+        "graph_WTL": [
+          4,
+          0,
+          2
+        ],
+        "graph_balanced_mean": 0.0004166984525686917,
+        "per_graph": {
+          "dev-chain-braid-02": 0.0036577430708550907,
+          "dev-directed-affinity-01": 0.0022428007632431246,
+          "dev-fee-front-01": 0.0022839538210644625,
+          "dev-risk-coupled-02": 0.00038174491553899514,
+          "dev-wide-mesh-02": -0.0014980557410962565,
+          "dev-window-pins-02": -0.004567996114193266
+        }
+      },
+      "4-6": {
+        "graph_WTL": [
+          4,
+          0,
+          2
+        ],
+        "graph_balanced_mean": 0.0006480588773545291,
+        "per_graph": {
+          "dev-chain-braid-02": 0.017825869573359594,
+          "dev-directed-affinity-01": 0.0010514632939706559,
+          "dev-fee-front-01": 0.0024511133629362782,
+          "dev-risk-coupled-02": 0.0005463984850274292,
+          "dev-wide-mesh-02": -0.0049052136561235455,
+          "dev-window-pins-02": -0.013081277795043237
+        }
+      },
+      "6-1": {
+        "graph_WTL": [
+          3,
+          0,
+          3
+        ],
+        "graph_balanced_mean": -0.00023136042478583764,
+        "per_graph": {
+          "dev-chain-braid-02": -0.014168126502504505,
+          "dev-directed-affinity-01": 0.0011913374692724688,
+          "dev-fee-front-01": -0.000167159541871816,
+          "dev-risk-coupled-02": -0.000164653569488434,
+          "dev-wide-mesh-02": 0.003407157915027289,
+          "dev-window-pins-02": 0.008513281680849971
+        }
+      }
+    },
+    "complete_json_lines": 232,
+    "expected": 432,
+    "fully_completed_cases": [
+      "dev-chain-braid-02",
+      "dev-directed-affinity-01",
+      "dev-fee-front-01",
+      "dev-risk-coupled-02",
+      "dev-wide-mesh-02",
+      "dev-window-pins-02"
+    ],
+    "gzip_trailer_complete": false,
+    "independent_checked_legal_outputs": 232,
+    "interpretation": "Preexisting interrupted disk stream; parsed and directly rescored full newline-terminated rows. Only all 12 seeds/all 3 arms per graph enter means. Not the designed complete 12-graph panel. 15M fixed proposal counts, not contest-time.",
+    "old_three_seeds_exact_same_graphs": {
+      "mean": 0.012168383127264489,
+      "per_graph": {
+        "dev-chain-braid-02": 0.055494643270504206,
+        "dev-directed-affinity-01": 0.0017331734415364508,
+        "dev-fee-front-01": 0.010722020216052877,
+        "dev-risk-coupled-02": -0.0012863983144342228,
+        "dev-wide-mesh-02": 0.009298040528480081,
+        "dev-window-pins-02": -0.002951180378552465
+      }
+    },
+    "partial_case_rows": {
+      "dev-fee-front-02": 16
+    },
+    "undecoded_or_discarded_unterminated_output_bytes": 0
+  }
+}

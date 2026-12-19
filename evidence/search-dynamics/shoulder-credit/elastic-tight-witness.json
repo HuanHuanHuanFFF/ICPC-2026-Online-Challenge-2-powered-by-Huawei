@@ -1,0 +1,58 @@
+{
+  "n": 8,
+  "seed": 209930017,
+  "root": [
+    3,
+    1,
+    4,
+    7,
+    2,
+    6,
+    8,
+    5
+  ],
+  "root_original_score": {
+    "legal": true,
+    "reason": "ok",
+    "score": "25.261259678108939984861674",
+    "C": 172192,
+    "B": 172192,
+    "budget_slack": 0,
+    "G_milli": 441000,
+    "R_milli": 2824,
+    "Q_milli": 137000,
+    "order_sha256": "bf7056dc72a0a67208e5d7995724d7c030210d7f68d83fd183c4350e8cfc70e9"
+  },
+  "sites": [
+    1,
+    4,
+    7
+  ],
+  "rigid": {
+    "geometry": 20,
+    "budgeted": 0,
+    "score": null,
+    "C": 0,
+    "G": 0,
+    "R": 0,
+    "word": []
+  },
+  "flexible": {
+    "geometry": 792,
+    "budgeted": 201,
+    "score": 36.64709115790184,
+    "C": 150869,
+    "G": 742000,
+    "R": 3597,
+    "word": [
+      1,
+      4,
+      7,
+      3,
+      2,
+      5,
+      6,
+      8
+    ]
+  }
+}

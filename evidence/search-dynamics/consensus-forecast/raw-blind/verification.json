@@ -1,0 +1,7 @@
+{
+ "verified_affordable_arm_winners": 737,
+ "checked_rows": 2501,
+ "source_sha": "a9fb40e190fb4266523fa2d217e6ea5373049ff0656b0b2ca4048f26384a5f43",
+ "parents_use": "Only named two roots and raw native instance; third is never passed",
+ "input_sha_manifest": "../../validation/paired-continuations/dev-manifest.json"
+}

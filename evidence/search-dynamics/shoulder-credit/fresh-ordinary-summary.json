@@ -1,0 +1,303 @@
+{
+  "scope": "Graph-balanced raw original-score differences; multiple seeds are not independent graphs. Fixed declared aC proposals, not a 5s gain.",
+  "failed_roots": [],
+  "rows": 96,
+  "7500000": {
+    "graphs": 6,
+    "paired_seed_groups": 12,
+    "graph_balanced": {
+      "identical_paid_noop": 1,
+      "same_gen": 1,
+      "adopt3": 1,
+      "actual_candidate3": 1,
+      "entry3": -0.029413816718622716,
+      "fallback3": 0,
+      "true_survivor3": 0.25,
+      "new_edges3": 6.666666666666667,
+      "new_edges_alive3": 0.5,
+      "adopt2": 1,
+      "actual_candidate2": 1,
+      "entry2": -0.04155677081325019,
+      "fallback2": 0,
+      "true_survivor2": 0.6666666666666666,
+      "new_edges2": 4.166666666666667,
+      "new_edges_alive2": 0.75,
+      "delta_3_1": -0.07035519950870779,
+      "delta_2_1": -0.016047226407839215,
+      "delta_3_2": -0.05430797310086858,
+      "delta_3_0": -0.07035519950870779
+    },
+    "contrasts": {
+      "delta_3_1": {
+        "graph_WTL": [
+          2,
+          0,
+          4
+        ],
+        "graph_mean": -0.07035519950870779,
+        "median": -0.018313546169581585,
+        "descriptive_graph_bootstrap": [
+          -0.1638565294014258,
+          0.007512700892378987
+        ],
+        "per_graph": {
+          "shoulder-chain-braid-01-0": 0.03495082605111399,
+          "shoulder-directed-affinity-01-0": -0.2701364523733112,
+          "shoulder-fee-front-01-0": 0.008134180050223705,
+          "shoulder-risk-coupled-01-0": -0.014215751441428282,
+          "shoulder-wide-mesh-01-0": -0.15845265844111012,
+          "shoulder-window-pins-01-0": -0.022411340897734888
+        }
+      },
+      "delta_2_1": {
+        "graph_WTL": [
+          2,
+          0,
+          4
+        ],
+        "graph_mean": -0.016047226407839215,
+        "median": -0.01222508513544085,
+        "descriptive_graph_bootstrap": [
+          -0.056185888701068144,
+          0.01779497867414233
+        ],
+        "per_graph": {
+          "shoulder-chain-braid-01-0": 0.04684538596656296,
+          "shoulder-directed-affinity-01-0": -0.10456032123986958,
+          "shoulder-fee-front-01-0": 0.018575471072761474,
+          "shoulder-risk-coupled-01-0": -0.009316115583953177,
+          "shoulder-wide-mesh-01-0": -0.032693723975608435,
+          "shoulder-window-pins-01-0": -0.015134054686928522
+        }
+      },
+      "delta_3_2": {
+        "graph_WTL": [
+          0,
+          0,
+          6
+        ],
+        "graph_mean": -0.05430797310086858,
+        "median": -0.011167925468993367,
+        "descriptive_graph_bootstrap": [
+          -0.10722831831848367,
+          -0.008023827327910146
+        ],
+        "per_graph": {
+          "shoulder-chain-braid-01-0": -0.011894559915448966,
+          "shoulder-directed-affinity-01-0": -0.1655761311334416,
+          "shoulder-fee-front-01-0": -0.010441291022537769,
+          "shoulder-risk-coupled-01-0": -0.004899635857475104,
+          "shoulder-wide-mesh-01-0": -0.12575893446550168,
+          "shoulder-window-pins-01-0": -0.007277286210806366
+        }
+      },
+      "entry3": {
+        "graph_WTL": [
+          1,
+          0,
+          5
+        ],
+        "graph_mean": -0.029413816718622716,
+        "median": -0.024756907524505323,
+        "descriptive_graph_bootstrap": [
+          -0.05285610494826246,
+          -0.005514927500967677
+        ],
+        "per_graph": {
+          "shoulder-chain-braid-01-0": -0.015508186167231486,
+          "shoulder-directed-affinity-01-0": -0.0646327387117438,
+          "shoulder-fee-front-01-0": -0.06835460202432486,
+          "shoulder-risk-coupled-01-0": -0.0037306717083822605,
+          "shoulder-wide-mesh-01-0": -0.03400562888177916,
+          "shoulder-window-pins-01-0": 0.009748927181725264
+        }
+      },
+      "entry2": {
+        "graph_WTL": [
+          0,
+          0,
+          6
+        ],
+        "graph_mean": -0.04155677081325019,
+        "median": -0.036718847969709145,
+        "descriptive_graph_bootstrap": [
+          -0.06912600814258892,
+          -0.018130400954379528
+        ],
+        "per_graph": {
+          "shoulder-chain-braid-01-0": -0.10461732791625522,
+          "shoulder-directed-affinity-01-0": -0.05422731859139418,
+          "shoulder-fee-front-01-0": -0.02746636916734957,
+          "shoulder-risk-coupled-01-0": -0.00932501579179501,
+          "shoulder-wide-mesh-01-0": -0.04597132677206872,
+          "shoulder-window-pins-01-0": -0.007733266640638448
+        }
+      }
+    },
+    "sum_counts": {
+      "identical_paid_noop": 12,
+      "same_gen": 12,
+      "adopt3": 12,
+      "actual_candidate3": 12,
+      "fallback3": 0,
+      "true_survivor3": 3,
+      "new_edges3": 80,
+      "new_edges_alive3": 6,
+      "adopt2": 12,
+      "actual_candidate2": 12,
+      "fallback2": 0,
+      "true_survivor2": 8,
+      "new_edges2": 50,
+      "new_edges_alive2": 9
+    }
+  },
+  "1500000": {
+    "graphs": 6,
+    "paired_seed_groups": 12,
+    "graph_balanced": {
+      "identical_paid_noop": 1,
+      "same_gen": 1,
+      "adopt2": 1,
+      "actual_candidate2": 1,
+      "entry2": -0.04155677081325019,
+      "fallback2": 0,
+      "true_survivor2": 0.75,
+      "new_edges2": 4.166666666666667,
+      "new_edges_alive2": 0.8333333333333334,
+      "adopt3": 1,
+      "actual_candidate3": 1,
+      "entry3": -0.029413816718622716,
+      "fallback3": 0,
+      "true_survivor3": 0.5,
+      "new_edges3": 6.666666666666667,
+      "new_edges_alive3": 1.0833333333333333,
+      "delta_3_1": 0.00018664938170450304,
+      "delta_2_1": -0.0015241742045709235,
+      "delta_3_2": 0.0017108235862754266,
+      "delta_3_0": 0.00018664938170450304
+    },
+    "contrasts": {
+      "delta_3_1": {
+        "graph_WTL": [
+          3,
+          0,
+          3
+        ],
+        "graph_mean": 0.00018664938170450304,
+        "median": -0.0032088701120871477,
+        "descriptive_graph_bootstrap": [
+          -0.05282352594865832,
+          0.05824232034428789
+        ],
+        "per_graph": {
+          "shoulder-chain-braid-01-0": 0.03825107118812099,
+          "shoulder-directed-affinity-01-0": -0.090784755802499,
+          "shoulder-fee-front-01-0": -0.061174190701882125,
+          "shoulder-risk-coupled-01-0": -0.02166376877069176,
+          "shoulder-wide-mesh-01-0": 0.12124551183066146,
+          "shoulder-window-pins-01-0": 0.015246028546517465
+        }
+      },
+      "delta_2_1": {
+        "graph_WTL": [
+          2,
+          0,
+          4
+        ],
+        "graph_mean": -0.0015241742045709235,
+        "median": -0.018440363614288913,
+        "descriptive_graph_bootstrap": [
+          -0.04196487073865285,
+          0.04477142240429958
+        ],
+        "per_graph": {
+          "shoulder-chain-braid-01-0": -0.034947844204245015,
+          "shoulder-directed-affinity-01-0": -0.032292236166096444,
+          "shoulder-fee-front-01-0": -0.07202057244853499,
+          "shoulder-risk-coupled-01-0": -0.004588491062481381,
+          "shoulder-wide-mesh-01-0": 0.10053591733175438,
+          "shoulder-window-pins-01-0": 0.034168181322177915
+        }
+      },
+      "delta_3_2": {
+        "graph_WTL": [
+          3,
+          0,
+          3
+        ],
+        "graph_mean": 0.0017108235862754266,
+        "median": -0.003114447980778756,
+        "descriptive_graph_bootstrap": [
+          -0.02994888598815078,
+          0.03491829721264198
+        ],
+        "per_graph": {
+          "shoulder-chain-braid-01-0": 0.073198915392366,
+          "shoulder-directed-affinity-01-0": -0.05849251963640256,
+          "shoulder-fee-front-01-0": 0.010846381746652867,
+          "shoulder-risk-coupled-01-0": -0.01707527770821038,
+          "shoulder-wide-mesh-01-0": 0.02070959449890708,
+          "shoulder-window-pins-01-0": -0.01892215277566045
+        }
+      },
+      "entry3": {
+        "graph_WTL": [
+          1,
+          0,
+          5
+        ],
+        "graph_mean": -0.029413816718622716,
+        "median": -0.024756907524505323,
+        "descriptive_graph_bootstrap": [
+          -0.05258141608685799,
+          -0.00624621735038744
+        ],
+        "per_graph": {
+          "shoulder-chain-braid-01-0": -0.015508186167231486,
+          "shoulder-directed-affinity-01-0": -0.0646327387117438,
+          "shoulder-fee-front-01-0": -0.06835460202432486,
+          "shoulder-risk-coupled-01-0": -0.0037306717083822605,
+          "shoulder-wide-mesh-01-0": -0.03400562888177916,
+          "shoulder-window-pins-01-0": 0.009748927181725264
+        }
+      },
+      "entry2": {
+        "graph_WTL": [
+          0,
+          0,
+          6
+        ],
+        "graph_mean": -0.04155677081325019,
+        "median": -0.036718847969709145,
+        "descriptive_graph_bootstrap": [
+          -0.07056260748400393,
+          -0.017660418608854773
+        ],
+        "per_graph": {
+          "shoulder-chain-braid-01-0": -0.10461732791625522,
+          "shoulder-directed-affinity-01-0": -0.05422731859139418,
+          "shoulder-fee-front-01-0": -0.02746636916734957,
+          "shoulder-risk-coupled-01-0": -0.00932501579179501,
+          "shoulder-wide-mesh-01-0": -0.04597132677206872,
+          "shoulder-window-pins-01-0": -0.007733266640638448
+        }
+      }
+    },
+    "sum_counts": {
+      "identical_paid_noop": 12,
+      "same_gen": 12,
+      "adopt2": 12,
+      "actual_candidate2": 12,
+      "fallback2": 0,
+      "true_survivor2": 9,
+      "new_edges2": 50,
+      "new_edges_alive2": 10,
+      "adopt3": 12,
+      "actual_candidate3": 12,
+      "fallback3": 0,
+      "true_survivor3": 6,
+      "new_edges3": 80,
+      "new_edges_alive3": 13
+    }
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "scope": "Graph-balanced raw original-score differences; multiple seeds are not independent graphs. Fixed declared aC proposals, not a 5s gain.",
+  "failed_roots": [],
+  "rows": 48,
+  "15000000": {
+    "graphs": 12,
+    "paired_seed_groups": 12,
+    "graph_balanced": {
+      "identical_paid_noop": 1,
+      "same_gen": 1,
+      "adopt3": 0,
+      "actual_candidate3": 1,
+      "entry3": 0.0,
+      "fallback3": 0,
+      "true_survivor3": 0.25,
+      "new_edges3": 0,
+      "new_edges_alive3": 0,
+      "adopt2": 0,
+      "actual_candidate2": 1,
+      "entry2": 0.0,
+      "fallback2": 0,
+      "true_survivor2": 0.08333333333333333,
+      "new_edges2": 0,
+      "new_edges_alive2": 0,
+      "delta_3_1": 0.0,
+      "delta_2_1": 0.0,
+      "delta_3_2": 0.0,
+      "delta_3_0": 0.0
+    },
+    "contrasts": {
+      "delta_3_1": {
+        "graph_WTL": [
+          0,
+          12,
+          0
+        ],
+        "graph_mean": 0.0,
+        "median": 0.0,
+        "descriptive_graph_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "per_graph": {
+          "dev-chain-braid-01": 0.0,
+          "dev-chain-braid-02": 0.0,
+          "dev-directed-affinity-01": 0.0,
+          "dev-directed-affinity-02": 0.0,
+          "dev-fee-front-01": 0.0,
+          "dev-fee-front-02": 0.0,
+          "dev-risk-coupled-01": 0.0,
+          "dev-risk-coupled-02": 0.0,
+          "dev-wide-mesh-01": 0.0,
+          "dev-wide-mesh-02": 0.0,
+          "dev-window-pins-01": 0.0,
+          "dev-window-pins-02": 0.0
+        }
+      },
+      "delta_2_1": {
+        "graph_WTL": [
+          0,
+          12,
+          0
+        ],
+        "graph_mean": 0.0,
+        "median": 0.0,
+        "descriptive_graph_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "per_graph": {
+          "dev-chain-braid-01": 0.0,
+          "dev-chain-braid-02": 0.0,
+          "dev-directed-affinity-01": 0.0,
+          "dev-directed-affinity-02": 0.0,
+          "dev-fee-front-01": 0.0,
+          "dev-fee-front-02": 0.0,
+          "dev-risk-coupled-01": 0.0,
+          "dev-risk-coupled-02": 0.0,
+          "dev-wide-mesh-01": 0.0,
+          "dev-wide-mesh-02": 0.0,
+          "dev-window-pins-01": 0.0,
+          "dev-window-pins-02": 0.0
+        }
+      },
+      "delta_3_2": {
+        "graph_WTL": [
+          0,
+          12,
+          0
+        ],
+        "graph_mean": 0.0,
+        "median": 0.0,
+        "descriptive_graph_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "per_graph": {
+          "dev-chain-braid-01": 0.0,
+          "dev-chain-braid-02": 0.0,
+          "dev-directed-affinity-01": 0.0,
+          "dev-directed-affinity-02": 0.0,
+          "dev-fee-front-01": 0.0,
+          "dev-fee-front-02": 0.0,
+          "dev-risk-coupled-01": 0.0,
+          "dev-risk-coupled-02": 0.0,
+          "dev-wide-mesh-01": 0.0,
+          "dev-wide-mesh-02": 0.0,
+          "dev-window-pins-01": 0.0,
+          "dev-window-pins-02": 0.0
+        }
+      },
+      "entry3": {
+        "graph_WTL": [
+          0,
+          12,
+          0
+        ],
+        "graph_mean": 0.0,
+        "median": 0.0,
+        "descriptive_graph_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "per_graph": {
+          "dev-chain-braid-01": 0.0,
+          "dev-chain-braid-02": 0.0,
+          "dev-directed-affinity-01": 0.0,
+          "dev-directed-affinity-02": 0.0,
+          "dev-fee-front-01": 0.0,
+          "dev-fee-front-02": 0.0,
+          "dev-risk-coupled-01": 0.0,
+          "dev-risk-coupled-02": 0.0,
+          "dev-wide-mesh-01": 0.0,
+          "dev-wide-mesh-02": 0.0,
+          "dev-window-pins-01": 0.0,
+          "dev-window-pins-02": 0.0
+        }
+      },
+      "entry2": {
+        "graph_WTL": [
+          0,
+          12,
+          0
+        ],
+        "graph_mean": 0.0,
+        "median": 0.0,
+        "descriptive_graph_bootstrap": [
+          0.0,
+          0.0
+        ],
+        "per_graph": {
+          "dev-chain-braid-01": 0.0,
+          "dev-chain-braid-02": 0.0,
+          "dev-directed-affinity-01": 0.0,
+          "dev-directed-affinity-02": 0.0,
+          "dev-fee-front-01": 0.0,
+          "dev-fee-front-02": 0.0,
+          "dev-risk-coupled-01": 0.0,
+          "dev-risk-coupled-02": 0.0,
+          "dev-wide-mesh-01": 0.0,
+          "dev-wide-mesh-02": 0.0,
+          "dev-window-pins-01": 0.0,
+          "dev-window-pins-02": 0.0
+        }
+      }
+    },
+    "sum_counts": {
+      "identical_paid_noop": 12,
+      "same_gen": 12,
+      "adopt3": 0,
+      "actual_candidate3": 12,
+      "fallback3": 0,
+      "true_survivor3": 3,
+      "new_edges3": 0,
+      "new_edges_alive3": 0,
+      "adopt2": 0,
+      "actual_candidate2": 12,
+      "fallback2": 0,
+      "true_survivor2": 1,
+      "new_edges2": 0,
+      "new_edges_alive2": 0
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "arms": {
+    "candidate": {
+      "budget_only_failures": 0,
+      "legal": 6,
+      "max_slack_ppm": 1262.6575674047042,
+      "median_slack_ppm": 32.875819044040654,
+      "min_slack_ppm": 0.5649655026495974,
+      "n": 6,
+      "strictly_cheaper_than_witness": 6
+    },
+    "native": {
+      "budget_only_failures": 0,
+      "legal": 6,
+      "max_slack_ppm": 418.682013962364,
+      "median_slack_ppm": 7.320008414058773,
+      "min_slack_ppm": 0.2670422806513058,
+      "n": 6,
+      "strictly_cheaper_than_witness": 6
+    }
+  },
+  "candidate": "DebtHarbor",
+  "complete": true,
+  "rows": [
+    {
+      "B": 11939197074616,
+      "C_certificate": 11939197074615,
+      "arm": "native",
+      "case": "dev-wide-mesh-01-cheap-plus-one",
+      "legal": true,
+      "original_native_above_new_B": 266021075013,
+      "reason": "ok",
+      "recomputed_original_fee": 11936391406698,
+      "signed_budget_slack": 2805667918,
+      "slack_ppm": 234.99636537243762,
+      "strictly_cheaper_than_certificate": true
+    },
+    {
+      "B": 11939197074616,
+      "C_certificate": 11939197074615,
+      "arm": "candidate",
+      "case": "dev-wide-mesh-01-cheap-plus-one",
+      "legal": true,
+      "original_native_above_new_B": 266021075013,
+      "reason": "ok",
+      "recomputed_original_fee": 11924121957081,
+      "signed_budget_slack": 15075117535,
+      "slack_ppm": 1262.6575674047042,
+      "strictly_cheaper_than_certificate": true
+    },
+    {
+      "B": 9148854559284,
+      "C_certificate": 9148854559283,
+      "arm": "candidate",
+      "case": "dev-chain-braid-01-cheap-plus-one",
+      "legal": true,
+      "original_native_above_new_B": 90402307886,
+      "reason": "ok",
+      "recomputed_original_fee": 9148834232952,
+      "signed_budget_slack": 20326332,
+      "slack_ppm": 2.2217351766045303,
+      "strictly_cheaper_than_certificate": true
+    },
+    {
+      "B": 9148854559284,
+      "C_certificate": 9148854559283,
+      "arm": "native",
+      "case": "dev-chain-braid-01-cheap-plus-one",
+      "legal": true,
+      "original_native_above_new_B": 90402307886,
+      "reason": "ok",
+      "recomputed_original_fee": 9148761335994,
+      "signed_budget_slack": 93223290,
+      "slack_ppm": 10.189613289392565,
+      "strictly_cheaper_than_certificate": true
+    },
+    {
+      "B": 8544362026751,
+      "C_certificate": 8544362026750,
+      "arm": "native",
+      "case": "dev-window-pins-01-cheap-plus-one",
+      "legal": true,
+      "original_native_above_new_B": 74743382206,
+      "reason": "ok",
+      "recomputed_original_fee": 8544324000892,
+      "signed_budget_slack": 38025859,
+      "slack_ppm": 4.450403538724981,
+      "strictly_cheaper_than_certificate": true
+    },
+    {
+      "B": 8544362026751,
+      "C_certificate": 8544362026750,
+      "arm": "candidate",
+      "case": "dev-window-pins-01-cheap-plus-one",
+      "legal": true,
+      "original_native_above_new_B": 74743382206,
+      "reason": "ok",
+      "recomputed_original_fee": 8543819204261,
+      "signed_budget_slack": 542822490,
+      "slack_ppm": 63.52990291147678,
+      "strictly_cheaper_than_certificate": true
+    },
+    {
+      "B": 7178084291839,
+      "C_certificate": 7178084291838,
+      "arm": "candidate",
+      "case": "dev-fee-front-01-cheap-plus-one",
+      "legal": true,
+      "original_native_above_new_B": 99047622797,
+      "reason": "ok",
+      "recomputed_original_fee": 7178080236469,
+      "signed_budget_slack": 4055370,
+      "slack_ppm": 0.5649655026495974,
+      "strictly_cheaper_than_certificate": true
+    },
+    {
+      "B": 7178084291839,
+      "C_certificate": 7178084291838,
+      "arm": "native",
+      "case": "dev-fee-front-01-cheap-plus-one",
+      "legal": true,
+      "original_native_above_new_B": 99047622797,
+      "reason": "ok",
+      "recomputed_original_fee": 7178082374987,
+      "signed_budget_slack": 1916852,
+      "slack_ppm": 0.2670422806513058,
+      "strictly_cheaper_than_certificate": true
+    },
+    {
+      "B": 10518809223068,
+      "C_certificate": 10518809223067,
+      "arm": "native",
+      "case": "dev-directed-affinity-01-cheap-plus-one",
+      "legal": true,
+      "original_native_above_new_B": 206114269959,
+      "reason": "ok",
+      "recomputed_original_fee": 10514405186838,
+      "signed_budget_slack": 4404036230,
+      "slack_ppm": 418.682013962364,
+      "strictly_cheaper_than_certificate": true
+    },
+    {
+      "B": 10518809223068,
+      "C_certificate": 10518809223067,
+      "arm": "candidate",
+      "case": "dev-directed-affinity-01-cheap-plus-one",
+      "legal": true,
+      "original_native_above_new_B": 206114269959,
+      "reason": "ok",
+      "recomputed_original_fee": 10512904154310,
+      "signed_budget_slack": 5905068758,
+      "slack_ppm": 561.3818667848869,
+      "strictly_cheaper_than_certificate": true
+    },
+    {
+      "B": 11737735719202,
+      "C_certificate": 11737735719201,
+      "arm": "candidate",
+      "case": "dev-risk-coupled-01-cheap-plus-one",
+      "legal": true,
+      "original_native_above_new_B": 77604169255,
+      "reason": "ok",
+      "recomputed_original_fee": 11737721277816,
+      "signed_budget_slack": 14441386,
+      "slack_ppm": 1.2303383161349462,
+      "strictly_cheaper_than_certificate": true
+    },
+    {
+      "B": 11737735719202,
+      "C_certificate": 11737735719201,
+      "arm": "native",
+      "case": "dev-risk-coupled-01-cheap-plus-one",
+      "legal": true,
+      "original_native_above_new_B": 77604169255,
+      "reason": "ok",
+      "recomputed_original_fee": 11737714816603,
+      "signed_budget_slack": 20902599,
+      "slack_ppm": 1.7808033423179748,
+      "strictly_cheaper_than_certificate": true
+    }
+  ],
+  "scope": "B=C_certificate+1 is exact integer arithmetic, not a proof of B=C_min+1. Cheaper returned words exhibit actual residual room; absence of cheaper returned words is no proof. Original ordinary-source fee gaps come from the frozen sensitivity panel, not the accompanying footprint."
+}

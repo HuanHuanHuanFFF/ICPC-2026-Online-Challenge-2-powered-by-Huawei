@@ -1,0 +1,23 @@
+{
+ "base_teacher_sha256": "2ca3e9bab57f089fa391992957cb4e308cb0e76e289eb96f8fd2d47f44bac701",
+ "diagnostic_binary_sha256": "624f2ab5246027667628e3c91a80eb8d67c79216950d81cd2d54da2680598a23",
+ "diagnostic_source_sha256": "bea7877d41c4806ea168acf9f158d6c4075994538839c0139b32eb57b26ab9f4",
+ "files": {
+  "GaleArcModelFull.cpp": "7d8cba44723a09d04cd665cf9fbdf37771f9565b122dd1672b8309a5f7a57261",
+  "STRONG-PROTOCOL.md": "d975bde539773887116cc83534368b006dfe4fc70d0d0429cefa955958f284c5",
+  "build.py": "b02eaf763f613d97ccd1a759334a1284758673386eb09030c012a88f03201844",
+  "compact_symbols.py": "c83a9479a302a139a5b0330e50343ac7baf3c7d3de6ba9293d3c5f3d9c64c4cc",
+  "make_third.py": "13e89329a875818ccf49571f47999ef2de2d635fb318dbd9410751b11cb8c1be",
+  "rank-port-check.json": "8c7067c81da8721eed9c9524e0e4d202c438d2a37893273181418294717d99d2",
+  "scorer.inc": "c56359572c89c8814557560fb9c76bf6a6daafabcb52e995b93352e52bf5a0d1",
+  "shrink.py": "2aad80da329013df49eeb78f60edff62cdcd26a2f0e3aacf541f850ff1a9cad7",
+  "strong_freeze.py": "7c2d31fead3c58d41a0ee551aee294a5347eb7c2f3052e73ba9163ee73b8ec6b",
+  "strong_panel.py": "028eb212f97a4a30f9b04013476ceef949d66ce734cf6c34bb4417ba551cf2d7",
+  "test_port.py": "ec0f3ea2d638c5637b086799d686bb5a8810f220c7819b4ed7ae4c8522af74bb",
+  "third-commitment.json": "c79a779285b36083768af53a95e2434aa43d171fee00adc24076e1b4f82dd46c"
+ },
+ "primary_model_sha256": "e041e4d56f5531f41c729345d0022ea44957d07e18aecae6d55b94630b7fffb6",
+ "selection": "rank+price is the fixed primary; rank only, price only, fully paid discard and untouched native are descriptive mechanism controls; initial four-family screened train data already known, third cases have not run",
+ "ship_LF_bytes": 65137,
+ "worst_CRLF_bytes": 65521
+}

@@ -1,0 +1,28 @@
+{
+ "binary_sha": "cdeb915ddd9dcb4714346601b9000a01e506113fd6534c3c1a6221064dbc1670",
+ "cases": 12,
+ "mean_raw_gain": 0.0,
+ "median_raw_gain": 0.0,
+ "mode": "strong",
+ "raw_sha": "f5997fac0eac52fd178f65159303f6d3eede35016249da1c347e3604e0b8c940",
+ "same_total_time_measured": false,
+ "scope": "selected own development generators, not official tests",
+ "settings": [
+  "--width",
+  "32",
+  "--cap",
+  "9",
+  "--passes",
+  "1",
+  "--pairs",
+  "--dense"
+ ],
+ "source_sha": "1ef4949ff5038faf2915131bcf82568be7520dac64ce045f919aeed1a9e5122e",
+ "true_budget_illegal_final": 0,
+ "true_budget_illegal_roots": 0,
+ "w_t_l": [
+  0,
+  12,
+  0
+ ]
+}

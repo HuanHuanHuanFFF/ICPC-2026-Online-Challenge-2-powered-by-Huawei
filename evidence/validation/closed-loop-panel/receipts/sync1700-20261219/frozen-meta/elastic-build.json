@@ -1,0 +1,148 @@
+{
+  "arms": {
+    "active": {
+      "source": "/workspace/scratch/3843f850f58b/CF2291A-main/solvers/search-dynamics/shoulder-credit/ElasticShoulder.cpp",
+      "source_sha256": "9237c39ba6d67ff470856d9a313e23f2cd60d756dd301ad01cb37960f2826be3",
+      "source_bytes_lf_crlf": [
+        60667,
+        61009
+      ],
+      "exe": "/tmp/cf2291a-closedloop-bench/elastic/active",
+      "exe_sha256": "205f513a9b1b467a756c2a7bd01442b599852d26c7d3fd4e3e8eac652004fdfe",
+      "cmd": [
+        "g++",
+        "-std=gnu++23",
+        "-O2",
+        "-pipe",
+        "-static",
+        "-s",
+        "-DONLINE_JUDGE",
+        "/workspace/scratch/3843f850f58b/CF2291A-main/solvers/search-dynamics/shoulder-credit/ElasticShoulder.cpp",
+        "-o",
+        "/tmp/cf2291a-closedloop-bench/elastic/active"
+      ],
+      "local_compile_wall_s": 16.0191003559994
+    },
+    "discard": {
+      "source": "/tmp/cf2291a-closedloop-bench/elastic/MatchedElasticDiscard.cpp",
+      "source_sha256": "ba105a72a14902988c891f00f4045eb213690d9246af7555b1a5f4f0394c17e3",
+      "source_bytes_lf_crlf": [
+        60704,
+        61046
+      ],
+      "exe": "/tmp/cf2291a-closedloop-bench/elastic/discard",
+      "exe_sha256": "03dbe72d7524a6b487bd8da5fb7af9c012a9cb3db5ea9d474f1a7334cf293763",
+      "cmd": [
+        "g++",
+        "-std=gnu++23",
+        "-O2",
+        "-pipe",
+        "-static",
+        "-s",
+        "-DONLINE_JUDGE",
+        "/tmp/cf2291a-closedloop-bench/elastic/MatchedElasticDiscard.cpp",
+        "-o",
+        "/tmp/cf2291a-closedloop-bench/elastic/discard"
+      ],
+      "local_compile_wall_s": 6.393374551997113
+    },
+    "rigid": {
+      "source": "/tmp/cf2291a-closedloop-bench/elastic/MatchedRigidFromElastic.cpp",
+      "source_sha256": "025949815befbff49bd93517ddbd7347b7988ec7280cc4e1c9fb69cdb0b15aa9",
+      "source_bytes_lf_crlf": [
+        60667,
+        61009
+      ],
+      "exe": "/tmp/cf2291a-closedloop-bench/elastic/rigid",
+      "exe_sha256": "2d79b1726e86f1ee3f99f2618cab3f43383f9a4562e76072db5941a61f688b41",
+      "cmd": [
+        "g++",
+        "-std=gnu++23",
+        "-O2",
+        "-pipe",
+        "-static",
+        "-s",
+        "-DONLINE_JUDGE",
+        "/tmp/cf2291a-closedloop-bench/elastic/MatchedRigidFromElastic.cpp",
+        "-o",
+        "/tmp/cf2291a-closedloop-bench/elastic/rigid"
+      ],
+      "local_compile_wall_s": 10.543488226998306
+    },
+    "observer": {
+      "source": "/tmp/cf2291a-closedloop-bench/elastic/ElasticShoulderObserver.cpp",
+      "source_sha256": "b937b3344fe3be88d64c052b6681d0b5369853cb2498d6d0ef1cd1f1e62ef70c",
+      "source_bytes_lf_crlf": [
+        68376,
+        68904
+      ],
+      "exe": "/tmp/cf2291a-closedloop-bench/elastic/observer",
+      "exe_sha256": "4e90ba306dccc5940e5c784be1388814f4993cc3b8f041a8b222879076c949e5",
+      "cmd": [
+        "g++",
+        "-std=gnu++23",
+        "-O2",
+        "-pipe",
+        "-static",
+        "-s",
+        "-DONLINE_JUDGE",
+        "/tmp/cf2291a-closedloop-bench/elastic/ElasticShoulderObserver.cpp",
+        "-o",
+        "/tmp/cf2291a-closedloop-bench/elastic/observer"
+      ],
+      "local_compile_wall_s": 14.790277673000674
+    },
+    "native1": {
+      "source": "/workspace/scratch/3843f850f58b/CF2291A-main/solvers/submitted/402677798-GaleBarge.cpp",
+      "source_sha256": "1f530676f841925e1b7d2f4e32ca1070b8981ae4b12101cf8dc2fe3106e30de3",
+      "source_bytes_lf_crlf": [
+        64574,
+        64974
+      ],
+      "exe": "/tmp/cf2291a-closedloop-bench/gale",
+      "exe_sha256": "9d005daf16ab73178a0a17d7686ef883cd57c0ac5e0c69a78ea9f659c23cb1e0",
+      "compile_cmd": [
+        "g++",
+        "-std=gnu++23",
+        "-O2",
+        "-pipe",
+        "-static",
+        "-s",
+        "-DONLINE_JUDGE",
+        "/workspace/scratch/3843f850f58b/CF2291A-main/solvers/submitted/402677798-GaleBarge.cpp",
+        "-o",
+        "/tmp/cf2291a-closedloop-bench/gale"
+      ],
+      "local_compile_elapsed_s": 7.5723,
+      "stderr": ""
+    },
+    "native2": {
+      "source": "/workspace/scratch/3843f850f58b/CF2291A-main/solvers/submitted/402677798-GaleBarge.cpp",
+      "source_sha256": "1f530676f841925e1b7d2f4e32ca1070b8981ae4b12101cf8dc2fe3106e30de3",
+      "source_bytes_lf_crlf": [
+        64574,
+        64974
+      ],
+      "exe": "/tmp/cf2291a-closedloop-bench/gale",
+      "exe_sha256": "9d005daf16ab73178a0a17d7686ef883cd57c0ac5e0c69a78ea9f659c23cb1e0",
+      "compile_cmd": [
+        "g++",
+        "-std=gnu++23",
+        "-O2",
+        "-pipe",
+        "-static",
+        "-s",
+        "-DONLINE_JUDGE",
+        "/workspace/scratch/3843f850f58b/CF2291A-main/solvers/submitted/402677798-GaleBarge.cpp",
+        "-o",
+        "/tmp/cf2291a-closedloop-bench/gale"
+      ],
+      "local_compile_elapsed_s": 7.5723,
+      "stderr": ""
+    }
+  },
+  "builder_sha256": "a2866303e4356f3cb0d8ce7d4e061300697d83251b0ff918757774f8ec337ec0",
+  "upstream_builder_sha256": "e4005f9691f98aa4adbbfb1e9490bfbeb495beaabccfa440f55e1a19bbd67b4f",
+  "elastic_inc_sha256": "2499e550ef06af66c9ac59b837d3144669819595d5d71d7df46e0470fdc08442",
+  "matched_rigid": "Same .38 trigger and old stage replacement, same unrestricted vs rigid candidate enumeration and shelf reset; one packed identifier K3->K2 selects the best rigid 2/2/2 shape."
+}

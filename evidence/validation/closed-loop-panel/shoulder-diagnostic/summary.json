@@ -1,0 +1,122 @@
+{
+  "complete": true,
+  "completed": 12,
+  "contrasts": {},
+  "legacy_scorer_sha256": "916f5bf2f991f96a8b5dff2ec0bb9d94c9f7c37287999983d87dce09d0a5da72",
+  "legacy_second_score_max_abs_diff": 7.105427357601002e-15,
+  "num_complete_blocks": 6,
+  "observed": {
+    "active-observer": {
+      "adopt": 6,
+      "alive": 2,
+      "arm": 18,
+      "cutoff": 0,
+      "fina": 100.95618400964301,
+      "four": -1e+90,
+      "geometry4": 227,
+      "geometry6": 13418,
+      "guard": 0,
+      "has4": 5,
+      "has6": 6,
+      "legal4": 105,
+      "legal6": 2870,
+      "offerCPU": 0.018162,
+      "oldfallback": 0,
+      "records": 6,
+      "requests": 576,
+      "sites": 5316,
+      "six": 100.695989514142
+    },
+    "paid-observer": {
+      "adopt": 0,
+      "alive": 3,
+      "arm": 6,
+      "cutoff": 0,
+      "fina": 100.958739785562,
+      "four": -1e+90,
+      "geometry4": 253,
+      "geometry6": 15171,
+      "guard": 0,
+      "has4": 5,
+      "has6": 5,
+      "legal4": 115,
+      "legal6": 3378,
+      "offerCPU": 0.016001,
+      "oldfallback": 0,
+      "records": 6,
+      "requests": 576,
+      "sites": 5290,
+      "six": -1e+90
+    }
+  },
+  "raw_sha256": "7ef96ed04531422be85b05eac73b9bdec30ea66761d2756ced7c3543b9eca391",
+  "rescored_rows": 12,
+  "resources": {
+    "active-observer": {
+      "cpu_ms": {
+        "WTL": [
+          6,
+          0,
+          0
+        ],
+        "max": 4525.632,
+        "mean": 4524.120166666667,
+        "median": 4524.8755,
+        "min": 4521.713,
+        "n": 6,
+        "sample_sd": 1.73159965542471
+      },
+      "legal": 6,
+      "max_rss_kib": 23664,
+      "n": 6,
+      "wall_ms": {
+        "WTL": [
+          6,
+          0,
+          0
+        ],
+        "max": 4547.827,
+        "mean": 4530.922333333334,
+        "median": 4528.280000000001,
+        "min": 4524.336,
+        "n": 6,
+        "sample_sd": 8.565667718670122
+      },
+      "within_clock_and_process_limits": 6
+    },
+    "paid-observer": {
+      "cpu_ms": {
+        "WTL": [
+          6,
+          0,
+          0
+        ],
+        "max": 4525.889,
+        "mean": 4524.526833333333,
+        "median": 4525.0355,
+        "min": 4522.33,
+        "n": 6,
+        "sample_sd": 1.3337846028001779
+      },
+      "legal": 6,
+      "max_rss_kib": 23668,
+      "n": 6,
+      "wall_ms": {
+        "WTL": [
+          6,
+          0,
+          0
+        ],
+        "max": 4531.707,
+        "mean": 4528.263,
+        "median": 4527.6115,
+        "min": 4526.313,
+        "n": 6,
+        "sample_sd": 1.9390425472383355
+      },
+      "within_clock_and_process_limits": 6
+    }
+  },
+  "run_plan_sha256": "e3641b19af98b83557849164e9349fc7b07f0a9842122ab960ca96764e4116b4",
+  "scheduled": 12
+}

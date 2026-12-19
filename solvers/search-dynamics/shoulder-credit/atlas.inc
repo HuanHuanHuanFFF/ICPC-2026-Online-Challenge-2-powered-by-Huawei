@@ -1,0 +1,2 @@
+// Frozen-input diagnostic: retain exactly the production focal arc ordering, then enumerate all possible third sockets.
+int main(int argc,char**argv){if(argc<2||argc>3)return 2;read();FILE*f=fopen(argv[1],"r");if(!f)return 2;ab q{};for(int t=1;t<=n;t++)if(fscanf(f,"%d",&q.a[t])!=1)return 3;fclose(f);q.assess();if(!bT::fK(q))return 4;cur=ah=am=q;ak=true;ag=q.value();ie(Q+n*85000.);shoulder::initdiag();shoulder::offer(q,1.e80);return 0;}

@@ -1,0 +1,89 @@
+{
+  "problem": "Proposal-level gate alone missed native crossing candidate returned by an alternate entry; intermediate snapshots visibly lost locks. Old-target contamination also possible for later program steps. Not included in controlled final tests.",
+  "samples": {
+    "mid": [
+      {
+        "mode": 4,
+        "steps": 3,
+        "targets": 8,
+        "protected": 8,
+        "lockChecks": 329,
+        "misses": 223,
+        "minAlive": 5,
+        "reject": 33373
+      },
+      {
+        "mode": 3,
+        "steps": 3,
+        "targets": 8,
+        "protected": 8,
+        "lockChecks": 329,
+        "misses": 197,
+        "minAlive": 6,
+        "reject": 57628
+      },
+      {
+        "mode": 5,
+        "steps": 3,
+        "targets": 8,
+        "protected": 8,
+        "lockChecks": 329,
+        "misses": 220,
+        "minAlive": 5,
+        "reject": 44371
+      },
+      {
+        "mode": 5,
+        "steps": 3,
+        "targets": 8,
+        "protected": 8,
+        "lockChecks": 329,
+        "misses": 291,
+        "minAlive": 4,
+        "reject": 24457
+      }
+    ],
+    "warm05": [
+      {
+        "mode": 4,
+        "steps": 3,
+        "targets": 6,
+        "protected": 6,
+        "lockChecks": 164,
+        "misses": 146,
+        "minAlive": 1,
+        "reject": 6998
+      },
+      {
+        "mode": 3,
+        "steps": 3,
+        "targets": 6,
+        "protected": 6,
+        "lockChecks": 164,
+        "misses": 163,
+        "minAlive": 0,
+        "reject": 3990
+      },
+      {
+        "mode": 5,
+        "steps": 3,
+        "targets": 6,
+        "protected": 6,
+        "lockChecks": 164,
+        "misses": 155,
+        "minAlive": 1,
+        "reject": 5363
+      },
+      {
+        "mode": 5,
+        "steps": 3,
+        "targets": 6,
+        "protected": 6,
+        "lockChecks": 164,
+        "misses": 152,
+        "minAlive": 1,
+        "reject": 6650
+      }
+    ]
+  }
+}

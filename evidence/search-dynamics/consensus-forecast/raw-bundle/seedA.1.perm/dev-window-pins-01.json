@@ -1,0 +1,22 @@
+{
+ "graph": "dev-window-pins-01",
+ "input": "87ad75854af9edfe53959a996aea3c96297dc58ecb9088089b350d29c47ec431",
+ "parent": "7562d310d1fb09e78e04fb19ee910e71d7164154d5852dec4ed44074035ebcea",
+ "file_sha256": "735eee1299db559d30e8cbc4aa8cedd8437b857dabb11f7f4d50c824f9007868",
+ "bin_sha256": "fdc3b42d293c35b2662411cffa0940d012a60f8d7cd07c665cc328585b0e02bf",
+ "rows": 384,
+ "small": 303,
+ "geometric": 250,
+ "affordable": 250,
+ "unc_positive": 8,
+ "scored_true_winners": 8,
+ "best": [
+  0.0032674080421308815,
+  "1",
+  "66",
+  "1",
+  "f79b4d3326903aa3ed00ed341c23442a8459fb97eac20c3dd96c8c356093e1f2"
+ ],
+ "cpu": 0.4370020000000002,
+ "wall": 0.4441270569986955
+}

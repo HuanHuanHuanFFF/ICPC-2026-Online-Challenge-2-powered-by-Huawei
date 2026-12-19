@@ -1,0 +1,2 @@
+int main(int argc,char**argv){if(argc!=3)return 2;read();dP=strtoull(argv[1],nullptr,0);scWarmChunks=atoi(argv[2]);if(scWarmChunks<1)return 2;am.c=1LL<<62;construct(0.);for(int i=0;i<8&&(!ak||i<2);i++)construct(fJ()*.25);if(!ak)return 3;
+ for(int t=0;t<65536;t++)g9[t]=log((t+.5)/65536.);cur=ah;reset();ie(Q+n*85000.);fl();eV(0,1,false);if(!bT::fK(ah))return 4;for(int j=1;j<=n;j++)printf("%d%c",ah.a[j]," \n"[j==n]);fprintf(stderr,"WARM attempts=%lld feasible=%lld applied=%lld\n",iN,ia,fT);return iN==4096LL*scWarmChunks?0:5;}

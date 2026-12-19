@@ -1,0 +1,158 @@
+{
+  "source_only": {
+    "native": {
+      "parents": 12,
+      "queries": 4608,
+      "DAG_and_windows": 3287,
+      "hard_and_geo": 3065,
+      "true_positive": 0,
+      "positive_parents": 0,
+      "positive_even_both_individual_tangents_nonpositive": 0,
+      "best_of_graph_mean": 0.0,
+      "best": null,
+      "generator_median_cpu": 1.6820029999999975
+    },
+    "seedA.0.perm": {
+      "parents": 7,
+      "queries": 2688,
+      "DAG_and_windows": 1968,
+      "hard_and_geo": 1874,
+      "true_positive": 197,
+      "positive_parents": 5,
+      "positive_even_both_individual_tangents_nonpositive": 5,
+      "best_of_graph_mean": 0.010489383398954999,
+      "best": [
+        0.0234140261214435,
+        "dev-directed-affinity-01"
+      ],
+      "generator_median_cpu": 1.3403579999999988
+    },
+    "seedA.1.perm": {
+      "parents": 7,
+      "queries": 2688,
+      "DAG_and_windows": 1952,
+      "hard_and_geo": 1810,
+      "true_positive": 30,
+      "positive_parents": 4,
+      "positive_even_both_individual_tangents_nonpositive": 6,
+      "best_of_graph_mean": 0.0008896078535529332,
+      "best": [
+        0.0032674080421308815,
+        "dev-window-pins-01"
+      ],
+      "generator_median_cpu": 1.1593390000000001
+    },
+    "seedB.0.perm": {
+      "parents": 7,
+      "queries": 2688,
+      "DAG_and_windows": 1943,
+      "hard_and_geo": 1816,
+      "true_positive": 265,
+      "positive_parents": 7,
+      "positive_even_both_individual_tangents_nonpositive": 7,
+      "best_of_graph_mean": 0.017165859307445328,
+      "best": [
+        0.059246033569969825,
+        "dev-wide-mesh-02"
+      ],
+      "generator_median_cpu": 1.1958809999999986
+    },
+    "seedB.1.perm": {
+      "parents": 7,
+      "queries": 2688,
+      "DAG_and_windows": 2060,
+      "hard_and_geo": 1920,
+      "true_positive": 76,
+      "positive_parents": 5,
+      "positive_even_both_individual_tangents_nonpositive": 2,
+      "best_of_graph_mean": 0.005532374662402211,
+      "best": [
+        0.015997782442298103,
+        "dev-window-pins-01"
+      ],
+      "generator_median_cpu": 1.215999000000001
+    }
+  },
+  "actual_continuation": {
+    "1-3000000": {
+      "paired": 28,
+      "mean": 0.005918385816932746,
+      "positive": 11,
+      "negative": 7,
+      "per_graph": {
+        "dev-chain-braid-01": 0.01668273721228175,
+        "dev-directed-affinity-01": -0.008135636048143269,
+        "dev-fee-front-01": 0.00907595711545195,
+        "dev-risk-coupled-01": 0.0007825867359132488,
+        "dev-wide-mesh-01": 0.017256098868555725,
+        "dev-wide-mesh-02": 0.0,
+        "dev-window-pins-01": 0.005766956834469816
+      },
+      "win_tie_loss_graphmeans": [
+        5,
+        1,
+        1
+      ]
+    },
+    "1-15000000": {
+      "paired": 28,
+      "mean": 0.0015401774719771158,
+      "positive": 13,
+      "negative": 5,
+      "per_graph": {
+        "dev-chain-braid-01": -0.03185087841253065,
+        "dev-directed-affinity-01": 0.029641487052277427,
+        "dev-fee-front-01": -0.005406773113300289,
+        "dev-risk-coupled-01": 0.0008628636308847248,
+        "dev-wide-mesh-01": -0.03634853039655894,
+        "dev-wide-mesh-02": 0.0,
+        "dev-window-pins-01": 0.05388307354306754
+      },
+      "win_tie_loss_graphmeans": [
+        3,
+        1,
+        3
+      ]
+    },
+    "0-3000000": {
+      "paired": 28,
+      "mean": 0.0061337226982210525,
+      "positive": 12,
+      "negative": 12,
+      "per_graph": {
+        "dev-chain-braid-01": -0.04270895728524593,
+        "dev-directed-affinity-01": 0.008902032344783706,
+        "dev-fee-front-01": 0.011054298897644088,
+        "dev-risk-coupled-01": 0.008279046339655594,
+        "dev-wide-mesh-01": 0.07074980887265525,
+        "dev-wide-mesh-02": -0.02938956516585023,
+        "dev-window-pins-01": 0.01604939488390489
+      },
+      "win_tie_loss_graphmeans": [
+        5,
+        0,
+        2
+      ]
+    },
+    "0-15000000": {
+      "paired": 28,
+      "mean": -0.020991028756694976,
+      "positive": 10,
+      "negative": 14,
+      "per_graph": {
+        "dev-chain-braid-01": -0.06906622428118858,
+        "dev-directed-affinity-01": 0.05862776572997319,
+        "dev-fee-front-01": -0.051333643179686916,
+        "dev-risk-coupled-01": 0.0021541368447701714,
+        "dev-wide-mesh-01": -0.025037520672556823,
+        "dev-wide-mesh-02": -0.035570585215477735,
+        "dev-window-pins-01": -0.026711130522698134
+      },
+      "win_tie_loss_graphmeans": [
+        2,
+        0,
+        5
+      ]
+    }
+  }
+}

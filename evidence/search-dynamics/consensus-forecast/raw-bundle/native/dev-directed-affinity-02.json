@@ -1,0 +1,16 @@
+{
+ "graph": "dev-directed-affinity-02",
+ "input": "68a8163697231c18dfed26d270bb8c12292f064f1ab4412e82dbd21ca25ea63e",
+ "parent": "fe4981626fb652b1c2cc8c975788fa4285d096b12a8217c7682dcf74a2a57e04",
+ "file_sha256": "735eee1299db559d30e8cbc4aa8cedd8437b857dabb11f7f4d50c824f9007868",
+ "bin_sha256": "fdc3b42d293c35b2662411cffa0940d012a60f8d7cd07c665cc328585b0e02bf",
+ "rows": 384,
+ "small": 309,
+ "geometric": 277,
+ "affordable": 277,
+ "unc_positive": 0,
+ "scored_true_winners": 0,
+ "best": null,
+ "cpu": 1.4662829999999958,
+ "wall": 1.4724005070020212
+}

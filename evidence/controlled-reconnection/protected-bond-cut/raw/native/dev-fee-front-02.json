@@ -1,0 +1,16 @@
+{
+ "graph": "dev-fee-front-02",
+ "input": "57cf08b3fce9d9e2b90e0c84caf98f3a1dc21a4e8797cd13b0dff1599f020ecf",
+ "parent_sha": "daded6f9884b4323b6a3ae1b0ca1fc00fb63efac3407205024e4aba4ffc26278",
+ "source_sha": "a15b0ae1b4e71d6434340f63413ffc3693b6f316321edf1daad0a281583616ae",
+ "binary_sha": "eae7d1b0f4324635134dfa4f499abf2ad30b89708bd33922814e1e15e4727dc2",
+ "rows": 5304,
+ "geometric_cut_available": 4802,
+ "native_windows": 2774,
+ "affordable_real_scores": 24,
+ "distinct_legal_scored_orders": 1,
+ "wins": 0,
+ "best": null,
+ "cpu": 1.2920740000000002,
+ "wall": 1.3529281199989782
+}

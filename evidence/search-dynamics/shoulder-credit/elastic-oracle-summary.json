@@ -1,0 +1,13 @@
+{
+  "rigid_geometry": 12753,
+  "rigid_affordable": 7954,
+  "flexible_geometry": 507875,
+  "flexible_affordable": 322139,
+  "individual_3site_queries": 600,
+  "flexible_feasible_only": 105,
+  "flexible_over_rigid_and_root": 430,
+  "graphs": 100,
+  "exact_budget_graphs": 15,
+  "witness": true,
+  "scope": "Exact chosen five-word / 3-gap fibers on synthetic original inputs. Rigid gaps receive two original jobs each; flexible may take zero or more."
+}

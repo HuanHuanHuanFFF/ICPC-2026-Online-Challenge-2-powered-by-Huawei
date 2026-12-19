@@ -1,0 +1,20 @@
+{
+ "checked_true_outputs": 168,
+ "queries": 698,
+ "graphs": 12,
+ "root_shas": {
+  "dev-wide-mesh-01": "47db590f06188f9b7fe6bb1be4cbde054c42cfb5d4803df2e13be6217a670072",
+  "dev-chain-braid-01": "64c1719e894a97f6bf8ce24372b5034c01cc053072420780d02caa4e1934b1b8",
+  "dev-window-pins-01": "c0ce1d56fcb33b8a9d23291de2798311db0a75a5450aeef3eef520b5065a006a",
+  "dev-fee-front-01": "fe32cfdaa7cdfe4e11645b770fd633eb9bfb24d5902e5bde7d6f23838959637d",
+  "dev-directed-affinity-01": "6ac39f901d2043c1d843c51de0dca49c8dd4837ce650b794ed5c432616186bc6",
+  "dev-risk-coupled-01": "67301ee1299ed975e1fa2f1e6cb6a12b2c25a4b03f2756a7a88390f1c4265005",
+  "dev-wide-mesh-02": "1eff94e328b7cf4daa6b0ab6a59fa0ff05dbd0edc443b18b9b687eae0c394a0c",
+  "dev-chain-braid-02": "02bc3169d19a59e5f55264050132a5d5685f10fa3bb3f584f77e6bc0a88aeb09",
+  "dev-window-pins-02": "45ab6805f0a9af794a5d99ff4b67df33f72d0c4f61e1a021e5157d805c0f53b1",
+  "dev-fee-front-02": "daded6f9884b4323b6a3ae1b0ca1fc00fb63efac3407205024e4aba4ffc26278",
+  "dev-directed-affinity-02": "fe4981626fb652b1c2cc8c975788fa4285d096b12a8217c7682dcf74a2a57e04",
+  "dev-risk-coupled-02": "fd574f51c80caffd10724396a84f05542b27e3fa2204928c27e1a134696e5fd4"
+ },
+ "source_sha": "c7098372a20b4b969e25efa8d9e080486dcae6c4402368a90e78ab1435d385ad"
+}

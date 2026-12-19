@@ -1,0 +1,102 @@
+{
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "builder_sha256": "710a3f3a2121f59e6bc6fa68401c8f2ab8ed3a715f81a134537ba87878928da1",
+  "arms": {
+    "gale": {
+      "source": "/workspace/scratch/3843f850f58b/CF2291A-main/solvers/submitted/402677798-GaleBarge.cpp",
+      "source_sha256": "1f530676f841925e1b7d2f4e32ca1070b8981ae4b12101cf8dc2fe3106e30de3",
+      "source_bytes_lf_crlf": [
+        64574,
+        64974
+      ],
+      "exe": "/tmp/cf2291a-closedloop-bench/gale",
+      "exe_sha256": "9d005daf16ab73178a0a17d7686ef883cd57c0ac5e0c69a78ea9f659c23cb1e0",
+      "compile_cmd": [
+        "g++",
+        "-std=gnu++23",
+        "-O2",
+        "-pipe",
+        "-static",
+        "-s",
+        "-DONLINE_JUDGE",
+        "/workspace/scratch/3843f850f58b/CF2291A-main/solvers/submitted/402677798-GaleBarge.cpp",
+        "-o",
+        "/tmp/cf2291a-closedloop-bench/gale"
+      ],
+      "local_compile_elapsed_s": 7.5723,
+      "stderr": ""
+    },
+    "third-active": {
+      "source": "/workspace/scratch/3843f850f58b/CF2291A-main/solvers/search-dynamics/protected-continuation/MeetingQuayThird.cpp",
+      "source_sha256": "1efb1aba84104e779a921bc6dd2e52a9af9f3be389107a32d44c1f90ee43fc53",
+      "source_bytes_lf_crlf": [
+        65077,
+        65429
+      ],
+      "exe": "/tmp/cf2291a-closedloop-bench/third-active",
+      "exe_sha256": "384d85f98410db9cd8095a17b9f8e2d6ff4edd64d8d5732392c733e27e5120bd",
+      "compile_cmd": [
+        "g++",
+        "-std=gnu++23",
+        "-O2",
+        "-pipe",
+        "-static",
+        "-s",
+        "-DONLINE_JUDGE",
+        "/workspace/scratch/3843f850f58b/CF2291A-main/solvers/search-dynamics/protected-continuation/MeetingQuayThird.cpp",
+        "-o",
+        "/tmp/cf2291a-closedloop-bench/third-active"
+      ],
+      "local_compile_elapsed_s": 6.6736,
+      "stderr": ""
+    },
+    "third-discard-observer": {
+      "source": "/tmp/cf2291a-closedloop-bench/third-discard-observer.cpp",
+      "source_sha256": "77427a12e3402ddad54ed624ece04a5eda320f1cf35228ce62334da99c9ad922",
+      "source_bytes_lf_crlf": [
+        65448,
+        65800
+      ],
+      "exe": "/tmp/cf2291a-closedloop-bench/third-discard-observer",
+      "exe_sha256": "4091d7b0901fe15913e83e696868399f5a06256bafd09e19a8877a496fced450",
+      "compile_cmd": [
+        "g++",
+        "-std=gnu++23",
+        "-O2",
+        "-pipe",
+        "-static",
+        "-s",
+        "-DONLINE_JUDGE",
+        "/tmp/cf2291a-closedloop-bench/third-discard-observer.cpp",
+        "-o",
+        "/tmp/cf2291a-closedloop-bench/third-discard-observer"
+      ],
+      "local_compile_elapsed_s": 6.6762,
+      "stderr": ""
+    },
+    "third-active-observer": {
+      "source": "/tmp/cf2291a-closedloop-bench/third-active-observer.cpp",
+      "source_sha256": "b87133fc043056d1ddf9afb6c4480ec7c94b283d5b3a51d67386f7493bf10386",
+      "source_bytes_lf_crlf": [
+        65411,
+        65763
+      ],
+      "exe": "/tmp/cf2291a-closedloop-bench/third-active-observer",
+      "exe_sha256": "dd01a46044d37245e22674d9a933c959223bd2fbeee733e5df3dd4280535878d",
+      "compile_cmd": [
+        "g++",
+        "-std=gnu++23",
+        "-O2",
+        "-pipe",
+        "-static",
+        "-s",
+        "-DONLINE_JUDGE",
+        "/tmp/cf2291a-closedloop-bench/third-active-observer.cpp",
+        "-o",
+        "/tmp/cf2291a-closedloop-bench/third-active-observer"
+      ],
+      "local_compile_elapsed_s": 7.202,
+      "stderr": ""
+    }
+  }
+}

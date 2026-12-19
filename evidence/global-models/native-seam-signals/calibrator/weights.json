@@ -1,0 +1,166 @@
+{
+ "feature_names": [
+  "quality",
+  "risk",
+  "native_tangent",
+  "tail_log_rank",
+  "head_log_rank",
+  "tail_regret",
+  "head_regret",
+  "balanced_port_logit",
+  "smith_join_charge",
+  "new_prec_before_tail_charge",
+  "new_succ_after_head_charge",
+  "smith_rank_distance",
+  "smith_direction",
+  "start_domain_width",
+  "new_left_obligations",
+  "new_right_obligations",
+  "forced_direction",
+  "cheap_clock_distance",
+  "mid_clock_distance",
+  "reverse_clock_distance",
+  "clock_orientation_vote",
+  "joint_scarcity_x_affinity"
+ ],
+ "feature_sha": "885090db70adcb754b346d1848cf348a4f99ed2a5ebecc6a42b0a7b6e86afab6",
+ "models": {
+  "relational": {
+   "balanced_port_logit": 1.2229191786578462,
+   "cheap_clock_distance": -1.8255368582745257,
+   "clock_orientation_vote": 0.01584244500388914,
+   "forced_direction": 0.18230062671884684,
+   "head_log_rank": -1.6254776301154685,
+   "head_regret": 1.001532221910686,
+   "joint_scarcity_x_affinity": 0.9090533225141283,
+   "mid_clock_distance": -2.2786547188355915,
+   "native_tangent": 0.7407074477536478,
+   "new_left_obligations": 0.3623173250290084,
+   "new_prec_before_tail_charge": -2.732034157342329,
+   "new_right_obligations": 0.40711087878473484,
+   "new_succ_after_head_charge": -0.892842059124444,
+   "quality": 0.9499374623619347,
+   "reverse_clock_distance": -2.093741266847257,
+   "risk": -0.9801196024256605,
+   "smith_direction": 0.08346632930161185,
+   "smith_join_charge": -0.8684955114456552,
+   "smith_rank_distance": 0.49554759235763396,
+   "start_domain_width": 0.37041502018815725,
+   "tail_log_rank": -0.5469758001062551,
+   "tail_regret": 0.7407074354705327
+  },
+  "relational_no_clock": {
+   "balanced_port_logit": 1.4719992195827798,
+   "cheap_clock_distance": 0.0,
+   "clock_orientation_vote": 0.0,
+   "forced_direction": 1.4538122785328391,
+   "head_log_rank": -1.8333215379735528,
+   "head_regret": 0.8767674823424428,
+   "joint_scarcity_x_affinity": 2.3467124409736217,
+   "mid_clock_distance": 0.0,
+   "native_tangent": 0.4779322161423412,
+   "new_left_obligations": 0.8591067245163563,
+   "new_prec_before_tail_charge": -3.4322457388474685,
+   "new_right_obligations": -1.450190186480025,
+   "new_succ_after_head_charge": -1.1250004631406292,
+   "quality": 0.6509152759060278,
+   "reverse_clock_distance": 0.0,
+   "risk": -0.6494266076076244,
+   "smith_direction": 0.10738830894628187,
+   "smith_join_charge": -1.8294079783978827,
+   "smith_rank_distance": 0.2775419643759953,
+   "start_domain_width": 1.4847516882788383,
+   "tail_log_rank": -0.10628865386787882,
+   "tail_regret": 0.47793219470848436
+  },
+  "static_trained": {
+   "balanced_port_logit": 1.5190522463378064,
+   "cheap_clock_distance": 0.0,
+   "clock_orientation_vote": 0.0,
+   "forced_direction": 0.0,
+   "head_log_rank": -1.838492407652239,
+   "head_regret": 0.9148107125362539,
+   "joint_scarcity_x_affinity": 0.0,
+   "mid_clock_distance": 0.0,
+   "native_tangent": 0.5446170055469947,
+   "new_left_obligations": 0.0,
+   "new_prec_before_tail_charge": 0.0,
+   "new_right_obligations": 0.0,
+   "new_succ_after_head_charge": 0.0,
+   "quality": 0.752279917043789,
+   "reverse_clock_distance": 0.0,
+   "risk": -0.761575821166049,
+   "smith_direction": 0.0,
+   "smith_join_charge": 0.0,
+   "smith_rank_distance": 0.0,
+   "start_domain_width": 0.0,
+   "tail_log_rank": -0.10202416486601783,
+   "tail_regret": 0.5446169771562452
+  }
+ },
+ "pair_loss": "weighted logistic, L2=0.008 on scaled pair differences, deterministic full design",
+ "teacher_records_sha": "5729ba74cb0c90148cf770bd095d7a36c5e91190309e7b743e77ec62160047a1",
+ "training_rows": [
+  {
+   "feasible_arcs": 142804,
+   "id": "train-wide-mesh-0",
+   "rows": 30347
+  },
+  {
+   "feasible_arcs": 131798,
+   "id": "train-wide-mesh-1",
+   "rows": 28888
+  },
+  {
+   "feasible_arcs": 116304,
+   "id": "train-wide-mesh-2",
+   "rows": 27089
+  },
+  {
+   "feasible_arcs": 82383,
+   "id": "train-chain-braid-0",
+   "rows": 29136
+  },
+  {
+   "feasible_arcs": 86011,
+   "id": "train-chain-braid-1",
+   "rows": 30592
+  },
+  {
+   "feasible_arcs": 83873,
+   "id": "train-chain-braid-2",
+   "rows": 29391
+  },
+  {
+   "feasible_arcs": 31193,
+   "id": "train-window-pins-0",
+   "rows": 19231
+  },
+  {
+   "feasible_arcs": 31459,
+   "id": "train-window-pins-1",
+   "rows": 19467
+  },
+  {
+   "feasible_arcs": 29134,
+   "id": "train-window-pins-2",
+   "rows": 17219
+  },
+  {
+   "feasible_arcs": 224953,
+   "id": "train-fee-front-0",
+   "rows": 30212
+  },
+  {
+   "feasible_arcs": 212496,
+   "id": "train-fee-front-1",
+   "rows": 28429
+  },
+  {
+   "feasible_arcs": 199865,
+   "id": "train-fee-front-2",
+   "rows": 27754
+  }
+ ],
+ "training_source_sha": "03fa3a2b62ac204d6479c4401223be1643724d2c04c9baddae64bfb97274e609"
+}

@@ -1,0 +1,128 @@
+{
+  "complete": true,
+  "contrasts": {
+    "active-discard": {
+      "aggregate": {
+        "fee": 0.03640149995863713,
+        "quality": -0.023063154658325345,
+        "risk": -0.0009034649815165124
+      },
+      "per_case": {
+        "dev-chain-braid-01": {
+          "fee": 0.008203407923989707,
+          "quality": 0.034837725628658285,
+          "risk": -0.030224962707209
+        },
+        "dev-directed-affinity-01": {
+          "fee": 0.0867586984669505,
+          "quality": -0.17536244155614217,
+          "risk": 0.060652541675157365
+        },
+        "dev-fee-front-01": {
+          "fee": 0.0006816766484076275,
+          "quality": 0.03652359675732675,
+          "risk": -0.019726279913565195
+        },
+        "dev-risk-coupled-01": {
+          "fee": 0.00825225562025999,
+          "quality": 0.037526460587157966,
+          "risk": -0.0394526107468114
+        },
+        "dev-wide-mesh-01": {
+          "fee": 0.09596017880246109,
+          "quality": -0.025660730800743076,
+          "risk": -0.037711656093823376
+        },
+        "dev-window-pins-01": {
+          "fee": 0.01855278228975387,
+          "quality": -0.04624353856620983,
+          "risk": 0.061042177897152536
+        }
+      }
+    },
+    "active-nativeMean": {
+      "aggregate": {
+        "fee": 0.011790006404598978,
+        "quality": 0.029554863103317265,
+        "risk": -0.029860046853239557
+      },
+      "per_case": {
+        "dev-chain-braid-01": {
+          "fee": -0.015248420952347835,
+          "quality": 0.019807734497803223,
+          "risk": -0.03600559161368386
+        },
+        "dev-directed-affinity-01": {
+          "fee": 0.08153850149179805,
+          "quality": -0.08577125263336446,
+          "risk": 0.04037733506977202
+        },
+        "dev-fee-front-01": {
+          "fee": 0.001719105186855685,
+          "quality": 0.06429495270541553,
+          "risk": -0.041593685426921906
+        },
+        "dev-risk-coupled-01": {
+          "fee": 0.005617006333517855,
+          "quality": -0.04960612676788821,
+          "risk": 0.045483809269320344
+        },
+        "dev-wide-mesh-01": {
+          "fee": 0.027180217779031016,
+          "quality": 0.0181845219773398,
+          "risk": -0.021039199856439945
+        },
+        "dev-window-pins-01": {
+          "fee": -0.0300663714112609,
+          "quality": 0.2104193488405977,
+          "risk": -0.166382948561484
+        }
+      }
+    },
+    "discard-nativeMean": {
+      "aggregate": {
+        "fee": -0.02460278474813038,
+        "quality": 0.052569674874583444,
+        "risk": -0.028916947790571655
+      },
+      "per_case": {
+        "dev-chain-braid-01": {
+          "fee": -0.023505237751916045,
+          "quality": -0.015047503398990681,
+          "risk": -0.005709707762760736
+        },
+        "dev-directed-affinity-01": {
+          "fee": -0.005177994605627557,
+          "quality": 0.0893920439389326,
+          "risk": -0.02011826399106516
+        },
+        "dev-fee-front-01": {
+          "fee": 0.0010369899363023764,
+          "quality": 0.027798075193549623,
+          "risk": -0.021893686156671872
+        },
+        "dev-risk-coupled-01": {
+          "fee": -0.0026351533397425903,
+          "quality": -0.087128783638359,
+          "risk": 0.08493252035244503
+        },
+        "dev-wide-mesh-01": {
+          "fee": -0.06874572626745042,
+          "quality": 0.043864804250923255,
+          "risk": 0.01661867000856336
+        },
+        "dev-window-pins-01": {
+          "fee": -0.04858958646034804,
+          "quality": 0.2565394129014449,
+          "risk": -0.22733121919394056
+        }
+      }
+    }
+  },
+  "input_journal_hashes": {
+    "warmtriad-main-r0": "a639d9fe8592e03cb00e8f56d3b2aea1c56d8109f4126d5935392e912dd59a6b",
+    "warmtriad-main-r1": "3f9a0909870341823d1dca4be937ba592dc23eb924980272cf857a8a62ac4eef"
+  },
+  "original_pair_logmean_method": "objective-accounting.json",
+  "scope": "Measured terminal route component differences, not causal credit to the operator."
+}

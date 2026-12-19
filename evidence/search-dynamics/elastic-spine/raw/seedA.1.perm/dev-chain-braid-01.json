@@ -1,0 +1,12 @@
+{
+ "graph": "dev-chain-braid-01",
+ "parent": "80dddcbbfbba3b8f6b3d5dcbcb6dde2d1b3c303f58098e0e3cc32ec971b9a0d4",
+ "source": "6ca482239d8a8906bb149ea8f361f67dc705b7051eff102c1659e1d4b700c5dc",
+ "bin": "91eeac1598ec310d842f9fcd133de82620cd32bf95c19db78389cdb6720ad39c",
+ "graph_sha": "56772a198e930db90b4ceece255fcd8bdd75add1772b651d509f16be4f07f66f",
+ "rows": 39,
+ "domains": 39,
+ "true_winning_rows": 29,
+ "gain": 0.007392490669531071,
+ "cpu": 0.068712
+}

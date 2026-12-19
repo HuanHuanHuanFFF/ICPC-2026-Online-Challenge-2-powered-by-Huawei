@@ -1,0 +1,319 @@
+{
+  "arms": {
+    "active-observer": {
+      "cmd": [
+        "g++",
+        "-std=gnu++23",
+        "-O2",
+        "-pipe",
+        "-static",
+        "-s",
+        "-DONLINE_JUDGE",
+        "/tmp/cf2291a-closedloop-bench/elastic/ElasticShoulderObserver.cpp",
+        "-o",
+        "/tmp/cf2291a-closedloop-bench/elastic/observer"
+      ],
+      "env": {
+        "SHOULDER_ARM": "3"
+      },
+      "exe": "/tmp/cf2291a-closedloop-bench/elastic/observer",
+      "exe_sha256": "4e90ba306dccc5940e5c784be1388814f4993cc3b8f041a8b222879076c949e5",
+      "local_compile_wall_s": 14.790277673000674,
+      "source": "/tmp/cf2291a-closedloop-bench/elastic/ElasticShoulderObserver.cpp",
+      "source_bytes_lf_crlf": [
+        68376,
+        68904
+      ],
+      "source_sha256": "b937b3344fe3be88d64c052b6681d0b5369853cb2498d6d0ef1cd1f1e62ef70c"
+    },
+    "paid-observer": {
+      "cmd": [
+        "g++",
+        "-std=gnu++23",
+        "-O2",
+        "-pipe",
+        "-static",
+        "-s",
+        "-DONLINE_JUDGE",
+        "/tmp/cf2291a-closedloop-bench/elastic/ElasticShoulderObserver.cpp",
+        "-o",
+        "/tmp/cf2291a-closedloop-bench/elastic/observer"
+      ],
+      "env": {
+        "SHOULDER_ARM": "1"
+      },
+      "exe": "/tmp/cf2291a-closedloop-bench/elastic/observer",
+      "exe_sha256": "4e90ba306dccc5940e5c784be1388814f4993cc3b8f041a8b222879076c949e5",
+      "local_compile_wall_s": 14.790277673000674,
+      "source": "/tmp/cf2291a-closedloop-bench/elastic/ElasticShoulderObserver.cpp",
+      "source_bytes_lf_crlf": [
+        68376,
+        68904
+      ],
+      "source_sha256": "b937b3344fe3be88d64c052b6681d0b5369853cb2498d6d0ef1cd1f1e62ef70c"
+    },
+    "rigid-observer": {
+      "cmd": [
+        "g++",
+        "-std=gnu++23",
+        "-O2",
+        "-pipe",
+        "-static",
+        "-s",
+        "-DONLINE_JUDGE",
+        "/tmp/cf2291a-closedloop-bench/elastic/ElasticShoulderObserver.cpp",
+        "-o",
+        "/tmp/cf2291a-closedloop-bench/elastic/observer"
+      ],
+      "env": {
+        "SHOULDER_ARM": "2"
+      },
+      "exe": "/tmp/cf2291a-closedloop-bench/elastic/observer",
+      "exe_sha256": "4e90ba306dccc5940e5c784be1388814f4993cc3b8f041a8b222879076c949e5",
+      "local_compile_wall_s": 14.790277673000674,
+      "source": "/tmp/cf2291a-closedloop-bench/elastic/ElasticShoulderObserver.cpp",
+      "source_bytes_lf_crlf": [
+        68376,
+        68904
+      ],
+      "source_sha256": "b937b3344fe3be88d64c052b6681d0b5369853cb2498d6d0ef1cd1f1e62ef70c"
+    }
+  },
+  "cases": [
+    {
+      "budget": 16714239642534,
+      "bytes": 2609304,
+      "edges": 1325,
+      "family": "wide-mesh",
+      "id": "dev-wide-mesh-01",
+      "n": 448,
+      "path": "/tmp/cf2291a-validation-1219/dev/dev-wide-mesh-01.in",
+      "pins": 0,
+      "reference_fee": 13479225518172,
+      "reference_order_sha256": "7a2b283508ab6d0cfa65bfc722368eab4eb9afb1cbac381d88538fa6983652d6",
+      "seed": "2317918969566793711",
+      "sha256": "af15178ac6e61d1d644e5e02cd9ec161132fe3d741412344a785992402a92580",
+      "unconstrained_min_fee": 7561808519562,
+      "window_width_median": 448
+    },
+    {
+      "budget": 9392586440369,
+      "bytes": 3048841,
+      "edges": 731,
+      "family": "chain-braid",
+      "id": "dev-chain-braid-01",
+      "n": 500,
+      "path": "/tmp/cf2291a-validation-1219/dev/dev-chain-braid-01.in",
+      "pins": 0,
+      "reference_fee": 9327295372759,
+      "reference_order_sha256": "4c9a857b3e1603fc45cf099b7e4f8ef3ae1ada3824d34704f7ca67223f32a1e6",
+      "seed": "7795190377604635469",
+      "sha256": "56772a198e930db90b4ceece255fcd8bdd75add1772b651d509f16be4f07f66f",
+      "unconstrained_min_fee": 5260621649557,
+      "window_width_median": 230
+    },
+    {
+      "budget": 8882730437265,
+      "bytes": 1917457,
+      "edges": 748,
+      "family": "window-pins",
+      "id": "dev-window-pins-01",
+      "n": 384,
+      "path": "/tmp/cf2291a-validation-1219/dev/dev-window-pins-01.in",
+      "pins": 33,
+      "reference_fee": 8873856580684,
+      "reference_order_sha256": "0898c2094dea2a7bec21e3dc537a1d112255157c4e237b642213954f57e62518",
+      "seed": "11222669157482483621",
+      "sha256": "87ad75854af9edfe53959a996aea3c96297dc58ecb9088089b350d29c47ec431",
+      "unconstrained_min_fee": 4666404803999,
+      "window_width_median": 59
+    },
+    {
+      "budget": 7277361341344,
+      "bytes": 3237865,
+      "edges": 246,
+      "family": "fee-front",
+      "id": "dev-fee-front-01",
+      "n": 500,
+      "path": "/tmp/cf2291a-validation-1219/dev/dev-fee-front-01.in",
+      "pins": 0,
+      "reference_fee": 7275178787707,
+      "reference_order_sha256": "76438d52eb3a64e526941c4b76c57778f0cc5685b1feacfd3fc75b8e8ac81f1f",
+      "seed": "185440339589974308",
+      "sha256": "aa4126bb167c39a3a951ff242b7b3acb9d784624df3e46e00e4b6ae25e234a2e",
+      "unconstrained_min_fee": 7165148304310,
+      "window_width_median": 500
+    },
+    {
+      "budget": 12333025925792,
+      "bytes": 2202359,
+      "edges": 835,
+      "family": "directed-affinity",
+      "id": "dev-directed-affinity-01",
+      "n": 426,
+      "path": "/tmp/cf2291a-validation-1219/dev/dev-directed-affinity-01.in",
+      "pins": 0,
+      "reference_fee": 11634930118671,
+      "reference_order_sha256": "78a017366f43f8cb4e727e3336d0f041f45e96d2f0a78cfb326464812ee9cb8b",
+      "seed": "13297543310424665047",
+      "sha256": "20d880b823d0416c312ad0746311d7b8b3ffd99b7a4c11c86bb36a4af415495a",
+      "unconstrained_min_fee": 6372425738024,
+      "window_width_median": 193
+    },
+    {
+      "budget": 12194246093653,
+      "bytes": 2978266,
+      "edges": 2301,
+      "family": "risk-coupled",
+      "id": "dev-risk-coupled-01",
+      "n": 478,
+      "path": "/tmp/cf2291a-validation-1219/dev/dev-risk-coupled-01.in",
+      "pins": 0,
+      "reference_fee": 12073510983814,
+      "reference_order_sha256": "0b78ff24ce1eb3b8dfecf3047710ae09830a44a3bb80c621aa4e78c505415072",
+      "seed": "12483671549017918833",
+      "sha256": "d1cdb4948712dae7484a1ff1b901a895bfbf1ffc5893ef6921082df00032014d",
+      "unconstrained_min_fee": 8468385424869,
+      "window_width_median": 163
+    }
+  ],
+  "checker_sha256": "9290ce1cbdd4a3bc080266ff7607023111c0d45b4fce1f14f2ad0184b8a98011",
+  "created": "2026-12-19T08:01:21.694236+00:00",
+  "host": {
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "kernel": "6.18.64",
+    "machine": "x86_64",
+    "page_size": 4096,
+    "python": "3.12.16",
+    "system": "Linux"
+  },
+  "lock": "/tmp/cf2291a-1219-performance.lock",
+  "locked_host_core": 8,
+  "observation": true,
+  "observer": true,
+  "producer_source": "9237c39ba6d67ff470856d9a313e23f2cd60d756dd301ad01cb37960f2826be3",
+  "protocol_sha256": "ae74f782f33728da3ce5f42af3e4ca8f26312423fa7dcc9dce196549406a361e",
+  "runner_sha256": "1300e1dc77504d6e71137b6a38ea0fe6071353bb4af8b4382cf45549456fb90e",
+  "schedule": [
+    [
+      "dev-wide-mesh-01",
+      0,
+      0,
+      "paid-observer"
+    ],
+    [
+      "dev-wide-mesh-01",
+      0,
+      1,
+      "rigid-observer"
+    ],
+    [
+      "dev-wide-mesh-01",
+      0,
+      2,
+      "active-observer"
+    ],
+    [
+      "dev-chain-braid-01",
+      0,
+      0,
+      "rigid-observer"
+    ],
+    [
+      "dev-chain-braid-01",
+      0,
+      1,
+      "active-observer"
+    ],
+    [
+      "dev-chain-braid-01",
+      0,
+      2,
+      "paid-observer"
+    ],
+    [
+      "dev-window-pins-01",
+      0,
+      0,
+      "active-observer"
+    ],
+    [
+      "dev-window-pins-01",
+      0,
+      1,
+      "paid-observer"
+    ],
+    [
+      "dev-window-pins-01",
+      0,
+      2,
+      "rigid-observer"
+    ],
+    [
+      "dev-fee-front-01",
+      0,
+      0,
+      "active-observer"
+    ],
+    [
+      "dev-fee-front-01",
+      0,
+      1,
+      "rigid-observer"
+    ],
+    [
+      "dev-fee-front-01",
+      0,
+      2,
+      "paid-observer"
+    ],
+    [
+      "dev-directed-affinity-01",
+      0,
+      0,
+      "paid-observer"
+    ],
+    [
+      "dev-directed-affinity-01",
+      0,
+      1,
+      "active-observer"
+    ],
+    [
+      "dev-directed-affinity-01",
+      0,
+      2,
+      "rigid-observer"
+    ],
+    [
+      "dev-risk-coupled-01",
+      0,
+      0,
+      "rigid-observer"
+    ],
+    [
+      "dev-risk-coupled-01",
+      0,
+      1,
+      "paid-observer"
+    ],
+    [
+      "dev-risk-coupled-01",
+      0,
+      2,
+      "active-observer"
+    ]
+  ],
+  "stage": "observer"
+}

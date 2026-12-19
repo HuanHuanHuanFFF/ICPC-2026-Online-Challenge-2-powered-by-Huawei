@@ -1,0 +1,192 @@
+{
+  "mid": {
+    "cases": 12,
+    "positive_full": 1,
+    "mean_full": 0.0004990175228532697,
+    "max_full": 0.005988210274239236,
+    "strict_extra": 0,
+    "mean_extra": 0.0,
+    "max_extra": 0.0,
+    "cases_table": [
+      {
+        "case": "dev-wide-mesh-02",
+        "stage": "mid",
+        "num": 0,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-directed-affinity-02",
+        "stage": "mid",
+        "num": 0,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-fee-front-02",
+        "stage": "mid",
+        "num": 0,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-fee-front-01",
+        "stage": "mid",
+        "num": 0,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-wide-mesh-01",
+        "stage": "mid",
+        "num": 0,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-risk-coupled-02",
+        "stage": "mid",
+        "num": 0,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-window-pins-01",
+        "stage": "mid",
+        "num": 1,
+        "headroom": 0.005988210274239236,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-risk-coupled-01",
+        "stage": "mid",
+        "num": 0,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-directed-affinity-01",
+        "stage": "mid",
+        "num": 0,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-chain-braid-02",
+        "stage": "mid",
+        "num": 0,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-window-pins-02",
+        "stage": "mid",
+        "num": 0,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-chain-braid-01",
+        "stage": "mid",
+        "num": 0,
+        "headroom": 0.0,
+        "extra": 0.0
+      }
+    ]
+  },
+  "seedA": {
+    "cases": 12,
+    "positive_full": 0,
+    "mean_full": 0.0,
+    "max_full": 0.0,
+    "strict_extra": 0,
+    "mean_extra": 0.0,
+    "max_extra": 0.0,
+    "cases_table": [
+      {
+        "case": "dev-wide-mesh-02",
+        "stage": "seedA",
+        "num": 0,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-directed-affinity-02",
+        "stage": "seedA",
+        "num": 0,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-fee-front-02",
+        "stage": "seedA",
+        "num": 0,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-fee-front-01",
+        "stage": "seedA",
+        "num": 0,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-wide-mesh-01",
+        "stage": "seedA",
+        "num": 0,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-risk-coupled-02",
+        "stage": "seedA",
+        "num": 0,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-window-pins-01",
+        "stage": "seedA",
+        "num": 0,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-risk-coupled-01",
+        "stage": "seedA",
+        "num": 0,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-directed-affinity-01",
+        "stage": "seedA",
+        "num": 0,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-chain-braid-02",
+        "stage": "seedA",
+        "num": 0,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-window-pins-02",
+        "stage": "seedA",
+        "num": 0,
+        "headroom": 0.0,
+        "extra": 0.0
+      },
+      {
+        "case": "dev-chain-braid-01",
+        "stage": "seedA",
+        "num": 0,
+        "headroom": 0.0,
+        "extra": 0.0
+      }
+    ]
+  }
+}

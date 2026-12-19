@@ -1,0 +1,23 @@
+{
+  "src": "solvers/search-dynamics/shoulder-credit/RivetWake.cpp",
+  "sha256": "cb7e30e92cc2718d6fcbe3e9a7b779e78250ac1319024ba115328e0f1fd9c731",
+  "lf_bytes": 65028,
+  "crlf_bytes": 65362,
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "target": "x86_64",
+  "flags": [
+    "g++",
+    "-std=gnu++23",
+    "-O2",
+    "-pipe",
+    "-static",
+    "-s",
+    "-DONLINE_JUDGE"
+  ],
+  "build_returncode": 0,
+  "build_wall_seconds": 12.120504179998534,
+  "build_user_seconds": 10.536878,
+  "build_rss_kib": 484816,
+  "stderr": "",
+  "binary_sha256": "0aa06699ed350c519274f3c19cc900c967a46638672a6b38c6493acb797be134"
+}

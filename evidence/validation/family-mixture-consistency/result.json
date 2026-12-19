@@ -1,0 +1,348 @@
+{
+  "data": "balanced-126.csv",
+  "sha": "233f50d8a0375c74115d0851d0b6f3d297a71472333a1d599c964f2865942541",
+  "families": [
+    "chain-braid",
+    "directed-affinity",
+    "fee-front",
+    "risk-coupled",
+    "wide-mesh",
+    "window-pins"
+  ],
+  "chronological_sources": [
+    "SwiftDock",
+    "SkiffDock",
+    "ChalkSwift",
+    "BreezeDock",
+    "RelicPlain",
+    "ChalkHot",
+    "GaleBarge",
+    "GapQuiltLite",
+    "QuarrySpliceSwift",
+    "PocketCutSwift",
+    "WakeBarge",
+    "BraidedBarge",
+    "TrioMedianSwift",
+    "DrydockBreeze",
+    "KeystonePocket",
+    "TideglassBarge",
+    "DuoRivetLite",
+    "TrioCircuitSwift",
+    "PortagePocket",
+    "ClockHaven",
+    "EveningGale"
+  ],
+  "tests": {
+    "0": {
+      "pairs": 209,
+      "primal_raw_margin": -0.015219484905915364,
+      "dual_raw_margin": -0.015219484905915364,
+      "candidate_primal": [
+        0.03458235260535908,
+        0.02180141707117669,
+        0.0,
+        0.9436162303234643,
+        0.0,
+        0.0
+      ],
+      "integer_certificate": {
+        "weights": [
+          {
+            "w": 11,
+            "better": "BreezeDock",
+            "worse": "RelicPlain",
+            "observed_official_gap": "0.098"
+          },
+          {
+            "w": 32,
+            "better": "BreezeDock",
+            "worse": "BraidedBarge",
+            "observed_official_gap": "0.101"
+          },
+          {
+            "w": 7,
+            "better": "ClockHaven",
+            "worse": "ChalkHot",
+            "observed_official_gap": "0.071"
+          }
+        ],
+        "integer_weighted_family_differences_1e9": [
+          -793254094,
+          -797768527,
+          -792973042,
+          -758941130,
+          -8383865905,
+          -1011416148
+        ],
+        "outward_error_per_family_1e9": 50,
+        "certified_bad_margin_at_least": 0.0151788216,
+        "certified_radius_per_source_points": 0.0075894108
+      }
+    },
+    "0.10": {
+      "pairs": 174,
+      "primal_raw_margin": -0.014901150915652866,
+      "dual_raw_margin": -0.014901150915652868,
+      "candidate_primal": [
+        0.03920138334221567,
+        0.01746866526293622,
+        0.004977621850967057,
+        0.938352329543881,
+        0.0,
+        0.0
+      ],
+      "integer_certificate": {
+        "weights": [
+          {
+            "w": 1,
+            "better": "SkiffDock",
+            "worse": "KeystonePocket",
+            "observed_official_gap": "0.271"
+          },
+          {
+            "w": 4,
+            "better": "BreezeDock",
+            "worse": "ChalkHot",
+            "observed_official_gap": "0.200"
+          },
+          {
+            "w": 36,
+            "better": "BreezeDock",
+            "worse": "BraidedBarge",
+            "observed_official_gap": "0.101"
+          },
+          {
+            "w": 10,
+            "better": "BreezeDock",
+            "worse": "TideglassBarge",
+            "observed_official_gap": "0.142"
+          }
+        ],
+        "integer_weighted_family_differences_1e9": [
+          -927973867,
+          -745643376,
+          -802366562,
+          -752981096,
+          -9406423484,
+          -1084563053
+        ],
+        "outward_error_per_family_1e9": 51,
+        "certified_bad_margin_at_least": 0.014620457352941176,
+        "certified_radius_per_source_points": 0.007310228676470588
+      }
+    },
+    "0.25": {
+      "pairs": 109,
+      "primal_raw_margin": -0.01366382297214801,
+      "dual_raw_margin": -0.01366382297214801,
+      "candidate_primal": [
+        0.03360137772982259,
+        0.011853851343980594,
+        0.004348978059917822,
+        0.9399916142672678,
+        0.0,
+        0.010204178599011016
+      ],
+      "integer_certificate": {
+        "weights": [
+          {
+            "w": 158,
+            "better": "BreezeDock",
+            "worse": "PortagePocket",
+            "observed_official_gap": "0.356"
+          },
+          {
+            "w": 112,
+            "better": "ClockHaven",
+            "worse": "WakeBarge",
+            "observed_official_gap": "0.475"
+          },
+          {
+            "w": 9,
+            "better": "ClockHaven",
+            "worse": "KeystonePocket",
+            "observed_official_gap": "0.695"
+          },
+          {
+            "w": 57,
+            "better": "ClockHaven",
+            "worse": "DuoRivetLite",
+            "observed_official_gap": "0.476"
+          },
+          {
+            "w": 165,
+            "better": "ClockHaven",
+            "worse": "TrioCircuitSwift",
+            "observed_official_gap": "0.259"
+          }
+        ],
+        "integer_weighted_family_differences_1e9": [
+          -6777550967,
+          -6738488668,
+          -6836137112,
+          -6849592505,
+          -38680020842,
+          -6827937117
+        ],
+        "outward_error_per_family_1e9": 501,
+        "certified_bad_margin_at_least": 0.013450076181636727,
+        "certified_radius_per_source_points": 0.006725038090818363
+      }
+    },
+    "0.50": {
+      "pairs": 41,
+      "primal_raw_margin": -0.011978651258234633,
+      "dual_raw_margin": -0.011978651258234635,
+      "candidate_primal": [
+        0.011718793309698917,
+        0.03807466623208825,
+        0.0,
+        0.9502065404582128,
+        0.0,
+        0.0
+      ],
+      "integer_certificate": {
+        "weights": [
+          {
+            "w": 3,
+            "better": "ChalkSwift",
+            "worse": "KeystonePocket",
+            "observed_official_gap": "0.613"
+          },
+          {
+            "w": 94,
+            "better": "BreezeDock",
+            "worse": "KeystonePocket",
+            "observed_official_gap": "0.824"
+          },
+          {
+            "w": 3,
+            "better": "BreezeDock",
+            "worse": "DuoRivetLite",
+            "observed_official_gap": "0.605"
+          }
+        ],
+        "integer_weighted_family_differences_1e9": [
+          -1228138148,
+          -1315862645,
+          -1655575749,
+          -1192763625,
+          -18701519752,
+          -4237325387
+        ],
+        "outward_error_per_family_1e9": 100,
+        "certified_bad_margin_at_least": 0.01192763525,
+        "certified_radius_per_source_points": 0.005963817625
+      }
+    }
+  },
+  "future_seven": {
+    "train": [
+      "SwiftDock",
+      "SkiffDock",
+      "ChalkSwift",
+      "BreezeDock",
+      "RelicPlain",
+      "ChalkHot",
+      "GaleBarge",
+      "GapQuiltLite",
+      "QuarrySpliceSwift",
+      "PocketCutSwift",
+      "WakeBarge",
+      "BraidedBarge",
+      "TrioMedianSwift",
+      "DrydockBreeze"
+    ],
+    "test": [
+      "KeystonePocket",
+      "TideglassBarge",
+      "DuoRivetLite",
+      "TrioCircuitSwift",
+      "PortagePocket",
+      "ClockHaven",
+      "EveningGale"
+    ],
+    "train_family_stds": [
+      0.10670390567680318,
+      0.0729919843418845,
+      0.03519129674323204,
+      0.005445391411523968,
+      0.06351733107384758,
+      0.023543814422538056
+    ],
+    "weights": [
+      0.31590131833297097,
+      0.30733007984103355,
+      0.21154556887740814,
+      0.06759377557883747,
+      0.09762925736974996,
+      0.0
+    ],
+    "fit": {
+      "0": {
+        "n": 21,
+        "wins": 8,
+        "ties": 0
+      },
+      "0.10": {
+        "n": 17,
+        "wins": 6,
+        "ties": 0
+      },
+      "0.25": {
+        "n": 10,
+        "wins": 3,
+        "ties": 0
+      },
+      "0.50": {
+        "n": 2,
+        "wins": 0,
+        "ties": 0
+      }
+    },
+    "uniform_raw": {
+      "0": {
+        "n": 21,
+        "wins": 5,
+        "ties": 0
+      },
+      "0.10": {
+        "n": 17,
+        "wins": 5,
+        "ties": 0
+      },
+      "0.25": {
+        "n": 10,
+        "wins": 2,
+        "ties": 0
+      },
+      "0.50": {
+        "n": 2,
+        "wins": 0,
+        "ties": 0
+      }
+    },
+    "uniform_normalized": {
+      "0": {
+        "n": 21,
+        "wins": 9,
+        "ties": 0
+      },
+      "0.10": {
+        "n": 17,
+        "wins": 7,
+        "ties": 0
+      },
+      "0.25": {
+        "n": 10,
+        "wins": 3,
+        "ties": 0
+      },
+      "0.50": {
+        "n": 2,
+        "wins": 0,
+        "ties": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "mid:0": {
+    "cases": 12,
+    "sum_counts": {
+      "rings": 258462,
+      "fullTried": 8640,
+      "partialTried": 495,
+      "fullFeasible": 581,
+      "partialFeasible": 250,
+      "unmarkedFull": 465,
+      "unmarkedPartial": 180,
+      "plusFull": 0,
+      "plusPartial": 0,
+      "legal4": 8968,
+      "legal6": 35827
+    },
+    "outcomes": {
+      "gain3": {
+        "positive": 0,
+        "mean": 0.0,
+        "maximum": 0.0
+      },
+      "gain2": {
+        "positive": 0,
+        "mean": 0.0,
+        "maximum": 0.0
+      },
+      "gain_no_prior3": {
+        "positive": 0,
+        "mean": 0.0,
+        "maximum": 0.0
+      },
+      "gain_no_prior2": {
+        "positive": 0,
+        "mean": 0.0,
+        "maximum": 0.0
+      }
+    }
+  },
+  "mid:2": {
+    "cases": 12,
+    "sum_counts": {
+      "rings": 258462,
+      "fullTried": 258462,
+      "partialTried": 258462,
+      "fullFeasible": 29285,
+      "partialFeasible": 67699,
+      "unmarkedFull": 28931,
+      "unmarkedPartial": 66834,
+      "plusFull": 0,
+      "plusPartial": 0,
+      "legal4": 782856,
+      "legal6": 3726261
+    },
+    "outcomes": {
+      "gain3": {
+        "positive": 0,
+        "mean": 0.0,
+        "maximum": 0.0
+      },
+      "gain2": {
+        "positive": 0,
+        "mean": 0.0,
+        "maximum": 0.0
+      },
+      "gain_no_prior3": {
+        "positive": 0,
+        "mean": 0.0,
+        "maximum": 0.0
+      },
+      "gain_no_prior2": {
+        "positive": 0,
+        "mean": 0.0,
+        "maximum": 0.0
+      }
+    }
+  },
+  "seedA:0": {
+    "cases": 12,
+    "sum_counts": {
+      "rings": 259646,
+      "fullTried": 8640,
+      "partialTried": 486,
+      "fullFeasible": 473,
+      "partialFeasible": 237,
+      "unmarkedFull": 379,
+      "unmarkedPartial": 185,
+      "plusFull": 0,
+      "plusPartial": 0,
+      "legal4": 6495,
+      "legal6": 25879
+    },
+    "outcomes": {
+      "gain3": {
+        "positive": 0,
+        "mean": 0.0,
+        "maximum": 0.0
+      },
+      "gain2": {
+        "positive": 0,
+        "mean": 0.0,
+        "maximum": 0.0
+      },
+      "gain_no_prior3": {
+        "positive": 0,
+        "mean": 0.0,
+        "maximum": 0.0
+      },
+      "gain_no_prior2": {
+        "positive": 0,
+        "mean": 0.0,
+        "maximum": 0.0
+      }
+    }
+  },
+  "seedA:2": {
+    "cases": 12,
+    "sum_counts": {
+      "rings": 259646,
+      "fullTried": 259646,
+      "partialTried": 259646,
+      "fullFeasible": 29003,
+      "partialFeasible": 69681,
+      "unmarkedFull": 28714,
+      "unmarkedPartial": 68806,
+      "plusFull": 0,
+      "plusPartial": 0,
+      "legal4": 787520,
+      "legal6": 3773611
+    },
+    "outcomes": {
+      "gain3": {
+        "positive": 0,
+        "mean": 0.0,
+        "maximum": 0.0
+      },
+      "gain2": {
+        "positive": 0,
+        "mean": 0.0,
+        "maximum": 0.0
+      },
+      "gain_no_prior3": {
+        "positive": 0,
+        "mean": 0.0,
+        "maximum": 0.0
+      },
+      "gain_no_prior2": {
+        "positive": 0,
+        "mean": 0.0,
+        "maximum": 0.0
+      }
+    }
+  },
+  "warm1:0": {
+    "cases": 6,
+    "sum_counts": {
+      "rings": 125627,
+      "fullTried": 4320,
+      "partialTried": 245,
+      "fullFeasible": 272,
+      "partialFeasible": 117,
+      "unmarkedFull": 213,
+      "unmarkedPartial": 87,
+      "plusFull": 7,
+      "plusPartial": 14,
+      "legal4": 3586,
+      "legal6": 13950
+    },
+    "outcomes": {
+      "gain3": {
+        "positive": 3,
+        "mean": 0.012069143938242988,
+        "maximum": 0.05782350300373551
+      },
+      "gain2": {
+        "positive": 3,
+        "mean": 0.019386380707676548,
+        "maximum": 0.05811979008436907
+      },
+      "gain_no_prior3": {
+        "positive": 3,
+        "mean": 0.011819950577797729,
+        "maximum": 0.05782350299859613
+      },
+      "gain_no_prior2": {
+        "positive": 3,
+        "mean": 0.01938638070753056,
+        "maximum": 0.05811979008824519
+      }
+    }
+  },
+  "warm1:2": {
+    "cases": 6,
+    "sum_counts": {
+      "rings": 125627,
+      "fullTried": 125627,
+      "partialTried": 125627,
+      "fullFeasible": 13624,
+      "partialFeasible": 32028,
+      "unmarkedFull": 13462,
+      "unmarkedPartial": 31604,
+      "plusFull": 19,
+      "plusPartial": 101,
+      "legal4": 390400,
+      "legal6": 1864582
+    },
+    "outcomes": {
+      "gain3": {
+        "positive": 5,
+        "mean": 0.015910334029883327,
+        "maximum": 0.05782350300373551
+      },
+      "gain2": {
+        "positive": 6,
+        "mean": 0.03381162405476523,
+        "maximum": 0.06968745403312937
+      },
+      "gain_no_prior3": {
+        "positive": 5,
+        "mean": 0.01591033402304765,
+        "maximum": 0.05782350299859613
+      },
+      "gain_no_prior2": {
+        "positive": 6,
+        "mean": 0.03381162405255726,
+        "maximum": 0.06968745403486991
+      }
+    }
+  }
+}

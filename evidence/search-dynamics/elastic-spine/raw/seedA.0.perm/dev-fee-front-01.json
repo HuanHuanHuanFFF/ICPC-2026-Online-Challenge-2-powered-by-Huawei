@@ -1,0 +1,12 @@
+{
+ "graph": "dev-fee-front-01",
+ "parent": "6fbb673afef78ab28fb6e5cb58a949f8827df0bcb08b5c68326464d953991a35",
+ "source": "6ca482239d8a8906bb149ea8f361f67dc705b7051eff102c1659e1d4b700c5dc",
+ "bin": "91eeac1598ec310d842f9fcd133de82620cd32bf95c19db78389cdb6720ad39c",
+ "graph_sha": "aa4126bb167c39a3a951ff242b7b3acb9d784624df3e46e00e4b6ae25e234a2e",
+ "rows": 39,
+ "domains": 39,
+ "true_winning_rows": 0,
+ "gain": 0.0,
+ "cpu": 0.11166100000000001
+}

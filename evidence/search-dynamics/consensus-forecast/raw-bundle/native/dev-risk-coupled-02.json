@@ -1,0 +1,16 @@
+{
+ "graph": "dev-risk-coupled-02",
+ "input": "a451be1bd88021e5de584df94c1cd06a0e36d597dae64805d3094a1882d4200d",
+ "parent": "fd574f51c80caffd10724396a84f05542b27e3fa2204928c27e1a134696e5fd4",
+ "file_sha256": "735eee1299db559d30e8cbc4aa8cedd8437b857dabb11f7f4d50c824f9007868",
+ "bin_sha256": "fdc3b42d293c35b2662411cffa0940d012a60f8d7cd07c665cc328585b0e02bf",
+ "rows": 384,
+ "small": 263,
+ "geometric": 251,
+ "affordable": 251,
+ "unc_positive": 0,
+ "scored_true_winners": 0,
+ "best": null,
+ "cpu": 0.899081999999999,
+ "wall": 0.9039521249978861
+}

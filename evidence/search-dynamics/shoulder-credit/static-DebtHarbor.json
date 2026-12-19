@@ -1,0 +1,23 @@
+{
+  "src": "solvers/search-dynamics/shoulder-credit/DebtHarbor.cpp",
+  "sha256": "780b2488b0e5e17b8d6cc1b8fec16ece4ef7894acd835a216253cafad0d0ab90",
+  "lf_bytes": 64630,
+  "crlf_bytes": 64987,
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "target": "x86_64",
+  "flags": [
+    "g++",
+    "-std=gnu++23",
+    "-O2",
+    "-pipe",
+    "-static",
+    "-s",
+    "-DONLINE_JUDGE"
+  ],
+  "build_returncode": 0,
+  "build_wall_seconds": 7.621564433000458,
+  "build_user_seconds": 7.339465,
+  "build_rss_kib": 333108,
+  "stderr": "",
+  "binary_sha256": "ddf0501bd63b8ffaa69db70f2b71c874e57be10ea5d2e204f722efc38fc5079d"
+}

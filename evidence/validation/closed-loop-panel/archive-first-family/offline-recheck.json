@@ -1,0 +1,23 @@
+{
+  "actual_raw_stdout_bytes": 216216,
+  "checked_digest_source_files": 21,
+  "independent_score_max_gap": 1.4210854715202004e-14,
+  "matrix_sha256": "233f50d8a0375c74115d0851d0b6f3d297a71472333a1d599c964f2865942541",
+  "origins": {
+    "completed-existing-Gale": 4,
+    "completed-independent-here": 78,
+    "recorded-existing-Gale": 2,
+    "recorded-independent-old": 42
+  },
+  "raw_rows": 126,
+  "reconstructed_spearman": 0.11757064601894873,
+  "recreated_inputs": 6,
+  "resources_in_recorded_calls": {
+    "cpu_ms_max": 4532.685,
+    "cpu_ms_median": 4523.839,
+    "cpu_ms_min": 4470.536,
+    "rss_kib_max": 28628
+  },
+  "scope": "Only six declared synthetic development graphs and prior owner-source records; no official-site read or unknown test inference. Regeneration reconstructs inputs, not time-dependent search outputs.",
+  "verified_legal_and_within_caps": 126
+}

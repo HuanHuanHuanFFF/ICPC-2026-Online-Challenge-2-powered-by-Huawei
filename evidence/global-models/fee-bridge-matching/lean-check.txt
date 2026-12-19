@@ -1,0 +1,3 @@
+'CF2291A.ExchangeGates.crossing_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CF2291A.ExchangeGates.uncrossed_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CF2291A.ExchangeGates.crossing_DAG' depends on axioms: [propext, Classical.choice, Quot.sound]

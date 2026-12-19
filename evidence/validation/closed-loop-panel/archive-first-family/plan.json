@@ -1,0 +1,538 @@
+{
+  "all_cases": [
+    "dev-chain-braid-01",
+    "dev-directed-affinity-01",
+    "dev-fee-front-01",
+    "dev-risk-coupled-01",
+    "dev-wide-mesh-01",
+    "dev-window-pins-01"
+  ],
+  "arms": {
+    "BraidedBarge": {
+      "binary_sha256": "d22d714e4d2a5be3e6cb9a6b0b2a66050caefe8bc69bd0bbd487f10d6e17c4dc",
+      "source": "solvers/submitted/402680809-BraidedBarge.cpp",
+      "source_sha256": "fe17c51f2f1740daec3261e70a0a98ff2ad9c3f5559c9f15f79477fc7281b1c0"
+    },
+    "BreezeDock": {
+      "binary_sha256": "ecd4a68fe3da476426f0a733e10cbd90950f8f848573b6eff46de8077582b012",
+      "source": "solvers/submitted/402676924-BreezeDock.cpp",
+      "source_sha256": "550919fec8f77773c2224641d03d1f7b483e92ae0037ba762cccbca1e7012b6a"
+    },
+    "ChalkHot": {
+      "binary_sha256": "fde2a3863c21fa5ce67bd78da43c2e0ed94c5e3316d149dd2224c1fa8e9b2e60",
+      "source": "solvers/submitted/402677779-ChalkHot.cpp",
+      "source_sha256": "43e64b1d01da43f2d97d9d91abcacd1af6c88b243466b886f550d0e054811340"
+    },
+    "ChalkSwift": {
+      "binary_sha256": "39c5169abed2c5c8ffe4c366d133b697ed8f69b742230f3d1980a29fc9b9040e",
+      "source": "solvers/submitted/402675954-ChalkSwift.cpp",
+      "source_sha256": "f80593491b1694bf1fafd4b0d23ae243eed86a8678c51f4f3e738979451afd18"
+    },
+    "ClockHaven": {
+      "binary_sha256": "f78313975a3af3181bbdb3d7985f346c5786bbef4b472f3c420eb4b63d898ba4",
+      "source": "solvers/submitted/402685668-ClockHaven.cpp",
+      "source_sha256": "5a3aac0b6b4e6ee87cf3020b2fdc9daf61a5a2909ca1c269bb067c7bf1585b51"
+    },
+    "DrydockBreeze": {
+      "binary_sha256": "ccd012a7e1fa19dd9948c92cdd8360e4593a128debc61d9367382d5b05278617",
+      "source": "solvers/submitted/402681841-DrydockBreeze.cpp",
+      "source_sha256": "da6a6f765a15fc05b005262dc373d69d9b18371db14089b9d4720d8d53f158a2"
+    },
+    "DuoRivetLite": {
+      "binary_sha256": "4a816b677d04a1d5ede15d1fba9742e3fdc4ff3ebcc62162c7976030ef9cfbc6",
+      "source": "solvers/submitted/402682896-DuoRivetLite.cpp",
+      "source_sha256": "ec9d60f863e013e372cfcb9d14ad722eafd333af33733dd406fa62ce3730ba4a"
+    },
+    "EveningGale": {
+      "binary_sha256": "f813d56ac282e45ea6ba7ddd4ada4b7020f1d6b7bf90c169fdb1f216af70d7cc",
+      "source": "solvers/submitted/402685696-EveningGale.cpp",
+      "source_sha256": "cfe81adc39a6df56f588122d8175db5de8b78843eaf6600030112c801d7bf294"
+    },
+    "GaleBarge": {
+      "binary_sha256": "af48eb67a71906c40f59cb9e025c3b2760a49d2237b557d2cde6c219778d4b1f",
+      "source": "solvers/submitted/402677798-GaleBarge.cpp",
+      "source_sha256": "1f530676f841925e1b7d2f4e32ca1070b8981ae4b12101cf8dc2fe3106e30de3"
+    },
+    "GapQuiltLite": {
+      "binary_sha256": "9f9ac96efa9778e186855d9669700649cfca950f06237f0075587c9fbf3fee2e",
+      "source": "solvers/submitted/402678651-GapQuiltLite.cpp",
+      "source_sha256": "05a0e4113f9977ad56a58cbf75dcda6e305cd383424f7a4ba1ffcde2e4ab83ba"
+    },
+    "KeystonePocket": {
+      "binary_sha256": "b4fe48a6a537b8d0944e19b5bf878ac99531db27b33ba25ceb955c925261b4d7",
+      "source": "solvers/submitted/402681870-KeystonePocket.cpp",
+      "source_sha256": "ec26a130c658c12f30516a4fd58fc2cb7682b6428940b00f9d0bb10398e7b788"
+    },
+    "PocketCutSwift": {
+      "binary_sha256": "5fb6fc58a6dadc6650f3a5809850375ba1ed90294511760c150a007a7f755215",
+      "source": "solvers/submitted/402679631-PocketCutSwift.cpp",
+      "source_sha256": "51bc0c137881b11dac6a172262015b74d91aa90003ab3f6249a88bf83ce6fdb2"
+    },
+    "PortagePocket": {
+      "binary_sha256": "c2173a3208e6c732e8f7f70be490d29f37c53c42633264b027411daadddfbaf7",
+      "source": "solvers/submitted/402684414-PortagePocket.cpp",
+      "source_sha256": "3736db764f157ba87cfb6e2d8c7e01ed03f4f5b3d62c2076eb67dd0b3b4841cc"
+    },
+    "QuarrySpliceSwift": {
+      "binary_sha256": "2467bd1428e37799b407a13b73f39d747020d4ef1844c25e4d7ae4ff2cbb88b3",
+      "source": "solvers/submitted/402678733-QuarrySpliceSwift.cpp",
+      "source_sha256": "a53dc33695be58b198167b27648cca6b21d0e6792b2c202382b36c77eca5ec21"
+    },
+    "RelicPlain": {
+      "binary_sha256": "d9e58103a2249bd7d193b6816d3e2a624a5d0efb8516cc43db5bb76342e60bef",
+      "source": "solvers/submitted/402676943-RelicPlain.cpp",
+      "source_sha256": "e720289202f4d3227ac91ffb1e80de9f6630bfed5ad9a7b664de79e078856a9e"
+    },
+    "SkiffDock": {
+      "binary_sha256": "50dadac84cdc5eb4e34daec680d73bc47729c8356714dbc378b55f78a11867a5",
+      "source": "solvers/submitted/402675939-SkiffDock.cpp",
+      "source_sha256": "208a1e7e5fba4245af03f3a2488d6309fb08b8687ce6699d4d781e61acfdd8b2"
+    },
+    "SwiftDock": {
+      "binary_sha256": "e1cb715e957eb75078d7f530bae83fe853db587045a8e1560b3b35177fee8483",
+      "source": "solvers/submitted/402674786-SwiftDock.cpp",
+      "source_sha256": "69d3e9d4d5cf2c7e557247013f10c0c39590f044b44c5298608c1ec9cd1a1817"
+    },
+    "TideglassBarge": {
+      "binary_sha256": "0eed6a9aafc875783ecfc4b00469fa0ee689ae7b898990e43781aff7d0f7bf66",
+      "source": "solvers/submitted/402682878-TideglassBarge.cpp",
+      "source_sha256": "6d5968c602bdbb5402df0a456b37bc320e3740b3ce43f9ac417ced80eb0af751"
+    },
+    "TrioCircuitSwift": {
+      "binary_sha256": "783723c26db8ba66bd3accc21c6bdf51932046cf8f1529977b2a770b33005b6f",
+      "source": "solvers/submitted/402684364-TrioCircuitSwift.cpp",
+      "source_sha256": "a43af769a63ae1b11ea04f48155a6e714b46b13850e52bf37dca619082651487"
+    },
+    "TrioMedianSwift": {
+      "binary_sha256": "970f2b4e5ada8b7a786e1d083c95f3e2ef81587e59ff160da0f6b17e59135d93",
+      "source": "solvers/submitted/402680836-TrioMedianSwift.cpp",
+      "source_sha256": "1e5f3eb1ea77b208492a4bb5740ea89106a7ebfc21a71cdf0a698777a4a690e4"
+    },
+    "WakeBarge": {
+      "binary_sha256": "80e8e31630d3d9ce682284f53cfd12e2322189f9c69484c3b56ff458c3812f4a",
+      "source": "solvers/submitted/402679773-WakeBarge.cpp",
+      "source_sha256": "bacc7d11cfeb5615e101ca1733adf20f59ef201889da1e569954c29d12fb5475"
+    }
+  },
+  "checker_sha256": "9290ce1cbdd4a3bc080266ff7607023111c0d45b4fce1f14f2ad0184b8a98011",
+  "cohort_sha256": "95278dd05232b0de4919b5642bfc467a702574ef3503ff682f1c6fa3bad29f0f",
+  "created": "2026-12-19T08:01:56.927667+00:00",
+  "missing_schedule": [
+    [
+      "dev-fee-front-01",
+      "RelicPlain",
+      0
+    ],
+    [
+      "dev-fee-front-01",
+      "SkiffDock",
+      0
+    ],
+    [
+      "dev-fee-front-01",
+      "PortagePocket",
+      0
+    ],
+    [
+      "dev-fee-front-01",
+      "BraidedBarge",
+      0
+    ],
+    [
+      "dev-fee-front-01",
+      "ChalkHot",
+      0
+    ],
+    [
+      "dev-fee-front-01",
+      "GapQuiltLite",
+      0
+    ],
+    [
+      "dev-fee-front-01",
+      "QuarrySpliceSwift",
+      0
+    ],
+    [
+      "dev-fee-front-01",
+      "DrydockBreeze",
+      0
+    ],
+    [
+      "dev-fee-front-01",
+      "TrioMedianSwift",
+      0
+    ],
+    [
+      "dev-fee-front-01",
+      "KeystonePocket",
+      0
+    ],
+    [
+      "dev-fee-front-01",
+      "ClockHaven",
+      0
+    ],
+    [
+      "dev-fee-front-01",
+      "TrioCircuitSwift",
+      0
+    ],
+    [
+      "dev-fee-front-01",
+      "PocketCutSwift",
+      0
+    ],
+    [
+      "dev-fee-front-01",
+      "GaleBarge",
+      0
+    ],
+    [
+      "dev-fee-front-01",
+      "TideglassBarge",
+      0
+    ],
+    [
+      "dev-fee-front-01",
+      "DuoRivetLite",
+      0
+    ],
+    [
+      "dev-fee-front-01",
+      "SwiftDock",
+      0
+    ],
+    [
+      "dev-fee-front-01",
+      "ChalkSwift",
+      0
+    ],
+    [
+      "dev-fee-front-01",
+      "EveningGale",
+      0
+    ],
+    [
+      "dev-risk-coupled-01",
+      "SkiffDock",
+      0
+    ],
+    [
+      "dev-risk-coupled-01",
+      "PortagePocket",
+      0
+    ],
+    [
+      "dev-risk-coupled-01",
+      "BraidedBarge",
+      0
+    ],
+    [
+      "dev-risk-coupled-01",
+      "ChalkHot",
+      0
+    ],
+    [
+      "dev-risk-coupled-01",
+      "GapQuiltLite",
+      0
+    ],
+    [
+      "dev-risk-coupled-01",
+      "QuarrySpliceSwift",
+      0
+    ],
+    [
+      "dev-risk-coupled-01",
+      "DrydockBreeze",
+      0
+    ],
+    [
+      "dev-risk-coupled-01",
+      "TrioMedianSwift",
+      0
+    ],
+    [
+      "dev-risk-coupled-01",
+      "KeystonePocket",
+      0
+    ],
+    [
+      "dev-risk-coupled-01",
+      "ClockHaven",
+      0
+    ],
+    [
+      "dev-risk-coupled-01",
+      "TrioCircuitSwift",
+      0
+    ],
+    [
+      "dev-risk-coupled-01",
+      "PocketCutSwift",
+      0
+    ],
+    [
+      "dev-risk-coupled-01",
+      "GaleBarge",
+      0
+    ],
+    [
+      "dev-risk-coupled-01",
+      "TideglassBarge",
+      0
+    ],
+    [
+      "dev-risk-coupled-01",
+      "DuoRivetLite",
+      0
+    ],
+    [
+      "dev-risk-coupled-01",
+      "SwiftDock",
+      0
+    ],
+    [
+      "dev-risk-coupled-01",
+      "ChalkSwift",
+      0
+    ],
+    [
+      "dev-risk-coupled-01",
+      "EveningGale",
+      0
+    ],
+    [
+      "dev-risk-coupled-01",
+      "BreezeDock",
+      0
+    ],
+    [
+      "dev-risk-coupled-01",
+      "WakeBarge",
+      0
+    ],
+    [
+      "dev-risk-coupled-01",
+      "RelicPlain",
+      0
+    ],
+    [
+      "dev-wide-mesh-01",
+      "ChalkHot",
+      0
+    ],
+    [
+      "dev-wide-mesh-01",
+      "GapQuiltLite",
+      0
+    ],
+    [
+      "dev-wide-mesh-01",
+      "QuarrySpliceSwift",
+      0
+    ],
+    [
+      "dev-wide-mesh-01",
+      "DrydockBreeze",
+      0
+    ],
+    [
+      "dev-wide-mesh-01",
+      "TrioMedianSwift",
+      0
+    ],
+    [
+      "dev-wide-mesh-01",
+      "KeystonePocket",
+      0
+    ],
+    [
+      "dev-wide-mesh-01",
+      "ClockHaven",
+      0
+    ],
+    [
+      "dev-wide-mesh-01",
+      "TrioCircuitSwift",
+      0
+    ],
+    [
+      "dev-wide-mesh-01",
+      "PocketCutSwift",
+      0
+    ],
+    [
+      "dev-wide-mesh-01",
+      "GaleBarge",
+      0
+    ],
+    [
+      "dev-wide-mesh-01",
+      "TideglassBarge",
+      0
+    ],
+    [
+      "dev-wide-mesh-01",
+      "DuoRivetLite",
+      0
+    ],
+    [
+      "dev-wide-mesh-01",
+      "SwiftDock",
+      0
+    ],
+    [
+      "dev-wide-mesh-01",
+      "ChalkSwift",
+      0
+    ],
+    [
+      "dev-wide-mesh-01",
+      "EveningGale",
+      0
+    ],
+    [
+      "dev-wide-mesh-01",
+      "BreezeDock",
+      0
+    ],
+    [
+      "dev-wide-mesh-01",
+      "WakeBarge",
+      0
+    ],
+    [
+      "dev-wide-mesh-01",
+      "RelicPlain",
+      0
+    ],
+    [
+      "dev-wide-mesh-01",
+      "SkiffDock",
+      0
+    ],
+    [
+      "dev-wide-mesh-01",
+      "PortagePocket",
+      0
+    ],
+    [
+      "dev-wide-mesh-01",
+      "BraidedBarge",
+      0
+    ],
+    [
+      "dev-window-pins-01",
+      "DrydockBreeze",
+      0
+    ],
+    [
+      "dev-window-pins-01",
+      "TrioMedianSwift",
+      0
+    ],
+    [
+      "dev-window-pins-01",
+      "KeystonePocket",
+      0
+    ],
+    [
+      "dev-window-pins-01",
+      "ClockHaven",
+      0
+    ],
+    [
+      "dev-window-pins-01",
+      "TrioCircuitSwift",
+      0
+    ],
+    [
+      "dev-window-pins-01",
+      "PocketCutSwift",
+      0
+    ],
+    [
+      "dev-window-pins-01",
+      "GaleBarge",
+      0
+    ],
+    [
+      "dev-window-pins-01",
+      "TideglassBarge",
+      0
+    ],
+    [
+      "dev-window-pins-01",
+      "DuoRivetLite",
+      0
+    ],
+    [
+      "dev-window-pins-01",
+      "SwiftDock",
+      0
+    ],
+    [
+      "dev-window-pins-01",
+      "ChalkSwift",
+      0
+    ],
+    [
+      "dev-window-pins-01",
+      "EveningGale",
+      0
+    ],
+    [
+      "dev-window-pins-01",
+      "BreezeDock",
+      0
+    ],
+    [
+      "dev-window-pins-01",
+      "WakeBarge",
+      0
+    ],
+    [
+      "dev-window-pins-01",
+      "RelicPlain",
+      0
+    ],
+    [
+      "dev-window-pins-01",
+      "SkiffDock",
+      0
+    ],
+    [
+      "dev-window-pins-01",
+      "PortagePocket",
+      0
+    ],
+    [
+      "dev-window-pins-01",
+      "BraidedBarge",
+      0
+    ],
+    [
+      "dev-window-pins-01",
+      "ChalkHot",
+      0
+    ],
+    [
+      "dev-window-pins-01",
+      "GapQuiltLite",
+      0
+    ],
+    [
+      "dev-window-pins-01",
+      "QuarrySpliceSwift",
+      0
+    ]
+  ],
+  "original_count": 44,
+  "prior_plan_sha256": "0614155d3bb134f846f4d62de573e0be203e105cb9ef846db20275c249e036f3",
+  "prior_protocol_sha256": "a5b8555b06d66ab3a1bb886cf5bd1d147edb1fd1a1d196e1703b1a60aa2743e0",
+  "prior_rows_sha256": "08284f7b1f4b9f799242ce930daddafb7e52f30c92bb822ad4cb0a83ba3ffe67",
+  "purpose": "One predeclared balanced tier: historical official scores against own byte-authenticated programs on six familiar development graphs, original timer. No mechanism or official generalization claim; one local endpoint per historical source \u00d7 graph. Source\u2014not username\u2014is the individual comparison unit, paths selected before outcomes.",
+  "runner_sha256": "9227c3396a952ab28576bd1f72a5531ddc820c7ce0f67e83dd04046cf7a3fb69"
+}

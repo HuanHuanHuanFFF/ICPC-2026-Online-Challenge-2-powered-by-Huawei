@@ -1,0 +1,97 @@
+{
+  "candidates": [
+    {
+      "arm": "third-active",
+      "build": "third-build.json",
+      "bytes_lf": 65077,
+      "estimate": 0.0008373032541294142,
+      "evidence": "third-development",
+      "evidence_sha256": "a9266ea15e6ea5a3ec244ec35a2b0d83626ec0c9680e24e15df5364a161cb1b9",
+      "name": "MeetingQuayThird",
+      "per_graph_WTL": [
+        3,
+        0,
+        3
+      ],
+      "source_sha256": "1efb1aba84104e779a921bc6dd2e52a9af9f3be389107a32d44c1f90ee43fc53"
+    },
+    {
+      "arm": "active",
+      "build": "shoulder-build.json",
+      "bytes_lf": 65110,
+      "estimate": -0.0040043473588665295,
+      "evidence": "shoulder-development-A",
+      "evidence_sha256": "ee6e357dc686a224a0148cdb4eeab6da7ffbc29ccb0d518a07f775b73f763eb5",
+      "name": "ShoulderCredit",
+      "per_graph_WTL": [
+        4,
+        0,
+        2
+      ],
+      "source_sha256": "c12da70ebf1a259115e1d495cc3e7a63a8bbe37a0e5702e3308c652ade5d2842"
+    },
+    {
+      "arm": "active",
+      "build": "elastic-build.json",
+      "bytes_lf": 60667,
+      "estimate": -0.020139218416527882,
+      "evidence": "elastic-development-A",
+      "evidence_sha256": "02d8f8ec6cba210743f425c034ff85c9d9ff9ac434e165e4c3d51de2eb53afe5",
+      "name": "ElasticShoulder",
+      "per_graph_WTL": [
+        3,
+        0,
+        3
+      ],
+      "source_sha256": "9237c39ba6d67ff470856d9a313e23f2cd60d756dd301ad01cb37960f2826be3"
+    },
+    {
+      "arm": "active",
+      "build": "debt-build.json",
+      "bytes_lf": 64630,
+      "estimate": 0.0057667906461826846,
+      "evidence": "debt-production-summary.json",
+      "evidence_sha256": "7c82397385d72b526a2bd35bb701d14c9427c663d02421e3db9ff13b850428a7",
+      "name": "DebtHarbor",
+      "per_graph_WTL": [
+        3,
+        0,
+        3
+      ],
+      "source_sha256": "780b2488b0e5e17b8d6cc1b8fec16ece4ef7894acd835a216253cafad0d0ab90"
+    },
+    {
+      "arm": "single",
+      "build": "debt-build.json",
+      "bytes_lf": 64670,
+      "estimate": 0.0017549254748461252,
+      "evidence": "debt-production-summary.json",
+      "evidence_sha256": "7c82397385d72b526a2bd35bb701d14c9427c663d02421e3db9ff13b850428a7",
+      "name": "DebtHarbor matched single",
+      "per_graph_WTL": [
+        4,
+        0,
+        2
+      ],
+      "source_sha256": "7a140dff85d1278e76f636841c38e3856e0843281caa0483f78488d194a2fff3"
+    }
+  ],
+  "chosen": {
+    "arm": "active",
+    "build": "debt-build.json",
+    "bytes_lf": 64630,
+    "estimate": 0.0057667906461826846,
+    "evidence": "debt-production-summary.json",
+    "evidence_sha256": "7c82397385d72b526a2bd35bb701d14c9427c663d02421e3db9ff13b850428a7",
+    "name": "DebtHarbor",
+    "per_graph_WTL": [
+      3,
+      0,
+      3
+    ],
+    "source_sha256": "780b2488b0e5e17b8d6cc1b8fec16ece4ef7894acd835a216253cafad0d0ab90"
+  },
+  "created": "2026-12-19T08:16:48.646355+00:00",
+  "scope": "Chosen on performance impressions from repeated, familiar ordinary inputs, not evidence of a robust score lift. The six repriced pairs are not independent holdouts.",
+  "selection_rule_sha256": "f6bc20a62540892e2689da38d968a179748f6f5c428ca9f1fb5de11eb6b0d12a"
+}

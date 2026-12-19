@@ -1,0 +1,23 @@
+{
+  "src": "solvers/search-dynamics/shoulder-credit/ShoulderCredit.cpp",
+  "sha256": "c12da70ebf1a259115e1d495cc3e7a63a8bbe37a0e5702e3308c652ade5d2842",
+  "lf_bytes": 65110,
+  "crlf_bytes": 65463,
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "target": "x86_64",
+  "flags": [
+    "g++",
+    "-std=gnu++23",
+    "-O2",
+    "-pipe",
+    "-static",
+    "-s",
+    "-DONLINE_JUDGE"
+  ],
+  "build_returncode": 0,
+  "build_wall_seconds": 8.825855148999835,
+  "build_user_seconds": 8.124381,
+  "build_rss_kib": 336172,
+  "stderr": "",
+  "binary_sha256": "b02ca9fa3da3a55e76c6aecfbd1c439edfb3dc292e1517151ede0f855988b0ac"
+}

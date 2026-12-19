@@ -1,0 +1,23 @@
+{
+  "src": "solvers/search-dynamics/shoulder-credit/TriadQuay.cpp",
+  "sha256": "763c5a9c8b63339f6595640a3a3d371b32229cbbc3e190f808f3b9b876e147ca",
+  "lf_bytes": 61994,
+  "crlf_bytes": 62341,
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "target": "x86_64",
+  "flags": [
+    "g++",
+    "-std=gnu++23",
+    "-O2",
+    "-pipe",
+    "-static",
+    "-s",
+    "-DONLINE_JUDGE"
+  ],
+  "build_returncode": 0,
+  "build_wall_seconds": 6.785477541001455,
+  "build_user_seconds": 5.677359,
+  "build_rss_kib": 331392,
+  "stderr": "",
+  "binary_sha256": "64e599edb0e14c1b01536dcd8d6388a374f6e1fcfd9c18b82bf61e098c97b81b"
+}

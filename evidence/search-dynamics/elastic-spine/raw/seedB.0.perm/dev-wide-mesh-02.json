@@ -1,0 +1,12 @@
+{
+ "graph": "dev-wide-mesh-02",
+ "parent": "03368f1c37e2460a0c4962209a2a558d93f9f96e3d66fe0ab0116bf7a2f6fc3e",
+ "source": "6ca482239d8a8906bb149ea8f361f67dc705b7051eff102c1659e1d4b700c5dc",
+ "bin": "91eeac1598ec310d842f9fcd133de82620cd32bf95c19db78389cdb6720ad39c",
+ "graph_sha": "1d62e3364ec0007712baff875e6bf8bce8cade28092c9fadf2fc199b5c40fd1a",
+ "rows": 39,
+ "domains": 39,
+ "true_winning_rows": 1,
+ "gain": 0.0036278365003994395,
+ "cpu": 0.059179999999999996
+}

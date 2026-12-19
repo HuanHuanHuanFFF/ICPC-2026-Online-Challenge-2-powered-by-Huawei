@@ -1,0 +1,167 @@
+{
+ "actual_global_optimum": {
+  "B": 10165688160,
+  "C": 10165688160,
+  "G_milli": 1200000,
+  "Q_milli": 500000,
+  "R_milli": 0,
+  "budget_slack": 0,
+  "legal": true,
+  "order_sha256": "043cef7073ef692d22edc4e97bdaff2f99e9b2f4c6117aa5a962febfd4223530",
+  "reason": "ok",
+  "score": "1.240863194427484021254743"
+ },
+ "all_full_orders": 34650,
+ "best_involutive_score": 0.8908969800042916,
+ "blind": {
+  "B": 10165688160,
+  "C": 10165688160,
+  "G_milli": 1200000,
+  "Q_milli": 500000,
+  "R_milli": 0,
+  "budget_slack": 0,
+  "legal": true,
+  "order_sha256": "043cef7073ef692d22edc4e97bdaff2f99e9b2f4c6117aa5a962febfd4223530",
+  "reason": "ok",
+  "score": "1.240863194427484021254743"
+ },
+ "dates": [
+  [
+   18,
+   29,
+   45,
+   62
+  ],
+  [
+   175,
+   190,
+   207,
+   222
+  ],
+  [
+   365,
+   381,
+   400,
+   424
+  ]
+ ],
+ "global_max_Gm": 1200000,
+ "global_min_C": 10161178160,
+ "hard_legal": 34065,
+ "input_sha": "479ba70353728a1842c7dba18c5290c5aedb6847abfcd959d814ccb6506cadf3",
+ "involutive_orders": 40,
+ "minimum_transpositions_for_any_gain": 7,
+ "old": {
+  "B": 10165688160,
+  "C": 10161178160,
+  "G_milli": 720000,
+  "Q_milli": 500000,
+  "R_milli": 0,
+  "budget_slack": 4510000,
+  "legal": true,
+  "order_sha256": "5251cddd8db2833e4f7a4cc0fff1f3f13f857bedb01987337d6f2b9185df1bd1",
+  "reason": "ok",
+  "score": "0.890896980004291693740818"
+ },
+ "separation": "every disjoint-transposition involution over original names, not only 2-rail switches",
+ "solver": {
+  "at_least_two_triples": 13,
+  "balanced": 58,
+  "best": {
+   "C": 10165688160,
+   "Gm": 1200000,
+   "Rm": 0,
+   "boundary_incidents": 24,
+   "cross_fee": -3900,
+   "date_sets": [
+    [
+     18,
+     29,
+     45,
+     62
+    ],
+    [
+     175,
+     190,
+     207,
+     222
+    ],
+    [
+     365,
+     381,
+     400,
+     424
+    ]
+   ],
+   "direction": 1,
+   "g": 125,
+   "h": 250,
+   "k": 4,
+   "partial_internal_born": 0,
+   "score": 1.240863194427484,
+   "span": 362
+  },
+  "born_internal": 0,
+  "cross_rail_recruited": 0,
+  "distinct_closures": 307,
+  "geometry": 24,
+  "guard_pairs": 35,
+  "input_seed": 0,
+  "legal": 24,
+  "multi": {
+   "C": 10165688160,
+   "Gm": 1200000,
+   "Rm": 0,
+   "boundary_incidents": 24,
+   "cross_fee": -3900,
+   "date_sets": [
+    [
+     18,
+     29,
+     45,
+     62
+    ],
+    [
+     175,
+     190,
+     207,
+     222
+    ],
+    [
+     365,
+     381,
+     400,
+     424
+    ]
+   ],
+   "direction": 1,
+   "g": 125,
+   "h": 250,
+   "k": 4,
+   "partial_internal_born": 0,
+   "score": 1.240863194427484,
+   "span": 362
+  },
+  "multi_internal": {
+   "C": 10161178160,
+   "Gm": 720000,
+   "Rm": 0,
+   "boundary_incidents": 0,
+   "cross_fee": 0,
+   "date_sets": [
+    [],
+    [],
+    []
+   ],
+   "direction": -1,
+   "g": -1,
+   "h": -1,
+   "k": 0,
+   "partial_internal_born": 0,
+   "score": 0.8908969800042917,
+   "span": 0
+  },
+  "root_score": 0.8908969800042917,
+  "tested": 307
+ }
+}

@@ -1,0 +1,1524 @@
+{
+  "pressure": [
+    {
+      "full_native_domain_size": 8,
+      "input_sha256": "f5617edce0ac41af2ab58977530e02f2c67dae17349776af58a6afcdc380b1eb",
+      "mirror": 0,
+      "n": 18,
+      "results": {
+        "32x32_no_witness_but_tail_unchecked": 0,
+        "B": 18,
+        "C": 18,
+        "X": 965000,
+        "affordable_positive_tangent": 1,
+        "compatible_but_even_unrestricted_top_sum_nonpositive": 0,
+        "eligible_unary_pivots": 3,
+        "gain": 0.8805624921656864,
+        "geometry_valid_ternary_positive_tangent": 1,
+        "max_independent_rebate_fraction_of_pivot_debt": 1.6,
+        "max_optimistic_log_temporal_gain": 0.046632124352331605,
+        "n": 18,
+        "one_seam_pair_geometry": 4,
+        "partner_open_cut_candidates": 4,
+        "pivots_both_sides": 1,
+        "pivots_with_compatible_double_rebate": 1,
+        "pivots_with_positive_top_sum": 1,
+        "positive_conditional_wings": 4,
+        "positive_sum_pairs_before_cross_satellite_check": 1,
+        "positive_tangent_budget_blocked": 0,
+        "rebate_examples": [
+          {
+            "moves": [
+              [
+                2,
+                12,
+                1
+              ],
+              [
+                3,
+                6,
+                1
+              ],
+              [
+                13,
+                15,
+                1
+              ]
+            ],
+            "states": [
+              [
+                0,
+                0,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                -75000,
+                0,
+                1,
+                -1.4676041536094773
+              ],
+              [
+                0,
+                -40000,
+                0,
+                1,
+                -0.7827222152583879
+              ],
+              [
+                0,
+                -15000,
+                0,
+                1,
+                -0.29352083072189544
+              ],
+              [
+                0,
+                -40000,
+                0,
+                1,
+                -0.7827222152583879
+              ],
+              [
+                0,
+                -15000,
+                0,
+                1,
+                -0.29352083072189544
+              ],
+              [
+                0,
+                -80000,
+                0,
+                1,
+                -1.5654444305167758
+              ],
+              [
+                0,
+                45000,
+                0,
+                1,
+                0.8805624921656864
+              ]
+            ]
+          }
+        ],
+        "root": 18.88317344310861,
+        "true_positive": 1,
+        "truncated": false,
+        "upper_exists": true,
+        "winner": {
+          "moves": [
+            [
+              2,
+              12,
+              1
+            ],
+            [
+              3,
+              6,
+              1
+            ],
+            [
+              13,
+              15,
+              1
+            ]
+          ],
+          "states": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              -75000,
+              0,
+              1,
+              -1.4676041536094773
+            ],
+            [
+              0,
+              -40000,
+              0,
+              1,
+              -0.7827222152583879
+            ],
+            [
+              0,
+              -15000,
+              0,
+              1,
+              -0.29352083072189544
+            ],
+            [
+              0,
+              -40000,
+              0,
+              1,
+              -0.7827222152583879
+            ],
+            [
+              0,
+              -15000,
+              0,
+              1,
+              -0.29352083072189544
+            ],
+            [
+              0,
+              -80000,
+              0,
+              1,
+              -1.5654444305167758
+            ],
+            [
+              0,
+              45000,
+              0,
+              1,
+              0.8805624921656864
+            ]
+          ]
+        }
+      },
+      "root_sha256": "61739b1a700f4a4b19b42a8e680eb3c26f1b64f71125a26b23967155a20bc4ba"
+    },
+    {
+      "full_native_domain_size": 8,
+      "input_sha256": "d2e1a60dcaff9a80e08aeeee2b6805a54c432dcc3832a5ee595fbfc801387d64",
+      "mirror": 1,
+      "n": 18,
+      "results": {
+        "32x32_no_witness_but_tail_unchecked": 0,
+        "B": 18,
+        "C": 18,
+        "X": 965000,
+        "affordable_positive_tangent": 1,
+        "compatible_but_even_unrestricted_top_sum_nonpositive": 0,
+        "eligible_unary_pivots": 3,
+        "gain": 0.8805624921656864,
+        "geometry_valid_ternary_positive_tangent": 1,
+        "max_independent_rebate_fraction_of_pivot_debt": 1.6,
+        "max_optimistic_log_temporal_gain": 0.046632124352331605,
+        "n": 18,
+        "one_seam_pair_geometry": 4,
+        "partner_open_cut_candidates": 4,
+        "pivots_both_sides": 1,
+        "pivots_with_compatible_double_rebate": 1,
+        "pivots_with_positive_top_sum": 1,
+        "positive_conditional_wings": 4,
+        "positive_sum_pairs_before_cross_satellite_check": 1,
+        "positive_tangent_budget_blocked": 0,
+        "rebate_examples": [
+          {
+            "moves": [
+              [
+                5,
+                15,
+                1
+              ],
+              [
+                2,
+                4,
+                1
+              ],
+              [
+                11,
+                14,
+                1
+              ]
+            ],
+            "states": [
+              [
+                0,
+                0,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                -75000,
+                0,
+                1,
+                -1.4676041536094773
+              ],
+              [
+                0,
+                -40000,
+                0,
+                1,
+                -0.7827222152583879
+              ],
+              [
+                0,
+                -15000,
+                0,
+                1,
+                -0.29352083072189544
+              ],
+              [
+                0,
+                -40000,
+                0,
+                1,
+                -0.7827222152583879
+              ],
+              [
+                0,
+                -15000,
+                0,
+                1,
+                -0.29352083072189544
+              ],
+              [
+                0,
+                -80000,
+                0,
+                1,
+                -1.5654444305167758
+              ],
+              [
+                0,
+                45000,
+                0,
+                1,
+                0.8805624921656864
+              ]
+            ]
+          }
+        ],
+        "root": 18.88317344310861,
+        "true_positive": 1,
+        "truncated": false,
+        "upper_exists": true,
+        "winner": {
+          "moves": [
+            [
+              5,
+              15,
+              1
+            ],
+            [
+              2,
+              4,
+              1
+            ],
+            [
+              11,
+              14,
+              1
+            ]
+          ],
+          "states": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              -75000,
+              0,
+              1,
+              -1.4676041536094773
+            ],
+            [
+              0,
+              -40000,
+              0,
+              1,
+              -0.7827222152583879
+            ],
+            [
+              0,
+              -15000,
+              0,
+              1,
+              -0.29352083072189544
+            ],
+            [
+              0,
+              -40000,
+              0,
+              1,
+              -0.7827222152583879
+            ],
+            [
+              0,
+              -15000,
+              0,
+              1,
+              -0.29352083072189544
+            ],
+            [
+              0,
+              -80000,
+              0,
+              1,
+              -1.5654444305167758
+            ],
+            [
+              0,
+              45000,
+              0,
+              1,
+              0.8805624921656864
+            ]
+          ]
+        }
+      },
+      "root_sha256": "ec7dff5ff26ab50eeec31d0130d069d7029fba5ba154712f45151afba752801b"
+    },
+    {
+      "full_native_domain_size": 8,
+      "input_sha256": "7fb9272f3a298f4d7460bb1372112a4dfba08506f89c86ad19b8874630993f2e",
+      "mirror": 0,
+      "n": 40,
+      "results": {
+        "32x32_no_witness_but_tail_unchecked": 0,
+        "B": 40,
+        "C": 40,
+        "X": 3165000,
+        "affordable_positive_tangent": 1,
+        "compatible_but_even_unrestricted_top_sum_nonpositive": 0,
+        "eligible_unary_pivots": 3,
+        "gain": 0.384990112853835,
+        "geometry_valid_ternary_positive_tangent": 1,
+        "max_independent_rebate_fraction_of_pivot_debt": 1.6,
+        "max_optimistic_log_temporal_gain": 0.014218009478672987,
+        "n": 40,
+        "one_seam_pair_geometry": 4,
+        "partner_open_cut_candidates": 4,
+        "pivots_both_sides": 1,
+        "pivots_with_compatible_double_rebate": 1,
+        "pivots_with_positive_top_sum": 1,
+        "positive_conditional_wings": 4,
+        "positive_sum_pairs_before_cross_satellite_check": 1,
+        "positive_tangent_budget_blocked": 0,
+        "rebate_examples": [
+          {
+            "moves": [
+              [
+                2,
+                26,
+                1
+              ],
+              [
+                3,
+                13,
+                1
+              ],
+              [
+                27,
+                37,
+                1
+              ]
+            ],
+            "states": [
+              [
+                0,
+                0,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                -75000,
+                0,
+                1,
+                -0.641650188089725
+              ],
+              [
+                0,
+                -40000,
+                0,
+                1,
+                -0.34221343364785334
+              ],
+              [
+                0,
+                -15000,
+                0,
+                1,
+                -0.128330037617945
+              ],
+              [
+                0,
+                -40000,
+                0,
+                1,
+                -0.34221343364785334
+              ],
+              [
+                0,
+                -15000,
+                0,
+                1,
+                -0.128330037617945
+              ],
+              [
+                0,
+                -80000,
+                0,
+                1,
+                -0.6844268672957067
+              ],
+              [
+                0,
+                45000,
+                0,
+                1,
+                0.384990112853835
+              ]
+            ]
+          }
+        ],
+        "root": 27.077637937386395,
+        "true_positive": 1,
+        "truncated": false,
+        "upper_exists": true,
+        "winner": {
+          "moves": [
+            [
+              2,
+              26,
+              1
+            ],
+            [
+              3,
+              13,
+              1
+            ],
+            [
+              27,
+              37,
+              1
+            ]
+          ],
+          "states": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              -75000,
+              0,
+              1,
+              -0.641650188089725
+            ],
+            [
+              0,
+              -40000,
+              0,
+              1,
+              -0.34221343364785334
+            ],
+            [
+              0,
+              -15000,
+              0,
+              1,
+              -0.128330037617945
+            ],
+            [
+              0,
+              -40000,
+              0,
+              1,
+              -0.34221343364785334
+            ],
+            [
+              0,
+              -15000,
+              0,
+              1,
+              -0.128330037617945
+            ],
+            [
+              0,
+              -80000,
+              0,
+              1,
+              -0.6844268672957067
+            ],
+            [
+              0,
+              45000,
+              0,
+              1,
+              0.384990112853835
+            ]
+          ]
+        }
+      },
+      "root_sha256": "73f23c29a984eb59a0cd86a45f5e271e7f5d0fc7e8a505d8a2e58cec271562fa"
+    },
+    {
+      "full_native_domain_size": 8,
+      "input_sha256": "f81b4875e47c34289a7ae5f0203fc07473ff9f39524d85ba1a2a2de559d6cea5",
+      "mirror": 1,
+      "n": 40,
+      "results": {
+        "32x32_no_witness_but_tail_unchecked": 0,
+        "B": 40,
+        "C": 40,
+        "X": 3165000,
+        "affordable_positive_tangent": 1,
+        "compatible_but_even_unrestricted_top_sum_nonpositive": 0,
+        "eligible_unary_pivots": 3,
+        "gain": 0.384990112853835,
+        "geometry_valid_ternary_positive_tangent": 1,
+        "max_independent_rebate_fraction_of_pivot_debt": 1.6,
+        "max_optimistic_log_temporal_gain": 0.014218009478672987,
+        "n": 40,
+        "one_seam_pair_geometry": 4,
+        "partner_open_cut_candidates": 4,
+        "pivots_both_sides": 1,
+        "pivots_with_compatible_double_rebate": 1,
+        "pivots_with_positive_top_sum": 1,
+        "positive_conditional_wings": 4,
+        "positive_sum_pairs_before_cross_satellite_check": 1,
+        "positive_tangent_budget_blocked": 0,
+        "rebate_examples": [
+          {
+            "moves": [
+              [
+                13,
+                37,
+                1
+              ],
+              [
+                2,
+                12,
+                1
+              ],
+              [
+                26,
+                36,
+                1
+              ]
+            ],
+            "states": [
+              [
+                0,
+                0,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                -75000,
+                0,
+                1,
+                -0.641650188089725
+              ],
+              [
+                0,
+                -40000,
+                0,
+                1,
+                -0.34221343364785334
+              ],
+              [
+                0,
+                -15000,
+                0,
+                1,
+                -0.128330037617945
+              ],
+              [
+                0,
+                -40000,
+                0,
+                1,
+                -0.34221343364785334
+              ],
+              [
+                0,
+                -15000,
+                0,
+                1,
+                -0.128330037617945
+              ],
+              [
+                0,
+                -80000,
+                0,
+                1,
+                -0.6844268672957067
+              ],
+              [
+                0,
+                45000,
+                0,
+                1,
+                0.384990112853835
+              ]
+            ]
+          }
+        ],
+        "root": 27.077637937386395,
+        "true_positive": 1,
+        "truncated": false,
+        "upper_exists": true,
+        "winner": {
+          "moves": [
+            [
+              13,
+              37,
+              1
+            ],
+            [
+              2,
+              12,
+              1
+            ],
+            [
+              26,
+              36,
+              1
+            ]
+          ],
+          "states": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              -75000,
+              0,
+              1,
+              -0.641650188089725
+            ],
+            [
+              0,
+              -40000,
+              0,
+              1,
+              -0.34221343364785334
+            ],
+            [
+              0,
+              -15000,
+              0,
+              1,
+              -0.128330037617945
+            ],
+            [
+              0,
+              -40000,
+              0,
+              1,
+              -0.34221343364785334
+            ],
+            [
+              0,
+              -15000,
+              0,
+              1,
+              -0.128330037617945
+            ],
+            [
+              0,
+              -80000,
+              0,
+              1,
+              -0.6844268672957067
+            ],
+            [
+              0,
+              45000,
+              0,
+              1,
+              0.384990112853835
+            ]
+          ]
+        }
+      },
+      "root_sha256": "ba4045ab2263d1a439fe84dccbdd3baf087b605022f364c14d49d318424398e5"
+    },
+    {
+      "full_native_domain_size": 8,
+      "input_sha256": "530e03997738c6d0314a5e9d7288e866c4c31429fa93bee4282fa8e40b16448f",
+      "mirror": 0,
+      "n": 150,
+      "results": {
+        "32x32_no_witness_but_tail_unchecked": 0,
+        "B": 150,
+        "C": 150,
+        "X": 14165000,
+        "affordable_positive_tangent": 1,
+        "compatible_but_even_unrestricted_top_sum_nonpositive": 0,
+        "eligible_unary_pivots": 3,
+        "gain": 0.10094252958972504,
+        "geometry_valid_ternary_positive_tangent": 1,
+        "max_independent_rebate_fraction_of_pivot_debt": 1.6,
+        "max_optimistic_log_temporal_gain": 0.0031768443346276033,
+        "n": 150,
+        "one_seam_pair_geometry": 4,
+        "partner_open_cut_candidates": 4,
+        "pivots_both_sides": 1,
+        "pivots_with_compatible_double_rebate": 1,
+        "pivots_with_positive_top_sum": 1,
+        "positive_conditional_wings": 4,
+        "positive_sum_pairs_before_cross_satellite_check": 1,
+        "positive_tangent_budget_blocked": 0,
+        "rebate_examples": [
+          {
+            "moves": [
+              [
+                2,
+                100,
+                1
+              ],
+              [
+                3,
+                50,
+                1
+              ],
+              [
+                101,
+                147,
+                1
+              ]
+            ],
+            "states": [
+              [
+                0,
+                0,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                -75000,
+                0,
+                1,
+                -0.16823754931620838
+              ],
+              [
+                0,
+                -40000,
+                0,
+                1,
+                -0.08972669296864447
+              ],
+              [
+                0,
+                -15000,
+                0,
+                1,
+                -0.03364750986324168
+              ],
+              [
+                0,
+                -40000,
+                0,
+                1,
+                -0.08972669296864447
+              ],
+              [
+                0,
+                -15000,
+                0,
+                1,
+                -0.03364750986324168
+              ],
+              [
+                0,
+                -80000,
+                0,
+                1,
+                -0.17945338593728893
+              ],
+              [
+                0,
+                45000,
+                0,
+                1,
+                0.10094252958972502
+              ]
+            ]
+          }
+        ],
+        "root": 31.774465147521223,
+        "true_positive": 1,
+        "truncated": false,
+        "upper_exists": true,
+        "winner": {
+          "moves": [
+            [
+              2,
+              100,
+              1
+            ],
+            [
+              3,
+              50,
+              1
+            ],
+            [
+              101,
+              147,
+              1
+            ]
+          ],
+          "states": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              -75000,
+              0,
+              1,
+              -0.16823754931620838
+            ],
+            [
+              0,
+              -40000,
+              0,
+              1,
+              -0.08972669296864447
+            ],
+            [
+              0,
+              -15000,
+              0,
+              1,
+              -0.03364750986324168
+            ],
+            [
+              0,
+              -40000,
+              0,
+              1,
+              -0.08972669296864447
+            ],
+            [
+              0,
+              -15000,
+              0,
+              1,
+              -0.03364750986324168
+            ],
+            [
+              0,
+              -80000,
+              0,
+              1,
+              -0.17945338593728893
+            ],
+            [
+              0,
+              45000,
+              0,
+              1,
+              0.10094252958972502
+            ]
+          ]
+        }
+      },
+      "root_sha256": "4e8537601e4f1011af9472a32748548ac992b5686bf22498387d6ec7393f02ac"
+    },
+    {
+      "full_native_domain_size": 8,
+      "input_sha256": "5e44108c0bbe5d6d657898fd79e83014e5cd4bdc42c4b9a469ca36d672090c06",
+      "mirror": 1,
+      "n": 150,
+      "results": {
+        "32x32_no_witness_but_tail_unchecked": 0,
+        "B": 150,
+        "C": 150,
+        "X": 14165000,
+        "affordable_positive_tangent": 1,
+        "compatible_but_even_unrestricted_top_sum_nonpositive": 0,
+        "eligible_unary_pivots": 3,
+        "gain": 0.10094252958972504,
+        "geometry_valid_ternary_positive_tangent": 1,
+        "max_independent_rebate_fraction_of_pivot_debt": 1.6,
+        "max_optimistic_log_temporal_gain": 0.0031768443346276033,
+        "n": 150,
+        "one_seam_pair_geometry": 4,
+        "partner_open_cut_candidates": 4,
+        "pivots_both_sides": 1,
+        "pivots_with_compatible_double_rebate": 1,
+        "pivots_with_positive_top_sum": 1,
+        "positive_conditional_wings": 4,
+        "positive_sum_pairs_before_cross_satellite_check": 1,
+        "positive_tangent_budget_blocked": 0,
+        "rebate_examples": [
+          {
+            "moves": [
+              [
+                49,
+                147,
+                1
+              ],
+              [
+                2,
+                48,
+                1
+              ],
+              [
+                99,
+                146,
+                1
+              ]
+            ],
+            "states": [
+              [
+                0,
+                0,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                -75000,
+                0,
+                1,
+                -0.16823754931620838
+              ],
+              [
+                0,
+                -40000,
+                0,
+                1,
+                -0.08972669296864447
+              ],
+              [
+                0,
+                -15000,
+                0,
+                1,
+                -0.03364750986324168
+              ],
+              [
+                0,
+                -40000,
+                0,
+                1,
+                -0.08972669296864447
+              ],
+              [
+                0,
+                -15000,
+                0,
+                1,
+                -0.03364750986324168
+              ],
+              [
+                0,
+                -80000,
+                0,
+                1,
+                -0.17945338593728893
+              ],
+              [
+                0,
+                45000,
+                0,
+                1,
+                0.10094252958972502
+              ]
+            ]
+          }
+        ],
+        "root": 31.774465147521223,
+        "true_positive": 1,
+        "truncated": false,
+        "upper_exists": true,
+        "winner": {
+          "moves": [
+            [
+              49,
+              147,
+              1
+            ],
+            [
+              2,
+              48,
+              1
+            ],
+            [
+              99,
+              146,
+              1
+            ]
+          ],
+          "states": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              -75000,
+              0,
+              1,
+              -0.16823754931620838
+            ],
+            [
+              0,
+              -40000,
+              0,
+              1,
+              -0.08972669296864447
+            ],
+            [
+              0,
+              -15000,
+              0,
+              1,
+              -0.03364750986324168
+            ],
+            [
+              0,
+              -40000,
+              0,
+              1,
+              -0.08972669296864447
+            ],
+            [
+              0,
+              -15000,
+              0,
+              1,
+              -0.03364750986324168
+            ],
+            [
+              0,
+              -80000,
+              0,
+              1,
+              -0.17945338593728893
+            ],
+            [
+              0,
+              45000,
+              0,
+              1,
+              0.10094252958972502
+            ]
+          ]
+        }
+      },
+      "root_sha256": "8fa1fbb8307ebfe03e0af68b712b53b72d7faf4be2cc4d2e6854a8ae41c48293"
+    },
+    {
+      "full_native_domain_size": 8,
+      "input_sha256": "e914b2c8935ef9eacdc5336e5812ff03bb69cfdf1d9388d3fbdcd78eaa022669",
+      "mirror": 0,
+      "n": 500,
+      "results": {
+        "32x32_no_witness_but_tail_unchecked": 0,
+        "B": 500,
+        "C": 500,
+        "X": 49165000,
+        "affordable_positive_tangent": 1,
+        "compatible_but_even_unrestricted_top_sum_nonpositive": 0,
+        "eligible_unary_pivots": 3,
+        "gain": 0.030154052555036257,
+        "geometry_valid_ternary_positive_tangent": 1,
+        "max_independent_rebate_fraction_of_pivot_debt": 1.6,
+        "max_optimistic_log_temporal_gain": 0.0009152852639072511,
+        "n": 500,
+        "one_seam_pair_geometry": 4,
+        "partner_open_cut_candidates": 4,
+        "pivots_both_sides": 1,
+        "pivots_with_compatible_double_rebate": 1,
+        "pivots_with_positive_top_sum": 1,
+        "positive_conditional_wings": 4,
+        "positive_sum_pairs_before_cross_satellite_check": 1,
+        "positive_tangent_budget_blocked": 0,
+        "rebate_examples": [
+          {
+            "moves": [
+              [
+                2,
+                333,
+                1
+              ],
+              [
+                3,
+                166,
+                1
+              ],
+              [
+                334,
+                497,
+                1
+              ]
+            ],
+            "states": [
+              [
+                0,
+                0,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                -75000,
+                0,
+                1,
+                -0.05025675425839376
+              ],
+              [
+                0,
+                -40000,
+                0,
+                1,
+                -0.02680360227114334
+              ],
+              [
+                0,
+                -15000,
+                0,
+                1,
+                -0.010051350851678752
+              ],
+              [
+                0,
+                -40000,
+                0,
+                1,
+                -0.02680360227114334
+              ],
+              [
+                0,
+                -15000,
+                0,
+                1,
+                -0.010051350851678752
+              ],
+              [
+                0,
+                -80000,
+                0,
+                1,
+                -0.05360720454228668
+              ],
+              [
+                0,
+                45000,
+                0,
+                1,
+                0.030154052555036257
+              ]
+            ]
+          }
+        ],
+        "root": 32.94497764151905,
+        "true_positive": 1,
+        "truncated": false,
+        "upper_exists": true,
+        "winner": {
+          "moves": [
+            [
+              2,
+              333,
+              1
+            ],
+            [
+              3,
+              166,
+              1
+            ],
+            [
+              334,
+              497,
+              1
+            ]
+          ],
+          "states": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              -75000,
+              0,
+              1,
+              -0.05025675425839376
+            ],
+            [
+              0,
+              -40000,
+              0,
+              1,
+              -0.02680360227114334
+            ],
+            [
+              0,
+              -15000,
+              0,
+              1,
+              -0.010051350851678752
+            ],
+            [
+              0,
+              -40000,
+              0,
+              1,
+              -0.02680360227114334
+            ],
+            [
+              0,
+              -15000,
+              0,
+              1,
+              -0.010051350851678752
+            ],
+            [
+              0,
+              -80000,
+              0,
+              1,
+              -0.05360720454228668
+            ],
+            [
+              0,
+              45000,
+              0,
+              1,
+              0.030154052555036257
+            ]
+          ]
+        }
+      },
+      "root_sha256": "9f841d09158f842d4c3945f9e8e85fec6b3a8ff8ffe2ecb5d91ab5542b418204"
+    },
+    {
+      "full_native_domain_size": 8,
+      "input_sha256": "c95a68df369b5162624861db4ed74a0ea92a875246e48cca7549e02952b6883d",
+      "mirror": 1,
+      "n": 500,
+      "results": {
+        "32x32_no_witness_but_tail_unchecked": 0,
+        "B": 500,
+        "C": 500,
+        "X": 49165000,
+        "affordable_positive_tangent": 1,
+        "compatible_but_even_unrestricted_top_sum_nonpositive": 0,
+        "eligible_unary_pivots": 3,
+        "gain": 0.030154052555036257,
+        "geometry_valid_ternary_positive_tangent": 1,
+        "max_independent_rebate_fraction_of_pivot_debt": 1.6,
+        "max_optimistic_log_temporal_gain": 0.0009152852639072511,
+        "n": 500,
+        "one_seam_pair_geometry": 4,
+        "partner_open_cut_candidates": 4,
+        "pivots_both_sides": 1,
+        "pivots_with_compatible_double_rebate": 1,
+        "pivots_with_positive_top_sum": 1,
+        "positive_conditional_wings": 4,
+        "positive_sum_pairs_before_cross_satellite_check": 1,
+        "positive_tangent_budget_blocked": 0,
+        "rebate_examples": [
+          {
+            "moves": [
+              [
+                166,
+                497,
+                1
+              ],
+              [
+                2,
+                165,
+                1
+              ],
+              [
+                333,
+                496,
+                1
+              ]
+            ],
+            "states": [
+              [
+                0,
+                0,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                -75000,
+                0,
+                1,
+                -0.05025675425839376
+              ],
+              [
+                0,
+                -40000,
+                0,
+                1,
+                -0.02680360227114334
+              ],
+              [
+                0,
+                -15000,
+                0,
+                1,
+                -0.010051350851678752
+              ],
+              [
+                0,
+                -40000,
+                0,
+                1,
+                -0.02680360227114334
+              ],
+              [
+                0,
+                -15000,
+                0,
+                1,
+                -0.010051350851678752
+              ],
+              [
+                0,
+                -80000,
+                0,
+                1,
+                -0.05360720454228668
+              ],
+              [
+                0,
+                45000,
+                0,
+                1,
+                0.030154052555036257
+              ]
+            ]
+          }
+        ],
+        "root": 32.94497764151905,
+        "true_positive": 1,
+        "truncated": false,
+        "upper_exists": true,
+        "winner": {
+          "moves": [
+            [
+              166,
+              497,
+              1
+            ],
+            [
+              2,
+              165,
+              1
+            ],
+            [
+              333,
+              496,
+              1
+            ]
+          ],
+          "states": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              -75000,
+              0,
+              1,
+              -0.05025675425839376
+            ],
+            [
+              0,
+              -40000,
+              0,
+              1,
+              -0.02680360227114334
+            ],
+            [
+              0,
+              -15000,
+              0,
+              1,
+              -0.010051350851678752
+            ],
+            [
+              0,
+              -40000,
+              0,
+              1,
+              -0.02680360227114334
+            ],
+            [
+              0,
+              -15000,
+              0,
+              1,
+              -0.010051350851678752
+            ],
+            [
+              0,
+              -80000,
+              0,
+              1,
+              -0.05360720454228668
+            ],
+            [
+              0,
+              45000,
+              0,
+              1,
+              0.030154052555036257
+            ]
+          ]
+        }
+      },
+      "root_sha256": "d907e32ed81ef92985ccd4a648df6ab0d1a6a3ece7cf7540e2b0dac60f19c293"
+    }
+  ],
+  "random": {
+    "affordable_positive_tangent": 1,
+    "cases": 175,
+    "geometric_positive_tangent": 2,
+    "pivots_double": 9,
+    "positive": 1,
+    "structural_triples": 14
+  }
+}

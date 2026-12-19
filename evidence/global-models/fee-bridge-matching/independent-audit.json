@@ -1,0 +1,870 @@
+{
+  "pressure": [
+    {
+      "best": {
+        "D_unlocked": 0,
+        "G_interaction": 0,
+        "R_interaction": 0,
+        "contact": 0,
+        "delta_C": -28980000,
+        "delta_G": 0,
+        "delta_R": 0,
+        "fee_interaction": -40000000,
+        "gain": 1.4072553716466678,
+        "geom": 0,
+        "moves": [
+          [
+            4,
+            29
+          ],
+          [
+            14,
+            44
+          ]
+        ],
+        "paid": 0,
+        "physical_blocks": [
+          [
+            4,
+            29,
+            1
+          ],
+          [
+            14,
+            44,
+            1
+          ]
+        ],
+        "positive_proposals": 1,
+        "positive_tangent_after_feasibility": 0,
+        "proposed": 0,
+        "single_dC": [
+          460000,
+          10560000
+        ],
+        "single_dG": [
+          0,
+          0
+        ],
+        "single_dR": [
+          0,
+          0
+        ],
+        "single_geometric": [
+          1,
+          1
+        ],
+        "single_paid_ranks": [
+          -1,
+          -1
+        ],
+        "single_scores_ignoring_constraints": [
+          -0.02151941057288693,
+          -0.4877798937659714
+        ]
+      },
+      "best_budgeted_open1": 1.4072553716466678,
+      "best_starting_from_legal_single": 0,
+      "input_sha256": "6532a5a06c341556dd083de5219fe8436d3ccc979a85e5741dbf5dc046231d85",
+      "kind": "fee",
+      "legal_full_native_domain": 3,
+      "n": 50,
+      "order_sha256": "53e132009d95f082644789bead0dc67318a8a35e671ecd0875d84baf11c528ff",
+      "seed": 911382,
+      "states": {
+        "00": {
+          "C": 396932046,
+          "G_milli": 0,
+          "R_milli": 0,
+          "geometry": true,
+          "paid": true,
+          "score_if_feasible": 18.57976975613345
+        },
+        "01": {
+          "C": 407492046,
+          "G_milli": 0,
+          "R_milli": 0,
+          "geometry": true,
+          "paid": false,
+          "score_if_feasible": 18.09198986236748
+        },
+        "10": {
+          "C": 397392046,
+          "G_milli": 0,
+          "R_milli": 0,
+          "geometry": true,
+          "paid": false,
+          "score_if_feasible": 18.558250345560566
+        },
+        "11": {
+          "C": 367952046,
+          "G_milli": 0,
+          "R_milli": 0,
+          "geometry": true,
+          "paid": true,
+          "score_if_feasible": 19.987025127780118
+        }
+      },
+      "top_count": 1
+    },
+    {
+      "best": {
+        "D_unlocked": 0,
+        "G_interaction": 0,
+        "R_interaction": 0,
+        "contact": 0,
+        "delta_C": 0,
+        "delta_G": 800000,
+        "delta_R": 0,
+        "fee_interaction": 0,
+        "gain": 2.9727631609813523,
+        "geom": 0,
+        "moves": [
+          [
+            4,
+            29
+          ],
+          [
+            14,
+            44
+          ]
+        ],
+        "paid": 0,
+        "physical_blocks": [
+          [
+            4,
+            29,
+            1
+          ],
+          [
+            14,
+            44,
+            1
+          ]
+        ],
+        "positive_proposals": 1,
+        "positive_tangent_after_feasibility": 0,
+        "proposed": 0,
+        "single_dC": [
+          0,
+          0
+        ],
+        "single_dG": [
+          400000,
+          400000
+        ],
+        "single_dR": [
+          0,
+          0
+        ],
+        "single_geometric": [
+          0,
+          0
+        ],
+        "single_paid_ranks": [
+          -1,
+          -1
+        ],
+        "single_scores_ignoring_constraints": [
+          1.4863815804906761,
+          1.4863815804906761
+        ]
+      },
+      "best_budgeted_open1": 2.9727631609813523,
+      "best_starting_from_legal_single": 0,
+      "input_sha256": "5ffeb5d793003ae60652e771be4f43b3d88f35002a16591ec9fea4705af7ffec",
+      "kind": "precedence",
+      "legal_full_native_domain": 6,
+      "n": 50,
+      "order_sha256": "b580d2edbe1b9b185a4054f48829164166b166d6c87c757211a335f0ccdb8016",
+      "seed": 911381,
+      "states": {
+        "00": {
+          "C": 50,
+          "G_milli": 0,
+          "R_milli": 0,
+          "geometry": true,
+          "paid": true,
+          "score_if_feasible": 18.57976975613345
+        },
+        "01": {
+          "C": 50,
+          "G_milli": 400000,
+          "R_milli": 0,
+          "geometry": false,
+          "paid": true,
+          "score_if_feasible": 20.066151336624127
+        },
+        "10": {
+          "C": 50,
+          "G_milli": 400000,
+          "R_milli": 0,
+          "geometry": false,
+          "paid": true,
+          "score_if_feasible": 20.066151336624127
+        },
+        "11": {
+          "C": 50,
+          "G_milli": 800000,
+          "R_milli": 0,
+          "geometry": true,
+          "paid": true,
+          "score_if_feasible": 21.552532917114803
+        }
+      },
+      "top_count": 1
+    },
+    {
+      "best": {
+        "D_unlocked": 0,
+        "G_interaction": 0,
+        "R_interaction": 0,
+        "contact": 0,
+        "delta_C": -27880000,
+        "delta_G": 0,
+        "delta_R": 0,
+        "fee_interaction": -40000000,
+        "gain": 1.3383405852647576,
+        "geom": 0,
+        "moves": [
+          [
+            9,
+            59
+          ],
+          [
+            29,
+            89
+          ]
+        ],
+        "paid": 0,
+        "physical_blocks": [
+          [
+            9,
+            59,
+            1
+          ],
+          [
+            29,
+            89,
+            1
+          ]
+        ],
+        "positive_proposals": 1,
+        "positive_tangent_after_feasibility": 0,
+        "proposed": 0,
+        "single_dC": [
+          960000,
+          11160000
+        ],
+        "single_dG": [
+          0,
+          0
+        ],
+        "single_dR": [
+          0,
+          0
+        ],
+        "single_geometric": [
+          1,
+          1
+        ],
+        "single_paid_ranks": [
+          -1,
+          -1
+        ],
+        "single_scores_ignoring_constraints": [
+          -0.04443821668984677,
+          -0.5100477904715489
+        ]
+      },
+      "best_budgeted_open1": 1.3383405852647576,
+      "best_starting_from_legal_single": 0,
+      "input_sha256": "37ecc1cb7eca963cdffb8e2bf8fd7c2a4ba1c27c64973af9e530c398cb99e223",
+      "kind": "fee",
+      "legal_full_native_domain": 3,
+      "n": 100,
+      "order_sha256": "66b1cacb6a233b98195dd99c136b5ed3f5f79bdb1b60e49fae945d6fab48e925",
+      "seed": 912032,
+      "states": {
+        "00": {
+          "C": 398882096,
+          "G_milli": 0,
+          "R_milli": 0,
+          "geometry": true,
+          "paid": true,
+          "score_if_feasible": 18.486404078966952
+        },
+        "01": {
+          "C": 410042096,
+          "G_milli": 0,
+          "R_milli": 0,
+          "geometry": true,
+          "paid": false,
+          "score_if_feasible": 17.976356288495406
+        },
+        "10": {
+          "C": 399842096,
+          "G_milli": 0,
+          "R_milli": 0,
+          "geometry": true,
+          "paid": false,
+          "score_if_feasible": 18.441965862277105
+        },
+        "11": {
+          "C": 371002096,
+          "G_milli": 0,
+          "R_milli": 0,
+          "geometry": true,
+          "paid": true,
+          "score_if_feasible": 19.82474466423171
+        }
+      },
+      "top_count": 1
+    },
+    {
+      "best": {
+        "D_unlocked": 0,
+        "G_interaction": 0,
+        "R_interaction": 0,
+        "contact": 0,
+        "delta_C": 0,
+        "delta_G": 800000,
+        "delta_R": 0,
+        "fee_interaction": 0,
+        "gain": 1.478912326317356,
+        "geom": 0,
+        "moves": [
+          [
+            9,
+            59
+          ],
+          [
+            29,
+            89
+          ]
+        ],
+        "paid": 0,
+        "physical_blocks": [
+          [
+            9,
+            59,
+            1
+          ],
+          [
+            29,
+            89,
+            1
+          ]
+        ],
+        "positive_proposals": 1,
+        "positive_tangent_after_feasibility": 0,
+        "proposed": 0,
+        "single_dC": [
+          0,
+          0
+        ],
+        "single_dG": [
+          400000,
+          400000
+        ],
+        "single_dR": [
+          0,
+          0
+        ],
+        "single_geometric": [
+          0,
+          0
+        ],
+        "single_paid_ranks": [
+          -1,
+          -1
+        ],
+        "single_scores_ignoring_constraints": [
+          0.739456163158678,
+          0.739456163158678
+        ]
+      },
+      "best_budgeted_open1": 1.478912326317356,
+      "best_starting_from_legal_single": 0,
+      "input_sha256": "f0b4a2969d44dc95c46e845ffdb8496ae7c7b61cc720cb4ac7f6c887c4338552",
+      "kind": "precedence",
+      "legal_full_native_domain": 6,
+      "n": 100,
+      "order_sha256": "8ea1a90484d2a51b6c191e8ade0a59c3fa0a87e21496726855eddfb56cbb4fc7",
+      "seed": 912031,
+      "states": {
+        "00": {
+          "C": 100,
+          "G_milli": 0,
+          "R_milli": 0,
+          "geometry": true,
+          "paid": true,
+          "score_if_feasible": 18.486404078966952
+        },
+        "01": {
+          "C": 100,
+          "G_milli": 400000,
+          "R_milli": 0,
+          "geometry": false,
+          "paid": true,
+          "score_if_feasible": 19.22586024212563
+        },
+        "10": {
+          "C": 100,
+          "G_milli": 400000,
+          "R_milli": 0,
+          "geometry": false,
+          "paid": true,
+          "score_if_feasible": 19.22586024212563
+        },
+        "11": {
+          "C": 100,
+          "G_milli": 800000,
+          "R_milli": 0,
+          "geometry": true,
+          "paid": true,
+          "score_if_feasible": 19.96531640528431
+        }
+      },
+      "top_count": 1
+    },
+    {
+      "best": {
+        "D_unlocked": 0,
+        "G_interaction": 0,
+        "R_interaction": 0,
+        "contact": 0,
+        "delta_C": -24580000,
+        "delta_G": 0,
+        "delta_R": 0,
+        "fee_interaction": -40000000,
+        "gain": 1.1540203639360316,
+        "geom": 0,
+        "moves": [
+          [
+            24,
+            149
+          ],
+          [
+            74,
+            224
+          ]
+        ],
+        "paid": 0,
+        "physical_blocks": [
+          [
+            24,
+            149,
+            1
+          ],
+          [
+            74,
+            224,
+            1
+          ]
+        ],
+        "positive_proposals": 1,
+        "positive_tangent_after_feasibility": 0,
+        "proposed": 0,
+        "single_dC": [
+          2460000,
+          12960000
+        ],
+        "single_dG": [
+          0,
+          0
+        ],
+        "single_dR": [
+          0,
+          0
+        ],
+        "single_geometric": [
+          1,
+          1
+        ],
+        "single_paid_ranks": [
+          -1,
+          -1
+        ],
+        "single_scores_ignoring_constraints": [
+          -0.11168455257327867,
+          -0.5808278354210469
+        ]
+      },
+      "best_budgeted_open1": 1.1540203639360316,
+      "best_starting_from_legal_single": 0,
+      "input_sha256": "eff68634c294e8f07ce4c4a1574e2ccd51979c4421146cccc5fee6f7c53d5603",
+      "kind": "fee",
+      "legal_full_native_domain": 3,
+      "n": 250,
+      "order_sha256": "84aa56ba351a8a3fb10c56cdb17bd438f72f847c9c9048dbee9338d92323d8d2",
+      "seed": 913982,
+      "states": {
+        "00": {
+          "C": 404732246,
+          "G_milli": 0,
+          "R_milli": 0,
+          "geometry": true,
+          "paid": true,
+          "score_if_feasible": 18.430833726024165
+        },
+        "01": {
+          "C": 417692246,
+          "G_milli": 0,
+          "R_milli": 0,
+          "geometry": true,
+          "paid": false,
+          "score_if_feasible": 17.850005890603118
+        },
+        "10": {
+          "C": 407192246,
+          "G_milli": 0,
+          "R_milli": 0,
+          "geometry": true,
+          "paid": false,
+          "score_if_feasible": 18.319149173450885
+        },
+        "11": {
+          "C": 380152246,
+          "G_milli": 0,
+          "R_milli": 0,
+          "geometry": true,
+          "paid": true,
+          "score_if_feasible": 19.584854089960196
+        }
+      },
+      "top_count": 1
+    },
+    {
+      "best": {
+        "D_unlocked": 0,
+        "G_interaction": 0,
+        "R_interaction": 0,
+        "contact": 0,
+        "delta_C": 0,
+        "delta_G": 800000,
+        "delta_R": 0,
+        "fee_interaction": 0,
+        "gain": 0.5897866792327733,
+        "geom": 0,
+        "moves": [
+          [
+            24,
+            149
+          ],
+          [
+            74,
+            224
+          ]
+        ],
+        "paid": 0,
+        "physical_blocks": [
+          [
+            24,
+            149,
+            1
+          ],
+          [
+            74,
+            224,
+            1
+          ]
+        ],
+        "positive_proposals": 1,
+        "positive_tangent_after_feasibility": 0,
+        "proposed": 0,
+        "single_dC": [
+          0,
+          0
+        ],
+        "single_dG": [
+          400000,
+          400000
+        ],
+        "single_dR": [
+          0,
+          0
+        ],
+        "single_geometric": [
+          0,
+          0
+        ],
+        "single_paid_ranks": [
+          -1,
+          -1
+        ],
+        "single_scores_ignoring_constraints": [
+          0.29489333961638664,
+          0.29489333961638664
+        ]
+      },
+      "best_budgeted_open1": 0.5897866792327733,
+      "best_starting_from_legal_single": 0,
+      "input_sha256": "9684e0538fe1e6136c952b2b061d0761b277425c6f5d73a2fcc476986ee18b78",
+      "kind": "precedence",
+      "legal_full_native_domain": 6,
+      "n": 250,
+      "order_sha256": "2255ec54f3c7a3a9c1abe5e1c50b2bad9cc557fd5c469517bde5fe953fbd67ea",
+      "seed": 913981,
+      "states": {
+        "00": {
+          "C": 250,
+          "G_milli": 0,
+          "R_milli": 0,
+          "geometry": true,
+          "paid": true,
+          "score_if_feasible": 18.430833726024165
+        },
+        "01": {
+          "C": 250,
+          "G_milli": 400000,
+          "R_milli": 0,
+          "geometry": false,
+          "paid": true,
+          "score_if_feasible": 18.72572706564055
+        },
+        "10": {
+          "C": 250,
+          "G_milli": 400000,
+          "R_milli": 0,
+          "geometry": false,
+          "paid": true,
+          "score_if_feasible": 18.72572706564055
+        },
+        "11": {
+          "C": 250,
+          "G_milli": 800000,
+          "R_milli": 0,
+          "geometry": true,
+          "paid": true,
+          "score_if_feasible": 19.02062040525694
+        }
+      },
+      "top_count": 1
+    },
+    {
+      "best": {
+        "D_unlocked": 0,
+        "G_interaction": 0,
+        "R_interaction": 0,
+        "contact": 0,
+        "delta_C": -19080000,
+        "delta_G": 0,
+        "delta_R": 0,
+        "fee_interaction": -40000000,
+        "gain": 0.867394293585268,
+        "geom": 0,
+        "moves": [
+          [
+            49,
+            299
+          ],
+          [
+            149,
+            449
+          ]
+        ],
+        "paid": 0,
+        "physical_blocks": [
+          [
+            49,
+            299,
+            1
+          ],
+          [
+            149,
+            449,
+            1
+          ]
+        ],
+        "positive_proposals": 1,
+        "positive_tangent_after_feasibility": 0,
+        "proposed": 0,
+        "single_dC": [
+          4960000,
+          15960000
+        ],
+        "single_dG": [
+          0,
+          0
+        ],
+        "single_dR": [
+          0,
+          0
+        ],
+        "single_geometric": [
+          1,
+          1
+        ],
+        "single_paid_ranks": [
+          -1,
+          -1
+        ],
+        "single_scores_ignoring_constraints": [
+          -0.21902292022493555,
+          -0.6955079811272675
+        ]
+      },
+      "best_budgeted_open1": 0.867394293585268,
+      "best_starting_from_legal_single": 0,
+      "input_sha256": "7c408f216239643ece3fba954a8c25bda668743c7a41bdbc0a5870b10350d2b1",
+      "kind": "fee",
+      "legal_full_native_domain": 3,
+      "n": 500,
+      "order_sha256": "359e23f0549a4bf896651ee9940828d63a183b23430b7947d94ec91ce9b30cdf",
+      "seed": 917232,
+      "states": {
+        "00": {
+          "C": 414482496,
+          "G_milli": 0,
+          "R_milli": 0,
+          "geometry": true,
+          "paid": true,
+          "score_if_feasible": 18.41238444301513
+        },
+        "01": {
+          "C": 430442496,
+          "G_milli": 0,
+          "R_milli": 0,
+          "geometry": true,
+          "paid": false,
+          "score_if_feasible": 17.716876461887868
+        },
+        "10": {
+          "C": 419442496,
+          "G_milli": 0,
+          "R_milli": 0,
+          "geometry": true,
+          "paid": false,
+          "score_if_feasible": 18.193361522790195
+        },
+        "11": {
+          "C": 395402496,
+          "G_milli": 0,
+          "R_milli": 0,
+          "geometry": true,
+          "paid": true,
+          "score_if_feasible": 19.2797787366004
+        }
+      },
+      "top_count": 1
+    },
+    {
+      "best": {
+        "D_unlocked": 0,
+        "G_interaction": 0,
+        "R_interaction": 0,
+        "contact": 0,
+        "delta_C": 0,
+        "delta_G": 800000,
+        "delta_R": 0,
+        "fee_interaction": 0,
+        "gain": 0.2945981510882421,
+        "geom": 0,
+        "moves": [
+          [
+            49,
+            299
+          ],
+          [
+            149,
+            449
+          ]
+        ],
+        "paid": 0,
+        "physical_blocks": [
+          [
+            49,
+            299,
+            1
+          ],
+          [
+            149,
+            449,
+            1
+          ]
+        ],
+        "positive_proposals": 1,
+        "positive_tangent_after_feasibility": 0,
+        "proposed": 0,
+        "single_dC": [
+          0,
+          0
+        ],
+        "single_dG": [
+          400000,
+          400000
+        ],
+        "single_dR": [
+          0,
+          0
+        ],
+        "single_geometric": [
+          0,
+          0
+        ],
+        "single_paid_ranks": [
+          -1,
+          -1
+        ],
+        "single_scores_ignoring_constraints": [
+          0.14729907554412106,
+          0.14729907554412106
+        ]
+      },
+      "best_budgeted_open1": 0.2945981510882421,
+      "best_starting_from_legal_single": 0,
+      "input_sha256": "f9802e5baca200fa8ece341fcc903c5876b34cafba5686a5f8147fadec6ae31a",
+      "kind": "precedence",
+      "legal_full_native_domain": 6,
+      "n": 500,
+      "order_sha256": "f39074820d037189aad91dc3eab9ba2dde53f80cda96cbafff44b3dae3dbb95c",
+      "seed": 917231,
+      "states": {
+        "00": {
+          "C": 500,
+          "G_milli": 0,
+          "R_milli": 0,
+          "geometry": true,
+          "paid": true,
+          "score_if_feasible": 18.41238444301513
+        },
+        "01": {
+          "C": 500,
+          "G_milli": 400000,
+          "R_milli": 0,
+          "geometry": false,
+          "paid": true,
+          "score_if_feasible": 18.559683518559254
+        },
+        "10": {
+          "C": 500,
+          "G_milli": 400000,
+          "R_milli": 0,
+          "geometry": false,
+          "paid": true,
+          "score_if_feasible": 18.559683518559254
+        },
+        "11": {
+          "C": 500,
+          "G_milli": 800000,
+          "R_milli": 0,
+          "geometry": true,
+          "paid": true,
+          "score_if_feasible": 18.706982594103376
+        }
+      },
+      "top_count": 1
+    }
+  ],
+  "small": {
+    "all_quartet_matchings": 77220,
+    "budget_rescues": 1714,
+    "geometry_rescues": 30,
+    "native_geometry": 9514,
+    "native_paid": 4511,
+    "native_positive": 3407,
+    "numbers_of_cases_with_positive": 88,
+    "seeds": 180
+  }
+}

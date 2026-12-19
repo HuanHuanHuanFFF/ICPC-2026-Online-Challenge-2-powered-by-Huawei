@@ -1,0 +1,23 @@
+{
+  "src": "solvers/search-dynamics/shoulder-credit/TriadWake.cpp",
+  "sha256": "a7a297a99f2af6b4ef1e08691aade45ed1055781756aab38c504f5d7da30f2dd",
+  "lf_bytes": 65029,
+  "crlf_bytes": 65380,
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "target": "x86_64",
+  "flags": [
+    "g++",
+    "-std=gnu++23",
+    "-O2",
+    "-pipe",
+    "-static",
+    "-s",
+    "-DONLINE_JUDGE"
+  ],
+  "build_returncode": 0,
+  "build_wall_seconds": 20.446496205000585,
+  "build_user_seconds": 7.345856,
+  "build_rss_kib": 336488,
+  "stderr": "",
+  "binary_sha256": "d0a558023ab58aa447f4fd9e4f20e1fba0d1abd6b42f76958e5098fe41f841b5"
+}

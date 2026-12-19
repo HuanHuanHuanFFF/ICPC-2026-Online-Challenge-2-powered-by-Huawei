@@ -1,0 +1,57 @@
+{
+  "complete": true,
+  "completed": 6,
+  "contrasts": {},
+  "legacy_scorer_sha256": "916f5bf2f991f96a8b5dff2ec0bb9d94c9f7c37287999983d87dce09d0a5da72",
+  "legacy_second_score_max_abs_diff": 7.105427357601002e-15,
+  "num_complete_blocks": 6,
+  "observed": {
+    "active-observer": {
+      "adopted": 6,
+      "handled": 6,
+      "made": 6,
+      "oldfallback": 1,
+      "records": 6,
+      "retained": 3,
+      "steps": 7
+    }
+  },
+  "raw_sha256": "b08652430ec8fda19d539c0841a5455eb3412515b0174665d2aaef19b0f28f5e",
+  "rescored_rows": 6,
+  "resources": {
+    "active-observer": {
+      "cpu_ms": {
+        "WTL": [
+          6,
+          0,
+          0
+        ],
+        "max": 4524.663,
+        "mean": 4523.245166666667,
+        "median": 4523.21,
+        "min": 4521.418,
+        "n": 6,
+        "sample_sd": 1.3603941218141984
+      },
+      "legal": 6,
+      "max_rss_kib": 29468,
+      "n": 6,
+      "wall_ms": {
+        "WTL": [
+          6,
+          0,
+          0
+        ],
+        "max": 4542.063,
+        "mean": 4530.796,
+        "median": 4528.305,
+        "min": 4525.657,
+        "n": 6,
+        "sample_sd": 6.474204785145275
+      },
+      "within_clock_and_process_limits": 6
+    }
+  },
+  "run_plan_sha256": "04f121861a4b271277490991818a76b1319d20c1843bc3c98718aa4efd2d5414",
+  "scheduled": 6
+}

@@ -1,0 +1,23 @@
+{
+  "packed": {
+    "sha256": "a7a297a99f2af6b4ef1e08691aade45ed1055781756aab38c504f5d7da30f2dd",
+    "stdout": "verified expanded tokens 52691\nrelease 65029 65380 a7a297a99f2af6b4ef1e08691aade45ed1055781756aab38c504f5d7da30f2dd"
+  },
+  "unpacked": {
+    "sha256": "ada951966f2dfe2d5925678749f04b59dfd4ea0c46e2eeda4026ba40af5fb11a",
+    "stdout": "release 73849 74374 ada951966f2dfe2d5925678749f04b59dfd4ea0c46e2eeda4026ba40af5fb11a"
+  },
+  "native_segments": {
+    "old_38_module": {
+      "unchanged_bytes": 5588,
+      "sha256": "a7ed45fb214023e8e77b2af447b3ead3de797b20d60d5ec92381fb2e4cae7de8"
+    },
+    "old_38_call_gate": {
+      "unchanged_bytes": 168,
+      "sha256": "f11fcde894d123975178667ea59c3614c80366cafac86f1b3cba464195b9c340"
+    }
+  },
+  "original_source_sha256": "1f530676f841925e1b7d2f4e32ca1070b8981ae4b12101cf8dc2fe3106e30de3",
+  "producer_builder_sha256": "24d524b2922ace8130c14ee1afbc72c2a1a5b513802c8b16c84d5e3d43a4b7f0",
+  "scope": "Byte identity of the preserved .38 module and its call site in the uncompressed native template plus exact regenerated packed candidate. This does not assert equality of timed paths, RNG states or remaining work after the paid warm intervention."
+}

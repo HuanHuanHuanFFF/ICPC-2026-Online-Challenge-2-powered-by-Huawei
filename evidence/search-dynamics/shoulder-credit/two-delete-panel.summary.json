@@ -1,0 +1,132 @@
+{
+  "seedA": {
+    "cases": 12,
+    "separate_totals": [
+      1509637,
+      22491703224,
+      3093787337,
+      0,
+      167888032
+    ],
+    "same_totals": [
+      708225,
+      91293105,
+      13606702,
+      0,
+      0
+    ],
+    "strict_by_gap": [
+      0,
+      0
+    ],
+    "distinct_d1": 0,
+    "distinct_d2": 0,
+    "gain_cases": 0,
+    "mean_gain": 0.0,
+    "max_gain": 0.0
+  },
+  "mid": {
+    "cases": 12,
+    "separate_totals": [
+      1501595,
+      22508823284,
+      3203342450,
+      4374,
+      176449737
+    ],
+    "same_totals": [
+      691543,
+      94342004,
+      14141392,
+      22,
+      0
+    ],
+    "strict_by_gap": [
+      4374,
+      22
+    ],
+    "distinct_d1": 9,
+    "distinct_d2": 15,
+    "gain_cases": 7,
+    "mean_gain": 0.0028064112263000616,
+    "max_gain": 0.011896996603812937
+  },
+  "seedB": {
+    "cases": 12,
+    "separate_totals": [
+      1491431,
+      18460129680,
+      2755591508,
+      0,
+      145633035
+    ],
+    "same_totals": [
+      671687,
+      72171303,
+      12342814,
+      0,
+      0
+    ],
+    "strict_by_gap": [
+      0,
+      0
+    ],
+    "distinct_d1": 0,
+    "distinct_d2": 0,
+    "gain_cases": 0,
+    "mean_gain": 0.0,
+    "max_gain": 0.0
+  },
+  "native": {
+    "cases": 12,
+    "separate_totals": [
+      1501729,
+      21988363058,
+      2465425704,
+      0,
+      129872784
+    ],
+    "same_totals": [
+      690785,
+      85622492,
+      11176844,
+      0,
+      0
+    ],
+    "strict_by_gap": [
+      0,
+      0
+    ],
+    "distinct_d1": 0,
+    "distinct_d2": 0,
+    "gain_cases": 0,
+    "mean_gain": 0.0,
+    "max_gain": 0.0
+  },
+  "repeat": {
+    "cases": 12,
+    "separate_totals": [
+      1504677,
+      22445375953,
+      3917349674,
+      0,
+      218313917
+    ],
+    "same_totals": [
+      697572,
+      91403297,
+      17048053,
+      0,
+      0
+    ],
+    "strict_by_gap": [
+      0,
+      0
+    ],
+    "distinct_d1": 0,
+    "distinct_d2": 0,
+    "gain_cases": 0,
+    "mean_gain": 0.0,
+    "max_gain": 0.0
+  }
+}

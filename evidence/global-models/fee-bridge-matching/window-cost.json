@@ -1,0 +1,449 @@
+{
+  "applicable": 18,
+  "broots_sha256": "4ca76364033ae5a0fc25d7e342d224d96d9d79423458c6a82cd27a13c9ac1516",
+  "cycle_cost_exceeds_native_to_sampled_threshold": 18,
+  "description": "Single-core development components only; not a formal deadline or an official time.",
+  "instrumented_binaries": [
+    "a4ba99b1c8e33678ca944eda36da56409a1e415fb3c24c84f02b6bc37bc52f53",
+    "7848eb95b065bce93e5dbcd180ad6add234c769e92b5d1b63520d077b2a64c8b"
+  ],
+  "ratio_min_median_max": [
+    1.39652448657188,
+    48.20023419203747,
+    10533.622641509433
+  ],
+  "raw": [
+    {
+      "case": "dev-chain-braid-01",
+      "cycle_adopted": false,
+      "cycle_median_us": 2600,
+      "cycle_raw_us": [
+        2538,
+        2753,
+        2600
+      ],
+      "native_median_us": null,
+      "native_raw_us": [],
+      "observed_native_extra": null,
+      "ratio": null,
+      "seed": 594116193
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "cycle_adopted": true,
+      "cycle_median_us": 2611,
+      "cycle_raw_us": [
+        2611,
+        2420,
+        2742
+      ],
+      "native_median_us": 333,
+      "native_raw_us": [
+        333,
+        337,
+        332
+      ],
+      "observed_native_extra": 5000,
+      "ratio": 7.8408408408408405,
+      "seed": 851675505918163
+    },
+    {
+      "case": "dev-chain-braid-02",
+      "cycle_adopted": true,
+      "cycle_median_us": 2248,
+      "cycle_raw_us": [
+        3076,
+        2248,
+        2051
+      ],
+      "native_median_us": 363,
+      "native_raw_us": [
+        391,
+        348,
+        363
+      ],
+      "observed_native_extra": 5000,
+      "ratio": 6.192837465564739,
+      "seed": 594116193
+    },
+    {
+      "case": "dev-chain-braid-02",
+      "cycle_adopted": true,
+      "cycle_median_us": 2178,
+      "cycle_raw_us": [
+        2404,
+        2135,
+        2178
+      ],
+      "native_median_us": 77,
+      "native_raw_us": [
+        77,
+        100,
+        73
+      ],
+      "observed_native_extra": 1000,
+      "ratio": 28.285714285714285,
+      "seed": 851675505918163
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "cycle_adopted": true,
+      "cycle_median_us": 12986,
+      "cycle_raw_us": [
+        12986,
+        11781,
+        14692
+      ],
+      "native_median_us": 34,
+      "native_raw_us": [
+        34,
+        34,
+        33
+      ],
+      "observed_native_extra": 1000,
+      "ratio": 381.94117647058823,
+      "seed": 594116193
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "cycle_adopted": true,
+      "cycle_median_us": 18394,
+      "cycle_raw_us": [
+        18476,
+        11374,
+        18394
+      ],
+      "native_median_us": 219,
+      "native_raw_us": [
+        219,
+        200,
+        224
+      ],
+      "observed_native_extra": 5000,
+      "ratio": 83.99086757990868,
+      "seed": 851675505918163
+    },
+    {
+      "case": "dev-directed-affinity-02",
+      "cycle_adopted": false,
+      "cycle_median_us": 9268,
+      "cycle_raw_us": [
+        9256,
+        9268,
+        9652
+      ],
+      "native_median_us": null,
+      "native_raw_us": [],
+      "observed_native_extra": null,
+      "ratio": null,
+      "seed": 594116193
+    },
+    {
+      "case": "dev-directed-affinity-02",
+      "cycle_adopted": true,
+      "cycle_median_us": 9125,
+      "cycle_raw_us": [
+        10295,
+        9102,
+        9125
+      ],
+      "native_median_us": 59,
+      "native_raw_us": [
+        41,
+        93,
+        59
+      ],
+      "observed_native_extra": 1000,
+      "ratio": 154.66101694915255,
+      "seed": 851675505918163
+    },
+    {
+      "case": "dev-fee-front-01",
+      "cycle_adopted": true,
+      "cycle_median_us": 558282,
+      "cycle_raw_us": [
+        635058,
+        558282,
+        474935
+      ],
+      "native_median_us": 53,
+      "native_raw_us": [
+        34,
+        53,
+        56
+      ],
+      "observed_native_extra": 1000,
+      "ratio": 10533.622641509433,
+      "seed": 594116193
+    },
+    {
+      "case": "dev-fee-front-01",
+      "cycle_adopted": true,
+      "cycle_median_us": 590875,
+      "cycle_raw_us": [
+        730238,
+        590875,
+        534063
+      ],
+      "native_median_us": 1904,
+      "native_raw_us": [
+        1904,
+        1760,
+        3531
+      ],
+      "observed_native_extra": 50000,
+      "ratio": 310.33350840336135,
+      "seed": 851675505918163
+    },
+    {
+      "case": "dev-fee-front-02",
+      "cycle_adopted": true,
+      "cycle_median_us": 372071,
+      "cycle_raw_us": [
+        399317,
+        368589,
+        372071
+      ],
+      "native_median_us": 175,
+      "native_raw_us": [
+        175,
+        148,
+        181
+      ],
+      "observed_native_extra": 5000,
+      "ratio": 2126.12,
+      "seed": 594116193
+    },
+    {
+      "case": "dev-fee-front-02",
+      "cycle_adopted": true,
+      "cycle_median_us": 514895,
+      "cycle_raw_us": [
+        368688,
+        522043,
+        514895
+      ],
+      "native_median_us": 67,
+      "native_raw_us": [
+        366,
+        64,
+        67
+      ],
+      "observed_native_extra": 1000,
+      "ratio": 7685.0,
+      "seed": 851675505918163
+    },
+    {
+      "case": "dev-risk-coupled-01",
+      "cycle_adopted": false,
+      "cycle_median_us": 4668,
+      "cycle_raw_us": [
+        4340,
+        4668,
+        4737
+      ],
+      "native_median_us": null,
+      "native_raw_us": [],
+      "observed_native_extra": null,
+      "ratio": null,
+      "seed": 594116193
+    },
+    {
+      "case": "dev-risk-coupled-01",
+      "cycle_adopted": true,
+      "cycle_median_us": 6595,
+      "cycle_raw_us": [
+        4845,
+        6595,
+        6615
+      ],
+      "native_median_us": 243,
+      "native_raw_us": [
+        305,
+        237,
+        243
+      ],
+      "observed_native_extra": 5000,
+      "ratio": 27.13991769547325,
+      "seed": 851675505918163
+    },
+    {
+      "case": "dev-risk-coupled-02",
+      "cycle_adopted": true,
+      "cycle_median_us": 3600,
+      "cycle_raw_us": [
+        5571,
+        3485,
+        3600
+      ],
+      "native_median_us": 568,
+      "native_raw_us": [
+        568,
+        379,
+        1280
+      ],
+      "observed_native_extra": 5000,
+      "ratio": 6.338028169014085,
+      "seed": 594116193
+    },
+    {
+      "case": "dev-risk-coupled-02",
+      "cycle_adopted": true,
+      "cycle_median_us": 3907,
+      "cycle_raw_us": [
+        6143,
+        3667,
+        3907
+      ],
+      "native_median_us": 259,
+      "native_raw_us": [
+        367,
+        259,
+        251
+      ],
+      "observed_native_extra": 5000,
+      "ratio": 15.084942084942085,
+      "seed": 851675505918163
+    },
+    {
+      "case": "dev-wide-mesh-01",
+      "cycle_adopted": false,
+      "cycle_median_us": 14045,
+      "cycle_raw_us": [
+        14045,
+        19831,
+        13332
+      ],
+      "native_median_us": null,
+      "native_raw_us": [],
+      "observed_native_extra": null,
+      "ratio": null,
+      "seed": 594116193
+    },
+    {
+      "case": "dev-wide-mesh-01",
+      "cycle_adopted": false,
+      "cycle_median_us": 13489,
+      "cycle_raw_us": [
+        13489,
+        14047,
+        12876
+      ],
+      "native_median_us": null,
+      "native_raw_us": [],
+      "observed_native_extra": null,
+      "ratio": null,
+      "seed": 851675505918163
+    },
+    {
+      "case": "dev-wide-mesh-02",
+      "cycle_adopted": true,
+      "cycle_median_us": 8934,
+      "cycle_raw_us": [
+        8902,
+        8934,
+        10260
+      ],
+      "native_median_us": 30,
+      "native_raw_us": [
+        30,
+        47,
+        30
+      ],
+      "observed_native_extra": 1000,
+      "ratio": 297.8,
+      "seed": 594116193
+    },
+    {
+      "case": "dev-wide-mesh-02",
+      "cycle_adopted": true,
+      "cycle_median_us": 8573,
+      "cycle_raw_us": [
+        8307,
+        8573,
+        8760
+      ],
+      "native_median_us": 907,
+      "native_raw_us": [
+        917,
+        884,
+        907
+      ],
+      "observed_native_extra": 25000,
+      "ratio": 9.452039691289967,
+      "seed": 851675505918163
+    },
+    {
+      "case": "dev-window-pins-01",
+      "cycle_adopted": false,
+      "cycle_median_us": 2920,
+      "cycle_raw_us": [
+        3934,
+        2920,
+        2915
+      ],
+      "native_median_us": null,
+      "native_raw_us": [],
+      "observed_native_extra": null,
+      "ratio": null,
+      "seed": 594116193
+    },
+    {
+      "case": "dev-window-pins-01",
+      "cycle_adopted": true,
+      "cycle_median_us": 3385,
+      "cycle_raw_us": [
+        5391,
+        3385,
+        3242
+      ],
+      "native_median_us": 392,
+      "native_raw_us": [
+        409,
+        296,
+        392
+      ],
+      "observed_native_extra": 5000,
+      "ratio": 8.635204081632653,
+      "seed": 851675505918163
+    },
+    {
+      "case": "dev-window-pins-02",
+      "cycle_adopted": true,
+      "cycle_median_us": 4155,
+      "cycle_raw_us": [
+        2476,
+        4174,
+        4155
+      ],
+      "native_median_us": 61,
+      "native_raw_us": [
+        61,
+        81,
+        61
+      ],
+      "observed_native_extra": 1000,
+      "ratio": 68.11475409836065,
+      "seed": 594116193
+    },
+    {
+      "case": "dev-window-pins-02",
+      "cycle_adopted": true,
+      "cycle_median_us": 2652,
+      "cycle_raw_us": [
+        2652,
+        3005,
+        2634
+      ],
+      "native_median_us": 1899,
+      "native_raw_us": [
+        1791,
+        3023,
+        1899
+      ],
+      "observed_native_extra": 25000,
+      "ratio": 1.39652448657188,
+      "seed": 851675505918163
+    }
+  ]
+}

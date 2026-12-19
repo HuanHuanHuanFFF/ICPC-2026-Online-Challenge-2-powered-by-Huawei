@@ -1,0 +1,16 @@
+{
+ "graph": "dev-wide-mesh-02",
+ "input": "1d62e3364ec0007712baff875e6bf8bce8cade28092c9fadf2fc199b5c40fd1a",
+ "parent_sha": "6c97cec64871641b37eaa815ca1a6cd4b60785a94ef2c925318ee4c431168e96",
+ "source_sha": "a15b0ae1b4e71d6434340f63413ffc3693b6f316321edf1daad0a281583616ae",
+ "binary_sha": "eae7d1b0f4324635134dfa4f499abf2ad30b89708bd33922814e1e15e4727dc2",
+ "rows": 5328,
+ "geometric_cut_available": 2532,
+ "native_windows": 1612,
+ "affordable_real_scores": 1612,
+ "distinct_legal_scored_orders": 470,
+ "wins": 0,
+ "best": null,
+ "cpu": 0.6290599999999993,
+ "wall": 0.8954146529977152
+}
