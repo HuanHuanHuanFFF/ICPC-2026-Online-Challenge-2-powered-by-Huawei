@@ -1,0 +1,20 @@
+{
+  "id": 402815475,
+  "name": "CreditLatch",
+  "sha256": "05879cccd0380f4fcaab56243970c0c3659a1a49773896ad6580bdb0ecb026a0",
+  "source": "solvers/search-dynamics/packet-escrow/short-ticket/CreditLatch.cpp",
+  "raw_bytes": 64763,
+  "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+  "state": "queue",
+  "authorizedMessage": "Sentinel_cab2e35349f48191bbb96b9f839b4e77",
+  "resultForwarded": true,
+  "result": {
+    "id": 402815475,
+    "creationTimeSeconds": 1797684739,
+    "verdict": "PARTIAL",
+    "points": 911.791,
+    "passedTestCount": 25,
+    "timeConsumedMillis": 4531,
+    "memoryConsumedBytes": 56016896
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": 402814527,
+  "name": "PortLoanGale",
+  "sha256": "93423262e5537c25642d349c8f2b8730dc6b9312fcf1ecec451b5dad18a07c0e",
+  "source": "evidence/controlled-reconnection/separator-splice/port-loan-engine/PortLoanGale.cpp",
+  "raw_bytes": 65032,
+  "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+  "state": "queue",
+  "authorizedMessage": "Sentinel_cab2e35349f48191bbb96b9f839b4e77",
+  "resultForwarded": true,
+  "result": {
+    "id": 402814527,
+    "creationTimeSeconds": 1797684205,
+    "verdict": "PARTIAL",
+    "points": 911.603,
+    "passedTestCount": 25,
+    "timeConsumedMillis": 4515,
+    "memoryConsumedBytes": 57602048,
+    "programmingLanguage": "C++23 (GCC 14-64, msys2)"
+  }
+}
