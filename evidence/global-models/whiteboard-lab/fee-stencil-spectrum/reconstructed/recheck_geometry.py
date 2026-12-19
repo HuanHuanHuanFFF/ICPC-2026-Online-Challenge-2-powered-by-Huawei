@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Independent post-reset recheck of the native two-shift-calendar theorem. Python standard library; no network, hidden inputs, or contestant code."""
-import argparse,hashlib,itertools,json,math,random,sys
+import argparse,gzip,hashlib,itertools,json,math,random,sys
 from fractions import Fraction as F
 from pathlib import Path
 from collections import Counter
@@ -90,8 +90,17 @@ def fib_bounds():
  assert 1617**2-1617*1000-1000**2<0
  p=F(29,254);t=F(167,75);assert (1-p)*t+p*9==3 and(1-p)*(t-3)**2+p*36==F(116,25)
  return True
-def measured_finite(old):
- # Genuine exact identity for symmetric words. All-unequal volume is a pre-reset receipt here, never pretended independently reproduced.
+def verified_raw_census():
+ path=W/'signed-census-n500.csv.gz';compressed=path.read_bytes();raw=gzip.decompress(compressed);dig=hashlib.sha256(compressed).hexdigest()
+ assert dig=='ebca16299284edaf3240018da38b3b7c5a0ec58dcc1150616152d04c8d8f395c'
+ rows=[tuple(map(int,r.split(b',')))for r in raw.splitlines()[1:]]
+ n=500;assert [(i,j)for i,j,x in rows]==[(i,j)for i in range(1,n)for j in range(i,n)]
+ assert min(x for i,j,x in rows)>=1
+ S=1+sum(x-1 for i,j,x in rows if i==j);U=sum(2*(x-1)for i,j,x in rows if i!=j)
+ return dict(rows=len(rows),sha256=dig,symmetric_including_identity=str(S),asymmetric_nonidentity=str(U),union=str(S+U))
+def measured_finite(old,tab):
+ # Only read the already restored byte-identical compressed archive; this never starts a new census.
+
  n=500;A=[1,1];K=[0,0]
  for i in range(2,n+1):A.append(A[-1]+A[-2]);K.append(K[-1]+K[-2]+A[i-2])
  sumN=1;sumM=sumD=sumI=0
@@ -101,15 +110,16 @@ def measured_finite(old):
    if i>=d:s-=pe[i-d]
    C+=p*s;s+=p
   crossing=C*N;assert F(crossing).denominator==1;sumN+=N-1;sumM+=2*swaps;sumD+=2*d*swaps;sumI+=(2*d-1)*swaps-2*int(crossing)
- uneq=int(old['all_unequal_nonidentity']);V=sumN+uneq;assert V==int(old['all_distinct_words']);out={}
+ uneq=int(tab['asymmetric_nonidentity']);V=sumN+uneq;assert (str(sumN),str(uneq),str(V))==(tab['symmetric_including_identity'],old['all_unequal_nonidentity'],old['all_distinct_words']);out={}
  for lab,S,maximum in [('mover_fraction',sumM,n),('mean_abs_shift',sumD,n*(n-1)),('inversions_per_task',sumI,n*(n-1)//2)]:
   L=F(S,n*V);width=F(uneq*maximum,n*V);out[lab]=[float(L),float(width)]
- return dict(symmetric_distinct_including_identity=str(sumN),final_intervals_use_old_unequal_volume=out)
+ return dict(symmetric_distinct_including_identity=str(sumN),intervals_from_restored_integer_census=out)
 def run(big_tiny=False):
  prev=json.loads((W/'pre-reset-receipts.json').read_text())['completed']['signed_census'];counts=[literal(n)for n in range(2,10 if big_tiny else 9)];ref=[2,6,15,33,64,119,207,345];assert counts==ref[:len(counts)]
  native=geom(500,7,9);assert native==425594550189497561796178606103316110190298531701695116859809392165344
  fib=geom(500,1,1);assert fib==int(prev['largest'])
- return {'post_reset_independent_verifier':True,'tiny_family':counts,'tiny_n_max':len(counts)+1,'integer_spectral_comparisons':fib_bounds(),'physical_weighted_checks':micro_native(),'500_open_7_9':str(native),'500_open_1_1':str(fib),'symmetric_finite':measured_finite(prev)}
+ tab=verified_raw_census()
+ return {'post_reset_independent_verifier':True,'verified_present_census':tab,'tiny_family':counts,'tiny_n_max':len(counts)+1,'integer_spectral_comparisons':fib_bounds(),'physical_weighted_checks':micro_native(),'500_open_7_9':str(native),'500_open_1_1':str(fib),'symmetric_finite':measured_finite(prev,tab)}
 if __name__=='__main__':
  ap=argparse.ArgumentParser();ap.add_argument('--n9',action='store_true');ap.add_argument('--save',action='store_true');o=run(ap.parse_args().n9);s=json.dumps(o,indent=2)+'\n';print(s,end='')
  if '--save'in sys.argv:(W/'rechecked-geometry.json').write_text(s)

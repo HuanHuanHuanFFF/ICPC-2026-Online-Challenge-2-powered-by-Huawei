@@ -1,0 +1,12 @@
+{
+  "native_graphs": 240,
+  "arbitrary_matchings_all_masks_physical_words": 3224,
+  "applied_swaps": 7200,
+  "two_chord_shape_counts": {
+    "disjoint": 361,
+    "nested": 299,
+    "crossing": 305
+  },
+  "nonzero_crossing_coefficients": 303,
+  "all_three_methods_identical": true
+}

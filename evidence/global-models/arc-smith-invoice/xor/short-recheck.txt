@@ -1,0 +1,10 @@
+sharp remaining block order 150005 300011/2 150007 150007 200003
+strict OR→XOR 3 4 [(7, 7), (9, 3), (14, 9)] [(1, 0), (0, 2)] [1, 0, 2] 175 819/4 252 256 256
+conditional true B no-good {'B': 255, 'ordinary_valid_count': 4, 'structure_fixed_arcs': 1, 'min_true_with_fixed_arcs': 256, 'native_witness_under_B': (0, 1, 2)}
+same_units 5 46 [(4, 13), (9, 2), (17, 6), (23, 4), (26, 5)] [(4, 2), (0, 1), (1, 3)] [4, 2, 0, 1, 3] 549 647 647 651 721
+not_only_fixed 5 46 [(4, 13), (9, 2), (17, 6), (23, 4), (26, 5)] [(4, 2), (0, 1), (1, 3)] [4, 2, 0, 1, 3] 549 647 647 651 721
+{"small_cases": 140, "literal_words": 30450, "greater_than_optimal_port": 25, "greater_than_OR_with_same_units": 8, "lower_still_strict_below_true": 6}
+{"n": 500, "rooms": 100, "rescale": 200000, "E_selected": 300, "C_F": 2355108500000, "B": 2357128500000, "optimal_port": 2357068500000, "same_units_OR": 2357068500000, "xor": 2357148500000, "conditional_true_min": 2358548500000, "conditional_geometric_count": "1267650600228229401496703205376", "xor_margin": 20000000, "actual_site_LP_port_margin": 60000000, "tested_true_under_B": {"geometric": true, "valid": true, "C": 2355108500000, "H": 50000000, "R": 0, "points": 18.428170157654563}, "cheapest_fixed_arc_true": {"geometric": true, "valid": false, "C": 2358548500000, "H": 50000000, "R": 0, "points": 0}, "input_sha": "9bbfa02a6e7bba4ad27defc621b601aa4d6af0da70284bcec2cfce236cf77453"}
+2357128500000 [('port', None, 9800), ('identical_units_OR', None, 9800), ('xor', 291, 10200), ('true', 150, 17200)]
+xor [('just_below', 290, 10090), ('at_threshold', 291, 10101)]
+true [('just_below', 149, 10079), ('at_threshold', 150, 10150)]

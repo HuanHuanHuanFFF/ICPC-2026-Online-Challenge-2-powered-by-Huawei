@@ -1,0 +1,27 @@
+{
+  "n": 500,
+  "sources": 31,
+  "physical_span": 481,
+  "two_options_exact": [
+    0,
+    30,
+    -32
+  ],
+  "date_feasible_complete_in_target_chart": 2,
+  "native_root": [
+    22417644,
+    54838,
+    99.88706515603143
+  ],
+  "native_target": [
+    22420068,
+    54900,
+    99.99999775799321
+  ],
+  "native_score_gain": 0.11293260196178778,
+  "published_old_gain": 0.11293260196178778,
+  "input_uncompressed_sha_now": "55c82805ead432f2018cb2ce42968e93ca7f54456c1901f640f227001d5b2c0c",
+  "target_word_sha_now": "ad721e4632b5174b450a8b160ff8a0d1471c82551cb7f49fb728b6955ff56eed",
+  "old_raw_sha_known": false,
+  "scope": "Rebuilt witness. Only identity and one 31-cycle survive dates for this chart (every option lies on that unique cycle). Not a rerun of old four-ratio-panel counts."
+}

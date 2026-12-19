@@ -1,0 +1,26 @@
+{
+  "input_sha": "402aa17c0505e67c79245571f6bf572faae9c4fe602d37a21c4a5d9599dfaced",
+  "arcs": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      2
+    ]
+  ],
+  "proof": {
+    "B": 255,
+    "ordinary_valid_count": 4,
+    "structure_fixed_arcs": 1,
+    "min_true_with_fixed_arcs": 256,
+    "native_witness_under_B": [
+      0,
+      1,
+      2
+    ]
+  },
+  "xor": 256,
+  "optimal_port": 252
+}\n

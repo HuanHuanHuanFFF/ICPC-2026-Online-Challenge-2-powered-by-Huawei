@@ -1,0 +1,7 @@
+'CfRecovered.Moving.actual_equals_potential_plus_rule_debts' depends on axioms: [propext, Quot.sound]
+'CfRecovered.Moving.debt_nonnegative' depends on axioms: [propext, Quot.sound]
+'CfRecovered.Moving.component_debt_le_total' depends on axioms: [propext, Quot.sound]
+'CfRecovered.Moving.cannot_afford_large_component_debt' depends on axioms: [propext, Quot.sound]
+'CfRecovered.Moving.same_future_keeps_real_budget_and_score_pareto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

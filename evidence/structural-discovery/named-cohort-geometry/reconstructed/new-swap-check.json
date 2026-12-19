@@ -1,0 +1,48 @@
+{
+  "scope": "new small all-order checks plus designed n=500 proof fixture",
+  "micro": {
+    "models": 112,
+    "original_full_orders": 165312,
+    "new_pair_geometry_certificates": 655,
+    "new_nonincrease_fee": 599,
+    "fee_safe_pairs_not_componentwise_Pareto": 44,
+    "new_score_safe_pairs": 584,
+    "actual_inverted_native_score_swaps": 641109,
+    "score_safe_swaps_that_lost_positive_raw_synergy": 174644,
+    "all_start_exact_min_fee_unchanged": 485,
+    "affordable_start_max_nonlinear_score_values_unchanged": 445
+  },
+  "special": {
+    "n": 500,
+    "complete_external_order_fixed_by_new_certificates": 497,
+    "fully_free_geometry_words_before_quotient": "499! for one fixed ordered adjacent pair (all originals unconstrained)",
+    "all_physical_starts_independently_scored": 499,
+    "min_lexicographic_certificate_margin": 12502500000000000000,
+    "hard_B": 25000000000000,
+    "raw_cost_range_after_proved_sort": [
+      20708517475000,
+      20771016475000
+    ],
+    "distinct_final_synergy_risk_categories": 3,
+    "globally_optimal_conditional_start_0based": [
+      249
+    ],
+    "global_attaining_raw_C_Gm_Rm": [
+      20708517475000,
+      2495000,
+      1000
+    ],
+    "actual_swap_old": [
+      20765640475000,
+      2495001,
+      1000
+    ],
+    "actual_swap_new": [
+      20765637475000,
+      2495000,
+      1000
+    ],
+    "compare_method": "integer Taylor enclosures for log ratios, not floating optimizers",
+    "scope": "Synthetic explicit fixture; general eligibility requires the strict original data certificate. Objective-safe edges on the two owned field probes were zero."
+  }
+}

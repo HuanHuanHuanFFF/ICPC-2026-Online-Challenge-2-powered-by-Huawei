@@ -1,0 +1,18 @@
+{
+  "universal_type_pattern": {
+    "all_set_partitions": 1155,
+    "brutally_compared_noncrossing_coarsenings": 11147,
+    "noncrossing": 625,
+    "ordinal_rectangle_decisions": 33718,
+    "one_cross_arrow_physical_obstruction_embeddings": 745,
+    "three_parent_common_signatures": 210
+  },
+  "deliberate_cross_type_DAG": {
+    "models": 300,
+    "raw_native_permutations_in_mark_and_type_order": 75600,
+    "positive_input_native_clocks": 5411,
+    "models_that_required_a_branch": 282,
+    "positive_leaf_components": 666,
+    "largest_branch_count": 4
+  }
+}

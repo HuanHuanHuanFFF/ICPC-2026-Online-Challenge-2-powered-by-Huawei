@@ -1,0 +1,40 @@
+{
+  "scope": "new small original-permutation confirmation; no archived roots or hidden inputs",
+  "models": 220,
+  "feasible_models": 202,
+  "full_native_permutations_examined": 260040,
+  "nonoverlapping_start_vectors_decided_on_feasible_models": 1607,
+  "true_multiword_start_vectors": 500,
+  "full_labelled_witnesses_rechecked": 500,
+  "coordinate_meet_join_results": 1566,
+  "incomparable_true_pairs": 89,
+  "noncartesian_models": 44,
+  "nonconvex_single_projection_models": 2,
+  "models_with_task_forced_between_named_blocks": 15,
+  "arbitrary_separable_integer_rewards_vs_all_permutations": 606,
+  "original_pair_fee_homogeneous_exterior_vs_all_permutations": 202,
+  "hard_B9_counterexample_starts": [
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      3
+    ]
+  ],
+  "actual_costs": [
+    9,
+    9,
+    8,
+    10
+  ]
+}

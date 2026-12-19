@@ -1,0 +1,104 @@
+{
+  "n": 3,
+  "trial": 4,
+  "input_sha": "08ee4c185ec48b80986979dd0498b82207c440997e324c38ff186750b529f3be",
+  "original_incidence_zero_based": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      2
+    ]
+  ],
+  "legal_word_zero_based": [
+    1,
+    0,
+    2
+  ],
+  "old_summary": {
+    "C_S": 175,
+    "C_F": 175,
+    "uniform_port": "819/4",
+    "optimal_port": 252,
+    "xor": 256,
+    "block_smith": 256,
+    "block_best_word": [
+      1,
+      0,
+      2
+    ],
+    "supported_oredges": [
+      [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    ],
+    "all_xoredges": [
+      [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    ],
+    "cover": [
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "components": [
+      {
+        "color0": [
+          [
+            1,
+            2
+          ]
+        ],
+        "color1": [
+          [
+            2,
+            0
+          ]
+        ],
+        "w0": 39,
+        "w1": 35,
+        "must0": true,
+        "must1": false,
+        "paid": 39
+      }
+    ]
+  },
+  "fixed_pair_readout": [
+    [
+      [
+        1,
+        0
+      ],
+      1
+    ],
+    [
+      [
+        2,
+        0
+      ],
+      0
+    ]
+  ]
+}

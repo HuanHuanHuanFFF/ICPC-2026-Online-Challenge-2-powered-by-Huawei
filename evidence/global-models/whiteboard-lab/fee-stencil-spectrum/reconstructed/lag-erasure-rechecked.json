@@ -1,0 +1,59 @@
+{
+  "post_reset": true,
+  "small_literal": {
+    "n_max": 7,
+    "physical_permutations_distinct_across_sizes": 5910,
+    "nonidentity_words_times_consecutive_chart": 50192,
+    "single_lag_charts": 20,
+    "k_consecutive_charts": 22,
+    "genuine_two_loss_aliases": 18
+  },
+  "small_equal_mean": {
+    "h": 2,
+    "n": 4,
+    "root_level_bags": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "all_payments": {
+      "aligned": [
+        10,
+        8
+      ],
+      "crossed": [
+        9,
+        9
+      ]
+    },
+    "mean": 9,
+    "affordable_at_8": [
+      1,
+      0
+    ],
+    "affordable_at_9": [
+      1,
+      2
+    ]
+  },
+  "large_exact_constructed": {
+    "n": 500,
+    "lag": [
+      166,
+      167
+    ],
+    "shared": 665,
+    "total": 667,
+    "root_C": 249505040001,
+    "shift_C": 5040001,
+    "budget": 249505040001,
+    "saving": 249500000000,
+    "native_score_gain": 63.21003590358147,
+    "settings": "L0=1; q=1; Qi=100 and adjacent S=100, R=0; all windows free, no DAG. Each score is 100*exp(-C/B)."
+  }
+}

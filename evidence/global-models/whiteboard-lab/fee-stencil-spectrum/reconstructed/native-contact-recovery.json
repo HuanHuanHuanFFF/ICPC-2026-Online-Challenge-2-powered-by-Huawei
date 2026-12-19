@@ -9,7 +9,12 @@
   "word_sha_identical": true,
   "n": 500,
   "dags": 0,
-  "directly_enumerated_valid_complete_words": 3,
+  "fixed_displacement_chart": [
+    -16,
+    0,
+    15
+  ],
+  "directly_enumerated_valid_complete_words_in_chart": 3,
   "distinct_moved": 31,
   "moved_span": 46,
   "adjacent_shared_bonds": 16,

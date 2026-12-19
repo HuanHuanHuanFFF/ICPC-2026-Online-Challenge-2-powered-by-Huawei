@@ -1,0 +1,85 @@
+{
+  "status": "new, complete whole-native mathematical example; no contest benchmark",
+  "m": 249,
+  "n": 500,
+  "DAG_edges": 0,
+  "B": 94752253,
+  "Q_each": 10,
+  "L0": 1,
+  "q_each": 1,
+  "risk": 0,
+  "root_plus3_chart": {
+    "total": "904625697166532776746648320380374280103671755200316906558262375061821325312",
+    "affordable": "2",
+    "proper_nonneutral_nonempty_schedules_all_over_budget": true,
+    "moving_names_in_only_other_word": 498,
+    "C_root_eq_C_full": 94752253
+  },
+  "entire_true_windows": {
+    "total": "409173825987017733751648712103449894027080255755383098685411421012016724550584319360408761540738019643860835515945008876152157068235674131666065948672",
+    "over_budget": "21076181961186546364530036331675021659808072655743200761521445870137461087088961874491259404081322977882487620543227920",
+    "affordable": "409173825987017733751648712103428817845119069209018568649079745990356916477928576159647240094867882182773746554070517616748075745257791644045522720752",
+    "fraction_over_budget": 5.150911574157056e-32,
+    "fee_relative_min": -1990,
+    "fee_relative_max": 496,
+    "mean_fee_minus_B": "-868",
+    "cheap_adjacent_subcube_words": "452312848583266388373324160190187140051835877600158453279131187530910662656",
+    "all_feasible_connected_via_single_window_legal_swaps": true
+  },
+  "whole_instance_unique_optimum": {
+    "word": "all prescribed +3 swaps, interior-order bits all zero",
+    "Hopt": 54900,
+    "every_other_H_at_most": 54800,
+    "max_possible_fee_saving_simple_bound": 3968,
+    "strict_integer_certificate": "217843200 < 9475225300",
+    "root_score": 3.3504502838929175,
+    "optimal_score": 36.787944117144235,
+    "native_gain": 33.43749383325132
+  },
+  "independent_tests": {
+    "small_complete_physical_words_and_affordable": {
+      "2": [
+        8,
+        6
+      ],
+      "3": [
+        32,
+        26
+      ],
+      "4": [
+        128,
+        111
+      ],
+      "5": [
+        512,
+        466
+      ],
+      "6": [
+        2048,
+        1927
+      ],
+      "7": [
+        8192,
+        7868
+      ]
+    },
+    "total_small_plus3_words_checked": 8188,
+    "large_physical_formula_tests": 657
+  },
+  "input_raw_sha256": "b308c50a95d75f97bad29763796340ac9e879b25099dff12db5e51bc5f92e94c",
+  "optimum_full_word_sha256": "797385ac08304a721df9a7b26ad2c0137391c98688e5fa5471b3eeaeae905686",
+  "independent_native_rescores": [
+    {
+      "C": 94752253,
+      "H_milli": 5000000,
+      "R_milli": 0,
+      "points": 3.350450283892917
+    },
+    {
+      "C": 94752253,
+      "H_milli": 54900000,
+      "R_milli": 0,
+      "points": 36.787944117144235
+    }
+  ]
+}

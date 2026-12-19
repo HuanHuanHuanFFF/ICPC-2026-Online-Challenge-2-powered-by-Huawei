@@ -1,0 +1,65 @@
+{
+  "method": "exact native pair-cost covariance over uniform physical permutations; no constraints or score improvement inferred",
+  "min_r_n500_M10000": "18408243167/35038250000",
+  "singlelag_bounds": {
+    "1": [
+      "499/41750",
+      "499/41750",
+      [
+        0.011952095808383233,
+        0.011952095808383233
+      ]
+    ],
+    "166": [
+      "55444/62375",
+      "65594928/71905089125",
+      [
+        0.4674298020086183,
+        0.8888817635270541
+      ]
+    ],
+    "167": [
+      "110889/124750",
+      "110889/124874750",
+      [
+        0.46742250787118345,
+        0.8888897795591182
+      ]
+    ]
+  },
+  "minimax_single_h": 166,
+  "worst_case_fraction_at_minimax": "471062383921619837/1007771395613612500",
+  "wrapped_167_fraction_of_circulation_only": "83/62375",
+  "tiny_literal_oracle": [
+    {
+      "n": 5,
+      "permutations": 120,
+      "lags": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "explained_fractions": [
+        "4/5",
+        "75951/86020",
+        "41413/46920",
+        "12349/15640"
+      ]
+    },
+    {
+      "n": 6,
+      "permutations": 720,
+      "lags": [
+        1,
+        2,
+        3
+      ],
+      "explained_fractions": [
+        "5/7",
+        "32/35",
+        "27/35"
+      ]
+    }
+  ]
+}

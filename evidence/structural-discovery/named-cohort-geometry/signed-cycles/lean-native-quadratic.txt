@@ -1,0 +1,4 @@
+'CfRecovered.Gadgets.edge_exact' depends on axioms: [propext, Quot.sound]
+'CfRecovered.Gadgets.cal_exact' depends on axioms: [propext, Quot.sound]
+'CfRecovered.Gadgets.block_delta' depends on axioms: [propext, Quot.sound]
+'CfRecovered.Gadgets.all_signed_pair_values_native_invoice' depends on axioms: [propext, Quot.sound]

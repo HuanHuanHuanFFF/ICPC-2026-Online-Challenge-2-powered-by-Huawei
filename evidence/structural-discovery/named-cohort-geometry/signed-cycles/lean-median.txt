@@ -1,0 +1,2 @@
+'PhysicalMedian.all_binary_clauses_majority' depends on axioms: [propext]
+'PhysicalMedian.threshold_of_median' depends on axioms: [propext, Quot.sound]

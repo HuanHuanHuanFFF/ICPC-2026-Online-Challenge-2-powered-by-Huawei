@@ -1,0 +1,3 @@
+'NativePivot.strict_original_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativePivot.genuine_three_point_measures' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativePivot.same_native_fee_risk_strict_native_quality' depends on axioms: [propext, Classical.choice, Quot.sound]

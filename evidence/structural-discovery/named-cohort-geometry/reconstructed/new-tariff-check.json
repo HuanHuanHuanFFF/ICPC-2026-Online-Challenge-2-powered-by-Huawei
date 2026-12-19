@@ -1,0 +1,80 @@
+{
+  "scope": "new bounded exact self-generated evidence only",
+  "universal_small": {
+    "tariff_words": 1089,
+    "circular": 519,
+    "noncircular": 570,
+    "incomparable_lattice_checks": 29592,
+    "noncircular_with_two_identity_violation": 570
+  },
+  "finite_original": {
+    "models": 165,
+    "native_permutations": 242088,
+    "ratio_settings_noncircular_correctly_skipped": 85,
+    "geometry_cuts_and_true_minimum_inequalities": 1480,
+    "per_coordinate_independent_scaled_computations": 7910,
+    "role_tightened_instances_stronger": 256,
+    "ratio_cut_instances_stronger_than_unsigned_zero_identity_gate": 20,
+    "ratio_bound_equal_true_minimum": 404,
+    "proved_exact_common_ray_free_exteriors": 47
+  },
+  "n500_without_identity_multiplier": {
+    "min_scaled": 3063427352126,
+    "denominator": 1,
+    "lower_ceil": 3063427352126,
+    "starts": [
+      170,
+      302
+    ],
+    "finite_cut_arcs": 1240,
+    "budget_checked_edf_cost": 3063428911970,
+    "sorted_identity_witness_cost": 3063427352126,
+    "certified_exact": true
+  },
+  "n5_counterexample": {
+    "n": 5,
+    "native_O": [
+      2,
+      0,
+      2,
+      2,
+      1
+    ],
+    "native_p": [
+      1,
+      1,
+      1,
+      2,
+      1
+    ],
+    "X": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        2
+      ]
+    ],
+    "true_original_min_costs": [
+      29,
+      29,
+      31,
+      28
+    ],
+    "actual_supermodular_violation": 1
+  }
+}

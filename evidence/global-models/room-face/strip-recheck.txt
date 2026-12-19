@@ -1,0 +1,42 @@
+{
+  "n": 500,
+  "rooms": 250,
+  "input_sha": "998497e43adb275a728254d064b4f1e42611bdd58fb97393dfffdfdc28f8c238",
+  "native_mode_count": "1809251394333065553493296640760748560207343510400633813116524750123642650624",
+  "cost_delta": 1,
+  "B": 100062625,
+  "dual_nu": "100062251/37423421750",
+  "holes": "any nonhomogeneous word loses at least one cross-room seam",
+  "support_edges": 502,
+  "support_vertices": 502,
+  "undirected_cycle_rank": 1,
+  "all_B": {
+    "geometric": true,
+    "valid": true,
+    "C": 100062500,
+    "H": 24900000,
+    "R": 0,
+    "points": 18.3571333231612
+  },
+  "all_A_geometric_only": {
+    "geometric": true,
+    "valid": false,
+    "C": 100062750,
+    "H": 49900000,
+    "R": 0,
+    "points": 0
+  },
+  "continuous_H": 37400000,
+  "continuous_upper": 27.57252725413215,
+  "whole_best": {
+    "geometric": true,
+    "valid": true,
+    "C": 100062625,
+    "H": 37300000,
+    "R": 0,
+    "points": 27.498803919228052
+  },
+  "whole_best_k": 125,
+  "support_loss_to_native_opt": 9.141670596066852,
+  "integrality_gap": 0.07372333490409844
+}

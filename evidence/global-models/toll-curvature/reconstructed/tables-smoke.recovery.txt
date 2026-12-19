@@ -1,0 +1,5 @@
+Native table equivalence only (not a timing run). Columns: physical supported non-dummy arcs, largest orig-quart-unit quote, witness fingerprint.
+native-port-misorder.recreated.in  12 779 3668024798687219530
+native-full-pivot-fraction.recreated.in  20 0 16866643679046646992
+native-zipper500.recreated.in.gz  125496 125000000000 7619738028698079200
+native-turn50.recreated.in.gz  125498 375 3897261556072067154

@@ -1,0 +1,5 @@
+'CfRecovered.Ordered.allCuts_meet_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CfRecovered.Ordered.cut_iff_threshold_implications' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CfRecovered.Ordered.symmetric_fee_perm' depends on axioms: [propext, Quot.sound]
+'CfRecovered.Ordered.two_block_invoice' depends on axioms: [propext, Quot.sound]
+'CfRecovered.Ordered.opposing_blocks_gap_lower' depends on axioms: [propext, Quot.sound]

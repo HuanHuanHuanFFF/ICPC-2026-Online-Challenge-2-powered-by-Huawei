@@ -1,0 +1,58 @@
+{
+  "scope": "new original-geometry validation only",
+  "micro": {
+    "models": 216,
+    "raw_complete_permutations": 318816,
+    "feasible_models": 180,
+    "all_external_rank_vectors_checked": 965,
+    "genuine_legal_clock_witnesses_and_per_clock_fee_minima": 400,
+    "full_event_global_homogeneous_fee_minima": 180,
+    "unrestricted_inner_calendar_vs_every_topological_order": 184,
+    "groups_whose_internal_optimum_varies_by_start": 49
+  },
+  "examples": {
+    "unrestricted_local_starts": [
+      0,
+      1,
+      2
+    ],
+    "two_orientations_only_starts": [
+      0,
+      2
+    ],
+    "outside_path_leaves_and_reenters_group_detected": true
+  },
+  "n500": {
+    "n": 500,
+    "groups": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "free_exteriors": 468,
+    "original_cross_DAG_edges": 8,
+    "nominal_internal_words_product": 110075314176,
+    "independent_internal_choices_per_joint_clock": 1679616,
+    "candidate_local_start_vectors": 65536,
+    "native_joint_clocks": 1296,
+    "min_cost_by_one_closure": 2840282,
+    "independent_direct_all_clock_min": 2840282,
+    "attaining_physical_starts": [
+      39,
+      44,
+      99,
+      104,
+      169,
+      174,
+      249,
+      254
+    ],
+    "raw_permutation_revalidated": true,
+    "scope": "synthetic structured proof, no ordinary or online gain claim"
+  }
+}

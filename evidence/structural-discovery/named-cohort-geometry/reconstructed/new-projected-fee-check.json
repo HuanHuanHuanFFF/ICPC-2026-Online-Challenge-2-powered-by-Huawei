@@ -1,0 +1,124 @@
+{
+  "scope": "new self-generated tests only",
+  "small": {
+    "models": 220,
+    "original_full_permutations": 324720,
+    "exact_individual_domain_comparisons": 439,
+    "nonnegative_price_queries": 880,
+    "lower_equals_true_restricted_min": 380,
+    "lower_strictly_below_truth": 500,
+    "coupled_lower_strictly_above_individual_minima": 27,
+    "ad_hoc_nonzero_prices_strictly_above_zero": 3,
+    "first_heterogeneous_true_budget_rejection_over_independent": {
+      "n": 5,
+      "w": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "edges": [],
+      "blocks": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "O": [
+        2,
+        2,
+        4,
+        1,
+        3
+      ],
+      "p": [
+        5,
+        3,
+        2,
+        4,
+        2
+      ],
+      "q": [
+        2,
+        1,
+        1,
+        1,
+        2
+      ],
+      "L0": 4,
+      "global_min": 131,
+      "motif_true_min": 145,
+      "proposed_B": 144,
+      "zero_price_gate": {
+        "lower": 145,
+        "individual_minima": 140,
+        "start_at_relaxation_min": [
+          2,
+          3,
+          4
+        ],
+        "raw_witness_cost": 145,
+        "primal_equals_lower": true,
+        "structural_exact_at_every_arrangement": true
+      }
+    }
+  },
+  "synthetic_500": {
+    "n": 500,
+    "c": 496,
+    "actual_blocks": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "external_types": {
+      "O=p=1": 248,
+      "O=p=10000": 248
+    },
+    "target_x_ranges": [
+      [
+        170,
+        180
+      ],
+      [
+        290,
+        300
+      ]
+    ],
+    "geometric_start_pairs": 121,
+    "B": 3063427352125,
+    "native_unconditional_witness": 3063424991630,
+    "independent_identity_min_lower": 3063424992362,
+    "nested_identity_price_lower": 3063427352126,
+    "explicit_primal_with_heavy_middle": 3063427352126,
+    "lower_improvement": 2359764,
+    "arbitrary_EDF_witness_at_dual_start": 3063428911970,
+    "scope": "All 121 original geometric placements of the selected region fail B; other original placements satisfy B. This is a constructed proof, not ordinary-graph score evidence."
+  }
+}

@@ -1,0 +1,5 @@
+'ArcInvoice.shifted_p_sum' depends on axioms: [propext]
+'ArcInvoice.native_exact_token_invoice' depends on axioms: [propext]
+'ArcInvoice.native_inclusive_swap_difference' depends on axioms: [propext, Quot.sound]
+'ArcInvoice.any_four_port_charge' depends on axioms: [propext, Quot.sound]
+'ArcInvoice.twice_triangle' depends on axioms: [propext, Quot.sound]

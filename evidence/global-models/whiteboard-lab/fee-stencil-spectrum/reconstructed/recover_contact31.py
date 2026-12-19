@@ -60,7 +60,7 @@ def check(save):
  uaH,ubH=single(ua),single(ub);assert h1>h2>h0 and uaH<ubH
  assert dig==OLD_WORDS and (h1,h2)==(32150000,31800000) and abs(p1-58.561009773612014)<1e-11
  # An original receipt, not a fingerprint of the compressed container; assert this raw last for diagnosis.
- out=dict(input_raw_sha=sha(raw),expected_old_raw=OLD_INPUT,input_raw_identical=sha(raw)==OLD_INPUT,word_sha=dig,word_sha_identical=True,n=n,dags=0,directly_enumerated_valid_complete_words=len(words),distinct_moved=len(sites),moved_span=max(sites)-min(sites)+1,adjacent_shared_bonds=sum((i+1 in sites)for i in sites),C=C,B=budget,R=0,H_milli=[h0,h1,h2],Score=[p0,p1,p2],actual_scores_gain=[p1-p0,p2-p0],independent_unary_rewards_delta_units=[uaH,ubH],recompute_scope='Constructed witness only; no timed benchmark; contact-aware gain is native score relative to its planted reference.')
+ out=dict(input_raw_sha=sha(raw),expected_old_raw=OLD_INPUT,input_raw_identical=sha(raw)==OLD_INPUT,word_sha=dig,word_sha_identical=True,n=n,dags=0,fixed_displacement_chart=[-16,0,15],directly_enumerated_valid_complete_words_in_chart=len(words),distinct_moved=len(sites),moved_span=max(sites)-min(sites)+1,adjacent_shared_bonds=sum((i+1 in sites)for i in sites),C=C,B=budget,R=0,H_milli=[h0,h1,h2],Score=[p0,p1,p2],actual_scores_gain=[p1-p0,p2-p0],independent_unary_rewards_delta_units=[uaH,ubH],recompute_scope='Constructed witness only; no timed benchmark; contact-aware gain is native score relative to its planted reference.')
  if save:
   (W/'native-contact-31.in.gz').write_bytes(gzip.compress(raw,mtime=0))
   for tag,w in [('winner',A),('decoy',B)]:(W/('native-contact-31.'+tag+'.word')).write_bytes(raword(w))

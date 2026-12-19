@@ -1,0 +1,6 @@
+'CfRecovered.Typed.rank_relation_product_iff_no_forward_alternation' depends on axioms: [propext, Quot.sound]
+'CfRecovered.Typed.nested_original_fee' depends on axioms: [propext, Quot.sound]
+'CfRecovered.Typed.flatten_original_fee' depends on axioms: [propext, Quot.sound]
+'CfRecovered.Typed.true_unary_min_max_balance' depends on axioms: [propext, Quot.sound]
+'CfRecovered.Typed.at_least_one_real_budget_child' depends on axioms: [propext, Quot.sound]
+'CfRecovered.Typed.four_task_nonseparable_exact' does not depend on any axioms

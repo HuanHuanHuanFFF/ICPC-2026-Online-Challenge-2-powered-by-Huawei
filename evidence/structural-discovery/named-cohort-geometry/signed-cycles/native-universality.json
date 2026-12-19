@@ -1,0 +1,173 @@
+{
+  "arbitrary_energies": {
+    "physical_permutations_and_fee_values": 3364,
+    "prescribed_quadratic_tables": 96
+  },
+  "fully_native_500": {
+    "n": 500,
+    "variables": 15,
+    "requested_pair_terms": 105,
+    "active_physical_ranks": 465,
+    "fixed_padding": 35,
+    "max_O": 12600,
+    "p_values": [
+      1,
+      2,
+      3
+    ],
+    "all_windows_open_DAG_empty": true,
+    "all_raw_configurations_checked": 32768,
+    "fee_at_each_donor": 20737486,
+    "minimum_original_rank_union_fee": 20731886,
+    "minimum_multiplicity": 12870,
+    "half_integral_lower": 20726986,
+    "certified_gap_to_true_min": 4900,
+    "raw_unrestricted_witness_cost": 2989491,
+    "one_exact_budget": 20731886,
+    "ascending_subset_sizes_accepted_at_exact_budget": [
+      7,
+      8
+    ],
+    "interpretation": "A pure-fee constructed interval: 15 mutually coupled switch variables, not observed ordinary input."
+  },
+  "budget_breaks_geometry_majority": {
+    "n": 9,
+    "B": 39,
+    "donors": [
+      38,
+      39
+    ],
+    "three_budget_bounds": [
+      39,
+      39,
+      39
+    ],
+    "three_vectors": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "forbidden_majority": [
+      1,
+      1,
+      0
+    ],
+    "its_cost": 40
+  },
+  "active_budget_tangent": {
+    "n": 4,
+    "all_windows_open_DAG_empty": true,
+    "O": [
+      5,
+      2,
+      1,
+      10
+    ],
+    "p": [
+      4,
+      4,
+      10,
+      3
+    ],
+    "q": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "L0": 1,
+    "Qm": 5000,
+    "B": 153,
+    "A": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "B_parent": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "nonzero_gains_m": {
+      "1->2": 35000,
+      "3->2": 85000
+    },
+    "all_words_with_C_Gm_Rm": [
+      [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          153,
+          35000,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          3,
+          2,
+          1
+        ],
+        [
+          268,
+          85000,
+          0
+        ]
+      ],
+      [
+        [
+          2,
+          1,
+          0,
+          3
+        ],
+        [
+          79,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          2,
+          3,
+          0,
+          1
+        ],
+        [
+          150,
+          0,
+          0
+        ]
+      ]
+    ],
+    "ordinary_tangent_failed": true,
+    "tangent_with_nonnegative_extra_original_fee_weight": 14500000000,
+    "certified_at_B": [
+      153,
+      35000,
+      0
+    ],
+    "cut_lower": 2601000000000,
+    "candidate_integer_energy": 2601000000000
+  }
+}

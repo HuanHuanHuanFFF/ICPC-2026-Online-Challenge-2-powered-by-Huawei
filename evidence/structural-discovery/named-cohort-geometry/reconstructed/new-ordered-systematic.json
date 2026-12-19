@@ -1,0 +1,47 @@
+{
+  "scope": "new bounded native checks only",
+  "n4_all_pairs_of_external_role_and_window_types": 1830,
+  "n4_true_models": 944,
+  "n4_original_permutations": 43920,
+  "n4_grid_checks_on_positive_models": 5664,
+  "n4_true_coordinates": 1524,
+  "n500_synthetic": {
+    "n": 500,
+    "ordered_lengths": [
+      2,
+      4,
+      3,
+      2,
+      5
+    ],
+    "exteriors": 484,
+    "original_DAG_edges": 933,
+    "closure_nodes": 2422,
+    "deduplicated_implications": 9986,
+    "earliest_actual": [
+      6,
+      67,
+      159,
+      241,
+      386
+    ],
+    "latest_actual": [
+      76,
+      154,
+      249,
+      351,
+      465
+    ],
+    "arbitrary_price_optimum": 1563,
+    "attaining_actual_positions": [
+      65,
+      84,
+      159,
+      293,
+      405
+    ],
+    "build_process_cpu_seconds_one_run": 0.047627,
+    "integer_cut_process_cpu_seconds_one_run": 0.176472,
+    "note": "one Python experiment, not judge time or proof by timing"
+  }
+}

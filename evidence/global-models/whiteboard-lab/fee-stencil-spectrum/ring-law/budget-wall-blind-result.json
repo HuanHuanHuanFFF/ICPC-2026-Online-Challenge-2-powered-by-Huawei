@@ -1,0 +1,18 @@
+{
+  "status": "strictly globally optimal",
+  "certificate": {
+    "n": 500,
+    "input_raw_sha256": "b308c50a95d75f97bad29763796340ac9e879b25099dff12db5e51bc5f92e94c",
+    "H_winner_milli": 54900000,
+    "H_gap_for_distinct_word_milli": 100000,
+    "C_winner": 94752253,
+    "C_unconstrained_lower_bound": 94750251,
+    "R_winner_milli": 0,
+    "R_lower_bound_milli": 0,
+    "B": 94752253,
+    "strict_integer_LHS": "4737612650000000000",
+    "strict_integer_RHS": "54954900000000000",
+    "bounds_cover_all_other_permutations": true
+  },
+  "word_sha256": "797385ac08304a721df9a7b26ad2c0137391c98688e5fa5471b3eeaeae905686"
+}

@@ -1,0 +1,81 @@
+{
+  "native-contact-31.in.gz": {
+    "raw_sha256": "f4dc28008f990e5a88855b813d9fffce14d36f0526479a9b4b832f6fc060a66f",
+    "n": 500,
+    "native_edges": 0,
+    "budget": 1000000000000,
+    "word_order": [
+      "identity",
+      "native-contact-31.winner.word",
+      "native-contact-31.decoy.word"
+    ],
+    "metrics": [
+      {
+        "C": 175250,
+        "H_milli": 29950000,
+        "R_milli": 0,
+        "points": 54.55372450138972
+      },
+      {
+        "C": 175250,
+        "H_milli": 32150000,
+        "R_milli": 0,
+        "points": 58.56100977361201
+      },
+      {
+        "C": 175250,
+        "H_milli": 31800000,
+        "R_milli": 0,
+        "points": 57.92348711666755
+      }
+    ]
+  },
+  "native-spaced-31.rebuilt.in.gz": {
+    "raw_sha256": "55c82805ead432f2018cb2ce42968e93ca7f54456c1901f640f227001d5b2c0c",
+    "n": 500,
+    "native_edges": 0,
+    "budget": 1000000000000000,
+    "word_order": [
+      "identity",
+      "native-spaced-31.rebuilt.word"
+    ],
+    "metrics": [
+      {
+        "C": 22417644,
+        "H_milli": 54838000,
+        "R_milli": 0,
+        "points": 99.88706515603143
+      },
+      {
+        "C": 22420068,
+        "H_milli": 54900000,
+        "R_milli": 0,
+        "points": 99.99999775799321
+      }
+    ]
+  },
+  "native-200-dominos.new.in.gz": {
+    "raw_sha256": "45c479be959fbf05d8b9ae5857b79fc41be306e05e02c58f52e4a62ff8245b24",
+    "n": 500,
+    "native_edges": 398,
+    "budget": 14366760387250,
+    "word_order": [
+      "identity",
+      "native-200-dominos.new.word"
+    ],
+    "metrics": [
+      {
+        "C": 14366760387250,
+        "H_milli": 99900000,
+        "R_milli": 0,
+        "points": 36.787944117144235
+      },
+      {
+        "C": 5641250412750,
+        "H_milli": 99900000,
+        "R_milli": 0,
+        "points": 67.52583772665203
+      }
+    ]
+  }
+}

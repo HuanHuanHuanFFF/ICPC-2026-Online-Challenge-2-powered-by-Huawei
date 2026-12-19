@@ -1,0 +1,123 @@
+{
+  "micro": {
+    "models": 180,
+    "rank_split_nodes": 184,
+    "positive_leaf_components": 160,
+    "models_needing_residual_cross_DAG_split": 2,
+    "raw_complete_permutations": 710304,
+    "labelled_witness_clocks_and_invoices": 682,
+    "within_branch_budget_balances": 3391,
+    "global_original_typed_fee_minima": 159,
+    "distinct_assignments_same_clock_same_fee": 744
+  },
+  "minimal_obstruction": {
+    "n": 6,
+    "native_arcs": [
+      [
+        1,
+        2
+      ]
+    ],
+    "nondefault_windows": {
+      "1": [
+        1,
+        5
+      ],
+      "5": [
+        3,
+        5
+      ]
+    },
+    "marks": [
+      [
+        0
+      ],
+      [
+        4
+      ]
+    ],
+    "exterior_type_word": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "parents_and_children": {
+      "(0, 4)": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "(1, 2)": [
+        3,
+        0,
+        4,
+        5,
+        1,
+        2
+      ],
+      "(0, 2)": [
+        0,
+        1,
+        4,
+        5,
+        3,
+        2
+      ],
+      "(1, 4)": null
+    },
+    "leaf_components": 2,
+    "rank_separators": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  },
+  "n500": {
+    "n": 500,
+    "exterior_count": 498,
+    "exterior_types": 2,
+    "native_edges": 1714,
+    "native_cross_type_edges": 976,
+    "parents_rank_differ_count": 498,
+    "nontrivial_common_labelled_prefix_sets": 0,
+    "geometric_leaf_components": 1,
+    "parent_starts": [
+      [
+        100,
+        331
+      ],
+      [
+        160,
+        271
+      ]
+    ],
+    "genuinely_new_child_starts": [
+      [
+        100,
+        271
+      ],
+      [
+        160,
+        331
+      ]
+    ],
+    "original_fees": [
+      871562,
+      871562,
+      870722,
+      872402
+    ],
+    "hard_B": 871562,
+    "minimum_entire_typed_region": 870722,
+    "geometric_scope": "native windows and edges plus common exterior type sequence and each label's two-parent rank hull; no ordinary/online score claim"
+  }
+}

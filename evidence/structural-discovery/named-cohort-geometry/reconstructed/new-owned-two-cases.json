@@ -1,0 +1,138 @@
+{
+  "scope": "preregistered two user-owned, nonofficial cases; no baseline search and no generator reference word used in probe",
+  "generator_blob": "48d6ee65ccb269d32d8da8028b689340fa4d8dc3",
+  "cases": [
+    {
+      "filename": "wide-dag-0.in",
+      "sha256": "15eb59658cbe94b5712b7108a821d295f999c01fe44a618959bdddb7a7b8493e",
+      "n": 358,
+      "edges": 1582,
+      "original_B": 8008802346975,
+      "dates_only_EDF_actual_cost": 8104760123212,
+      "marked_words_source_IDs_1based": [
+        [
+          224,
+          275
+        ],
+        [
+          129,
+          19
+        ]
+      ],
+      "single_true_counts": [
+        161,
+        185
+      ],
+      "product": 29785,
+      "after_order_nonoverlap": 27955,
+      "actual_joint_geometry": 27955,
+      "closure_nodes": 710,
+      "closure_implications": 1459,
+      "lower_and_labelled_costs": {
+        "zero_identity": [
+          5920936841714,
+          8065874762187
+        ],
+        "tariff_0/1": [
+          5900978057789,
+          8061498291142,
+          null
+        ],
+        "tariff_1/1": [
+          5905011717708,
+          8061498291142,
+          null
+        ],
+        "tariff_45221/9319": [
+          5916785095967,
+          8065874762187,
+          null
+        ]
+      },
+      "orientation_certificate_counts": {
+        "all_adjacent_in_fee_priority": {
+          "n": 353,
+          "known_forced_in_priority": 84,
+          "known_forced_opposite": 77,
+          "new_geometry": 11,
+          "new_fee": 6,
+          "new_true_score": 0
+        },
+        "fixed_random_other_pairs": {
+          "n": 256,
+          "known_forced_in_priority": 47,
+          "known_forced_opposite": 74,
+          "new_geometry": 10,
+          "new_fee": 7,
+          "new_true_score": 0
+        }
+      }
+    },
+    {
+      "filename": "narrow-zip-0.in",
+      "sha256": "8c726dfff5ae6cfa1cba13f468503cf2530ddc9304fcc3886d6f16edd512b6b5",
+      "n": 396,
+      "edges": 453,
+      "original_B": 43331633667,
+      "dates_only_EDF_actual_cost": 43331700295,
+      "marked_words_source_IDs_1based": [
+        [
+          88,
+          201
+        ],
+        [
+          195,
+          108
+        ]
+      ],
+      "single_true_counts": [
+        4,
+        1
+      ],
+      "product": 4,
+      "after_order_nonoverlap": 4,
+      "actual_joint_geometry": 4,
+      "closure_nodes": 786,
+      "closure_implications": 2243,
+      "lower_and_labelled_costs": {
+        "zero_identity": [
+          43331634059,
+          43331700295
+        ],
+        "tariff_0/1": [
+          43331634059,
+          43331700295,
+          null
+        ],
+        "tariff_1/1": [
+          43331634059,
+          43331700295,
+          null
+        ],
+        "tariff_19306/4": [
+          43331634059,
+          43331700295,
+          null
+        ]
+      },
+      "orientation_certificate_counts": {
+        "all_adjacent_in_fee_priority": {
+          "n": 391,
+          "known_forced_in_priority": 67,
+          "known_forced_opposite": 0,
+          "new_geometry": 191,
+          "new_fee": 191,
+          "new_true_score": 0
+        },
+        "fixed_random_other_pairs": {
+          "n": 256,
+          "known_forced_in_priority": 254,
+          "known_forced_opposite": 0,
+          "new_geometry": 2,
+          "new_fee": 2,
+          "new_true_score": 0
+        }
+      }
+    }
+  ]
+}

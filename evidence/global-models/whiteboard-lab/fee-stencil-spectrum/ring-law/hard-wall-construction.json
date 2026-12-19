@@ -1,0 +1,74 @@
+{
+  "status": "NEW original, no DAG or hidden input. Whole native windows, not only a signed chart. The dense objective uses a preselected seed, not the target.",
+  "n": 500,
+  "m": 249,
+  "window_only_words": "409173825987017733751648712103449894027080255755383098685411421012016724550584319360408761540738019643860835515945008876152157068235674131666065948672",
+  "original_DAG_edges": 0,
+  "B_equals_true_minimum_fee": 189622504,
+  "whole_original_budget_feasible_words": 2,
+  "Hamming_between_only_words": 498,
+  "LIS_between_only_words": 249,
+  "Ulam_between_only_words": 251,
+  "slack_curve_count_in_full_windows": {
+    "0": 2,
+    "1": 2,
+    "2": 498,
+    "3": 498,
+    "4": 62002,
+    "5": 62002,
+    "6": 5146250,
+    "7": 5146250,
+    "8": 320354250,
+    "9": 320354250,
+    "10": 15953146346,
+    "11": 15953146346,
+    "12": 662003585658,
+    "13": 662003585658,
+    "14": 23545076279090,
+    "15": 23545076279090,
+    "16": 732678837571754
+  },
+  "tiny_independent_window_only_words_affordable": {
+    "2": [
+      8,
+      2
+    ],
+    "3": [
+      32,
+      2
+    ],
+    "4": [
+      128,
+      2
+    ],
+    "5": [
+      512,
+      2
+    ],
+    "6": [
+      2048,
+      2
+    ],
+    "7": [
+      8192,
+      2
+    ]
+  },
+  "n500_direct_fee_rechecks": 577,
+  "dense_unplanted_objective_seed": 20261219,
+  "endpoint_metrics": [
+    {
+      "H_milli": 29940000,
+      "R_milli": 253210,
+      "C": 189622504,
+      "score": 12.090647459050171
+    },
+    {
+      "H_milli": 28904000,
+      "R_milli": 255015,
+      "C": 189622504,
+      "score": 11.630219399546599
+    }
+  ],
+  "input_uncompressed_sha256": "da57cf19443ff82c7f2a3e4db3258e7ed8f5b604cef11b8fbbb256795162df97"
+}

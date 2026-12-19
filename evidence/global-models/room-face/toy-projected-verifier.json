@@ -1,0 +1,1833 @@
+{
+  "cases": 96,
+  "literal_products": 6162,
+  "one_room_intersections": 5201,
+  "two_extras": 0,
+  "strictly_nontight": 28,
+  "row": [
+    {
+      "seed": 78508587,
+      "n": 10,
+      "B": 7990971354,
+      "budget_level": 99,
+      "menus": [
+        6,
+        6
+      ],
+      "physical_product": 36,
+      "intersection_vertices_tested": 10,
+      "lower_hull_len": 6,
+      "best_int_points": 32.58989721809425,
+      "upper_points": 32.58989721809425,
+      "best_face_round_points": 32.58989721809425,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508588,
+      "n": 15,
+      "B": 12837411202,
+      "budget_level": 25,
+      "menus": [
+        4,
+        4,
+        6
+      ],
+      "physical_product": 96,
+      "intersection_vertices_tested": 107,
+      "lower_hull_len": 7,
+      "best_int_points": 27.13995495787302,
+      "upper_points": 27.391980626803043,
+      "best_face_round_points": 27.13995495787302,
+      "gap_exact_to_upper_log": 0.009243297917733725,
+      "mixed_extras": 1
+    },
+    {
+      "seed": 78508589,
+      "n": 19,
+      "B": 29940235009,
+      "budget_level": 25,
+      "menus": [
+        6,
+        4,
+        6,
+        2
+      ],
+      "physical_product": 288,
+      "intersection_vertices_tested": 208,
+      "lower_hull_len": 7,
+      "best_int_points": 26.954088344943703,
+      "upper_points": 27.38316082825501,
+      "best_face_round_points": 26.954088344943703,
+      "gap_exact_to_upper_log": 0.015793269197010153,
+      "mixed_extras": 1
+    },
+    {
+      "seed": 78508590,
+      "n": 9,
+      "B": 6658615139,
+      "budget_level": 0,
+      "menus": [
+        2,
+        4
+      ],
+      "physical_product": 8,
+      "intersection_vertices_tested": 0,
+      "lower_hull_len": 1,
+      "best_int_points": 26.07323754418624,
+      "upper_points": 26.07323754418624,
+      "best_face_round_points": 26.07323754418624,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508591,
+      "n": 13,
+      "B": 10291978967,
+      "budget_level": 73,
+      "menus": [
+        4,
+        2,
+        2
+      ],
+      "physical_product": 16,
+      "intersection_vertices_tested": 11,
+      "lower_hull_len": 6,
+      "best_int_points": 23.748824892232278,
+      "upper_points": 23.748824892232278,
+      "best_face_round_points": 23.748824892232278,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508592,
+      "n": 18,
+      "B": 15709225175,
+      "budget_level": 4,
+      "menus": [
+        2,
+        2,
+        6,
+        6
+      ],
+      "physical_product": 144,
+      "intersection_vertices_tested": 40,
+      "lower_hull_len": 4,
+      "best_int_points": 25.61006563490671,
+      "upper_points": 25.61006563490671,
+      "best_face_round_points": 25.61006563490671,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508593,
+      "n": 9,
+      "B": 3986135946,
+      "budget_level": 35,
+      "menus": [
+        4,
+        2
+      ],
+      "physical_product": 8,
+      "intersection_vertices_tested": 8,
+      "lower_hull_len": 3,
+      "best_int_points": 27.48541623379713,
+      "upper_points": 27.48541623379713,
+      "best_face_round_points": 27.48541623379713,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508594,
+      "n": 14,
+      "B": 14165067289,
+      "budget_level": 25,
+      "menus": [
+        6,
+        2,
+        3
+      ],
+      "physical_product": 36,
+      "intersection_vertices_tested": 32,
+      "lower_hull_len": 5,
+      "best_int_points": 26.515104231744182,
+      "upper_points": 27.796884177944907,
+      "best_face_round_points": 26.51510423174418,
+      "gap_exact_to_upper_log": 0.0472093928555169,
+      "mixed_extras": 1
+    },
+    {
+      "seed": 78508595,
+      "n": 16,
+      "B": 13138205112,
+      "budget_level": 100,
+      "menus": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "physical_product": 16,
+      "intersection_vertices_tested": 0,
+      "lower_hull_len": 5,
+      "best_int_points": 26.304478326255122,
+      "upper_points": 26.304478326255122,
+      "best_face_round_points": 26.304478326255122,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508596,
+      "n": 9,
+      "B": 7271104097,
+      "budget_level": 15,
+      "menus": [
+        2,
+        4
+      ],
+      "physical_product": 8,
+      "intersection_vertices_tested": 6,
+      "lower_hull_len": 4,
+      "best_int_points": 28.867109934187763,
+      "upper_points": 28.867109934187763,
+      "best_face_round_points": 28.867109934187763,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508597,
+      "n": 14,
+      "B": 14232123718,
+      "budget_level": 99,
+      "menus": [
+        6,
+        2,
+        6
+      ],
+      "physical_product": 72,
+      "intersection_vertices_tested": 20,
+      "lower_hull_len": 7,
+      "best_int_points": 26.925288824362553,
+      "upper_points": 26.925288824362553,
+      "best_face_round_points": 26.925288824362553,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508598,
+      "n": 17,
+      "B": 12633678205,
+      "budget_level": 99,
+      "menus": [
+        4,
+        2,
+        2,
+        2
+      ],
+      "physical_product": 32,
+      "intersection_vertices_tested": 6,
+      "lower_hull_len": 6,
+      "best_int_points": 27.8293883035643,
+      "upper_points": 27.8293883035643,
+      "best_face_round_points": 27.8293883035643,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508599,
+      "n": 9,
+      "B": 6026746082,
+      "budget_level": 52,
+      "menus": [
+        6,
+        2
+      ],
+      "physical_product": 12,
+      "intersection_vertices_tested": 18,
+      "lower_hull_len": 5,
+      "best_int_points": 27.066076849254518,
+      "upper_points": 27.066076849254518,
+      "best_face_round_points": 27.066076849254518,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508600,
+      "n": 14,
+      "B": 10224194215,
+      "budget_level": 73,
+      "menus": [
+        6,
+        6,
+        2
+      ],
+      "physical_product": 72,
+      "intersection_vertices_tested": 100,
+      "lower_hull_len": 6,
+      "best_int_points": 29.864367834898573,
+      "upper_points": 29.864367834898573,
+      "best_face_round_points": 29.864367834898573,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508601,
+      "n": 17,
+      "B": 22552120044,
+      "budget_level": 35,
+      "menus": [
+        2,
+        2,
+        2,
+        4
+      ],
+      "physical_product": 32,
+      "intersection_vertices_tested": 28,
+      "lower_hull_len": 5,
+      "best_int_points": 26.451847853376307,
+      "upper_points": 26.451847853376307,
+      "best_face_round_points": 26.451847853376307,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508602,
+      "n": 9,
+      "B": 3529386783,
+      "budget_level": 25,
+      "menus": [
+        2,
+        4
+      ],
+      "physical_product": 8,
+      "intersection_vertices_tested": 6,
+      "lower_hull_len": 3,
+      "best_int_points": 27.066195868644648,
+      "upper_points": 27.597817274796064,
+      "best_face_round_points": 27.066195868644648,
+      "gap_exact_to_upper_log": 0.01945112101660765,
+      "mixed_extras": 1
+    },
+    {
+      "seed": 78508603,
+      "n": 12,
+      "B": 10000468144,
+      "budget_level": 25,
+      "menus": [
+        2,
+        2,
+        2
+      ],
+      "physical_product": 8,
+      "intersection_vertices_tested": 4,
+      "lower_hull_len": 3,
+      "best_int_points": 25.03095673010531,
+      "upper_points": 25.03095673010531,
+      "best_face_round_points": 25.03095673010531,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508604,
+      "n": 19,
+      "B": 29522342664,
+      "budget_level": 9,
+      "menus": [
+        4,
+        6,
+        1,
+        6
+      ],
+      "physical_product": 144,
+      "intersection_vertices_tested": 99,
+      "lower_hull_len": 5,
+      "best_int_points": 27.164907145929323,
+      "upper_points": 27.30032938573691,
+      "best_face_round_points": 27.164907145929323,
+      "gap_exact_to_upper_log": 0.004972805683045671,
+      "mixed_extras": 1
+    },
+    {
+      "seed": 78508605,
+      "n": 9,
+      "B": 4309360722,
+      "budget_level": 4,
+      "menus": [
+        2,
+        4
+      ],
+      "physical_product": 8,
+      "intersection_vertices_tested": 4,
+      "lower_hull_len": 2,
+      "best_int_points": 25.47206325501143,
+      "upper_points": 25.663388060492483,
+      "best_face_round_points": 25.47206325501143,
+      "gap_exact_to_upper_log": 0.007483094149152726,
+      "mixed_extras": 1
+    },
+    {
+      "seed": 78508606,
+      "n": 13,
+      "B": 13833680117,
+      "budget_level": 4,
+      "menus": [
+        2,
+        2,
+        6
+      ],
+      "physical_product": 24,
+      "intersection_vertices_tested": 17,
+      "lower_hull_len": 4,
+      "best_int_points": 27.267646268614257,
+      "upper_points": 27.267646268614257,
+      "best_face_round_points": 27.267646268614257,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508607,
+      "n": 18,
+      "B": 16618254990,
+      "budget_level": 9,
+      "menus": [
+        2,
+        6,
+        6,
+        2
+      ],
+      "physical_product": 144,
+      "intersection_vertices_tested": 78,
+      "lower_hull_len": 6,
+      "best_int_points": 25.64268326956461,
+      "upper_points": 25.759416879527443,
+      "best_face_round_points": 25.64268326956461,
+      "gap_exact_to_upper_log": 0.004541986039682241,
+      "mixed_extras": 1
+    },
+    {
+      "seed": 78508608,
+      "n": 8,
+      "B": 4026858109,
+      "budget_level": 35,
+      "menus": [
+        2,
+        2
+      ],
+      "physical_product": 4,
+      "intersection_vertices_tested": 2,
+      "lower_hull_len": 3,
+      "best_int_points": 28.80931403244337,
+      "upper_points": 28.80931403244337,
+      "best_face_round_points": 28.80931403244337,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508609,
+      "n": 14,
+      "B": 12882839573,
+      "budget_level": 4,
+      "menus": [
+        4,
+        2,
+        4
+      ],
+      "physical_product": 32,
+      "intersection_vertices_tested": 7,
+      "lower_hull_len": 3,
+      "best_int_points": 25.91291874164455,
+      "upper_points": 26.05633784207244,
+      "best_face_round_points": 25.91291874164455,
+      "gap_exact_to_upper_log": 0.005519396425724217,
+      "mixed_extras": 1
+    },
+    {
+      "seed": 78508610,
+      "n": 18,
+      "B": 20500001557,
+      "budget_level": 100,
+      "menus": [
+        2,
+        6,
+        2,
+        3
+      ],
+      "physical_product": 72,
+      "intersection_vertices_tested": 0,
+      "lower_hull_len": 6,
+      "best_int_points": 28.741912165215687,
+      "upper_points": 28.741912165215684,
+      "best_face_round_points": 28.741912165215684,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508611,
+      "n": 10,
+      "B": 9211811820,
+      "budget_level": 4,
+      "menus": [
+        6,
+        6
+      ],
+      "physical_product": 36,
+      "intersection_vertices_tested": 26,
+      "lower_hull_len": 5,
+      "best_int_points": 28.106628670627803,
+      "upper_points": 28.209477352425484,
+      "best_face_round_points": 28.106628670627803,
+      "gap_exact_to_upper_log": 0.0036525535376623368,
+      "mixed_extras": 1
+    },
+    {
+      "seed": 78508612,
+      "n": 15,
+      "B": 17838069040,
+      "budget_level": 52,
+      "menus": [
+        3,
+        6,
+        4
+      ],
+      "physical_product": 72,
+      "intersection_vertices_tested": 116,
+      "lower_hull_len": 7,
+      "best_int_points": 28.778833262438994,
+      "upper_points": 28.778833262438997,
+      "best_face_round_points": 28.778833262438997,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508613,
+      "n": 18,
+      "B": 23239586263,
+      "budget_level": 73,
+      "menus": [
+        6,
+        2,
+        2,
+        3
+      ],
+      "physical_product": 72,
+      "intersection_vertices_tested": 85,
+      "lower_hull_len": 6,
+      "best_int_points": 26.33981281860777,
+      "upper_points": 26.33981281860777,
+      "best_face_round_points": 26.33981281860777,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508614,
+      "n": 9,
+      "B": 7455790843,
+      "budget_level": 52,
+      "menus": [
+        2,
+        6
+      ],
+      "physical_product": 12,
+      "intersection_vertices_tested": 18,
+      "lower_hull_len": 4,
+      "best_int_points": 27.84076482340525,
+      "upper_points": 28.08135783528719,
+      "best_face_round_points": 27.84076482340525,
+      "gap_exact_to_upper_log": 0.008604626752078593,
+      "mixed_extras": 1
+    },
+    {
+      "seed": 78508615,
+      "n": 13,
+      "B": 12676619155,
+      "budget_level": 99,
+      "menus": [
+        2,
+        2,
+        6
+      ],
+      "physical_product": 24,
+      "intersection_vertices_tested": 7,
+      "lower_hull_len": 5,
+      "best_int_points": 29.053038298537057,
+      "upper_points": 29.053038298537054,
+      "best_face_round_points": 29.053038298537054,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508616,
+      "n": 17,
+      "B": 23574300838,
+      "budget_level": 99,
+      "menus": [
+        4,
+        2,
+        2,
+        2
+      ],
+      "physical_product": 32,
+      "intersection_vertices_tested": 6,
+      "lower_hull_len": 6,
+      "best_int_points": 25.78211167951167,
+      "upper_points": 25.78211167951167,
+      "best_face_round_points": 25.78211167951167,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508617,
+      "n": 9,
+      "B": 5443727197,
+      "budget_level": 52,
+      "menus": [
+        2,
+        6
+      ],
+      "physical_product": 12,
+      "intersection_vertices_tested": 18,
+      "lower_hull_len": 5,
+      "best_int_points": 31.61158782228411,
+      "upper_points": 31.61158782228411,
+      "best_face_round_points": 31.61158782228411,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508618,
+      "n": 13,
+      "B": 7315918697,
+      "budget_level": 73,
+      "menus": [
+        2,
+        4,
+        2
+      ],
+      "physical_product": 16,
+      "intersection_vertices_tested": 11,
+      "lower_hull_len": 5,
+      "best_int_points": 30.031426707247313,
+      "upper_points": 30.031426707247316,
+      "best_face_round_points": 30.031426707247316,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508619,
+      "n": 19,
+      "B": 21463760081,
+      "budget_level": 0,
+      "menus": [
+        6,
+        6,
+        2,
+        4
+      ],
+      "physical_product": 288,
+      "intersection_vertices_tested": 0,
+      "lower_hull_len": 1,
+      "best_int_points": 21.620547235425907,
+      "upper_points": 21.620547235425907,
+      "best_face_round_points": 21.620547235425907,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508620,
+      "n": 9,
+      "B": 5215484840,
+      "budget_level": 0,
+      "menus": [
+        6,
+        2
+      ],
+      "physical_product": 12,
+      "intersection_vertices_tested": 0,
+      "lower_hull_len": 1,
+      "best_int_points": 26.819275817542707,
+      "upper_points": 26.819275817542707,
+      "best_face_round_points": 26.819275817542707,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508621,
+      "n": 14,
+      "B": 14430810553,
+      "budget_level": 73,
+      "menus": [
+        2,
+        6,
+        6
+      ],
+      "physical_product": 72,
+      "intersection_vertices_tested": 99,
+      "lower_hull_len": 5,
+      "best_int_points": 30.21287977984188,
+      "upper_points": 30.212879779841884,
+      "best_face_round_points": 30.212879779841884,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508622,
+      "n": 19,
+      "B": 25933697501,
+      "budget_level": 25,
+      "menus": [
+        6,
+        2,
+        4,
+        4
+      ],
+      "physical_product": 192,
+      "intersection_vertices_tested": 136,
+      "lower_hull_len": 6,
+      "best_int_points": 25.629014545319734,
+      "upper_points": 25.82934359214086,
+      "best_face_round_points": 25.629014545319734,
+      "gap_exact_to_upper_log": 0.007786103798240125,
+      "mixed_extras": 1
+    },
+    {
+      "seed": 78508623,
+      "n": 8,
+      "B": 7164443146,
+      "budget_level": 15,
+      "menus": [
+        2,
+        2
+      ],
+      "physical_product": 4,
+      "intersection_vertices_tested": 2,
+      "lower_hull_len": 2,
+      "best_int_points": 24.124603696644172,
+      "upper_points": 24.12460369664418,
+      "best_face_round_points": 24.12460369664418,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508624,
+      "n": 12,
+      "B": 9451884886,
+      "budget_level": 0,
+      "menus": [
+        2,
+        2,
+        2
+      ],
+      "physical_product": 8,
+      "intersection_vertices_tested": 0,
+      "lower_hull_len": 1,
+      "best_int_points": 24.781294086796297,
+      "upper_points": 24.781294086796297,
+      "best_face_round_points": 24.781294086796297,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508625,
+      "n": 17,
+      "B": 9090493358,
+      "budget_level": 25,
+      "menus": [
+        2,
+        4,
+        2,
+        2
+      ],
+      "physical_product": 32,
+      "intersection_vertices_tested": 16,
+      "lower_hull_len": 4,
+      "best_int_points": 24.802426433712203,
+      "upper_points": 24.802426433712206,
+      "best_face_round_points": 24.802426433712206,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508626,
+      "n": 9,
+      "B": 6232354755,
+      "budget_level": 0,
+      "menus": [
+        6,
+        2
+      ],
+      "physical_product": 12,
+      "intersection_vertices_tested": 0,
+      "lower_hull_len": 1,
+      "best_int_points": 24.68501782049685,
+      "upper_points": 24.685017820496846,
+      "best_face_round_points": 24.685017820496846,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508627,
+      "n": 13,
+      "B": 11837570908,
+      "budget_level": 73,
+      "menus": [
+        2,
+        6,
+        2
+      ],
+      "physical_product": 24,
+      "intersection_vertices_tested": 28,
+      "lower_hull_len": 4,
+      "best_int_points": 27.603925606526477,
+      "upper_points": 27.603925606526477,
+      "best_face_round_points": 27.603925606526477,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508628,
+      "n": 19,
+      "B": 27014178907,
+      "budget_level": 25,
+      "menus": [
+        4,
+        2,
+        3,
+        6
+      ],
+      "physical_product": 144,
+      "intersection_vertices_tested": 129,
+      "lower_hull_len": 6,
+      "best_int_points": 24.76085538056656,
+      "upper_points": 24.8536180246535,
+      "best_face_round_points": 24.76085538056656,
+      "gap_exact_to_upper_log": 0.003739342405934532,
+      "mixed_extras": 1
+    },
+    {
+      "seed": 78508629,
+      "n": 9,
+      "B": 7300797067,
+      "budget_level": 73,
+      "menus": [
+        6,
+        2
+      ],
+      "physical_product": 12,
+      "intersection_vertices_tested": 16,
+      "lower_hull_len": 5,
+      "best_int_points": 26.397643056322696,
+      "upper_points": 26.397643056322693,
+      "best_face_round_points": 26.397643056322693,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508630,
+      "n": 14,
+      "B": 19911206659,
+      "budget_level": 52,
+      "menus": [
+        2,
+        6,
+        3
+      ],
+      "physical_product": 36,
+      "intersection_vertices_tested": 42,
+      "lower_hull_len": 6,
+      "best_int_points": 26.18480839078025,
+      "upper_points": 26.18480839078025,
+      "best_face_round_points": 26.18480839078025,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508631,
+      "n": 18,
+      "B": 21667382323,
+      "budget_level": 35,
+      "menus": [
+        6,
+        4,
+        1,
+        2
+      ],
+      "physical_product": 48,
+      "intersection_vertices_tested": 39,
+      "lower_hull_len": 6,
+      "best_int_points": 25.738078250747588,
+      "upper_points": 25.738078250747595,
+      "best_face_round_points": 25.738078250747595,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508632,
+      "n": 9,
+      "B": 5464087743,
+      "budget_level": 100,
+      "menus": [
+        2,
+        3
+      ],
+      "physical_product": 6,
+      "intersection_vertices_tested": 0,
+      "lower_hull_len": 4,
+      "best_int_points": 27.077124951189084,
+      "upper_points": 27.077124951189084,
+      "best_face_round_points": 27.077124951189084,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508633,
+      "n": 14,
+      "B": 11779732286,
+      "budget_level": 35,
+      "menus": [
+        6,
+        6,
+        2
+      ],
+      "physical_product": 72,
+      "intersection_vertices_tested": 120,
+      "lower_hull_len": 6,
+      "best_int_points": 25.437717591420192,
+      "upper_points": 25.43771759142019,
+      "best_face_round_points": 25.43771759142019,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508634,
+      "n": 17,
+      "B": 14173032044,
+      "budget_level": 100,
+      "menus": [
+        2,
+        2,
+        6,
+        2
+      ],
+      "physical_product": 48,
+      "intersection_vertices_tested": 0,
+      "lower_hull_len": 7,
+      "best_int_points": 25.891699866405805,
+      "upper_points": 25.89169986640581,
+      "best_face_round_points": 25.89169986640581,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508635,
+      "n": 10,
+      "B": 6668594631,
+      "budget_level": 100,
+      "menus": [
+        4,
+        3
+      ],
+      "physical_product": 12,
+      "intersection_vertices_tested": 0,
+      "lower_hull_len": 5,
+      "best_int_points": 25.21685876065363,
+      "upper_points": 25.216858760653636,
+      "best_face_round_points": 25.216858760653636,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508636,
+      "n": 14,
+      "B": 8080122909,
+      "budget_level": 4,
+      "menus": [
+        6,
+        6,
+        2
+      ],
+      "physical_product": 72,
+      "intersection_vertices_tested": 20,
+      "lower_hull_len": 4,
+      "best_int_points": 26.368868559623884,
+      "upper_points": 26.47575959029093,
+      "best_face_round_points": 26.368868559623884,
+      "gap_exact_to_upper_log": 0.004045488829825361,
+      "mixed_extras": 1
+    },
+    {
+      "seed": 78508637,
+      "n": 18,
+      "B": 16660295209,
+      "budget_level": 73,
+      "menus": [
+        6,
+        2,
+        3,
+        2
+      ],
+      "physical_product": 72,
+      "intersection_vertices_tested": 53,
+      "lower_hull_len": 6,
+      "best_int_points": 25.35908514143272,
+      "upper_points": 25.35908514143272,
+      "best_face_round_points": 25.35908514143272,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508638,
+      "n": 9,
+      "B": 4389681874,
+      "budget_level": 0,
+      "menus": [
+        2,
+        3
+      ],
+      "physical_product": 6,
+      "intersection_vertices_tested": 0,
+      "lower_hull_len": 1,
+      "best_int_points": 21.353729052684333,
+      "upper_points": 21.35372905268433,
+      "best_face_round_points": 21.35372905268433,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508639,
+      "n": 14,
+      "B": 10493198372,
+      "budget_level": 35,
+      "menus": [
+        3,
+        4,
+        2
+      ],
+      "physical_product": 24,
+      "intersection_vertices_tested": 18,
+      "lower_hull_len": 5,
+      "best_int_points": 29.684941783823483,
+      "upper_points": 29.684941783823483,
+      "best_face_round_points": 29.684941783823483,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508640,
+      "n": 17,
+      "B": 9254244220,
+      "budget_level": 100,
+      "menus": [
+        2,
+        2,
+        6,
+        2
+      ],
+      "physical_product": 48,
+      "intersection_vertices_tested": 0,
+      "lower_hull_len": 7,
+      "best_int_points": 27.524764939235933,
+      "upper_points": 27.524764939235933,
+      "best_face_round_points": 27.524764939235933,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508641,
+      "n": 9,
+      "B": 5968789077,
+      "budget_level": 100,
+      "menus": [
+        2,
+        6
+      ],
+      "physical_product": 12,
+      "intersection_vertices_tested": 0,
+      "lower_hull_len": 5,
+      "best_int_points": 32.21872646034107,
+      "upper_points": 32.218726460341074,
+      "best_face_round_points": 32.218726460341074,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508642,
+      "n": 15,
+      "B": 11772421638,
+      "budget_level": 25,
+      "menus": [
+        4,
+        4,
+        6
+      ],
+      "physical_product": 96,
+      "intersection_vertices_tested": 97,
+      "lower_hull_len": 8,
+      "best_int_points": 27.462102380404016,
+      "upper_points": 27.462102380404016,
+      "best_face_round_points": 27.462102380404016,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508643,
+      "n": 18,
+      "B": 16739614089,
+      "budget_level": 15,
+      "menus": [
+        6,
+        1,
+        6,
+        2
+      ],
+      "physical_product": 72,
+      "intersection_vertices_tested": 56,
+      "lower_hull_len": 6,
+      "best_int_points": 26.413984452682666,
+      "upper_points": 26.413984452682666,
+      "best_face_round_points": 26.413984452682666,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508644,
+      "n": 9,
+      "B": 9637046176,
+      "budget_level": 15,
+      "menus": [
+        1,
+        6
+      ],
+      "physical_product": 6,
+      "intersection_vertices_tested": 5,
+      "lower_hull_len": 3,
+      "best_int_points": 24.555249055023985,
+      "upper_points": 27.25100764976571,
+      "best_face_round_points": 24.555249055023985,
+      "gap_exact_to_upper_log": 0.10416485621710501,
+      "mixed_extras": 1
+    },
+    {
+      "seed": 78508645,
+      "n": 15,
+      "B": 13849922290,
+      "budget_level": 0,
+      "menus": [
+        6,
+        4,
+        4
+      ],
+      "physical_product": 96,
+      "intersection_vertices_tested": 0,
+      "lower_hull_len": 1,
+      "best_int_points": 23.360552341622594,
+      "upper_points": 23.360552341622594,
+      "best_face_round_points": 23.360552341622594,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508646,
+      "n": 18,
+      "B": 26761200289,
+      "budget_level": 52,
+      "menus": [
+        6,
+        2,
+        4,
+        2
+      ],
+      "physical_product": 96,
+      "intersection_vertices_tested": 166,
+      "lower_hull_len": 8,
+      "best_int_points": 28.274375998678764,
+      "upper_points": 28.274375998678764,
+      "best_face_round_points": 28.274375998678764,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508647,
+      "n": 8,
+      "B": 5621286581,
+      "budget_level": 4,
+      "menus": [
+        2,
+        2
+      ],
+      "physical_product": 4,
+      "intersection_vertices_tested": 2,
+      "lower_hull_len": 2,
+      "best_int_points": 30.82200232099404,
+      "upper_points": 30.82200232099404,
+      "best_face_round_points": 30.82200232099404,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508648,
+      "n": 14,
+      "B": 16831976128,
+      "budget_level": 25,
+      "menus": [
+        2,
+        6,
+        6
+      ],
+      "physical_product": 72,
+      "intersection_vertices_tested": 72,
+      "lower_hull_len": 5,
+      "best_int_points": 25.872333786686294,
+      "upper_points": 25.872333786686294,
+      "best_face_round_points": 25.872333786686294,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508649,
+      "n": 18,
+      "B": 18978079843,
+      "budget_level": 25,
+      "menus": [
+        2,
+        4,
+        6,
+        2
+      ],
+      "physical_product": 96,
+      "intersection_vertices_tested": 118,
+      "lower_hull_len": 6,
+      "best_int_points": 23.800210785990018,
+      "upper_points": 23.800210785990018,
+      "best_face_round_points": 23.800210785990018,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508650,
+      "n": 9,
+      "B": 6059736886,
+      "budget_level": 9,
+      "menus": [
+        2,
+        6
+      ],
+      "physical_product": 12,
+      "intersection_vertices_tested": 10,
+      "lower_hull_len": 3,
+      "best_int_points": 25.90499861569439,
+      "upper_points": 26.39684754255192,
+      "best_face_round_points": 25.73754064254099,
+      "gap_exact_to_upper_log": 0.018808644926231827,
+      "mixed_extras": 1
+    },
+    {
+      "seed": 78508651,
+      "n": 14,
+      "B": 16764411466,
+      "budget_level": 52,
+      "menus": [
+        3,
+        4,
+        1
+      ],
+      "physical_product": 12,
+      "intersection_vertices_tested": 13,
+      "lower_hull_len": 4,
+      "best_int_points": 23.46629868894644,
+      "upper_points": 23.613793426428053,
+      "best_face_round_points": 23.466298688946438,
+      "gap_exact_to_upper_log": 0.006265715014467112,
+      "mixed_extras": 1
+    },
+    {
+      "seed": 78508652,
+      "n": 20,
+      "B": 30868329185,
+      "budget_level": 73,
+      "menus": [
+        6,
+        6,
+        4,
+        4
+      ],
+      "physical_product": 576,
+      "intersection_vertices_tested": 824,
+      "lower_hull_len": 9,
+      "best_int_points": 26.28436603192698,
+      "upper_points": 26.284366031926982,
+      "best_face_round_points": 26.284366031926982,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508653,
+      "n": 9,
+      "B": 5422387822,
+      "budget_level": 35,
+      "menus": [
+        4,
+        2
+      ],
+      "physical_product": 8,
+      "intersection_vertices_tested": 8,
+      "lower_hull_len": 3,
+      "best_int_points": 25.532809021791277,
+      "upper_points": 25.53280902179128,
+      "best_face_round_points": 25.53280902179128,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508654,
+      "n": 14,
+      "B": 13983633688,
+      "budget_level": 100,
+      "menus": [
+        3,
+        2,
+        4
+      ],
+      "physical_product": 24,
+      "intersection_vertices_tested": 0,
+      "lower_hull_len": 5,
+      "best_int_points": 24.940429499351563,
+      "upper_points": 24.94042949935157,
+      "best_face_round_points": 24.94042949935157,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508655,
+      "n": 19,
+      "B": 22998777262,
+      "budget_level": 52,
+      "menus": [
+        4,
+        6,
+        2,
+        3
+      ],
+      "physical_product": 144,
+      "intersection_vertices_tested": 236,
+      "lower_hull_len": 7,
+      "best_int_points": 26.93423084317733,
+      "upper_points": 27.911194473296586,
+      "best_face_round_points": 26.91730036857593,
+      "gap_exact_to_upper_log": 0.0356298442668439,
+      "mixed_extras": 1
+    },
+    {
+      "seed": 78508656,
+      "n": 10,
+      "B": 5547821963,
+      "budget_level": 4,
+      "menus": [
+        4,
+        6
+      ],
+      "physical_product": 24,
+      "intersection_vertices_tested": 14,
+      "lower_hull_len": 4,
+      "best_int_points": 26.230458494351,
+      "upper_points": 26.42839023772713,
+      "best_face_round_points": 26.230458494351,
+      "gap_exact_to_upper_log": 0.007517546634326378,
+      "mixed_extras": 1
+    },
+    {
+      "seed": 78508657,
+      "n": 14,
+      "B": 16256292718,
+      "budget_level": 15,
+      "menus": [
+        4,
+        2,
+        6
+      ],
+      "physical_product": 48,
+      "intersection_vertices_tested": 23,
+      "lower_hull_len": 5,
+      "best_int_points": 24.64589229981203,
+      "upper_points": 24.665980358631508,
+      "best_face_round_points": 24.64589229981203,
+      "gap_exact_to_upper_log": 0.0008147352289704814,
+      "mixed_extras": 1
+    },
+    {
+      "seed": 78508658,
+      "n": 17,
+      "B": 26831852064,
+      "budget_level": 73,
+      "menus": [
+        2,
+        2,
+        4,
+        2
+      ],
+      "physical_product": 32,
+      "intersection_vertices_tested": 22,
+      "lower_hull_len": 6,
+      "best_int_points": 28.579474766027374,
+      "upper_points": 28.579474766027374,
+      "best_face_round_points": 28.579474766027374,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508659,
+      "n": 8,
+      "B": 5732771109,
+      "budget_level": 25,
+      "menus": [
+        2,
+        2
+      ],
+      "physical_product": 4,
+      "intersection_vertices_tested": 2,
+      "lower_hull_len": 2,
+      "best_int_points": 29.112778131768604,
+      "upper_points": 29.112778131768604,
+      "best_face_round_points": 29.112778131768604,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508660,
+      "n": 14,
+      "B": 15526971838,
+      "budget_level": 100,
+      "menus": [
+        2,
+        3,
+        6
+      ],
+      "physical_product": 36,
+      "intersection_vertices_tested": 0,
+      "lower_hull_len": 6,
+      "best_int_points": 25.16145268295315,
+      "upper_points": 25.16145268295315,
+      "best_face_round_points": 25.16145268295315,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508661,
+      "n": 19,
+      "B": 28045648356,
+      "budget_level": 100,
+      "menus": [
+        6,
+        2,
+        6,
+        4
+      ],
+      "physical_product": 288,
+      "intersection_vertices_tested": 0,
+      "lower_hull_len": 8,
+      "best_int_points": 28.06115210259163,
+      "upper_points": 28.061152102591628,
+      "best_face_round_points": 28.061152102591628,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508662,
+      "n": 9,
+      "B": 7809853840,
+      "budget_level": 100,
+      "menus": [
+        2,
+        6
+      ],
+      "physical_product": 12,
+      "intersection_vertices_tested": 0,
+      "lower_hull_len": 4,
+      "best_int_points": 28.503645286420014,
+      "upper_points": 28.503645286420014,
+      "best_face_round_points": 28.503645286420014,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508663,
+      "n": 14,
+      "B": 9677502782,
+      "budget_level": 25,
+      "menus": [
+        3,
+        2,
+        4
+      ],
+      "physical_product": 24,
+      "intersection_vertices_tested": 20,
+      "lower_hull_len": 4,
+      "best_int_points": 28.328201416431853,
+      "upper_points": 28.66896902710679,
+      "best_face_round_points": 28.328201416431853,
+      "gap_exact_to_upper_log": 0.011957494321454014,
+      "mixed_extras": 1
+    },
+    {
+      "seed": 78508664,
+      "n": 18,
+      "B": 21779333365,
+      "budget_level": 15,
+      "menus": [
+        3,
+        4,
+        2,
+        2
+      ],
+      "physical_product": 48,
+      "intersection_vertices_tested": 24,
+      "lower_hull_len": 5,
+      "best_int_points": 26.06954020625928,
+      "upper_points": 26.90424965199639,
+      "best_face_round_points": 26.06954020625929,
+      "gap_exact_to_upper_log": 0.03151666285927234,
+      "mixed_extras": 1
+    },
+    {
+      "seed": 78508665,
+      "n": 9,
+      "B": 4655306709,
+      "budget_level": 15,
+      "menus": [
+        4,
+        2
+      ],
+      "physical_product": 8,
+      "intersection_vertices_tested": 4,
+      "lower_hull_len": 3,
+      "best_int_points": 24.997166127331347,
+      "upper_points": 25.000861077340083,
+      "best_face_round_points": 24.997166127331347,
+      "gap_exact_to_upper_log": 0.0001478038323526025,
+      "mixed_extras": 1
+    },
+    {
+      "seed": 78508666,
+      "n": 15,
+      "B": 14444272470,
+      "budget_level": 0,
+      "menus": [
+        3,
+        3,
+        6
+      ],
+      "physical_product": 54,
+      "intersection_vertices_tested": 0,
+      "lower_hull_len": 1,
+      "best_int_points": 24.952476256393894,
+      "upper_points": 24.95247625639389,
+      "best_face_round_points": 24.95247625639389,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508667,
+      "n": 19,
+      "B": 26727504887,
+      "budget_level": 100,
+      "menus": [
+        2,
+        6,
+        6,
+        2
+      ],
+      "physical_product": 144,
+      "intersection_vertices_tested": 0,
+      "lower_hull_len": 9,
+      "best_int_points": 27.743076588972475,
+      "upper_points": 27.743076588972475,
+      "best_face_round_points": 27.743076588972475,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508668,
+      "n": 10,
+      "B": 8130490322,
+      "budget_level": 9,
+      "menus": [
+        4,
+        4
+      ],
+      "physical_product": 16,
+      "intersection_vertices_tested": 6,
+      "lower_hull_len": 3,
+      "best_int_points": 21.989126804794015,
+      "upper_points": 22.47715508281774,
+      "best_face_round_points": 21.989126804794015,
+      "gap_exact_to_upper_log": 0.021951368723864686,
+      "mixed_extras": 1
+    },
+    {
+      "seed": 78508669,
+      "n": 13,
+      "B": 10628428220,
+      "budget_level": 0,
+      "menus": [
+        3,
+        2,
+        2
+      ],
+      "physical_product": 12,
+      "intersection_vertices_tested": 0,
+      "lower_hull_len": 1,
+      "best_int_points": 23.218753013212602,
+      "upper_points": 23.218753013212602,
+      "best_face_round_points": 23.218753013212602,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508670,
+      "n": 19,
+      "B": 18826793640,
+      "budget_level": 35,
+      "menus": [
+        6,
+        6,
+        2,
+        6
+      ],
+      "physical_product": 432,
+      "intersection_vertices_tested": 768,
+      "lower_hull_len": 8,
+      "best_int_points": 28.397967447538306,
+      "upper_points": 28.397967447538306,
+      "best_face_round_points": 28.397967447538306,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508671,
+      "n": 9,
+      "B": 4925893871,
+      "budget_level": 9,
+      "menus": [
+        6,
+        2
+      ],
+      "physical_product": 12,
+      "intersection_vertices_tested": 12,
+      "lower_hull_len": 4,
+      "best_int_points": 26.658665504809314,
+      "upper_points": 26.79529773747068,
+      "best_face_round_points": 26.658665504809314,
+      "gap_exact_to_upper_log": 0.005112157151225604,
+      "mixed_extras": 1
+    },
+    {
+      "seed": 78508672,
+      "n": 15,
+      "B": 17787172501,
+      "budget_level": 35,
+      "menus": [
+        4,
+        6,
+        4
+      ],
+      "physical_product": 96,
+      "intersection_vertices_tested": 156,
+      "lower_hull_len": 7,
+      "best_int_points": 24.306430082875586,
+      "upper_points": 24.427546589657307,
+      "best_face_round_points": 24.306430082875586,
+      "gap_exact_to_upper_log": 0.004970526290332624,
+      "mixed_extras": 1
+    },
+    {
+      "seed": 78508673,
+      "n": 17,
+      "B": 28492631956,
+      "budget_level": 15,
+      "menus": [
+        2,
+        2,
+        6,
+        2
+      ],
+      "physical_product": 48,
+      "intersection_vertices_tested": 20,
+      "lower_hull_len": 3,
+      "best_int_points": 26.06970211947379,
+      "upper_points": 26.06970211947379,
+      "best_face_round_points": 26.06970211947379,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508674,
+      "n": 10,
+      "B": 9191875346,
+      "budget_level": 35,
+      "menus": [
+        4,
+        3
+      ],
+      "physical_product": 12,
+      "intersection_vertices_tested": 11,
+      "lower_hull_len": 4,
+      "best_int_points": 27.498282580106515,
+      "upper_points": 27.52903534000427,
+      "best_face_round_points": 27.498282580106515,
+      "gap_exact_to_upper_log": 0.0011177271312425257,
+      "mixed_extras": 1
+    },
+    {
+      "seed": 78508675,
+      "n": 14,
+      "B": 17268821366,
+      "budget_level": 73,
+      "menus": [
+        4,
+        1,
+        6
+      ],
+      "physical_product": 24,
+      "intersection_vertices_tested": 28,
+      "lower_hull_len": 6,
+      "best_int_points": 29.124030504962125,
+      "upper_points": 29.124030504962118,
+      "best_face_round_points": 29.124030504962118,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508676,
+      "n": 19,
+      "B": 24015315960,
+      "budget_level": 52,
+      "menus": [
+        2,
+        4,
+        3,
+        6
+      ],
+      "physical_product": 144,
+      "intersection_vertices_tested": 241,
+      "lower_hull_len": 8,
+      "best_int_points": 27.893249704338626,
+      "upper_points": 27.893249704338626,
+      "best_face_round_points": 27.893249704338626,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508677,
+      "n": 9,
+      "B": 7675581095,
+      "budget_level": 15,
+      "menus": [
+        2,
+        3
+      ],
+      "physical_product": 6,
+      "intersection_vertices_tested": 3,
+      "lower_hull_len": 2,
+      "best_int_points": 21.529439527247096,
+      "upper_points": 22.15296470417423,
+      "best_face_round_points": 21.529439527247096,
+      "gap_exact_to_upper_log": 0.02855005536279691,
+      "mixed_extras": 1
+    },
+    {
+      "seed": 78508678,
+      "n": 15,
+      "B": 13770337587,
+      "budget_level": 73,
+      "menus": [
+        6,
+        6,
+        6
+      ],
+      "physical_product": 216,
+      "intersection_vertices_tested": 316,
+      "lower_hull_len": 7,
+      "best_int_points": 26.97073805945437,
+      "upper_points": 26.97073805945437,
+      "best_face_round_points": 26.97073805945437,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508679,
+      "n": 19,
+      "B": 28409143243,
+      "budget_level": 9,
+      "menus": [
+        4,
+        4,
+        2,
+        4
+      ],
+      "physical_product": 128,
+      "intersection_vertices_tested": 56,
+      "lower_hull_len": 6,
+      "best_int_points": 26.836649300283824,
+      "upper_points": 27.006031903175558,
+      "best_face_round_points": 26.836649300283824,
+      "gap_exact_to_upper_log": 0.0062917803451628986,
+      "mixed_extras": 1
+    },
+    {
+      "seed": 78508680,
+      "n": 9,
+      "B": 6208894106,
+      "budget_level": 4,
+      "menus": [
+        2,
+        4
+      ],
+      "physical_product": 8,
+      "intersection_vertices_tested": 6,
+      "lower_hull_len": 3,
+      "best_int_points": 26.969145513195574,
+      "upper_points": 26.969145513195574,
+      "best_face_round_points": 26.969145513195574,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508681,
+      "n": 13,
+      "B": 6794953198,
+      "budget_level": 52,
+      "menus": [
+        2,
+        2,
+        6
+      ],
+      "physical_product": 24,
+      "intersection_vertices_tested": 36,
+      "lower_hull_len": 5,
+      "best_int_points": 29.084744024735425,
+      "upper_points": 29.084744024735425,
+      "best_face_round_points": 29.084744024735425,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    },
+    {
+      "seed": 78508682,
+      "n": 18,
+      "B": 23551480370,
+      "budget_level": 99,
+      "menus": [
+        2,
+        6,
+        2,
+        4
+      ],
+      "physical_product": 96,
+      "intersection_vertices_tested": 10,
+      "lower_hull_len": 6,
+      "best_int_points": 27.49643637704854,
+      "upper_points": 27.496436377048536,
+      "best_face_round_points": 27.496436377048536,
+      "gap_exact_to_upper_log": 0.0,
+      "mixed_extras": 0
+    }
+  ]
+}

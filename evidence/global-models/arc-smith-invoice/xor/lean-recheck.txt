@@ -1,0 +1,3 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'XorInvoice.outsider_of_adjacent_pair' depends on axioms: [propext, Quot.sound]
+'XorInvoice.disjoint_native_invoice' depends on axioms: [propext, Quot.sound]

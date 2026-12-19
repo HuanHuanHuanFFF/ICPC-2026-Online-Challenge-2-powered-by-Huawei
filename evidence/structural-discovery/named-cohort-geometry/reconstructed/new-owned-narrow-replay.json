@@ -1,0 +1,15 @@
+{
+  "original_input_sha256": "8c726dfff5ae6cfa1cba13f468503cf2530ddc9304fcc3886d6f16edd512b6b5",
+  "raw_window_candidates": 16,
+  "infeasible_by_short_raw_Hall_sets": 12,
+  "exact_original_cost_pairs": 4,
+  "original_DAG_edges_per_witness": 453,
+  "native_arc_checks": 1812,
+  "raw_assignment_dual_edge_checks": 6316,
+  "exact_fee_excesses": [
+    392,
+    1652,
+    3656,
+    6428
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "n": 500,
+  "d": 100,
+  "swaps": 200,
+  "moving_names": 400,
+  "fixed_displacement_chart": [
+    -100,
+    0,
+    100
+  ],
+  "window_words_in_this_chart": "1606938044258990275541962092341162602522202993782792835301376",
+  "original_DAG_edges": 398,
+  "distinct_DAG_words_in_this_chart": 2,
+  "DAG_nonroots_in_this_chart": 1,
+  "min_required_swaps": 200,
+  "strictly_smaller_nonempty_subsets_all_violate_DAG": true,
+  "mean_violated_DAG_edges_unconditioned": 99.5,
+  "root_C": 14366760387250,
+  "new_C": 5641250412750,
+  "B": 14366760387250,
+  "original_scores": [
+    36.787944117144235,
+    67.52583772665203
+  ],
+  "native_gain": 30.737893609507793,
+  "evidence_scope": "First verified now; designed but NOT run before reset. Constructed control only. It is not the old +140/-210 61-ring witness or a gain on a new ordinary graph.",
+  "new_input_uncompressed_sha": "45c479be959fbf05d8b9ae5857b79fc41be306e05e02c58f52e4a62ff8245b24"
+}
