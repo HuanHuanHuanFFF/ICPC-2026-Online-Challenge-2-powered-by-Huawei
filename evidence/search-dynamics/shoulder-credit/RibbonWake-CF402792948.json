@@ -1,0 +1,19 @@
+{
+  "authorized_message": "Sentinel_025a2deb43ec8191abdc75a66a86f876",
+  "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+  "contest": 2291,
+  "handle": "HuanF",
+  "memory_consumed_bytes": 79335424,
+  "official_url": "https://codeforces.com/contest/2291/submission/402792948",
+  "passed_tests": 25,
+  "problem": "A",
+  "raw_bytes": 64988,
+  "score": 911.559,
+  "sha256": "ac2082963089335ceb6a931a6073f4520350d05000970e0bb043ca2da28460dd",
+  "source": "solvers/search-dynamics/shoulder-credit/RibbonWake.cpp",
+  "state": "verified independent Codeforces API",
+  "submission_id": 402792948,
+  "time_consumed_ms": 4468,
+  "variant": "RibbonWake",
+  "verdict": "PARTIAL"
+}
