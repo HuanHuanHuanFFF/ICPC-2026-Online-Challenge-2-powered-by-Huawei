@@ -1,0 +1,13 @@
+{
+ "literal_native_double_witnesses": 998,
+ "all_hidden_seat_pairs": 124750,
+ "zero_one_two_affordable": {
+  "0": 7875,
+  "1": 15500,
+  "2": 101375
+ },
+ "full_fees": {
+  "B": 1122381,
+  "baseline": 1122377
+ }
+}

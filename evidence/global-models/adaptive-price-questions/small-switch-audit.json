@@ -1,0 +1,87 @@
+{
+ "counts": {
+  "candidate_question_sets": 339,
+  "nonempty_answer_branches": 4348,
+  "actual_order_rows_in_query_set": 17855,
+  "mode_switch_exact": 248,
+  "scalar_exact": 242,
+  "switch_succeeds_scalar_fails": 6,
+  "posets": 72
+ },
+ "one_example": {
+  "n": 5,
+  "E": [
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ]
+  ],
+  "V": [
+   [
+    0,
+    3
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    3,
+    7
+   ],
+   [
+    9,
+    20
+   ],
+   [
+    10,
+    9
+   ]
+  ],
+  "observed": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    3,
+    4
+   ]
+  ],
+  "bad_triples": [
+   [
+    0,
+    1,
+    2
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    0,
+    1,
+    4
+   ],
+   [
+    0,
+    3,
+    4
+   ],
+   [
+    1,
+    3,
+    4
+   ]
+  ]
+ }
+}

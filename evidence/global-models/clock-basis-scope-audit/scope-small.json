@@ -1,0 +1,124 @@
+{
+ "finite_audit": {
+  "fixed_two_role_checks": 1963,
+  "generated_poset_window_inputs": 135,
+  "native_legal_orders": 2018,
+  "legal_unseen_order_bit_transpositions": 13221,
+  "poly_native_graphs_directly_crosschecked": 155,
+  "complete_joint_observer_queries": 36144,
+  "positive_observer_queries": 22948,
+  "mobile_two_pair_role_checks": 3850
+ },
+ "four_job_disconnected_hard_sublevel": {
+  "O_p": [
+   [
+    4,
+    1
+   ],
+   [
+    0,
+    5
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    0,
+    8
+   ]
+  ],
+  "edges": [
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    3
+   ]
+  ],
+  "all_raw_windows": [
+   0,
+   3
+  ],
+  "c0": 24,
+  "B": 120,
+  "all_six_orders": [
+   [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    120
+   ],
+   [
+    [
+     0,
+     2,
+     1,
+     3
+    ],
+    145
+   ],
+   [
+    [
+     0,
+     2,
+     3,
+     1
+    ],
+    145
+   ],
+   [
+    [
+     2,
+     0,
+     1,
+     3
+    ],
+    146
+   ],
+   [
+    [
+     2,
+     0,
+     3,
+     1
+    ],
+    146
+   ],
+   [
+    [
+     2,
+     3,
+     0,
+     1
+    ],
+    114
+   ]
+  ],
+  "affordable_words": [
+   [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    120
+   ],
+   [
+    [
+     2,
+     3,
+     0,
+     1
+    ],
+    114
+   ]
+  ]
+ }
+}

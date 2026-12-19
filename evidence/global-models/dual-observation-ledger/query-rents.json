@@ -1,0 +1,116 @@
+{
+ "audit": {
+  "single_quote_deletions": 666,
+  "full_initial_graphs": 21,
+  "pairwise_interactions_checked": 3704,
+  "bridges": 36
+ },
+ "positive_synergy": {
+  "n": 4,
+  "V": [
+   [
+    5,
+    18
+   ],
+   [
+    15,
+    10
+   ],
+   [
+    7,
+    18
+   ],
+   [
+    13,
+    20
+   ]
+  ],
+  "prior_named_pairs": [],
+  "first": [
+   0,
+   1
+  ],
+  "second": [
+   0,
+   2
+  ],
+  "initial_residual_energy": [
+   2856,
+   1
+  ],
+  "individual_drops": [
+   [
+    1250,
+    1
+   ],
+   [
+    18,
+    1
+   ]
+  ],
+  "joint_drop": [
+   4472,
+   3
+  ],
+  "interaction": [
+   668,
+   3
+  ]
+ },
+ "negative_synergy": {
+  "n": 3,
+  "V": [
+   [
+    6,
+    17
+   ],
+   [
+    16,
+    19
+   ],
+   [
+    13,
+    14
+   ]
+  ],
+  "prior_named_pairs": [],
+  "first": [
+   0,
+   1
+  ],
+  "second": [
+   0,
+   2
+  ],
+  "initial_residual_energy": [
+   1936,
+   3
+  ],
+  "individual_drops": [
+   [
+    1936,
+    3
+   ],
+   [
+    1936,
+    3
+   ]
+  ],
+  "joint_drop": [
+   1936,
+   3
+  ],
+  "interaction": [
+   -1936,
+   3
+  ]
+ },
+ "n500_best_possible_one_physical_pair_explained_fraction": [
+  3,
+  124750
+ ],
+ "n500_possible_one_named_pair_explained_fraction": [
+  1,
+  1
+ ]
+}

@@ -1,0 +1,7 @@
+{
+ "complete_feasible_orders_exactly_priced": 6915,
+ "raw_random_posets": 178,
+ "exact_subsets_or_prefixes_checked": 25286,
+ "fixed_chains_independently_optimized": 1297,
+ "global_min_cost_and_min_landmarks": 114
+}

@@ -1,0 +1,139 @@
+{
+ "full": {
+  "raw_words": 16536,
+  "orthogonality_seat_components": 1434,
+  "orthogonality_independent_directed_pair_lookup_components": 3224,
+  "cases": 62
+ },
+ "typed": {
+  "cases": 104,
+  "raw_typed_words": 8675,
+  "native_directed_arc_feature_covariances_checked": 2367,
+  "genuinely_positive_residual": 43,
+  "adjacency_recovers_all_remaining_variance": 38
+ },
+ "all_small_position_patterns": {
+  "position_graphs": 1096,
+  "gradable": 393,
+  "radius_thresholds": 348
+ },
+ "universal_geometry": {
+  "n": 500,
+  "one_shared_directed_native_neighbor_best_coefficient": [
+   499,
+   1002
+  ],
+  "best_remaining_with_one_neighbor_fraction": [
+   41251,
+   41750
+  ],
+  "best_possible_observed_position_pairs_for_exactness": 62250,
+  "shared_by_distance_exact_radius": 498,
+  "position_specific_exact_radius": 249,
+  "fee_is_still_exactly_evaluable_in_linear_time_with_true_prefix": true,
+  "stationary_lag_spectrum": {
+   "1": {
+    "unexplained_fraction": 0.9880479041916168,
+    "explained_fraction": 0.011952095808383233,
+    "exact_unexplained": [
+     41251,
+     41750
+    ]
+   },
+   "2": {
+    "unexplained_fraction": 0.9762150903917705,
+    "explained_fraction": 0.023784909608229585,
+    "exact_unexplained": [
+     189140929387172,
+     193749237487475
+    ]
+   },
+   "4": {
+    "unexplained_fraction": 0.9529035008937342,
+    "explained_fraction": 0.04709649910626581,
+    "exact_unexplained": [
+     1180403823063750166114243167,
+     1238744345000980674510552125
+    ]
+   },
+   "8": {
+    "unexplained_fraction": 0.9076701578091745,
+    "explained_fraction": 0.09232984219082556,
+    "exact_unexplained": [
+     52089761806338303836672418819842427207660628593,
+     57388426134958909185940624661939375427264710425
+    ]
+   },
+   "16": {
+    "unexplained_fraction": 0.8225572722991046,
+    "explained_fraction": 0.17744272770089545,
+    "exact_unexplained": [
+     11478424754181595613560351002861770011219743222621276696959543963027597716805243219160353,
+     13954559932463551427635571758640258187513794060292118898759396467472150307875091075552125
+    ]
+   },
+   "32": {
+    "unexplained_fraction": 0.6721793320414706,
+    "explained_fraction": 0.3278206679585294,
+    "exact_unexplained": [
+     2971089102132319035625580746136351386788510627683952306838094144154974178241236058137862620465841105323540726203196299204368264556963545322008702175655247745616685281893,
+     4420083987272931108095619319282156491561057472610253409142840369294079733884207032828174012683475162919867010693271606536093152877730818926427172475165963900187416710425
+    ]
+   }
+  },
+  "typed_checkerboard": [
+   {
+    "m": 2,
+    "physical_ABAB_residual_fraction": [
+     0,
+     1
+    ]
+   },
+   {
+    "m": 3,
+    "physical_ABAB_residual_fraction": [
+     1,
+     16
+    ]
+   },
+   {
+    "m": 7,
+    "physical_ABAB_residual_fraction": [
+     25,
+     64
+    ]
+   },
+   {
+    "m": 11,
+    "physical_ABAB_residual_fraction": [
+     9,
+     16
+    ]
+   }
+  ],
+  "four_seats_missing_unbalanced_square_no_missing_triangle": {
+   "missing": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "markercost_norm_sq": [
+    1,
+    4
+   ]
+  }
+ }
+}

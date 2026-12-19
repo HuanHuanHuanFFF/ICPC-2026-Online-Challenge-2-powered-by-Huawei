@@ -1,0 +1,9 @@
+{
+ "posets": 106,
+ "feasible_orders_for_inputs": 917,
+ "actual_joint_observation_tariffs_repriced": 25336,
+ "arbitrary_nonlinear_joint_and_bit_queries": 17262,
+ "literal_two_or_three_position_cheap_counters": 5748,
+ "exact_scalar_subspace_tests": 17262,
+ "all_subsets_optimal_scalar_cost": 1088
+}

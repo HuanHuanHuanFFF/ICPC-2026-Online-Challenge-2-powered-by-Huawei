@@ -1,0 +1,4 @@
+n=2 linear_orders=2 poset_domains=2 window_domains=2 combined_domains=2 raw_order_rows=3 local_templates=0 nonzero_obstructions=0 triangle_alone_insufficient=0 missing_circuits=0
+n=3 linear_orders=6 poset_domains=7 window_domains=12 combined_domains=12 raw_order_rows=38 local_templates=1 nonzero_obstructions=1 triangle_alone_insufficient=0 missing_circuits=0
+n=4 linear_orders=24 poset_domains=40 window_domains=180 combined_domains=214 raw_order_rows=1629 local_templates=22 nonzero_obstructions=84 triangle_alone_insufficient=19 missing_circuits=0
+n=5 linear_orders=120 poset_domains=357 window_domains=4780 combined_domains=9385 raw_order_rows=188183 local_templates=350 nonzero_obstructions=7034 triangle_alone_insufficient=2650 missing_circuits=0

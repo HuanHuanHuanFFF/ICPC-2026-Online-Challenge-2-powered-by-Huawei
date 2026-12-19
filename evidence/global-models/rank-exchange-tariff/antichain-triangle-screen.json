@@ -1,0 +1,7 @@
+{
+ "counts": {
+  "ordered_small_DAGs": 1096,
+  "random_DAGs": 1700
+ },
+ "smallest_tested_counter": null
+}

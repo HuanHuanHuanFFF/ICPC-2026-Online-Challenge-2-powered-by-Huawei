@@ -1,0 +1,13 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'CfRecovered.PhysicalExchange.closed_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CfRecovered.PhysicalExchange.keeps_all_raw_arrows' depends on axioms: [propext, Quot.sound]
+'CfRecovered.PhysicalExchange.keeps_all_raw_dates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CfRecovered.ClockVisibility.along' does not depend on any axioms
+'CfRecovered.ClockVisibility.visibility' does not depend on any axioms
+'CfRecovered.NativeCalendar.improving_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CfRecovered.NativeCalendar.native_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CfRecovered.NativeCalendar.fiber_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CfRecovered.NativeCalendar.fiber_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CfRecovered.NativeCalendar.native_vertex_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CfRecovered.NativeCalendar.original_invoice_observer_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CfRecovered.NativeCalendar.original_hard_gate_observer_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

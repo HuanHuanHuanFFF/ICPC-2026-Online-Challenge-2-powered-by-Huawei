@@ -1,0 +1,3 @@
+'CfRecovered.MongeDoor.interval_exchange' depends on axioms: [propext, Quot.sound]
+'CfRecovered.MongeDoor.block_minmax' depends on axioms: [propext, Quot.sound]
+'CfRecovered.MongeDoor.legal_dual_sandwich' does not depend on any axioms

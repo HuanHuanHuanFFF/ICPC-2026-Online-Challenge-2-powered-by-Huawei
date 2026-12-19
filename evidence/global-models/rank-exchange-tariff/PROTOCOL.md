@@ -1,0 +1,1 @@
+Research from the exact geometry of a given original DAG, not from all unrestricted permutations. Predeclare a pure DAG rank-exchange representation, and test whether antichain triples are sufficient for a fixed native instance. Arbitrary input dates and fixed hard-cap membership treated separately; no ordinary/score benchmark.

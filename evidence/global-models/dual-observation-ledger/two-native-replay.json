@@ -1,0 +1,21 @@
+{
+ "two_landmarks": {
+  "literal_500_task_orders_checked": 50,
+  "geometric_joint_seats": 90902,
+  "affordable_low": 45451,
+  "affordable_mid": 56776,
+  "forward_contact_geometry": 301,
+  "forward_contact_low": 0,
+  "forward_contact_mid": 150,
+  "backward_contact_geometry": 301,
+  "backward_contact_low": 301,
+  "backward_contact_mid": 301
+ },
+ "generic": {
+  "exact_true_maximum_invoice": 22364823751369,
+  "all_orders_affordable_budget": 62069762929000,
+  "all_pair_directions_distinct": 124750,
+  "omittable_pair_upper": 5584,
+  "necessary_named_quotes": 119166
+ }
+}

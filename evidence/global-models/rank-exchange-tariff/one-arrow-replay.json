@@ -1,0 +1,30 @@
+{
+ "issue": "literal raw native DAG/windows and schedules; decoded slot price and two full all-name contact tables; prefix 3-state contact automaton for example minima",
+ "added_arc": [
+  145,
+  146
+ ],
+ "post_original_invoice_tariff_sample": 14163563448701,
+ "genuine_pre_six_trade": -320763088,
+ "common_B": 12679383538687,
+ "raw_contact_counts": {
+  "before": {
+   "geometric": 134126,
+   "under_hard_B": 9237
+  },
+  "after": {
+   "geometric": 134123,
+   "under_hard_B": 9125
+  }
+ },
+ "independent_chosen_pair_optima": {
+  "(493, 197)": [
+   12679305057846,
+   12679751457736
+  ],
+  "(197, 494)": [
+   12679305057846,
+   12679751457736
+  ]
+ }
+}

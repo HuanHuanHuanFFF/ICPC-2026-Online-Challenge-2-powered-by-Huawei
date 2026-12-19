@@ -1,0 +1,14 @@
+{
+ "native_prefix_price_cells": 125500,
+ "precedence_monge_inequalities": 597802,
+ "matching_rows_tight": 22500,
+ "dual_allowed_edges_checked": 631156,
+ "diagnostic_finite_duals": 8,
+ "empty_propagation_certificates": 30,
+ "overfull_interval_certificates": 24,
+ "all_clock_finite_duals": 36,
+ "common_exterior_reference_duals": 1,
+ "true_hard_common_schedules": 6,
+ "full_native_jobs": 500,
+ "largest_original_dag": 598
+}

@@ -1,0 +1,5 @@
+'CfRecovered.ClockBasis.three_flank' depends on axioms: [propext, Quot.sound]
+'CfRecovered.ClockBasis.missing_weight' depends on axioms: [propext, Quot.sound]
+'CfRecovered.ClockBasis.mode_iff_minimum' depends on axioms: [propext, Quot.sound]
+'CfRecovered.ClockBasis.isolated_clock' depends on axioms: [propext, Quot.sound]
+'CfRecovered.ClockBasis.two_hidden_quote' depends on axioms: [propext, Quot.sound]

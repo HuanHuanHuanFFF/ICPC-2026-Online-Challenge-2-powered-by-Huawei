@@ -1,0 +1,8 @@
+{
+ "actual_n": 500,
+ "full_native_word_checks": 18,
+ "proper_maximal_subfamily_rotation_pair_checks": 61752,
+ "distinct_predecessors_before_first_if_all": 249,
+ "seats_before_first_if_all": 248,
+ "B": 31376500
+}

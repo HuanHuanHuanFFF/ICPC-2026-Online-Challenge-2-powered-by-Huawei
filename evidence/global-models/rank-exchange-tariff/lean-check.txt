@@ -1,0 +1,4 @@
+'CfRecovered.PosetTariff.true_calendar_triangle' depends on axioms: [propext, Quot.sound]
+'CfRecovered.PosetTariff.six_native_words' depends on axioms: [propext, Quot.sound]
+'CfRecovered.PosetTariff.equal_after_all_swaps' depends on axioms: [propext, Quot.sound]
+'CfRecovered.PosetTariff.restriction' does not depend on any axioms

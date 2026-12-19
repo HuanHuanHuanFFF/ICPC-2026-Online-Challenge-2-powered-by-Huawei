@@ -1,0 +1,12 @@
+{
+ "counts": {
+  "actual_hard_feasible_500_task_orders": 1500,
+  "one_original_order_strictly_above_B": 1,
+  "different_three_task_native_contrasts": 139,
+  "maximum_equal_contrast_multiplicity": 44,
+  "minimum_scalar_named_questions": 207,
+  "table_switch_named_questions": 1
+ },
+ "B": 13756855393902,
+ "hard_rejected_control_C": 15511673447990
+}

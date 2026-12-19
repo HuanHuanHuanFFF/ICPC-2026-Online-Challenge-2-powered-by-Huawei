@@ -1,0 +1,14 @@
+{
+ "ordinary_uniform_permutations": {
+  "cases": 40,
+  "raw_labeled_orders": 26016,
+  "nonlinear_full_observation_fibers": 10184,
+  "window_families_with_positive_unexplained_cost": 11
+ },
+ "prescribed_occurrence_words": {
+  "cases": 82,
+  "raw_labeled_orders": 8394,
+  "nonlinear_full_observation_fibers": 10319,
+  "window_families_with_positive_unexplained_cost": 23
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "hard_membership": {
+  "selected_raw_edges": 10,
+  "repriced_full_native_words": 20,
+  "all_covers_size_at_most_five_on_witness_vertices": [
+   [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  ]
+ },
+ "true_fee_inside_hard": {
+  "selected_raw_edges": 10,
+  "repriced_full_native_words": 20,
+  "all_covers_size_at_most_five_on_witness_vertices": [
+   [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  ]
+ }
+}

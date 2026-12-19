@@ -1,0 +1,109 @@
+{
+ "verified_true_full_words": 40,
+ "verified_stars": {
+  "hard_membership": [
+   [
+    1,
+    105
+   ],
+   [
+    1,
+    111
+   ],
+   [
+    2,
+    131
+   ],
+   [
+    2,
+    151
+   ],
+   [
+    3,
+    165
+   ],
+   [
+    3,
+    170
+   ],
+   [
+    4,
+    261
+   ],
+   [
+    4,
+    268
+   ],
+   [
+    5,
+    368
+   ],
+   [
+    5,
+    369
+   ]
+  ],
+  "true_fee_inside_hard": [
+   [
+    1,
+    102
+   ],
+   [
+    1,
+    103
+   ],
+   [
+    2,
+    105
+   ],
+   [
+    2,
+    106
+   ],
+   [
+    3,
+    146
+   ],
+   [
+    3,
+    149
+   ],
+   [
+    4,
+    253
+   ],
+   [
+    4,
+    260
+   ],
+   [
+    5,
+    368
+   ],
+   [
+    5,
+    369
+   ]
+  ]
+ },
+ "step_counts": {
+  "previously_recorded_realizable_cases": 132,
+  "legal_adjacent_one_clock_steps": 33432
+ },
+ "encountered_alternative_counts": {
+  "hard_membership": {
+   "1": 5,
+   "2": 16,
+   "3": 18,
+   "4": 12,
+   "5": 33
+  },
+  "true_fee_inside_hard": {
+   "1": 19,
+   "2": 47,
+   "3": 58,
+   "4": 24,
+   "5": 58
+  }
+ }
+}

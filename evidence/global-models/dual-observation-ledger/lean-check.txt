@@ -1,0 +1,4 @@
+'CfRecovered.IdentityTariff.path_residue' depends on axioms: [propext, Quot.sound]
+'CfRecovered.IdentityTariff.closed_path_divides' depends on axioms: [propext, Quot.sound]
+'CfRecovered.IdentityTariff.small_budget_one_edge' depends on axioms: [propext, Quot.sound]
+'CfRecovered.IdentityTariff.medium_budget_disjunction' depends on axioms: [propext, Classical.choice, Quot.sound]

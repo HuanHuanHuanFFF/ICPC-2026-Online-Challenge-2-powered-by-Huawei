@@ -1,0 +1,23 @@
+{
+ "projection": {
+  "cases": 62,
+  "physical_orders": 32532,
+  "full_dual_window_observation_fibers": 33119,
+  "named_orientation_fibers": 452,
+  "nonzero_two_sided_residual_cases": 17
+ },
+ "integer_cycle_modulus": {
+  "exhaustive_modulus_checks": 415,
+  "primitive_integer_trades": 265,
+  "cases": 83,
+  "orders": 4350,
+  "zero_modulus_exact": 41,
+  "nontrivial_inexact_modulus": 29
+ },
+ "constructive_two_sided_witnesses": {
+  "cycle_pairs": 11,
+  "raw_orders": 8334,
+  "dual_observation_fibers": 8488,
+  "nonzero_contrast": 7
+ }
+}

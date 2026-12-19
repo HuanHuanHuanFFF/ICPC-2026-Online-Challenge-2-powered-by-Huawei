@@ -1,0 +1,26 @@
+{
+ "3": {
+  "subsets_tested": 7,
+  "common_supported": 6
+ },
+ "4": {
+  "subsets_tested": 15,
+  "common_supported": 14
+ },
+ "5": {
+  "subsets_tested": 31,
+  "common_supported": 30
+ },
+ "6": {
+  "subsets_tested": 63,
+  "common_supported": 62
+ },
+ "7": {
+  "subsets_tested": 127,
+  "common_supported": 126
+ },
+ "8": {
+  "subsets_tested": 255,
+  "common_supported": 254
+ }
+}

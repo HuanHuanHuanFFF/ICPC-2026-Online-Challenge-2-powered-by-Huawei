@@ -1,0 +1,53 @@
+{
+ "counts": {
+  "exact-monge": 77,
+  "nonempty_pinned_matching_prices": 124,
+  "actual_uncross_swaps": 0,
+  "subwindow_domains": 231,
+  "raw_all_permutation_matchings_examined": 702,
+  "not-poset-additive": 41,
+  "negative-price-cycle": 10,
+  "two_chain_anti_diagonal_checks": 110
+ },
+ "small_nonmonge_even_though_width_two_currency_separable": {
+  "n": 4,
+  "a": 2,
+  "V": [
+   [
+    3,
+    10
+   ],
+   [
+    11,
+    12
+   ],
+   [
+    15,
+    12
+   ],
+   [
+    2,
+    15
+   ]
+  ],
+  "disagrees": {
+   "rank": 1,
+   "cycle": [
+    [
+     2,
+     3,
+     -73,
+     0,
+     1
+    ],
+    [
+     3,
+     2,
+     0,
+     2,
+     3
+    ]
+   ]
+  }
+ }
+}

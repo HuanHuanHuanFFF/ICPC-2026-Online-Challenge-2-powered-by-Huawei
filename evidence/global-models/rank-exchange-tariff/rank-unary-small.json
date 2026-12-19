@@ -1,0 +1,86 @@
+{
+ "original": {
+  "independent_full_assignment_matrix_fits": 179,
+  "cases": 184,
+  "raw_orders": 10361,
+  "rank_swap_edges": 2118,
+  "active_antichain_triples": 423,
+  "zero_residual_nonlinear_cases": 17,
+  "purely_integral_nontrivial_modulus": 27
+ },
+ "windows_not_free_posets": {
+  "n": 4,
+  "V": [
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    0,
+    4
+   ]
+  ],
+  "windows": [
+   [
+    0,
+    2
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    3
+   ]
+  ],
+  "orders": 8,
+  "free_3_seat_6_permutation_orbits": 0,
+  "balanced_four_raw_orders": [
+   [
+    0,
+    2,
+    1,
+    3
+   ],
+   [
+    1,
+    3,
+    0,
+    2
+   ],
+   [
+    1,
+    2,
+    0,
+    3
+   ],
+   [
+    0,
+    3,
+    1,
+    2
+   ]
+  ],
+  "true_order_fees": [
+   8,
+   14,
+   14,
+   4
+  ],
+  "signed_contrast": 4,
+  "joint_task_seat_fit": false
+ }
+}

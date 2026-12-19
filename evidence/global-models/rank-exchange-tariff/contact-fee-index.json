@@ -1,0 +1,14 @@
+{
+ "before": {
+  "sha256_uncompressed": "a46f81f23ce70750914c0de7fa27f51836eaa034f77873abcde701a784efbb55",
+  "n": 500,
+  "encoding": "row-major signed int64 little endian: minimum native total C for contact i->j, -1 iff impossible including i=j",
+  "gzip_bytes": 221304
+ },
+ "after": {
+  "sha256_uncompressed": "d8e6a0a69204d8e0410177cfe3133968863d80bd957cd1c5479c514ef3c5c41d",
+  "n": 500,
+  "encoding": "row-major signed int64 little endian: minimum native total C for contact i->j, -1 iff impossible including i=j",
+  "gzip_bytes": 221229
+ }
+}

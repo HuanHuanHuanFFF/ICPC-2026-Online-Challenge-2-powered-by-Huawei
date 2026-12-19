@@ -1,0 +1,9 @@
+{
+ "counts": {
+  "balanced_ensembles": 360,
+  "triple_queries": 3125,
+  "quartet_queries": 2422,
+  "nonzero_trade_mod_two": 218
+ },
+ "exceptions": []
+}
