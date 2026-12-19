@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-19T17:44:19.186473+00:00",
+  "namespace": "this command environment only; the tool/session and launcher receipts are the cross-command evidence, not a whole-machine idle assertion",
+  "present_command_and_ancestors_excluded": [
+    1,
+    2,
+    6
+  ],
+  "own_candidate_processes": []
+}

@@ -1,0 +1,524 @@
+{
+ "verified_after": "2026-12-19T17:45:25.061167+00:00",
+ "bounded_labels_started": 81,
+ "bounded_labels_terminal_or_scoped_cancel": 81,
+ "dangling": [],
+ "scope": "Only privately tracked original handles plus our own individually labelled and UTC-bounded child invocations; not the status of any other process tree.",
+ "unbounded_originals": {
+  "7983": {
+   "rc": 0,
+   "observed_terminal_by": "2026-12-19T17:17:44.600476977Z"
+  },
+  "30541": {
+   "rc": 0,
+   "observed_terminal_by": "2026-12-19T17:17:44.600476977Z"
+  },
+  "52780": {
+   "rc": 1,
+   "observed_terminal_by": "2026-12-19T17:17:44.600476977Z"
+  },
+  "15973": {
+   "rc": 0,
+   "observed_terminal_by": "2026-12-19T17:18:55.986512881Z"
+  },
+  "40458": {
+   "rc": 0,
+   "observed_terminal_by": "2026-12-19T17:41:54.155103371Z"
+  },
+  "62426": {
+   "rc": 0,
+   "observed_terminal_by": "2026-12-19T17:41:54.155103371Z"
+  }
+ },
+ "last_monitored_end": "2026-12-19T17:44:29.315907416Z",
+ "actual_last_solver_type_end": "2026-12-19T17:43:36.076901762Z internal-lab rc1 interrupted for temporary-storage ENOSPC",
+ "latest_independent_source_rejudge": "2026-12-19T17:44:29.315907416Z rc0",
+ "records": [
+  {
+   "label": "channel-sentinel",
+   "start": "2026-12-19T16:43:20.179105740Z",
+   "ended": "2026-12-19T16:43:52.108148687Z",
+   "raw": "2026-12-19T16:43:52.108148687Z own inherited tool handles unbounded: 7983 15973 30541 40458 52780 62426; visible /proc is per-invocation; SIGINT via exact tool handle tested (13402 exited 130). Prior completed handles collected individually. No cross-agent processes."
+  },
+  {
+   "label": "capacity-ordinary",
+   "start": "2026-12-19T16:44:27.081267531Z",
+   "ended": "2026-12-19T16:49:10.452526341Z",
+   "raw": "2026-12-19T16:49:10.452526341Z EXIT capacity-ordinary rc=0"
+  },
+  {
+   "label": "rankword-build",
+   "start": "2026-12-19T16:47:13.748199248Z",
+   "ended": "2026-12-19T16:47:51.987071864Z",
+   "raw": "2026-12-19T16:47:51.987071864Z EXIT rankword-build rc=1"
+  },
+  {
+   "label": "rankword-positive",
+   "start": "2026-12-19T16:48:05.311994975Z",
+   "ended": "2026-12-19T16:48:19.184621977Z",
+   "raw": "2026-12-19T16:48:19.184621977Z EXIT rankword-positive rc=1"
+  },
+  {
+   "label": "rankword-build-v2",
+   "start": "2026-12-19T16:48:17.806668678Z",
+   "ended": "2026-12-19T16:49:11.927046576Z",
+   "raw": "2026-12-19T16:49:11.927046576Z EXIT rankword-build-v2 rc=0"
+  },
+  {
+   "label": "rankword-micro",
+   "start": "2026-12-19T16:48:19.190429885Z",
+   "ended": "2026-12-19T16:48:33.431596093Z",
+   "raw": "2026-12-19T16:48:33.431596093Z EXIT rankword-micro rc=1"
+  },
+  {
+   "label": "rankword-positive-v2",
+   "start": "2026-12-19T16:49:11.938015918Z",
+   "ended": "2026-12-19T16:49:41.095086084Z",
+   "raw": "2026-12-19T16:49:41.095086084Z EXIT rankword-positive-v2 rc=0"
+  },
+  {
+   "label": "rankword-micro-v2",
+   "start": "2026-12-19T16:49:41.106216048Z",
+   "ended": "2026-12-19T16:50:35.677474927Z",
+   "raw": "2026-12-19T16:50:35.677474927Z EXIT rankword-micro-v2 rc=0"
+  },
+  {
+   "label": "census-build",
+   "start": "2026-12-19T16:49:44.169313980Z",
+   "ended": "2026-12-19T16:50:47.735275479Z",
+   "raw": "2026-12-19T16:50:47.735275479Z canceled provisional handle46594 rc=130 before field; checked final sources/binaries isolated census-v2"
+  },
+  {
+   "label": "census-safe-build",
+   "start": "2026-12-19T16:50:30.099028237Z",
+   "ended": "2026-12-19T16:51:47.290865431Z",
+   "raw": "2026-12-19T16:51:47.290865431Z EXIT census-safe-build rc=0"
+  },
+  {
+   "label": "census-smoke-pipeline",
+   "start": "2026-12-19T16:50:47.762973556Z",
+   "ended": "2026-12-19T17:02:57.498540512Z",
+   "raw": "2026-12-19T17:02:57.498540512Z EXIT census-smoke-pipeline rc=0"
+  },
+  {
+   "label": "census-test-controls",
+   "start": "2026-12-19T16:50:51.723270465Z",
+   "ended": "2026-12-19T17:05:23.350112493Z",
+   "raw": "2026-12-19T17:05:23.350112493Z EXIT census-test-controls rc=0"
+  },
+  {
+   "label": "census-real-panel",
+   "start": "2026-12-19T16:50:55.525316267Z",
+   "ended": "2026-12-19T17:34:18.056036051Z",
+   "raw": "2026-12-19T17:34:18.056036051Z EXIT census-real-panel rc=0"
+  },
+  {
+   "label": "cardinal-summary",
+   "start": "2026-12-19T16:51:06.404418625Z",
+   "ended": "2026-12-19T16:51:13.469163341Z",
+   "raw": "2026-12-19T16:51:13.469163341Z EXIT cardinal-summary rc=0"
+  },
+  {
+   "label": "census-safe-harness",
+   "start": "2026-12-19T16:51:47.309194939Z",
+   "ended": "2026-12-19T16:53:02.354970563Z",
+   "raw": "2026-12-19T16:53:02.354970563Z EXIT census-safe-harness rc=0"
+  },
+  {
+   "label": "identity-dual-build",
+   "start": "2026-12-19T16:55:47.541280573Z",
+   "ended": "2026-12-19T16:56:33.733328596Z",
+   "raw": "2026-12-19T16:56:33.733328596Z EXIT identity-dual-build rc=1"
+  },
+  {
+   "label": "identity-level-build",
+   "start": "2026-12-19T16:56:23.422258405Z",
+   "ended": "2026-12-19T16:57:10.256180575Z",
+   "raw": "2026-12-19T16:57:10.256180575Z EXIT identity-level-build rc=1"
+  },
+  {
+   "label": "dual-finite",
+   "start": "2026-12-19T16:57:38.922192151Z",
+   "ended": "2026-12-19T16:57:48.936372683Z",
+   "raw": "2026-12-19T16:57:48.936372683Z EXIT dual-finite rc=1"
+  },
+  {
+   "label": "named-cash-native",
+   "start": "2026-12-19T16:57:48.943743325Z",
+   "ended": "2026-12-19T16:58:11.135015356Z",
+   "raw": "2026-12-19T16:58:11.135015356Z EXIT named-cash-native rc=1"
+  },
+  {
+   "label": "identity-level-build-v2",
+   "start": "2026-12-19T16:57:53.175246464Z",
+   "ended": "2026-12-19T16:58:55.277867277Z",
+   "raw": "2026-12-19T16:58:55.277867277Z EXIT identity-level-build-v2 rc=0"
+  },
+  {
+   "label": "identity-ordinary",
+   "start": "2026-12-19T16:58:25.837573795Z",
+   "ended": "2026-12-19T17:05:01.893740749Z",
+   "raw": "2026-12-19T17:05:01.893740749Z EXIT identity-ordinary rc=0"
+  },
+  {
+   "label": "dual-finite-v2",
+   "start": "2026-12-19T16:58:55.291594685Z",
+   "ended": "2026-12-19T16:59:12.968639962Z",
+   "raw": "2026-12-19T16:59:12.968639962Z EXIT dual-finite-v2 rc=1"
+  },
+  {
+   "label": "named-cash-native-v2",
+   "start": "2026-12-19T16:59:12.979874049Z",
+   "ended": "2026-12-19T16:59:44.860290988Z",
+   "raw": "2026-12-19T16:59:44.860290988Z EXIT named-cash-native-v2 rc=0"
+  },
+  {
+   "label": "identity-finite-archived",
+   "start": "2026-12-19T16:59:20.247216737Z",
+   "ended": "2026-12-19T16:59:38.457867320Z",
+   "raw": "2026-12-19T16:59:38.457867320Z EXIT identity-finite-archived rc=0"
+  },
+  {
+   "label": "census-repro",
+   "start": "2026-12-19T16:59:48.004602094Z",
+   "ended": "2026-12-19T17:00:11.534331270Z",
+   "raw": "2026-12-19T17:00:11.534331270Z EXIT census-repro rc=0"
+  },
+  {
+   "label": "joint-generate",
+   "start": "2026-12-19T17:01:28.141447195Z",
+   "ended": "2026-12-19T17:01:28.193346885Z",
+   "raw": "2026-12-19T17:01:28.193346885Z EXIT joint-generate rc=0"
+  },
+  {
+   "label": "joint-build",
+   "start": "2026-12-19T17:01:28.202300270Z",
+   "ended": "2026-12-19T17:02:45.062773894Z",
+   "raw": "2026-12-19T17:02:45.062773894Z EXIT joint-build rc=0"
+  },
+  {
+   "label": "paired-finite",
+   "start": "2026-12-19T17:02:43.245686208Z",
+   "ended": "2026-12-19T17:03:05.929256121Z",
+   "raw": "2026-12-19T17:03:05.929256121Z EXIT paired-finite rc=0"
+  },
+  {
+   "label": "paired-ordinary",
+   "start": "2026-12-19T17:02:56.848154114Z",
+   "ended": "2026-12-19T17:05:30.208014053Z",
+   "raw": "2026-12-19T17:05:30.208014053Z EXIT paired-ordinary rc=0"
+  },
+  {
+   "label": "named-curves-rollup",
+   "start": "2026-12-19T17:06:16.195481605Z",
+   "ended": "2026-12-19T17:06:20.561170522Z",
+   "raw": "2026-12-19T17:06:20.561170522Z EXIT named-curves-rollup rc=0"
+  },
+  {
+   "label": "physical-sorted-pair-strong",
+   "start": "2026-12-19T17:07:57.056290818Z",
+   "ended": "2026-12-19T17:08:06.872361007Z",
+   "raw": "2026-12-19T17:08:06.872361007Z EXIT physical-sorted-pair-strong rc=1"
+  },
+  {
+   "label": "sorted-pair-final-scale",
+   "start": "2026-12-19T17:08:21.892146378Z",
+   "ended": "2026-12-19T17:08:34.466547116Z",
+   "raw": "2026-12-19T17:08:34.466547116Z EXIT sorted-pair-final-scale rc=0"
+  },
+  {
+   "label": "sorted-pair-pay-both-halves",
+   "start": "2026-12-19T17:08:29.409583055Z",
+   "ended": "2026-12-19T17:08:44.223564462Z",
+   "raw": "2026-12-19T17:08:44.223564462Z EXIT sorted-pair-pay-both-halves rc=0"
+  },
+  {
+   "label": "field-detailed-rollup",
+   "start": "2026-12-19T17:10:12.080261076Z",
+   "ended": "2026-12-19T17:10:14.380028506Z",
+   "raw": "2026-12-19T17:10:14.380028506Z EXIT field-detailed-rollup rc=0"
+  },
+  {
+   "label": "source-panel-read-dry",
+   "start": "2026-12-19T17:10:38.302017602Z",
+   "ended": "2026-12-19T17:10:38.736758081Z",
+   "raw": "2026-12-19T17:10:38.736758081Z EXIT source-panel-read-dry rc=0"
+  },
+  {
+   "label": "spectral-physical-rejudge-stage-dry",
+   "start": "2026-12-19T17:11:06.468084548Z",
+   "ended": "2026-12-19T17:11:11.429940530Z",
+   "raw": "2026-12-19T17:11:11.429940530Z EXIT spectral-physical-rejudge-stage-dry rc=0"
+  },
+  {
+   "label": "conditional-four-compiler",
+   "start": "2026-12-19T17:12:44.525946859Z",
+   "ended": "2026-12-19T17:13:14.102789596Z",
+   "raw": "2026-12-19T17:13:14.102789596Z EXIT conditional-four-compiler rc=0"
+  },
+  {
+   "label": "off-four-empty-linear-source",
+   "start": "2026-12-19T17:12:52.152436996Z",
+   "ended": "2026-12-19T17:13:22.393216136Z",
+   "raw": "2026-12-19T17:13:22.393216136Z EXIT off-four-empty-linear-source rc=0"
+  },
+  {
+   "label": "off-four-verify-and-census",
+   "start": "2026-12-19T17:13:21.539652519Z",
+   "ended": "2026-12-19T17:13:54.619732593Z",
+   "raw": "2026-12-19T17:13:54.619732593Z EXIT off-four-verify-and-census rc=0"
+  },
+  {
+   "label": "offcurve-summary",
+   "start": "2026-12-19T17:14:37.948045797Z",
+   "ended": "2026-12-19T17:14:38.809258749Z",
+   "raw": "2026-12-19T17:14:38.809258749Z EXIT offcurve-summary rc=0"
+  },
+  {
+   "label": "sorted-chambers-actual-machines",
+   "start": "2026-12-19T17:15:07.104011012Z",
+   "ended": "2026-12-19T17:18:00.328634122Z",
+   "raw": "2026-12-19T17:18:00.328634122Z EXIT sorted-chambers-actual-machines rc=0"
+  },
+  {
+   "label": "allside-replacement-build",
+   "start": "2026-12-19T17:16:32.705746307Z",
+   "ended": "2026-12-19T17:16:59.716097066Z",
+   "raw": "2026-12-19T17:16:59.716097066Z EXIT allside-replacement-build rc=0"
+  },
+  {
+   "label": "comprehensive-ribbon-sweep",
+   "start": "2026-12-19T17:17:11.369286297Z",
+   "ended": "2026-12-19T17:17:23Z",
+   "raw": "2026-12-19T17:17:23Z CANCEL comprehensive-ribbon-sweep via own exact session 34057 exit130 after discovering wrong provisional split. Final successful run uses beta=max(0,T11-T10-T01+T00), keeps all raw hashes."
+  },
+  {
+   "label": "comprehensive-ribbon-feedback-v2",
+   "start": "2026-12-19T17:17:23.843319616Z",
+   "ended": "2026-12-19T17:19:26.966418189Z",
+   "raw": "2026-12-19T17:19:26.966418189Z EXIT comprehensive-ribbon-feedback-v2 rc=0"
+  },
+  {
+   "label": "whole-room-cashfield-blind-menus",
+   "start": "2026-12-19T17:18:33.375301313Z",
+   "ended": "2026-12-19T17:23:44.075608999Z",
+   "raw": "2026-12-19T17:23:44.075608999Z EXIT whole-room-cashfield-blind-menus rc=0"
+  },
+  {
+   "label": "retain-only-twelve-original-devs",
+   "start": "2026-12-19T17:19:28.751019684Z",
+   "ended": "2026-12-19T17:19:37.616144874Z",
+   "raw": "2026-12-19T17:19:37.616144874Z EXIT retain-only-twelve-original-devs rc=0"
+  },
+  {
+   "label": "allsites-independent-relabeled-overlap",
+   "start": "2026-12-19T17:19:42.237371006Z",
+   "ended": "2026-12-19T17:20:22.730808967Z",
+   "raw": "2026-12-19T17:20:22.730808967Z EXIT allsites-independent-relabeled-overlap rc=0"
+  },
+  {
+   "label": "after-the-fact-blind-ports-vs-old-orders",
+   "start": "2026-12-19T17:20:17.005327432Z",
+   "ended": "2026-12-19T17:20:57.711415053Z",
+   "raw": "2026-12-19T17:20:57.711415053Z EXIT after-the-fact-blind-ports-vs-old-orders rc=0"
+  },
+  {
+   "label": "allsites-microkernel-cost",
+   "start": "2026-12-19T17:21:31.484969977Z",
+   "ended": "2026-12-19T17:21:40.668355968Z",
+   "raw": "2026-12-19T17:21:40.668355968Z EXIT allsites-microkernel-cost rc=0"
+  },
+  {
+   "label": "cleft-real-source-build",
+   "start": "2026-12-19T17:24:20.456847150Z",
+   "ended": "2026-12-19T17:25:10.251784591Z",
+   "raw": "2026-12-19T17:25:10.251784591Z EXIT cleft-real-source-build rc=0"
+  },
+  {
+   "label": "cleft-release-functional",
+   "start": "2026-12-19T17:24:48.002256558Z",
+   "ended": "2026-12-19T17:28:51.573635227Z",
+   "raw": "2026-12-19T17:28:51.573635227Z EXIT cleft-release-functional rc=0"
+  },
+  {
+   "label": "cleft-active-and-real-bench",
+   "start": "2026-12-19T17:24:51.890201135Z",
+   "ended": "2026-12-19T17:43:36.076901762Z",
+   "raw": "2026-12-19T17:43:36.076901762Z EXIT cleft-active-and-real-bench rc=1"
+  },
+  {
+   "label": "analyze-actual-four-arc-menus",
+   "start": "2026-12-19T17:25:01.653130231Z",
+   "ended": "2026-12-19T17:25:02.084905800Z",
+   "raw": "2026-12-19T17:25:02.084905800Z EXIT analyze-actual-four-arc-menus rc=0"
+  },
+  {
+   "label": "initial-1735-cumulative-seal",
+   "start": "2026-12-19T17:25:41.621662051Z",
+   "ended": "2026-12-19T17:26:00.460360335Z",
+   "raw": "2026-12-19T17:26:00.460360335Z EXIT initial-1735-cumulative-seal rc=0"
+  },
+  {
+   "label": "exact-integrated-source-face-audit",
+   "start": "2026-12-19T17:26:17.008083824Z",
+   "ended": "2026-12-19T17:26:38.504132026Z",
+   "raw": "2026-12-19T17:26:38.504132026Z EXIT exact-integrated-source-face-audit rc=0"
+  },
+  {
+   "label": "cleft-price-action-independent-fixed-physical",
+   "start": "2026-12-19T17:27:01.207099367Z",
+   "ended": "2026-12-19T17:29:19.518531080Z",
+   "raw": "2026-12-19T17:29:19.518531080Z EXIT cleft-price-action-independent-fixed-physical rc=0"
+  },
+  {
+   "label": "kernel-native-covariance-algebra",
+   "start": "2026-12-19T17:28:08.579379334Z",
+   "ended": "2026-12-19T17:28:27.350141493Z",
+   "raw": "2026-12-19T17:28:27.350141493Z EXIT kernel-native-covariance-algebra rc=0"
+  },
+  {
+   "label": "cleft-reproduce-exact-source",
+   "start": "2026-12-19T17:28:38.188493955Z",
+   "ended": "2026-12-19T17:28:47.495480777Z",
+   "raw": "2026-12-19T17:28:47.495480777Z EXIT cleft-reproduce-exact-source rc=0"
+  },
+  {
+   "label": "native-co-retention-self-contained-lean-project",
+   "start": "2026-12-19T17:28:58.687631616Z",
+   "ended": "2026-12-19T17:29:11.390216064Z",
+   "raw": "2026-12-19T17:29:11.390216064Z EXIT native-co-retention-self-contained-lean-project rc=0"
+  },
+  {
+   "label": "signed-cleft-actual-entry",
+   "start": "2026-12-19T17:30:04.387041482Z",
+   "ended": "2026-12-19T17:30:04.879843474Z",
+   "raw": "2026-12-19T17:30:04.879843474Z EXIT signed-cleft-actual-entry rc=0"
+  },
+  {
+   "label": "independent-separable-true-tight-rooms",
+   "start": "2026-12-19T17:31:02.351324818Z",
+   "ended": "2026-12-19T17:31:05.828916904Z",
+   "raw": "2026-12-19T17:31:05.828916904Z EXIT independent-separable-true-tight-rooms rc=1"
+  },
+  {
+   "label": "independent-small-chamber-stress-rerun",
+   "start": "2026-12-19T17:31:44.768559117Z",
+   "ended": "2026-12-19T17:35:36.036111391Z",
+   "raw": "2026-12-19T17:35:36.036111391Z EXIT independent-small-chamber-stress-rerun rc=0"
+  },
+  {
+   "label": "generic-small-closed-window-fee-guard",
+   "start": "2026-12-19T17:32:07.639006793Z",
+   "ended": "2026-12-19T17:33:11.337415731Z",
+   "raw": "2026-12-19T17:33:11.337415731Z EXIT generic-small-closed-window-fee-guard rc=0"
+  },
+  {
+   "label": "high-branching-named-cash-chambers",
+   "start": "2026-12-19T17:32:53.538944444Z",
+   "ended": "2026-12-19T17:35:04.421400057Z",
+   "raw": "2026-12-19T17:35:04.421400057Z EXIT high-branching-named-cash-chambers rc=0"
+  },
+  {
+   "label": "exact-small-closed-budget-quality-exposure",
+   "start": "2026-12-19T17:34:44.398732890Z",
+   "ended": "2026-12-19T17:34:58.129961017Z",
+   "raw": "2026-12-19T17:34:58.129961017Z EXIT exact-small-closed-budget-quality-exposure rc=0"
+  },
+  {
+   "label": "old-and-new-releases-on-real-coupled-risk-oracle",
+   "start": "2026-12-19T17:36:18.305676569Z",
+   "ended": "2026-12-19T17:37:09.833375462Z",
+   "raw": "2026-12-19T17:37:09.833375462Z EXIT old-and-new-releases-on-real-coupled-risk-oracle rc=0"
+  },
+  {
+   "label": "independent-paired-quality-cash-chamber-release",
+   "start": "2026-12-19T17:37:38.240511008Z",
+   "ended": "2026-12-19T17:37:38.681657181Z",
+   "raw": "2026-12-19T17:37:38.681657181Z EXIT independent-paired-quality-cash-chamber-release rc=1"
+  },
+  {
+   "label": "native-coupled-frontier-independent-permutation-check",
+   "start": "2026-12-19T17:37:57.682060823Z",
+   "ended": "2026-12-19T17:38:00.098780075Z",
+   "raw": "2026-12-19T17:38:00.098780075Z EXIT native-coupled-frontier-independent-permutation-check rc=0"
+  },
+  {
+   "label": "independent-coupled-native-release-complete-builder",
+   "start": "2026-12-19T17:38:10.695558144Z",
+   "ended": "2026-12-19T17:38:38.852680524Z",
+   "raw": "2026-12-19T17:38:38.852680524Z EXIT independent-coupled-native-release-complete-builder rc=0"
+  },
+  {
+   "label": "original-untouched-fallback-size-test",
+   "start": "2026-12-19T17:38:37.839424139Z",
+   "ended": "2026-12-19T17:38:41.359919393Z",
+   "raw": "2026-12-19T17:38:41.359919393Z EXIT original-untouched-fallback-size-test rc=0"
+  },
+  {
+   "label": "pearl-full-original-fallback-static-release",
+   "start": "2026-12-19T17:38:58.765249655Z",
+   "ended": "2026-12-19T17:40:01.107166810Z",
+   "raw": "2026-12-19T17:40:01.107166810Z EXIT pearl-full-original-fallback-static-release rc=0"
+  },
+  {
+   "label": "paid-discard-native-chamber-control",
+   "start": "2026-12-19T17:39:05.697240552Z",
+   "ended": "2026-12-19T17:40:08.830074779Z",
+   "raw": "2026-12-19T17:40:08.830074779Z EXIT paid-discard-native-chamber-control rc=0"
+  },
+  {
+   "label": "locally-coupled-endpoint-chain-global-true-oracle",
+   "start": "2026-12-19T17:39:15.119509553Z",
+   "ended": "2026-12-19T17:42:19.228331458Z",
+   "raw": "2026-12-19T17:42:19.228331458Z EXIT locally-coupled-endpoint-chain-global-true-oracle rc=0"
+  },
+  {
+   "label": "pearl-unchanged-fallback-and-pay-three-arm-field",
+   "start": "2026-12-19T17:39:35.387974796Z",
+   "ended": "2026-12-19T17:43:09.414932795Z",
+   "raw": "2026-12-19T17:43:09.414932795Z EXIT pearl-unchanged-fallback-and-pay-three-arm-field rc=0"
+  },
+  {
+   "label": "pearl-full-entry-genuine-tight-and-broad-pressure",
+   "start": "2026-12-19T17:39:38.223808570Z",
+   "ended": "2026-12-19T17:41:33.838798637Z",
+   "raw": "2026-12-19T17:41:33.838798637Z EXIT pearl-full-entry-genuine-tight-and-broad-pressure rc=0"
+  },
+  {
+   "label": "sparse-single-paid-room-two-boundary-native-ribbon",
+   "start": "2026-12-19T17:40:41.927875475Z",
+   "ended": "2026-12-19T17:40:53.583743906Z",
+   "raw": "2026-12-19T17:40:53.583743906Z EXIT sparse-single-paid-room-two-boundary-native-ribbon rc=1"
+  },
+  {
+   "label": "sparse-single-toll-native-example-with-explicit-dense-cap",
+   "start": "2026-12-19T17:41:05.180736553Z",
+   "ended": "2026-12-19T17:41:19.495830670Z",
+   "raw": "2026-12-19T17:41:19.495830670Z EXIT sparse-single-toll-native-example-with-explicit-dense-cap rc=0"
+  },
+  {
+   "label": "single-crossing-compressed-original-terminal-recheck",
+   "start": "2026-12-19T17:41:42.940866531Z",
+   "ended": "2026-12-19T17:41:59.290422131Z",
+   "raw": "2026-12-19T17:41:59.290422131Z EXIT single-crossing-compressed-original-terminal-recheck rc=0"
+  },
+  {
+   "label": "closed-room-native-pressure-immutable-receipt",
+   "start": "2026-12-19T17:42:23.774191670Z",
+   "ended": "2026-12-19T17:42:24.431155764Z",
+   "raw": "2026-12-19T17:42:24.431155764Z EXIT closed-room-native-pressure-immutable-receipt rc=0"
+  },
+  {
+   "label": "native-one-toll-final-math-and-physical-closure",
+   "start": "2026-12-19T17:43:03.644313517Z",
+   "ended": "2026-12-19T17:43:03.978572564Z",
+   "raw": "2026-12-19T17:43:03.978572564Z EXIT native-one-toll-final-math-and-physical-closure rc=0"
+  },
+  {
+   "label": "pearl-full-final-source-nonlinear-primitive-rejudge",
+   "start": "2026-12-19T17:44:28.175197815Z",
+   "ended": "2026-12-19T17:44:29.315907416Z",
+   "raw": "2026-12-19T17:44:29.315907416Z EXIT pearl-full-final-source-nonlinear-primitive-rejudge rc=0"
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+# 02:00最终恢复集（主要增量）
+本档是相对19/21/23/01轻包的差量，不重复发上一小时的已验材料。依次按目录解各档combined-source-and-evidence-*.tar.gz，从相同仓库根运行 python3 evidence/validation/recovery-kit/verify_0200.py。CASEFILES-0200给压缩件内每个原字节的SHA，REMOTE-PRIORITY-0200给传输清单；prior-snapshots若有只作不同时刻源码的历史精确字节。compare/closed-loop-panel为正式锁表，solver complete-*为实机原入口非锁样张，不冒充P/D效应。全部均为自造或己方已有资料，无未知赛测信息。高熵输入以原生成器、种子、原字节SHA为准；此前21点旧高熵压力图从原21点包取。完整本地无损包、硬停和未完件另列。
