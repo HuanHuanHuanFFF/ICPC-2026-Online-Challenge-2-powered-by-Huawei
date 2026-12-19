@@ -1,0 +1,21 @@
+Scope: only the 18 explicit new mathematics fixtures; no historical run, revised solver or submissions.
+Independent checker SHA256: 9290ce1cbdd4a3bc080266ff7607023111c0d45b4fce1f14f2ad0184b8a98011
+touching_Q1                              8/8 ledger agreement; 8/8 legal
+touching_Q5                              8/8 ledger agreement; 8/8 legal
+touching_Q10                             8/8 ledger agreement; 8/8 legal
+touching_Q14                             8/8 ledger agreement; 8/8 legal
+touching_Q20                             8/8 ledger agreement; 8/8 legal
+one_separator_Q1                         8/8 ledger agreement; 8/8 legal
+one_separator_Q4                         8/8 ledger agreement; 8/8 legal
+one_separator_Q8                         8/8 ledger agreement; 8/8 legal
+one_separator_seam_2000                  8/8 ledger agreement; 8/8 legal
+one_separator_seam_2800                  8/8 ledger agreement; 8/8 legal
+one_separator_seam_4000                  8/8 ledger agreement; 8/8 legal
+fully_separated_raw_positive             8/8 ledger agreement; 8/8 legal
+fully_separated_raw_zero                 8/8 ledger agreement; 8/8 legal
+fully_separated_raw_negative             8/8 ledger agreement; 8/8 legal
+fully_separated_genuine_only_triple      8/8 ledger agreement; 8/8 legal
+rounded_alias_2799                       8/8 ledger agreement; 8/8 legal
+rounded_alias_2801                       8/8 ledger agreement; 8/8 legal
+only_joint_budget_failure                8/8 ledger agreement; 7/8 legal
+144 original-format cube corners; 143 legal; exact C/B/Q/G/R match for all; independent decimal scores agree with rationally enclosed true score where legal.

@@ -1,0 +1,2899 @@
+{
+  "both_rounded_cubes_identical_at_six_decimals": true,
+  "corners_checked": 144,
+  "legal_corners": 143,
+  "one_seam_Q_signs_q_1_4_8": [
+    1,
+    0,
+    -1
+  ],
+  "proof_numbers": "Signs use exact rational products or proven analytic enclosures. Rounded values verified by rational exponential enclosures, not float.",
+  "same_strict_first_and_same_second_signs_for_one_seam_s_2_2p8_4": true,
+  "scope": "Eight stipulated orientations per explicit synthetic native witness; no solver or original validation replay.",
+  "scoring_units": "milli X/Q/G/R; E is exact rational C/B + R_milli/500000; two fee evaluations agree for all rows.",
+  "two_seam_Q_signs_q_1_5_10_14_20": [
+    1,
+    0,
+    -1,
+    0,
+    1
+  ],
+  "witness_count": 18,
+  "witnesses": {
+    "fully_separated_genuine_only_triple": {
+      "blocks": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "corners": {
+        "000": {
+          "B": 8,
+          "C": 8,
+          "E": "251499/250000",
+          "G_milli": 600,
+          "Q_milli": 99400,
+          "R_milli": 2998,
+          "X_milli": 100000,
+          "legal": true,
+          "unpenalized": "50000/3997"
+        },
+        "001": {
+          "B": 8,
+          "C": 8,
+          "E": "31531/31250",
+          "G_milli": 900,
+          "Q_milli": 99400,
+          "R_milli": 4496,
+          "X_milli": 100300,
+          "legal": true,
+          "unpenalized": "50150/3997"
+        },
+        "010": {
+          "B": 8,
+          "C": 8,
+          "E": "1",
+          "G_milli": 0,
+          "Q_milli": 99400,
+          "R_milli": 0,
+          "X_milli": 99400,
+          "legal": true,
+          "unpenalized": "7100/571"
+        },
+        "011": {
+          "B": 8,
+          "C": 8,
+          "E": "250749/250000",
+          "G_milli": 300,
+          "Q_milli": 99400,
+          "R_milli": 1498,
+          "X_milli": 99700,
+          "legal": true,
+          "unpenalized": "49850/3997"
+        },
+        "100": {
+          "B": 8,
+          "C": 8,
+          "E": "31531/31250",
+          "G_milli": 900,
+          "Q_milli": 99400,
+          "R_milli": 4496,
+          "X_milli": 100300,
+          "legal": true,
+          "unpenalized": "50150/3997"
+        },
+        "101": {
+          "B": 8,
+          "C": 8,
+          "E": "252997/250000",
+          "G_milli": 1200,
+          "Q_milli": 99400,
+          "R_milli": 5994,
+          "X_milli": 100600,
+          "legal": true,
+          "unpenalized": "50300/3997"
+        },
+        "110": {
+          "B": 8,
+          "C": 8,
+          "E": "250749/250000",
+          "G_milli": 300,
+          "Q_milli": 99400,
+          "R_milli": 1498,
+          "X_milli": 99700,
+          "legal": true,
+          "unpenalized": "49850/3997"
+        },
+        "111": {
+          "B": 8,
+          "C": 8,
+          "E": "125749/125000",
+          "G_milli": 600,
+          "Q_milli": 99400,
+          "R_milli": 2996,
+          "X_milli": 100000,
+          "legal": true,
+          "unpenalized": "50000/3997"
+        }
+      },
+      "input_bytes": 389,
+      "input_sha256": "3f37ac45101840cfa02f163b674f5c76c5b1ab94a82dc3765cb1ec0b831dcee9",
+      "legal_corners": 8,
+      "log_edge_signs": {
+        "000>001": -1,
+        "000>010": -1,
+        "000>100": -1,
+        "001>011": -1,
+        "001>101": -1,
+        "010>011": 1,
+        "010>110": 1,
+        "011>111": 1,
+        "100>101": -1,
+        "100>110": -1,
+        "101>111": 1,
+        "110>111": 1
+      },
+      "log_face_interaction_signs": {
+        "1=0": 1,
+        "1=1": 1,
+        "2=0": -1,
+        "2=1": -1,
+        "3=0": 1,
+        "3=1": 1
+      },
+      "log_gain_111_vs_000_exact": "1/250000",
+      "log_gain_vs_000_sign": {
+        "000": 0,
+        "001": -1,
+        "010": -1,
+        "011": -1,
+        "100": -1,
+        "101": -1,
+        "110": -1,
+        "111": 1
+      },
+      "log_three_sign": -1,
+      "n": 8,
+      "name": "fully_separated_genuine_only_triple",
+      "raw_three_nonzero_exponent_classes": {
+        "1": "7100/571",
+        "125749/125000": "50000/3997",
+        "250749/250000": "-99700/3997",
+        "251499/250000": "-50000/3997",
+        "252997/250000": "-50300/3997",
+        "31531/31250": "100300/3997"
+      },
+      "raw_three_sign": -1,
+      "score_round_6": {
+        "000": "4.574434",
+        "001": "4.574432",
+        "010": "4.574333",
+        "011": "4.574413",
+        "100": "4.574432",
+        "101": "4.574388",
+        "110": "4.574413",
+        "111": "4.574452"
+      },
+      "sections": [
+        {
+          "A": "100",
+          "b": "3/10",
+          "c": "3/10",
+          "rho": "9/1006000"
+        },
+        {
+          "A": "497/5",
+          "b": "3/10",
+          "c": "3/10",
+          "rho": "9/994000"
+        }
+      ],
+      "three_odds_ratio": "499986473/499986527"
+    },
+    "fully_separated_raw_negative": {
+      "blocks": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "corners": {
+        "000": {
+          "B": 8,
+          "C": 8,
+          "E": "501/500",
+          "G_milli": 0,
+          "Q_milli": 4000,
+          "R_milli": 1000,
+          "X_milli": 4000,
+          "legal": true,
+          "unpenalized": "25/44"
+        },
+        "001": {
+          "B": 8,
+          "C": 8,
+          "E": "1",
+          "G_milli": 2000,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 6000,
+          "legal": true,
+          "unpenalized": "75/88"
+        },
+        "010": {
+          "B": 8,
+          "C": 8,
+          "E": "251/250",
+          "G_milli": 2000,
+          "Q_milli": 4000,
+          "R_milli": 2000,
+          "X_milli": 6000,
+          "legal": true,
+          "unpenalized": "75/88"
+        },
+        "011": {
+          "B": 8,
+          "C": 8,
+          "E": "501/500",
+          "G_milli": 4000,
+          "Q_milli": 4000,
+          "R_milli": 1000,
+          "X_milli": 8000,
+          "legal": true,
+          "unpenalized": "25/22"
+        },
+        "100": {
+          "B": 8,
+          "C": 8,
+          "E": "501/500",
+          "G_milli": 2000,
+          "Q_milli": 4000,
+          "R_milli": 1000,
+          "X_milli": 6000,
+          "legal": true,
+          "unpenalized": "75/88"
+        },
+        "101": {
+          "B": 8,
+          "C": 8,
+          "E": "1",
+          "G_milli": 4000,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 8000,
+          "legal": true,
+          "unpenalized": "25/22"
+        },
+        "110": {
+          "B": 8,
+          "C": 8,
+          "E": "251/250",
+          "G_milli": 4000,
+          "Q_milli": 4000,
+          "R_milli": 2000,
+          "X_milli": 8000,
+          "legal": true,
+          "unpenalized": "25/22"
+        },
+        "111": {
+          "B": 8,
+          "C": 8,
+          "E": "501/500",
+          "G_milli": 6000,
+          "Q_milli": 4000,
+          "R_milli": 1000,
+          "X_milli": 10000,
+          "legal": true,
+          "unpenalized": "125/88"
+        }
+      },
+      "input_bytes": 360,
+      "input_sha256": "51daa9bc10241d63d182030a86d9481093083d6651706956bab04f0fc3ffcbd9",
+      "legal_corners": 8,
+      "log_edge_signs": {
+        "000>001": 1,
+        "000>010": 1,
+        "000>100": 1,
+        "001>011": 1,
+        "001>101": 1,
+        "010>011": 1,
+        "010>110": 1,
+        "011>111": 1,
+        "100>101": 1,
+        "100>110": 1,
+        "101>111": 1,
+        "110>111": 1
+      },
+      "log_face_interaction_signs": {
+        "1=0": -1,
+        "1=1": -1,
+        "2=0": -1,
+        "2=1": -1,
+        "3=0": -1,
+        "3=1": -1
+      },
+      "log_three_sign": 1,
+      "n": 8,
+      "name": "fully_separated_raw_negative",
+      "raw_three_nonzero_exponent_classes": {
+        "1": "-25/88",
+        "251/250": "-25/88",
+        "501/500": "25/44"
+      },
+      "raw_three_sign": -1,
+      "score_round_6": {
+        "000": "0.208605",
+        "001": "0.313534",
+        "010": "0.312282",
+        "011": "0.417210",
+        "100": "0.312907",
+        "101": "0.418045",
+        "110": "0.416376",
+        "111": "0.521512"
+      },
+      "sections": [
+        {
+          "A": "4",
+          "b": "2",
+          "c": "2",
+          "rho": "1/8"
+        },
+        {
+          "A": "6",
+          "b": "2",
+          "c": "2",
+          "rho": "1/15"
+        }
+      ],
+      "three_odds_ratio": "135/128"
+    },
+    "fully_separated_raw_positive": {
+      "blocks": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "corners": {
+        "000": {
+          "B": 8,
+          "C": 8,
+          "E": "1",
+          "G_milli": 0,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 4000,
+          "legal": true,
+          "unpenalized": "25/44"
+        },
+        "001": {
+          "B": 8,
+          "C": 8,
+          "E": "501/500",
+          "G_milli": 2000,
+          "Q_milli": 4000,
+          "R_milli": 1000,
+          "X_milli": 6000,
+          "legal": true,
+          "unpenalized": "75/88"
+        },
+        "010": {
+          "B": 8,
+          "C": 8,
+          "E": "501/500",
+          "G_milli": 2000,
+          "Q_milli": 4000,
+          "R_milli": 1000,
+          "X_milli": 6000,
+          "legal": true,
+          "unpenalized": "75/88"
+        },
+        "011": {
+          "B": 8,
+          "C": 8,
+          "E": "251/250",
+          "G_milli": 4000,
+          "Q_milli": 4000,
+          "R_milli": 2000,
+          "X_milli": 8000,
+          "legal": true,
+          "unpenalized": "25/22"
+        },
+        "100": {
+          "B": 8,
+          "C": 8,
+          "E": "1",
+          "G_milli": 2000,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 6000,
+          "legal": true,
+          "unpenalized": "75/88"
+        },
+        "101": {
+          "B": 8,
+          "C": 8,
+          "E": "501/500",
+          "G_milli": 4000,
+          "Q_milli": 4000,
+          "R_milli": 1000,
+          "X_milli": 8000,
+          "legal": true,
+          "unpenalized": "25/22"
+        },
+        "110": {
+          "B": 8,
+          "C": 8,
+          "E": "501/500",
+          "G_milli": 4000,
+          "Q_milli": 4000,
+          "R_milli": 1000,
+          "X_milli": 8000,
+          "legal": true,
+          "unpenalized": "25/22"
+        },
+        "111": {
+          "B": 8,
+          "C": 8,
+          "E": "251/250",
+          "G_milli": 6000,
+          "Q_milli": 4000,
+          "R_milli": 2000,
+          "X_milli": 10000,
+          "legal": true,
+          "unpenalized": "125/88"
+        }
+      },
+      "input_bytes": 360,
+      "input_sha256": "d6065cffffae30a77bd88384b5c8f81d4c734f6711d365507b30d2190f8a9f01",
+      "legal_corners": 8,
+      "log_edge_signs": {
+        "000>001": 1,
+        "000>010": 1,
+        "000>100": 1,
+        "001>011": 1,
+        "001>101": 1,
+        "010>011": 1,
+        "010>110": 1,
+        "011>111": 1,
+        "100>101": 1,
+        "100>110": 1,
+        "101>111": 1,
+        "110>111": 1
+      },
+      "log_face_interaction_signs": {
+        "1=0": -1,
+        "1=1": -1,
+        "2=0": -1,
+        "2=1": -1,
+        "3=0": -1,
+        "3=1": -1
+      },
+      "log_three_sign": 1,
+      "n": 8,
+      "name": "fully_separated_raw_positive",
+      "raw_three_nonzero_exponent_classes": {
+        "1": "25/88",
+        "251/250": "25/88",
+        "501/500": "-25/44"
+      },
+      "raw_three_sign": 1,
+      "score_round_6": {
+        "000": "0.209022",
+        "001": "0.312907",
+        "010": "0.312907",
+        "011": "0.416376",
+        "100": "0.313534",
+        "101": "0.417210",
+        "110": "0.417210",
+        "111": "0.520470"
+      },
+      "sections": [
+        {
+          "A": "4",
+          "b": "2",
+          "c": "2",
+          "rho": "1/8"
+        },
+        {
+          "A": "6",
+          "b": "2",
+          "c": "2",
+          "rho": "1/15"
+        }
+      ],
+      "three_odds_ratio": "135/128"
+    },
+    "fully_separated_raw_zero": {
+      "blocks": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "corners": {
+        "000": {
+          "B": 8,
+          "C": 8,
+          "E": "1",
+          "G_milli": 0,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 4000,
+          "legal": true,
+          "unpenalized": "25/44"
+        },
+        "001": {
+          "B": 8,
+          "C": 8,
+          "E": "1",
+          "G_milli": 2000,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 6000,
+          "legal": true,
+          "unpenalized": "75/88"
+        },
+        "010": {
+          "B": 8,
+          "C": 8,
+          "E": "501/500",
+          "G_milli": 2000,
+          "Q_milli": 4000,
+          "R_milli": 1000,
+          "X_milli": 6000,
+          "legal": true,
+          "unpenalized": "75/88"
+        },
+        "011": {
+          "B": 8,
+          "C": 8,
+          "E": "501/500",
+          "G_milli": 4000,
+          "Q_milli": 4000,
+          "R_milli": 1000,
+          "X_milli": 8000,
+          "legal": true,
+          "unpenalized": "25/22"
+        },
+        "100": {
+          "B": 8,
+          "C": 8,
+          "E": "1",
+          "G_milli": 2000,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 6000,
+          "legal": true,
+          "unpenalized": "75/88"
+        },
+        "101": {
+          "B": 8,
+          "C": 8,
+          "E": "1",
+          "G_milli": 4000,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 8000,
+          "legal": true,
+          "unpenalized": "25/22"
+        },
+        "110": {
+          "B": 8,
+          "C": 8,
+          "E": "501/500",
+          "G_milli": 4000,
+          "Q_milli": 4000,
+          "R_milli": 1000,
+          "X_milli": 8000,
+          "legal": true,
+          "unpenalized": "25/22"
+        },
+        "111": {
+          "B": 8,
+          "C": 8,
+          "E": "501/500",
+          "G_milli": 6000,
+          "Q_milli": 4000,
+          "R_milli": 1000,
+          "X_milli": 10000,
+          "legal": true,
+          "unpenalized": "125/88"
+        }
+      },
+      "input_bytes": 360,
+      "input_sha256": "07e7ee90dfbad52f22c2e222135fac850fac93ac355105d81699d707ecf720be",
+      "legal_corners": 8,
+      "log_edge_signs": {
+        "000>001": 1,
+        "000>010": 1,
+        "000>100": 1,
+        "001>011": 1,
+        "001>101": 1,
+        "010>011": 1,
+        "010>110": 1,
+        "011>111": 1,
+        "100>101": 1,
+        "100>110": 1,
+        "101>111": 1,
+        "110>111": 1
+      },
+      "log_face_interaction_signs": {
+        "1=0": -1,
+        "1=1": -1,
+        "2=0": -1,
+        "2=1": -1,
+        "3=0": -1,
+        "3=1": -1
+      },
+      "log_three_sign": 1,
+      "n": 8,
+      "name": "fully_separated_raw_zero",
+      "raw_three_nonzero_exponent_classes": {},
+      "raw_three_sign": 0,
+      "score_round_6": {
+        "000": "0.209022",
+        "001": "0.313534",
+        "010": "0.312907",
+        "011": "0.417210",
+        "100": "0.313534",
+        "101": "0.418045",
+        "110": "0.417210",
+        "111": "0.521512"
+      },
+      "sections": [
+        {
+          "A": "4",
+          "b": "2",
+          "c": "2",
+          "rho": "1/8"
+        },
+        {
+          "A": "6",
+          "b": "2",
+          "c": "2",
+          "rho": "1/15"
+        }
+      ],
+      "three_odds_ratio": "135/128"
+    },
+    "one_separator_Q1": {
+      "blocks": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "corners": {
+        "000": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 0,
+          "Q_milli": 1000,
+          "R_milli": 0,
+          "X_milli": 1000,
+          "legal": true,
+          "unpenalized": "100/601"
+        },
+        "001": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 2000,
+          "Q_milli": 1000,
+          "R_milli": 0,
+          "X_milli": 3000,
+          "legal": true,
+          "unpenalized": "300/601"
+        },
+        "010": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 2000,
+          "Q_milli": 1000,
+          "R_milli": 0,
+          "X_milli": 3000,
+          "legal": true,
+          "unpenalized": "300/601"
+        },
+        "011": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 6800,
+          "Q_milli": 1000,
+          "R_milli": 0,
+          "X_milli": 7800,
+          "legal": true,
+          "unpenalized": "780/601"
+        },
+        "100": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 2000,
+          "Q_milli": 1000,
+          "R_milli": 0,
+          "X_milli": 3000,
+          "legal": true,
+          "unpenalized": "300/601"
+        },
+        "101": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 4000,
+          "Q_milli": 1000,
+          "R_milli": 0,
+          "X_milli": 5000,
+          "legal": true,
+          "unpenalized": "500/601"
+        },
+        "110": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 4000,
+          "Q_milli": 1000,
+          "R_milli": 0,
+          "X_milli": 5000,
+          "legal": true,
+          "unpenalized": "500/601"
+        },
+        "111": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 8800,
+          "Q_milli": 1000,
+          "R_milli": 0,
+          "X_milli": 9800,
+          "legal": true,
+          "unpenalized": "980/601"
+        }
+      },
+      "input_bytes": 292,
+      "input_sha256": "c0c002110d7958d624e7ef6d08dcf2df22ad84925e702ff83d4b0d09ebab1890",
+      "legal_corners": 8,
+      "log_edge_signs": {
+        "000>001": 1,
+        "000>010": 1,
+        "000>100": 1,
+        "001>011": 1,
+        "001>101": 1,
+        "010>011": 1,
+        "010>110": 1,
+        "011>111": 1,
+        "100>101": 1,
+        "100>110": 1,
+        "101>111": 1,
+        "110>111": 1
+      },
+      "log_face_interaction_signs": {
+        "1=0": -1,
+        "1=1": 1,
+        "2=0": -1,
+        "2=1": -1,
+        "3=0": -1,
+        "3=1": -1
+      },
+      "log_three_sign": 1,
+      "n": 7,
+      "name": "one_separator_Q1",
+      "raw_three_nonzero_exponent_classes": {},
+      "raw_three_sign": 0,
+      "score_round_6": {
+        "000": "0.061211",
+        "001": "0.183634",
+        "010": "0.183634",
+        "011": "0.477448",
+        "100": "0.183634",
+        "101": "0.306056",
+        "110": "0.306056",
+        "111": "0.599870"
+      },
+      "sections": [
+        {
+          "A": "1",
+          "b": "2",
+          "c": "2",
+          "rho": "4/5"
+        },
+        {
+          "A": "3",
+          "b": "2",
+          "c": "24/5",
+          "rho": "16/49"
+        }
+      ],
+      "three_odds_ratio": "441/325"
+    },
+    "one_separator_Q4": {
+      "blocks": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "corners": {
+        "000": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 0,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 4000,
+          "legal": true,
+          "unpenalized": "100/151"
+        },
+        "001": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 2000,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 6000,
+          "legal": true,
+          "unpenalized": "150/151"
+        },
+        "010": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 2000,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 6000,
+          "legal": true,
+          "unpenalized": "150/151"
+        },
+        "011": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 6800,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 10800,
+          "legal": true,
+          "unpenalized": "270/151"
+        },
+        "100": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 2000,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 6000,
+          "legal": true,
+          "unpenalized": "150/151"
+        },
+        "101": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 4000,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 8000,
+          "legal": true,
+          "unpenalized": "200/151"
+        },
+        "110": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 4000,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 8000,
+          "legal": true,
+          "unpenalized": "200/151"
+        },
+        "111": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 8800,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 12800,
+          "legal": true,
+          "unpenalized": "320/151"
+        }
+      },
+      "input_bytes": 292,
+      "input_sha256": "ee7f23d2a0ae8aa3487ce9765e0ef68659fd29bf0eb56f778e4ce90f3bedec3e",
+      "legal_corners": 8,
+      "log_edge_signs": {
+        "000>001": 1,
+        "000>010": 1,
+        "000>100": 1,
+        "001>011": 1,
+        "001>101": 1,
+        "010>011": 1,
+        "010>110": 1,
+        "011>111": 1,
+        "100>101": 1,
+        "100>110": 1,
+        "101>111": 1,
+        "110>111": 1
+      },
+      "log_face_interaction_signs": {
+        "1=0": 1,
+        "1=1": 1,
+        "2=0": -1,
+        "2=1": -1,
+        "3=0": -1,
+        "3=1": -1
+      },
+      "log_three_sign": 0,
+      "n": 7,
+      "name": "one_separator_Q4",
+      "raw_three_nonzero_exponent_classes": {},
+      "raw_three_sign": 0,
+      "score_round_6": {
+        "000": "0.243629",
+        "001": "0.365443",
+        "010": "0.365443",
+        "011": "0.657798",
+        "100": "0.365443",
+        "101": "0.487258",
+        "110": "0.487258",
+        "111": "0.779612"
+      },
+      "sections": [
+        {
+          "A": "4",
+          "b": "2",
+          "c": "2",
+          "rho": "1/8"
+        },
+        {
+          "A": "6",
+          "b": "2",
+          "c": "24/5",
+          "rho": "1/8"
+        }
+      ],
+      "three_odds_ratio": "1"
+    },
+    "one_separator_Q8": {
+      "blocks": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "corners": {
+        "000": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 0,
+          "Q_milli": 8000,
+          "R_milli": 0,
+          "X_milli": 8000,
+          "legal": true,
+          "unpenalized": "25/19"
+        },
+        "001": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 2000,
+          "Q_milli": 8000,
+          "R_milli": 0,
+          "X_milli": 10000,
+          "legal": true,
+          "unpenalized": "125/76"
+        },
+        "010": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 2000,
+          "Q_milli": 8000,
+          "R_milli": 0,
+          "X_milli": 10000,
+          "legal": true,
+          "unpenalized": "125/76"
+        },
+        "011": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 6800,
+          "Q_milli": 8000,
+          "R_milli": 0,
+          "X_milli": 14800,
+          "legal": true,
+          "unpenalized": "185/76"
+        },
+        "100": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 2000,
+          "Q_milli": 8000,
+          "R_milli": 0,
+          "X_milli": 10000,
+          "legal": true,
+          "unpenalized": "125/76"
+        },
+        "101": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 4000,
+          "Q_milli": 8000,
+          "R_milli": 0,
+          "X_milli": 12000,
+          "legal": true,
+          "unpenalized": "75/38"
+        },
+        "110": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 4000,
+          "Q_milli": 8000,
+          "R_milli": 0,
+          "X_milli": 12000,
+          "legal": true,
+          "unpenalized": "75/38"
+        },
+        "111": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 8800,
+          "Q_milli": 8000,
+          "R_milli": 0,
+          "X_milli": 16800,
+          "legal": true,
+          "unpenalized": "105/38"
+        }
+      },
+      "input_bytes": 292,
+      "input_sha256": "22c88f3a59593cf77cb4b7429c0478b420abebd8e02ac87509ac1fa334d0e547",
+      "legal_corners": 8,
+      "log_edge_signs": {
+        "000>001": 1,
+        "000>010": 1,
+        "000>100": 1,
+        "001>011": 1,
+        "001>101": 1,
+        "010>011": 1,
+        "010>110": 1,
+        "011>111": 1,
+        "100>101": 1,
+        "100>110": 1,
+        "101>111": 1,
+        "110>111": 1
+      },
+      "log_face_interaction_signs": {
+        "1=0": 1,
+        "1=1": 1,
+        "2=0": -1,
+        "2=1": -1,
+        "3=0": -1,
+        "3=1": -1
+      },
+      "log_three_sign": -1,
+      "n": 7,
+      "name": "one_separator_Q8",
+      "raw_three_nonzero_exponent_classes": {},
+      "raw_three_sign": 0,
+      "score_round_6": {
+        "000": "0.484052",
+        "001": "0.605065",
+        "010": "0.605065",
+        "011": "0.895496",
+        "100": "0.605065",
+        "101": "0.726078",
+        "110": "0.726078",
+        "111": "1.016509"
+      },
+      "sections": [
+        {
+          "A": "8",
+          "b": "2",
+          "c": "2",
+          "rho": "1/24"
+        },
+        {
+          "A": "10",
+          "b": "2",
+          "c": "24/5",
+          "rho": "2/35"
+        }
+      ],
+      "three_odds_ratio": "875/888"
+    },
+    "one_separator_seam_2000": {
+      "blocks": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "corners": {
+        "000": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 0,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 4000,
+          "legal": true,
+          "unpenalized": "100/151"
+        },
+        "001": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 2000,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 6000,
+          "legal": true,
+          "unpenalized": "150/151"
+        },
+        "010": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 2000,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 6000,
+          "legal": true,
+          "unpenalized": "150/151"
+        },
+        "011": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 6000,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 10000,
+          "legal": true,
+          "unpenalized": "250/151"
+        },
+        "100": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 2000,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 6000,
+          "legal": true,
+          "unpenalized": "150/151"
+        },
+        "101": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 4000,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 8000,
+          "legal": true,
+          "unpenalized": "200/151"
+        },
+        "110": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 4000,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 8000,
+          "legal": true,
+          "unpenalized": "200/151"
+        },
+        "111": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 8000,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 12000,
+          "legal": true,
+          "unpenalized": "300/151"
+        }
+      },
+      "input_bytes": 288,
+      "input_sha256": "f2dd78e6d544ec698c27ee3e0d21697f2294f87cdb76f087306b327fbf398315",
+      "legal_corners": 8,
+      "log_edge_signs": {
+        "000>001": 1,
+        "000>010": 1,
+        "000>100": 1,
+        "001>011": 1,
+        "001>101": 1,
+        "010>011": 1,
+        "010>110": 1,
+        "011>111": 1,
+        "100>101": 1,
+        "100>110": 1,
+        "101>111": 1,
+        "110>111": 1
+      },
+      "log_face_interaction_signs": {
+        "1=0": 1,
+        "1=1": 1,
+        "2=0": -1,
+        "2=1": -1,
+        "3=0": -1,
+        "3=1": -1
+      },
+      "log_three_sign": 1,
+      "n": 7,
+      "name": "one_separator_seam_2000",
+      "raw_three_nonzero_exponent_classes": {},
+      "raw_three_sign": 0,
+      "score_round_6": {
+        "000": "0.243629",
+        "001": "0.365443",
+        "010": "0.365443",
+        "011": "0.609072",
+        "100": "0.365443",
+        "101": "0.487258",
+        "110": "0.487258",
+        "111": "0.730886"
+      },
+      "sections": [
+        {
+          "A": "4",
+          "b": "2",
+          "c": "2",
+          "rho": "1/8"
+        },
+        {
+          "A": "6",
+          "b": "2",
+          "c": "4",
+          "rho": "1/9"
+        }
+      ],
+      "three_odds_ratio": "81/80"
+    },
+    "one_separator_seam_2800": {
+      "blocks": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "corners": {
+        "000": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 0,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 4000,
+          "legal": true,
+          "unpenalized": "100/151"
+        },
+        "001": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 2000,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 6000,
+          "legal": true,
+          "unpenalized": "150/151"
+        },
+        "010": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 2000,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 6000,
+          "legal": true,
+          "unpenalized": "150/151"
+        },
+        "011": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 6800,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 10800,
+          "legal": true,
+          "unpenalized": "270/151"
+        },
+        "100": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 2000,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 6000,
+          "legal": true,
+          "unpenalized": "150/151"
+        },
+        "101": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 4000,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 8000,
+          "legal": true,
+          "unpenalized": "200/151"
+        },
+        "110": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 4000,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 8000,
+          "legal": true,
+          "unpenalized": "200/151"
+        },
+        "111": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 8800,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 12800,
+          "legal": true,
+          "unpenalized": "320/151"
+        }
+      },
+      "input_bytes": 292,
+      "input_sha256": "ee7f23d2a0ae8aa3487ce9765e0ef68659fd29bf0eb56f778e4ce90f3bedec3e",
+      "legal_corners": 8,
+      "log_edge_signs": {
+        "000>001": 1,
+        "000>010": 1,
+        "000>100": 1,
+        "001>011": 1,
+        "001>101": 1,
+        "010>011": 1,
+        "010>110": 1,
+        "011>111": 1,
+        "100>101": 1,
+        "100>110": 1,
+        "101>111": 1,
+        "110>111": 1
+      },
+      "log_face_interaction_signs": {
+        "1=0": 1,
+        "1=1": 1,
+        "2=0": -1,
+        "2=1": -1,
+        "3=0": -1,
+        "3=1": -1
+      },
+      "log_three_sign": 0,
+      "n": 7,
+      "name": "one_separator_seam_2800",
+      "raw_three_nonzero_exponent_classes": {},
+      "raw_three_sign": 0,
+      "score_round_6": {
+        "000": "0.243629",
+        "001": "0.365443",
+        "010": "0.365443",
+        "011": "0.657798",
+        "100": "0.365443",
+        "101": "0.487258",
+        "110": "0.487258",
+        "111": "0.779612"
+      },
+      "sections": [
+        {
+          "A": "4",
+          "b": "2",
+          "c": "2",
+          "rho": "1/8"
+        },
+        {
+          "A": "6",
+          "b": "2",
+          "c": "24/5",
+          "rho": "1/8"
+        }
+      ],
+      "three_odds_ratio": "1"
+    },
+    "one_separator_seam_4000": {
+      "blocks": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "corners": {
+        "000": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 0,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 4000,
+          "legal": true,
+          "unpenalized": "100/151"
+        },
+        "001": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 2000,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 6000,
+          "legal": true,
+          "unpenalized": "150/151"
+        },
+        "010": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 2000,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 6000,
+          "legal": true,
+          "unpenalized": "150/151"
+        },
+        "011": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 8000,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 12000,
+          "legal": true,
+          "unpenalized": "300/151"
+        },
+        "100": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 2000,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 6000,
+          "legal": true,
+          "unpenalized": "150/151"
+        },
+        "101": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 4000,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 8000,
+          "legal": true,
+          "unpenalized": "200/151"
+        },
+        "110": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 4000,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 8000,
+          "legal": true,
+          "unpenalized": "200/151"
+        },
+        "111": {
+          "B": 7,
+          "C": 7,
+          "E": "1",
+          "G_milli": 10000,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 14000,
+          "legal": true,
+          "unpenalized": "350/151"
+        }
+      },
+      "input_bytes": 288,
+      "input_sha256": "c16509896454c43631770423eec8bce4fbc5be29008d863d479edde9a76a4d9a",
+      "legal_corners": 8,
+      "log_edge_signs": {
+        "000>001": 1,
+        "000>010": 1,
+        "000>100": 1,
+        "001>011": 1,
+        "001>101": 1,
+        "010>011": 1,
+        "010>110": 1,
+        "011>111": 1,
+        "100>101": 1,
+        "100>110": 1,
+        "101>111": 1,
+        "110>111": 1
+      },
+      "log_face_interaction_signs": {
+        "1=0": 1,
+        "1=1": 1,
+        "2=0": -1,
+        "2=1": -1,
+        "3=0": -1,
+        "3=1": -1
+      },
+      "log_three_sign": -1,
+      "n": 7,
+      "name": "one_separator_seam_4000",
+      "raw_three_nonzero_exponent_classes": {},
+      "raw_three_sign": 0,
+      "score_round_6": {
+        "000": "0.243629",
+        "001": "0.365443",
+        "010": "0.365443",
+        "011": "0.730886",
+        "100": "0.365443",
+        "101": "0.487258",
+        "110": "0.487258",
+        "111": "0.852701"
+      },
+      "sections": [
+        {
+          "A": "4",
+          "b": "2",
+          "c": "2",
+          "rho": "1/8"
+        },
+        {
+          "A": "6",
+          "b": "2",
+          "c": "6",
+          "rho": "1/7"
+        }
+      ],
+      "three_odds_ratio": "63/64"
+    },
+    "only_joint_budget_failure": {
+      "affordability_note": "111 invalid; no original cube interaction computed.",
+      "blocks": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corners": {
+        "000": {
+          "B": 17,
+          "C": 15,
+          "E": "15/17",
+          "G_milli": 0,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 4000,
+          "legal": true,
+          "unpenalized": "50/63"
+        },
+        "001": {
+          "B": 17,
+          "C": 16,
+          "E": "16/17",
+          "G_milli": 0,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 4000,
+          "legal": true,
+          "unpenalized": "50/63"
+        },
+        "010": {
+          "B": 17,
+          "C": 16,
+          "E": "16/17",
+          "G_milli": 0,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 4000,
+          "legal": true,
+          "unpenalized": "50/63"
+        },
+        "011": {
+          "B": 17,
+          "C": 17,
+          "E": "1",
+          "G_milli": 0,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 4000,
+          "legal": true,
+          "unpenalized": "50/63"
+        },
+        "100": {
+          "B": 17,
+          "C": 16,
+          "E": "16/17",
+          "G_milli": 0,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 4000,
+          "legal": true,
+          "unpenalized": "50/63"
+        },
+        "101": {
+          "B": 17,
+          "C": 17,
+          "E": "1",
+          "G_milli": 0,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 4000,
+          "legal": true,
+          "unpenalized": "50/63"
+        },
+        "110": {
+          "B": 17,
+          "C": 17,
+          "E": "1",
+          "G_milli": 0,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 4000,
+          "legal": true,
+          "unpenalized": "50/63"
+        },
+        "111": {
+          "B": 17,
+          "C": 18,
+          "E": "18/17",
+          "G_milli": 0,
+          "Q_milli": 4000,
+          "R_milli": 0,
+          "X_milli": 4000,
+          "legal": false,
+          "unpenalized": "50/63"
+        }
+      },
+      "input_bytes": 225,
+      "input_sha256": "606b5078fa733fa0d846156b5481c6df1da9650d1d95d94d32f5b5d61f00d550",
+      "legal_corners": 7,
+      "n": 6,
+      "name": "only_joint_budget_failure"
+    },
+    "rounded_alias_2799": {
+      "blocks": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "corners": {
+        "000": {
+          "B": 481,
+          "C": 481,
+          "E": "49/25",
+          "G_milli": 0,
+          "Q_milli": 4000,
+          "R_milli": 480000,
+          "X_milli": 4000,
+          "legal": true,
+          "unpenalized": "100/12001"
+        },
+        "001": {
+          "B": 481,
+          "C": 481,
+          "E": "49/25",
+          "G_milli": 2000,
+          "Q_milli": 4000,
+          "R_milli": 480000,
+          "X_milli": 6000,
+          "legal": true,
+          "unpenalized": "150/12001"
+        },
+        "010": {
+          "B": 481,
+          "C": 481,
+          "E": "49/25",
+          "G_milli": 2000,
+          "Q_milli": 4000,
+          "R_milli": 480000,
+          "X_milli": 6000,
+          "legal": true,
+          "unpenalized": "150/12001"
+        },
+        "011": {
+          "B": 481,
+          "C": 481,
+          "E": "49/25",
+          "G_milli": 6799,
+          "Q_milli": 4000,
+          "R_milli": 480000,
+          "X_milli": 10799,
+          "legal": true,
+          "unpenalized": "10799/480040"
+        },
+        "100": {
+          "B": 481,
+          "C": 481,
+          "E": "49/25",
+          "G_milli": 2000,
+          "Q_milli": 4000,
+          "R_milli": 480000,
+          "X_milli": 6000,
+          "legal": true,
+          "unpenalized": "150/12001"
+        },
+        "101": {
+          "B": 481,
+          "C": 481,
+          "E": "49/25",
+          "G_milli": 4000,
+          "Q_milli": 4000,
+          "R_milli": 480000,
+          "X_milli": 8000,
+          "legal": true,
+          "unpenalized": "200/12001"
+        },
+        "110": {
+          "B": 481,
+          "C": 481,
+          "E": "49/25",
+          "G_milli": 4000,
+          "Q_milli": 4000,
+          "R_milli": 480000,
+          "X_milli": 8000,
+          "legal": true,
+          "unpenalized": "200/12001"
+        },
+        "111": {
+          "B": 481,
+          "C": 481,
+          "E": "49/25",
+          "G_milli": 8799,
+          "Q_milli": 4000,
+          "R_milli": 480000,
+          "X_milli": 12799,
+          "legal": true,
+          "unpenalized": "12799/480040"
+        }
+      },
+      "input_bytes": 932940,
+      "input_sha256": "79f3af4b46588152eaeec14a0ef7e617c1f83ac18ae63fb31c802961290c510e",
+      "legal_corners": 8,
+      "log_edge_signs": {
+        "000>001": 1,
+        "000>010": 1,
+        "000>100": 1,
+        "001>011": 1,
+        "001>101": 1,
+        "010>011": 1,
+        "010>110": 1,
+        "011>111": 1,
+        "100>101": 1,
+        "100>110": 1,
+        "101>111": 1,
+        "110>111": 1
+      },
+      "log_face_interaction_signs": {
+        "1=0": 1,
+        "1=1": 1,
+        "2=0": -1,
+        "2=1": -1,
+        "3=0": -1,
+        "3=1": -1
+      },
+      "log_three_sign": 1,
+      "n": 481,
+      "name": "rounded_alias_2799",
+      "raw_three_nonzero_exponent_classes": {},
+      "raw_three_sign": 0,
+      "score_round_6": {
+        "000": "0.001174",
+        "001": "0.001761",
+        "010": "0.001761",
+        "011": "0.003169",
+        "100": "0.001761",
+        "101": "0.002347",
+        "110": "0.002347",
+        "111": "0.003756"
+      },
+      "sections": [
+        {
+          "A": "4",
+          "b": "2",
+          "c": "2",
+          "rho": "1/8"
+        },
+        {
+          "A": "6",
+          "b": "2",
+          "c": "4799/1000",
+          "rho": "4799/38397"
+        }
+      ],
+      "three_odds_ratio": "345573/345568"
+    },
+    "rounded_alias_2801": {
+      "blocks": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "corners": {
+        "000": {
+          "B": 481,
+          "C": 481,
+          "E": "49/25",
+          "G_milli": 0,
+          "Q_milli": 4000,
+          "R_milli": 480000,
+          "X_milli": 4000,
+          "legal": true,
+          "unpenalized": "100/12001"
+        },
+        "001": {
+          "B": 481,
+          "C": 481,
+          "E": "49/25",
+          "G_milli": 2000,
+          "Q_milli": 4000,
+          "R_milli": 480000,
+          "X_milli": 6000,
+          "legal": true,
+          "unpenalized": "150/12001"
+        },
+        "010": {
+          "B": 481,
+          "C": 481,
+          "E": "49/25",
+          "G_milli": 2000,
+          "Q_milli": 4000,
+          "R_milli": 480000,
+          "X_milli": 6000,
+          "legal": true,
+          "unpenalized": "150/12001"
+        },
+        "011": {
+          "B": 481,
+          "C": 481,
+          "E": "49/25",
+          "G_milli": 6801,
+          "Q_milli": 4000,
+          "R_milli": 480000,
+          "X_milli": 10801,
+          "legal": true,
+          "unpenalized": "10801/480040"
+        },
+        "100": {
+          "B": 481,
+          "C": 481,
+          "E": "49/25",
+          "G_milli": 2000,
+          "Q_milli": 4000,
+          "R_milli": 480000,
+          "X_milli": 6000,
+          "legal": true,
+          "unpenalized": "150/12001"
+        },
+        "101": {
+          "B": 481,
+          "C": 481,
+          "E": "49/25",
+          "G_milli": 4000,
+          "Q_milli": 4000,
+          "R_milli": 480000,
+          "X_milli": 8000,
+          "legal": true,
+          "unpenalized": "200/12001"
+        },
+        "110": {
+          "B": 481,
+          "C": 481,
+          "E": "49/25",
+          "G_milli": 4000,
+          "Q_milli": 4000,
+          "R_milli": 480000,
+          "X_milli": 8000,
+          "legal": true,
+          "unpenalized": "200/12001"
+        },
+        "111": {
+          "B": 481,
+          "C": 481,
+          "E": "49/25",
+          "G_milli": 8801,
+          "Q_milli": 4000,
+          "R_milli": 480000,
+          "X_milli": 12801,
+          "legal": true,
+          "unpenalized": "12801/480040"
+        }
+      },
+      "input_bytes": 932940,
+      "input_sha256": "4fe17f1f22f6f32d7c0d4322dde3c42644ad0c9142d32f5cc81c1f4b6a440d47",
+      "legal_corners": 8,
+      "log_edge_signs": {
+        "000>001": 1,
+        "000>010": 1,
+        "000>100": 1,
+        "001>011": 1,
+        "001>101": 1,
+        "010>011": 1,
+        "010>110": 1,
+        "011>111": 1,
+        "100>101": 1,
+        "100>110": 1,
+        "101>111": 1,
+        "110>111": 1
+      },
+      "log_face_interaction_signs": {
+        "1=0": 1,
+        "1=1": 1,
+        "2=0": -1,
+        "2=1": -1,
+        "3=0": -1,
+        "3=1": -1
+      },
+      "log_three_sign": -1,
+      "n": 481,
+      "name": "rounded_alias_2801",
+      "raw_three_nonzero_exponent_classes": {},
+      "raw_three_sign": 0,
+      "score_round_6": {
+        "000": "0.001174",
+        "001": "0.001761",
+        "010": "0.001761",
+        "011": "0.003169",
+        "100": "0.001761",
+        "101": "0.002347",
+        "110": "0.002347",
+        "111": "0.003756"
+      },
+      "sections": [
+        {
+          "A": "4",
+          "b": "2",
+          "c": "2",
+          "rho": "1/8"
+        },
+        {
+          "A": "6",
+          "b": "2",
+          "c": "4801/1000",
+          "rho": "4801/38403"
+        }
+      ],
+      "three_odds_ratio": "345627/345632"
+    },
+    "touching_Q1": {
+      "blocks": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corners": {
+        "000": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 0,
+          "Q_milli": 1000,
+          "R_milli": 0,
+          "X_milli": 1000,
+          "legal": true,
+          "unpenalized": "100/501"
+        },
+        "001": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 1000,
+          "Q_milli": 1000,
+          "R_milli": 0,
+          "X_milli": 2000,
+          "legal": true,
+          "unpenalized": "200/501"
+        },
+        "010": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 1000,
+          "Q_milli": 1000,
+          "R_milli": 0,
+          "X_milli": 2000,
+          "legal": true,
+          "unpenalized": "200/501"
+        },
+        "011": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 4000,
+          "Q_milli": 1000,
+          "R_milli": 0,
+          "X_milli": 5000,
+          "legal": true,
+          "unpenalized": "500/501"
+        },
+        "100": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 10000,
+          "Q_milli": 1000,
+          "R_milli": 0,
+          "X_milli": 11000,
+          "legal": true,
+          "unpenalized": "1100/501"
+        },
+        "101": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 11000,
+          "Q_milli": 1000,
+          "R_milli": 0,
+          "X_milli": 12000,
+          "legal": true,
+          "unpenalized": "400/167"
+        },
+        "110": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 4000,
+          "Q_milli": 1000,
+          "R_milli": 0,
+          "X_milli": 5000,
+          "legal": true,
+          "unpenalized": "500/501"
+        },
+        "111": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 7000,
+          "Q_milli": 1000,
+          "R_milli": 0,
+          "X_milli": 8000,
+          "legal": true,
+          "unpenalized": "800/501"
+        }
+      },
+      "input_bytes": 224,
+      "input_sha256": "795914ebd2afad7952e748e8e14f2aefbc63e544aff2bd00194494c6f7d46c65",
+      "legal_corners": 8,
+      "log_edge_signs": {
+        "000>001": 1,
+        "000>010": 1,
+        "000>100": 1,
+        "001>011": 1,
+        "001>101": 1,
+        "010>011": 1,
+        "010>110": 1,
+        "011>111": 1,
+        "100>101": 1,
+        "100>110": -1,
+        "101>111": -1,
+        "110>111": 1
+      },
+      "log_face_interaction_signs": {
+        "1=0": 1,
+        "1=1": 1,
+        "2=0": -1,
+        "2=1": -1,
+        "3=0": -1,
+        "3=1": -1
+      },
+      "log_three_sign": 1,
+      "n": 6,
+      "name": "touching_Q1",
+      "raw_three_nonzero_exponent_classes": {},
+      "raw_three_sign": 0,
+      "score_round_6": {
+        "000": "0.073429",
+        "001": "0.146858",
+        "010": "0.146858",
+        "011": "0.367145",
+        "100": "0.807719",
+        "101": "0.881148",
+        "110": "0.367145",
+        "111": "0.587432"
+      },
+      "sections": [
+        {
+          "A": "1",
+          "b": "10",
+          "c": "1",
+          "rho": "5/6"
+        },
+        {
+          "A": "2",
+          "b": "3",
+          "c": "3",
+          "rho": "9/16"
+        }
+      ],
+      "three_odds_ratio": "88/75"
+    },
+    "touching_Q10": {
+      "blocks": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corners": {
+        "000": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 0,
+          "Q_milli": 10000,
+          "R_milli": 0,
+          "X_milli": 10000,
+          "legal": true,
+          "unpenalized": "100/51"
+        },
+        "001": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 1000,
+          "Q_milli": 10000,
+          "R_milli": 0,
+          "X_milli": 11000,
+          "legal": true,
+          "unpenalized": "110/51"
+        },
+        "010": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 1000,
+          "Q_milli": 10000,
+          "R_milli": 0,
+          "X_milli": 11000,
+          "legal": true,
+          "unpenalized": "110/51"
+        },
+        "011": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 4000,
+          "Q_milli": 10000,
+          "R_milli": 0,
+          "X_milli": 14000,
+          "legal": true,
+          "unpenalized": "140/51"
+        },
+        "100": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 10000,
+          "Q_milli": 10000,
+          "R_milli": 0,
+          "X_milli": 20000,
+          "legal": true,
+          "unpenalized": "200/51"
+        },
+        "101": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 11000,
+          "Q_milli": 10000,
+          "R_milli": 0,
+          "X_milli": 21000,
+          "legal": true,
+          "unpenalized": "70/17"
+        },
+        "110": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 4000,
+          "Q_milli": 10000,
+          "R_milli": 0,
+          "X_milli": 14000,
+          "legal": true,
+          "unpenalized": "140/51"
+        },
+        "111": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 7000,
+          "Q_milli": 10000,
+          "R_milli": 0,
+          "X_milli": 17000,
+          "legal": true,
+          "unpenalized": "10/3"
+        }
+      },
+      "input_bytes": 225,
+      "input_sha256": "ad5909f9b665b8c1527a53b5c9708c8df564ea14bbb984e74bffcf9705b70578",
+      "legal_corners": 8,
+      "log_edge_signs": {
+        "000>001": 1,
+        "000>010": 1,
+        "000>100": 1,
+        "001>011": 1,
+        "001>101": 1,
+        "010>011": 1,
+        "010>110": 1,
+        "011>111": 1,
+        "100>101": 1,
+        "100>110": -1,
+        "101>111": -1,
+        "110>111": 1
+      },
+      "log_face_interaction_signs": {
+        "1=0": 1,
+        "1=1": 1,
+        "2=0": -1,
+        "2=1": -1,
+        "3=0": -1,
+        "3=1": -1
+      },
+      "log_three_sign": -1,
+      "n": 6,
+      "name": "touching_Q10",
+      "raw_three_nonzero_exponent_classes": {},
+      "raw_three_sign": 0,
+      "score_round_6": {
+        "000": "0.721332",
+        "001": "0.793465",
+        "010": "0.793465",
+        "011": "1.009865",
+        "100": "1.442664",
+        "101": "1.514798",
+        "110": "1.009865",
+        "111": "1.226265"
+      },
+      "sections": [
+        {
+          "A": "10",
+          "b": "10",
+          "c": "1",
+          "rho": "1/21"
+        },
+        {
+          "A": "11",
+          "b": "3",
+          "c": "3",
+          "rho": "9/187"
+        }
+      ],
+      "three_odds_ratio": "2057/2058"
+    },
+    "touching_Q14": {
+      "blocks": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corners": {
+        "000": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 0,
+          "Q_milli": 14000,
+          "R_milli": 0,
+          "X_milli": 14000,
+          "legal": true,
+          "unpenalized": "700/257"
+        },
+        "001": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 1000,
+          "Q_milli": 14000,
+          "R_milli": 0,
+          "X_milli": 15000,
+          "legal": true,
+          "unpenalized": "750/257"
+        },
+        "010": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 1000,
+          "Q_milli": 14000,
+          "R_milli": 0,
+          "X_milli": 15000,
+          "legal": true,
+          "unpenalized": "750/257"
+        },
+        "011": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 4000,
+          "Q_milli": 14000,
+          "R_milli": 0,
+          "X_milli": 18000,
+          "legal": true,
+          "unpenalized": "900/257"
+        },
+        "100": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 10000,
+          "Q_milli": 14000,
+          "R_milli": 0,
+          "X_milli": 24000,
+          "legal": true,
+          "unpenalized": "1200/257"
+        },
+        "101": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 11000,
+          "Q_milli": 14000,
+          "R_milli": 0,
+          "X_milli": 25000,
+          "legal": true,
+          "unpenalized": "1250/257"
+        },
+        "110": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 4000,
+          "Q_milli": 14000,
+          "R_milli": 0,
+          "X_milli": 18000,
+          "legal": true,
+          "unpenalized": "900/257"
+        },
+        "111": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 7000,
+          "Q_milli": 14000,
+          "R_milli": 0,
+          "X_milli": 21000,
+          "legal": true,
+          "unpenalized": "1050/257"
+        }
+      },
+      "input_bytes": 225,
+      "input_sha256": "503a96fd204d03ae619c5802e8dfb592db7e7dda8a8f783df3514840e9bc5dff",
+      "legal_corners": 8,
+      "log_edge_signs": {
+        "000>001": 1,
+        "000>010": 1,
+        "000>100": 1,
+        "001>011": 1,
+        "001>101": 1,
+        "010>011": 1,
+        "010>110": 1,
+        "011>111": 1,
+        "100>101": 1,
+        "100>110": -1,
+        "101>111": -1,
+        "110>111": 1
+      },
+      "log_face_interaction_signs": {
+        "1=0": 1,
+        "1=1": 1,
+        "2=0": -1,
+        "2=1": -1,
+        "3=0": -1,
+        "3=1": -1
+      },
+      "log_three_sign": 0,
+      "n": 6,
+      "name": "touching_Q14",
+      "raw_three_nonzero_exponent_classes": {},
+      "raw_three_sign": 0,
+      "score_round_6": {
+        "000": "1.002006",
+        "001": "1.073578",
+        "010": "1.073578",
+        "011": "1.288294",
+        "100": "1.717725",
+        "101": "1.789297",
+        "110": "1.288294",
+        "111": "1.503009"
+      },
+      "sections": [
+        {
+          "A": "14",
+          "b": "10",
+          "c": "1",
+          "rho": "1/35"
+        },
+        {
+          "A": "15",
+          "b": "3",
+          "c": "3",
+          "rho": "1/35"
+        }
+      ],
+      "three_odds_ratio": "1"
+    },
+    "touching_Q20": {
+      "blocks": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corners": {
+        "000": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 0,
+          "Q_milli": 20000,
+          "R_milli": 0,
+          "X_milli": 20000,
+          "legal": true,
+          "unpenalized": "50/13"
+        },
+        "001": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 1000,
+          "Q_milli": 20000,
+          "R_milli": 0,
+          "X_milli": 21000,
+          "legal": true,
+          "unpenalized": "105/26"
+        },
+        "010": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 1000,
+          "Q_milli": 20000,
+          "R_milli": 0,
+          "X_milli": 21000,
+          "legal": true,
+          "unpenalized": "105/26"
+        },
+        "011": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 4000,
+          "Q_milli": 20000,
+          "R_milli": 0,
+          "X_milli": 24000,
+          "legal": true,
+          "unpenalized": "60/13"
+        },
+        "100": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 10000,
+          "Q_milli": 20000,
+          "R_milli": 0,
+          "X_milli": 30000,
+          "legal": true,
+          "unpenalized": "75/13"
+        },
+        "101": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 11000,
+          "Q_milli": 20000,
+          "R_milli": 0,
+          "X_milli": 31000,
+          "legal": true,
+          "unpenalized": "155/26"
+        },
+        "110": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 4000,
+          "Q_milli": 20000,
+          "R_milli": 0,
+          "X_milli": 24000,
+          "legal": true,
+          "unpenalized": "60/13"
+        },
+        "111": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 7000,
+          "Q_milli": 20000,
+          "R_milli": 0,
+          "X_milli": 27000,
+          "legal": true,
+          "unpenalized": "135/26"
+        }
+      },
+      "input_bytes": 225,
+      "input_sha256": "b323233acfa16149a8cad082be012cbe1cb35fd8ef4ffe9c6078d4839d4a7027",
+      "legal_corners": 8,
+      "log_edge_signs": {
+        "000>001": 1,
+        "000>010": 1,
+        "000>100": 1,
+        "001>011": 1,
+        "001>101": 1,
+        "010>011": 1,
+        "010>110": 1,
+        "011>111": 1,
+        "100>101": 1,
+        "100>110": -1,
+        "101>111": -1,
+        "110>111": 1
+      },
+      "log_face_interaction_signs": {
+        "1=0": 1,
+        "1=1": 1,
+        "2=0": -1,
+        "2=1": -1,
+        "3=0": -1,
+        "3=1": -1
+      },
+      "log_three_sign": 1,
+      "n": 6,
+      "name": "touching_Q20",
+      "raw_three_nonzero_exponent_classes": {},
+      "raw_three_sign": 0,
+      "score_round_6": {
+        "000": "1.414921",
+        "001": "1.485667",
+        "010": "1.485667",
+        "011": "1.697905",
+        "100": "2.122381",
+        "101": "2.193127",
+        "110": "1.697905",
+        "111": "1.910143"
+      },
+      "sections": [
+        {
+          "A": "20",
+          "b": "10",
+          "c": "1",
+          "rho": "1/62"
+        },
+        {
+          "A": "21",
+          "b": "3",
+          "c": "3",
+          "rho": "1/63"
+        }
+      ],
+      "three_odds_ratio": "3969/3968"
+    },
+    "touching_Q5": {
+      "blocks": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corners": {
+        "000": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 0,
+          "Q_milli": 5000,
+          "R_milli": 0,
+          "X_milli": 5000,
+          "legal": true,
+          "unpenalized": "100/101"
+        },
+        "001": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 1000,
+          "Q_milli": 5000,
+          "R_milli": 0,
+          "X_milli": 6000,
+          "legal": true,
+          "unpenalized": "120/101"
+        },
+        "010": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 1000,
+          "Q_milli": 5000,
+          "R_milli": 0,
+          "X_milli": 6000,
+          "legal": true,
+          "unpenalized": "120/101"
+        },
+        "011": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 4000,
+          "Q_milli": 5000,
+          "R_milli": 0,
+          "X_milli": 9000,
+          "legal": true,
+          "unpenalized": "180/101"
+        },
+        "100": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 10000,
+          "Q_milli": 5000,
+          "R_milli": 0,
+          "X_milli": 15000,
+          "legal": true,
+          "unpenalized": "300/101"
+        },
+        "101": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 11000,
+          "Q_milli": 5000,
+          "R_milli": 0,
+          "X_milli": 16000,
+          "legal": true,
+          "unpenalized": "320/101"
+        },
+        "110": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 4000,
+          "Q_milli": 5000,
+          "R_milli": 0,
+          "X_milli": 9000,
+          "legal": true,
+          "unpenalized": "180/101"
+        },
+        "111": {
+          "B": 6,
+          "C": 6,
+          "E": "1",
+          "G_milli": 7000,
+          "Q_milli": 5000,
+          "R_milli": 0,
+          "X_milli": 12000,
+          "legal": true,
+          "unpenalized": "240/101"
+        }
+      },
+      "input_bytes": 224,
+      "input_sha256": "1d30ca7d4ff8a64dcee71a957641649d0ac9d31320e4dab9765baa6557d54a72",
+      "legal_corners": 8,
+      "log_edge_signs": {
+        "000>001": 1,
+        "000>010": 1,
+        "000>100": 1,
+        "001>011": 1,
+        "001>101": 1,
+        "010>011": 1,
+        "010>110": 1,
+        "011>111": 1,
+        "100>101": 1,
+        "100>110": -1,
+        "101>111": -1,
+        "110>111": 1
+      },
+      "log_face_interaction_signs": {
+        "1=0": 1,
+        "1=1": 1,
+        "2=0": -1,
+        "2=1": -1,
+        "3=0": -1,
+        "3=1": -1
+      },
+      "log_three_sign": 0,
+      "n": 6,
+      "name": "touching_Q5",
+      "raw_three_nonzero_exponent_classes": {},
+      "raw_three_sign": 0,
+      "score_round_6": {
+        "000": "0.364237",
+        "001": "0.437084",
+        "010": "0.437084",
+        "011": "0.655627",
+        "100": "1.092711",
+        "101": "1.165559",
+        "110": "0.655627",
+        "111": "0.874169"
+      },
+      "sections": [
+        {
+          "A": "5",
+          "b": "10",
+          "c": "1",
+          "rho": "1/8"
+        },
+        {
+          "A": "6",
+          "b": "3",
+          "c": "3",
+          "rho": "1/8"
+        }
+      ],
+      "three_odds_ratio": "1"
+    }
+  }
+}

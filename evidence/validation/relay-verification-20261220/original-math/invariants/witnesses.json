@@ -1,0 +1,62 @@
+{
+  "four_broken_fee_and_window": {
+    "labels": "ABCD",
+    "B": 15,
+    "O": {"A": 1, "B": 0, "C": 3, "D": 1},
+    "windows": {"B": [1, 2], "C": [2, 4]},
+    "fixed_words": {
+      "ABCD": [15, true],
+      "DBCA": [15, true],
+      "BCAD": [16, false],
+      "BCDA": [16, false],
+      "ADBC": [14, false],
+      "DABC": [14, false],
+      "BACD": [14, true],
+      "DBAC": [13, true]
+    },
+    "X": "A", "Y": "BC", "Z": "D", "allowed_Y_first_last": [true, false], "B_2": 16,
+    "declared_paths": [
+      {"words": ["ABCD", "BACD", "DBAC", "DBCA"], "cuts": [[0, 1, 2], [0, 3, 4], [2, 3, 4]], "b": 4, "L": 2, "h": 1}
+    ]
+  },
+  "three_disconnected": {
+    "labels": "ABC",
+    "B": 11,
+    "O": {"A": 1, "B": 2, "C": 1},
+    "windows": {"B": [1, 2]},
+    "fixed_words": {
+      "ABC": [11, true], "CBA": [11, true],
+      "BAC": [12, false], "BCA": [12, false],
+      "ACB": [10, false], "CAB": [10, false]
+    },
+    "X": "A", "Y": "B", "Z": "C", "allowed_Y_first_last": [true, false], "B_2": 12
+  },
+  "reverse_five_orientation": {
+    "labels": "12345",
+    "B": 5,
+    "declared_paths": [
+      {"words": ["12345", "34125", "32541", "54321"], "cuts": [[0, 2, 4], [1, 3, 5], [0, 2, 4]], "b": 6, "L": 2, "h": 0}
+    ],
+    "forbidden_first_cycles": [["^", "4", "2"], ["1", "5", "3"]]
+  },
+  "sharp_no_repeat": {
+    "labels": "A123B45C",
+    "B": 8,
+    "declared_paths": [
+      {"words": ["A123B45C", "A123B54C", "A231B54C", "A231B45C"], "cuts": [[5, 6, 7], [1, 2, 4], [5, 6, 7]], "b": 3, "L": 1, "h": 3},
+      {"words": ["A123B45C", "A123B54C", "A213B54C", "A231B54C", "A231B45C"], "cuts": [[5, 6, 7], [1, 2, 3], [2, 3, 4], [5, 6, 7]], "b": 3, "L": 1, "h": 4}
+    ]
+  },
+  "zero_union_new_edges": {
+    "labels": "UABVCDWEFXGHY",
+    "B": 13,
+    "reward_one_edges": ["AB", "CD", "FE", "HG"],
+    "given_parent_A": "UABVCDWEFXGHY",
+    "given_parent_B": "UBAVDCWFEXHGY",
+    "given_target": "UABVCDWFEXHGY",
+    "declared_paths": [
+      {"words": ["UABVCDWEFXGHY", "UABVCDWFEXGHY", "UABVCDWFEXHGY"], "cuts": [[7, 8, 9], [10, 11, 12]], "b": 6, "L": 2, "h": 0},
+      {"words": ["UBAVDCWFEXHGY", "UABVDCWFEXHGY", "UABVCDWFEXHGY"], "cuts": [[1, 2, 3], [4, 5, 6]], "b": 6, "L": 2, "h": 0}
+    ]
+  }
+}

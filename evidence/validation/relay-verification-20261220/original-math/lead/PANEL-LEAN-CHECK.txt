@@ -1,0 +1,6 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'PanelRationalWitness.signs_and_exact_magnitudes' depends on axioms: [propext]
+'PanelRationalWitness.roots' depends on axioms: [propext]
+'PanelRationalWitness.roots_distinct' depends on axioms: [propext]
+'PanelRationalWitness.fixed_sign_endbounds' depends on axioms: [propext]
+'PanelRationalWitness.ratio_threshold_witness' does not depend on any axioms

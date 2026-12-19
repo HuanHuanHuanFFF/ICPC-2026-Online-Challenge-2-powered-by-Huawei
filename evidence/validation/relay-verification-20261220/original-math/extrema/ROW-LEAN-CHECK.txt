@@ -1,0 +1,5 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'RowCalibration.opposed_rational_signs' depends on axioms: [propext]
+'RowCalibration.shared_rational_signs' depends on axioms: [propext]
+'RowCalibration.opposed_native_grid' does not depend on any axioms
+'RowCalibration.shared_native_grid' does not depend on any axioms

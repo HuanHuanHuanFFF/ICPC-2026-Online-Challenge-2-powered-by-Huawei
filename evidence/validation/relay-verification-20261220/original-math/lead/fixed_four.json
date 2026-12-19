@@ -1,0 +1,466 @@
+[
+  {
+    "bits": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "word": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "G_milli": 1000,
+    "C": 14,
+    "R_milli": 5000,
+    "X_milli": 100000,
+    "proved_log_increment_sign": "zero"
+  },
+  {
+    "bits": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "word": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      13
+    ],
+    "G_milli": 750,
+    "C": 14,
+    "R_milli": 3750,
+    "X_milli": 99750,
+    "proved_log_increment_sign": "negative"
+  },
+  {
+    "bits": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "word": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      11,
+      10,
+      9,
+      12,
+      13,
+      14
+    ],
+    "G_milli": 250,
+    "C": 14,
+    "R_milli": 1250,
+    "X_milli": 99250,
+    "proved_log_increment_sign": "negative"
+  },
+  {
+    "bits": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "word": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      11,
+      10,
+      9,
+      12,
+      14,
+      13
+    ],
+    "G_milli": 0,
+    "C": 14,
+    "R_milli": 0,
+    "X_milli": 99000,
+    "proved_log_increment_sign": "negative"
+  },
+  {
+    "bits": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "word": [
+      1,
+      2,
+      3,
+      4,
+      7,
+      6,
+      5,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "G_milli": 1500,
+    "C": 14,
+    "R_milli": 7500,
+    "X_milli": 100500,
+    "proved_log_increment_sign": "negative"
+  },
+  {
+    "bits": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "word": [
+      1,
+      2,
+      3,
+      4,
+      7,
+      6,
+      5,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      13
+    ],
+    "G_milli": 1250,
+    "C": 14,
+    "R_milli": 6250,
+    "X_milli": 100250,
+    "proved_log_increment_sign": "negative"
+  },
+  {
+    "bits": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "word": [
+      1,
+      2,
+      3,
+      4,
+      7,
+      6,
+      5,
+      8,
+      11,
+      10,
+      9,
+      12,
+      13,
+      14
+    ],
+    "G_milli": 750,
+    "C": 14,
+    "R_milli": 3750,
+    "X_milli": 99750,
+    "proved_log_increment_sign": "negative"
+  },
+  {
+    "bits": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "word": [
+      1,
+      2,
+      3,
+      4,
+      7,
+      6,
+      5,
+      8,
+      11,
+      10,
+      9,
+      12,
+      14,
+      13
+    ],
+    "G_milli": 500,
+    "C": 14,
+    "R_milli": 2500,
+    "X_milli": 99500,
+    "proved_log_increment_sign": "negative"
+  },
+  {
+    "bits": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "word": [
+      3,
+      2,
+      1,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "G_milli": 1500,
+    "C": 14,
+    "R_milli": 7499,
+    "X_milli": 100500,
+    "proved_log_increment_sign": "negative"
+  },
+  {
+    "bits": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "word": [
+      3,
+      2,
+      1,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      13
+    ],
+    "G_milli": 1250,
+    "C": 14,
+    "R_milli": 6249,
+    "X_milli": 100250,
+    "proved_log_increment_sign": "negative"
+  },
+  {
+    "bits": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "word": [
+      3,
+      2,
+      1,
+      4,
+      5,
+      6,
+      7,
+      8,
+      11,
+      10,
+      9,
+      12,
+      13,
+      14
+    ],
+    "G_milli": 750,
+    "C": 14,
+    "R_milli": 3749,
+    "X_milli": 99750,
+    "proved_log_increment_sign": "negative"
+  },
+  {
+    "bits": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "word": [
+      3,
+      2,
+      1,
+      4,
+      5,
+      6,
+      7,
+      8,
+      11,
+      10,
+      9,
+      12,
+      14,
+      13
+    ],
+    "G_milli": 500,
+    "C": 14,
+    "R_milli": 2499,
+    "X_milli": 99500,
+    "proved_log_increment_sign": "negative"
+  },
+  {
+    "bits": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "word": [
+      3,
+      2,
+      1,
+      4,
+      7,
+      6,
+      5,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "G_milli": 2000,
+    "C": 14,
+    "R_milli": 9999,
+    "X_milli": 101000,
+    "proved_log_increment_sign": "negative"
+  },
+  {
+    "bits": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "word": [
+      3,
+      2,
+      1,
+      4,
+      7,
+      6,
+      5,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      13
+    ],
+    "G_milli": 1750,
+    "C": 14,
+    "R_milli": 8749,
+    "X_milli": 100750,
+    "proved_log_increment_sign": "negative"
+  },
+  {
+    "bits": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "word": [
+      3,
+      2,
+      1,
+      4,
+      7,
+      6,
+      5,
+      8,
+      11,
+      10,
+      9,
+      12,
+      13,
+      14
+    ],
+    "G_milli": 1250,
+    "C": 14,
+    "R_milli": 6249,
+    "X_milli": 100250,
+    "proved_log_increment_sign": "negative"
+  },
+  {
+    "bits": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "word": [
+      3,
+      2,
+      1,
+      4,
+      7,
+      6,
+      5,
+      8,
+      11,
+      10,
+      9,
+      12,
+      14,
+      13
+    ],
+    "G_milli": 1000,
+    "C": 14,
+    "R_milli": 4999,
+    "X_milli": 100000,
+    "proved_log_increment_sign": "positive"
+  }
+]
