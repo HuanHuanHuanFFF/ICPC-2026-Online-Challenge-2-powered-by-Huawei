@@ -1,0 +1,12 @@
+{
+  "scope": "new independent recovery run, small public-shape self-generated data only",
+  "models": 96,
+  "original_full_permutations": 94592,
+  "named_words": 30448,
+  "physical_starts_compared": 114224,
+  "legal_labelled_witnesses": 11329,
+  "exterior_injections": 48545,
+  "normalizable_exteriors": 91,
+  "fragmented_masks_independent_rank": 3800,
+  "actual_DAG_vacancy_and_color_decisions": 3800
+}

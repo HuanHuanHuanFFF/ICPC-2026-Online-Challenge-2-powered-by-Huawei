@@ -1,0 +1,38 @@
+{
+  "input_raw_sha": "f4dc28008f990e5a88855b813d9fffce14d36f0526479a9b4b832f6fc060a66f",
+  "expected_old_raw": "f4dc28008f990e5a88855b813d9fffce14d36f0526479a9b4b832f6fc060a66f",
+  "input_raw_identical": true,
+  "word_sha": [
+    "573fee6651403153f427e6bba99257d2765f95ec483a29b508768c484247be82",
+    "d4d05751c99cb69404407710588e4ac346724c6e74e9f453f9ad7e9e241ad3d9"
+  ],
+  "word_sha_identical": true,
+  "n": 500,
+  "dags": 0,
+  "directly_enumerated_valid_complete_words": 3,
+  "distinct_moved": 31,
+  "moved_span": 46,
+  "adjacent_shared_bonds": 16,
+  "C": 175250,
+  "B": 1000000000000,
+  "R": 0,
+  "H_milli": [
+    29950000,
+    32150000,
+    31800000
+  ],
+  "Score": [
+    54.55372450138972,
+    58.561009773612014,
+    57.92348711666756
+  ],
+  "actual_scores_gain": [
+    4.0072852722222905,
+    3.3697626152778355
+  ],
+  "independent_unary_rewards_delta_units": [
+    -100,
+    100
+  ],
+  "recompute_scope": "Constructed witness only; no timed benchmark; contact-aware gain is native score relative to its planted reference."
+}

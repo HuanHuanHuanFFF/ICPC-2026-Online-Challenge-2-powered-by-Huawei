@@ -1,0 +1,23 @@
+{
+  "recovery_verification": true,
+  "native500": {
+    "H": [
+      24951000,
+      1000,
+      0
+    ],
+    "T": [
+      162622500000,
+      10000000,
+      70000000
+    ],
+    "fee_min": 125375,
+    "fee_max": 125625,
+    "original_hard_unclipped": true
+  },
+  "one_unit_mutation_rejected": true,
+  "tiny_tables": 162,
+  "whole_words": 3888,
+  "recognized": 54,
+  "note": "Toy tables are arbitrary integer adjacency weights, not all native quality values; 500 original format is verified separately."
+}

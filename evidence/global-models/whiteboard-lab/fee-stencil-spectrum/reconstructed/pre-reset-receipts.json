@@ -1,0 +1,362 @@
+{
+  "status": "Transcribed from verified pre-replacement command results. These are not substitute raw outputs. Original W vanished when cloud executor key changed at 2026-12-19 00:01Z; identified complete vs interrupted cohorts below.",
+  "original_checkout": "CF2291A-main/evidence/global-models/whiteboard-lab/fee-stencil-spectrum/",
+  "completed": {
+    "paid_five_arm": {
+      "base": "402677798-GaleBarge.cpp",
+      "owned_source_sha256": "1f530676f841925e1b7d2f4e32ca1070b8981ae4b12101cf8dc2fe3106e30de3",
+      "generated_instrument_src_sha": "7705f4c58cce4c43c88069483d3e78cda736d4d6f40b5a5e2350d218b55e4494",
+      "binary_shas": [
+        "af48eb67a71906c40f59cb9e025c3b2760a49d2237b557d2cde6c219778d4b1f",
+        "121708844509b3ad7694c1c2965d5eedfd8e44149c27d8aed01178bcc5a17ce2"
+      ],
+      "records_sha": "7c0e99ef52ade63faefb7c48c1e507b80131786db41ba98b97d536b8db00f6e6",
+      "inputs": 12,
+      "n": 500,
+      "ordinary": 10,
+      "fixed_exact": 2,
+      "arms": 5,
+      "whole_processes": 60,
+      "dual_native_valid": 60,
+      "user_plus_sys_cpu_range_s": [
+        4.522154,
+        4.548352
+      ],
+      "os_limits": [
+        5,
+        "256 MiB"
+      ],
+      "internal": "4.52 process CPU s; same pinned core/shuffled within original graph",
+      "ordinary_statistics": {
+        "free-base1": [
+          7,
+          0,
+          3,
+          0.04831277566466881,
+          [
+            0.004990279225421191,
+            0.09639159246937759
+          ]
+        ],
+        "free-base2": [
+          7,
+          0,
+          3,
+          0.03595322761292685,
+          [
+            -0.005519100918056097,
+            0.07623383651413355
+          ]
+        ],
+        "free-mean_2_original": [
+          7,
+          0,
+          3,
+          0.042133001638798004,
+          [
+            0.009501901458185103,
+            0.0814949373177157
+          ]
+        ],
+        "free-sham": [
+          8,
+          0,
+          2,
+          -0.007603057064953589,
+          [
+            -0.05556678851468107,
+            0.026978934042750778
+          ]
+        ],
+        "free-literal": [
+          8,
+          0,
+          2,
+          0.05477212972136769,
+          [
+            0.0038487084937933957,
+            0.10581025867217982
+          ]
+        ],
+        "literal-sham": [
+          2,
+          0,
+          8,
+          -0.06237518678632128,
+          [
+            -0.11238414078298398,
+            -0.011909481554473089
+          ]
+        ],
+        "sham-mean_2_original": [
+          7,
+          0,
+          3,
+          0.0497360587037516,
+          [
+            0.01024757951667965,
+            0.09233231577006684
+          ]
+        ],
+        "base2-base1": [
+          6,
+          0,
+          4,
+          0.012359548051741952,
+          [
+            -0.036481476884352305,
+            0.05944308007127184
+          ]
+        ]
+      },
+      "adoptions": {
+        "free": [
+          0,
+          48
+        ],
+        "literal": [
+          0,
+          48
+        ],
+        "sham": [
+          0,
+          48
+        ]
+      },
+      "sham_physical_gains": 4,
+      "sham_specific_above_literal": 0.00663037593191973,
+      "original_repeat_MAD": 0.06280982059224946,
+      "interpretation": "No observed live adoption; terminal change cannot be a causal gain from the proposal. All exact controls tied. No submission."
+    },
+    "long_spaced": {
+      "ratios": [
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          11
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          16,
+          15
+        ]
+      ],
+      "g_min": 2,
+      "graphs": 37,
+      "geometric_words": "382573994444",
+      "watched_anchors": 266614,
+      "windows_outsideDAG_words": 16553801,
+      "nonempty_anchors": 10301,
+      "strictly_positive_upper_anchors": 0,
+      "roots_closed": 37,
+      "both_scorers": true,
+      "record_sha": "f26d6ef9b7f81f9a43603e192b8b97eae4279939bf45f402c4f7c6bc66e4233a",
+      "microscopic": {
+        "physical": 20449,
+        "passing": 5406,
+        "nonzero_fee_residual": 3885
+      },
+      "controlled_n500": {
+        "raw_geometric_across_arms": "14662224392",
+        "feasible_long31": 1,
+        "physical_span": 481,
+        "gain": 0.11293260196178778
+      },
+      "scope": "One prescribed primitive ring, not all unions or all ratios."
+    },
+    "forced_holed": {
+      "four_base_ratios": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "graphs": 37,
+      "geometric_seeds": 7156190,
+      "internalDAG_date_possible": 2103666,
+      "seeds_needing_partner": 1742086,
+      "proved_impossible": 934442,
+      "ambiguous": 797873,
+      "completed_compound_seed_occurrences": 9771,
+      "distinct_compounds": 9695,
+      "by_size": [
+        8757,
+        938
+      ],
+      "max_complete_components": 7,
+      "true_compound_pricing_wins": 0,
+      "individual_gain": 0.0011213847601666406,
+      "record_sha": "5d86772ac78f2c20536a95eacbad766d5f018c2616577f8a9052bad31d14fefe"
+    },
+    "relative_shapes": {
+      "genuine_pairs": 271,
+      "charts": 311,
+      "free_closed": 310,
+      "literal_closed": 311,
+      "hard_words_free": 50547,
+      "hard_words_literal": 591,
+      "both_parent_plus_literal_beaten": 6,
+      "hosts_with_new_free_witness": 3,
+      "independent_N18_pairs_benefit": "0/18",
+      "best_free_increment_over_literal": 0.01320583,
+      "best_overall_using_literal_too": 0.022772497030544514,
+      "raw_sha": "e5ef923bde662f73cae8982f7c3d528e6320d6c84eb8ecb7c1e5542d2941d070"
+    },
+    "short_signed": {
+      "graphs": 37,
+      "single_two_shift_circuit_length_max": 9,
+      "geometric": "40908651",
+      "hard": 2424443,
+      "positive": 8,
+      "roots": 5,
+      "holed_geometric": 18226474,
+      "holed_hard": 808344,
+      "holed_positive_tangent": 0,
+      "holed_32plus_hard": 65195,
+      "record_sha": "cd081b354e4c421b5efbc274889a986d88a0c9169dd85c6c4acdd9c53d77464c",
+      "correction": "Independent raw checker caught original 107→91 direct edge at fresh graph 9; corrected and reran all 37."
+    },
+    "projected_target": {
+      "pairs": 361,
+      "identical": 18,
+      "movers_total": 54947,
+      "median_loose_tally_fraction": 0.4375,
+      "median_exact_one_signed_family_fraction": 0.03571428571428571,
+      "median_all_pure_families_fraction": 0.056910569105691054,
+      "whole_one_family_targets": 37,
+      "nonidentical_N18_one_family": 0,
+      "record_sha": "0630618455c131a7567b10c691fb7f5de251b281416851817948d478609ba52d"
+    },
+    "signed_volume": {
+      "tiny_permutations": 1636480,
+      "integer_weighted_charts": 612,
+      "all_coefficients": 1297,
+      "binary_cell_marginals": 62395,
+      "even_needing_sign": 214,
+      "src_header_sha": "980af81bc9cf1476331b67e0b1ff6b63f74f7238ad03d42ff8cbc8f36608c5ab",
+      "n500_step_7_9": "425594550189497561796178606103316110190298531701695116859809392165344",
+      "unmarked_wrong": "-10828496681418410099403842389156606760746541268962826859926499656264",
+      "control61_window_count": "2305843009213693952",
+      "control61_DAG_count": 2,
+      "control61_means": [
+        "5583190070378",
+        "99900000",
+        "0",
+        "30"
+      ],
+      "control61_checked_subsets": 1892
+    },
+    "signed_census": {
+      "n": 500,
+      "ordered_pairs": 249001,
+      "upper_triangular_records": 124750,
+      "census_raw_sha": "ebca16299284edaf3240018da38b3b7c5a0ec58dcc1150616152d04c8d8f395c",
+      "original_census_cpp_sha": "7d6c6b23633b3a9fa5f8789e0c943e5fbecfbbe2194e170ff2583fb7f39796e1",
+      "original_census_py_sha": "6ad3a9871217b702b50f1a20899febe3b11f3d96a00dda988fd9c6c207bbaf02",
+      "all_distinct_words": "816197773058235989091139504961476632070039020648378939781239890760606937105294198701057750550400389350579",
+      "largest": "225591516161936330872512695036072072046011324913758190588638866418474627738686883405015987052796968498626",
+      "all_unequal_nonidentity": "317312041053784937577377094195211086153983195849256989264150719855359854620126905802",
+      "all_symmetric_nonidentity": "816197773058235989090822192920422847132461643554183728695085907564757680116030047981202390695780262444776",
+      "largest_unequal": "61639134417791934754071925736763807145358766976372129356153303023463060735785830608",
+      "ratio": "3.6180339887974547765051500377145625900454098058945982816207908892",
+      "finite_minus_limit": "4.75599283005632033489244723251006260888354194853422665e-11",
+      "unequal_fraction": "3.8876856998131580956539473612501066705174634529865744561584025416e-22",
+      "finite_abs_move_per_task_lower": 1.988844582744081,
+      "finite_abs_move_width": 1.939955164206766e-19,
+      "finite_mover_fraction_lower": 0.5509975501181342,
+      "finite_mover_fraction_interval_width": 3.8876856998131583e-22,
+      "finite_inversions_per_task_lower": 1.3172290891824514,
+      "finite_inversions_interval_width": 9.69977582103383e-20
+    },
+    "contact_tiny": {
+      "physical": 17668,
+      "dated": 7882,
+      "nonadditive_seams": 7882,
+      "nonzero_fee_rank_residual": 4899,
+      "wrong_unary_tangent_sign_including_fee_proxy": 2412,
+      "constructed_n500_input_sha": "f4dc28008f990e5a88855b813d9fffce14d36f0526479a9b4b832f6fc060a66f",
+      "true_winner_sha": "573fee6651403153f427e6bba99257d2765f95ec483a29b508768c484247be82",
+      "decoy_sha": "d4d05751c99cb69404407710588e4ac346724c6e74e9f453f9ad7e9e241ad3d9",
+      "root_points": 54.55372450138972,
+      "win": 58.561009773612014,
+      "decoy": 57.92348711666756,
+      "geometry": "7910769772",
+      "active_names": 31,
+      "span": 46,
+      "adjacent_shared_bonds": 16
+    },
+    "signed_frontier_original_oracles": {
+      "tiny_permutations": 2045580,
+      "structural": 1001,
+      "hard": 757,
+      "certified_charts": 333,
+      "budget_cut_charts": 90,
+      "exact_tangent_maxima": 548,
+      "endpoint_rechecks": 83,
+      "dual_original_calls": 881,
+      "control61": {
+        "geometry": "2^61",
+        "original_DAG_count": 2,
+        "min_gain": 45.07606858261307,
+        "base_prefixes": 13590,
+        "geometry_only_prefixes": 13590,
+        "combo_prefixes": 990
+      },
+      "contact31": {
+        "date_DAG_words": 3,
+        "base_prefixes": 6556,
+        "conditional_cell_prefixes": 575,
+        "true_optimum_over_root": 4.007285272222283
+      },
+      "hard_two_rings": {
+        "whole_DAG": 4,
+        "affordable": 3,
+        "initial_3_price_solutions_all_overbudget": true,
+        "price_only_lower": 0,
+        "price_only_upper": 0.061052043244970045,
+        "repaired_true_gain": 0.060308105110072514,
+        "interval_unresolved": 0
+      }
+    }
+  },
+  "incomplete_after_cloud_reset": [
+    "37-root g=1 adjacency-aware long-ring archive",
+    "37-root signed-window exact-moment archive",
+    "37-root original-DAG multiring frontier audit",
+    "all distances symmetric domino oracle/panel: source compiled only, not benchmarked; fixture not claimed validated"
+  ]
+}

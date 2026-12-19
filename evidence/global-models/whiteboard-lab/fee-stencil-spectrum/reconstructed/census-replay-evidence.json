@@ -1,0 +1,16 @@
+{
+ "new_census_wall_seconds": 6.490498807999984,
+ "rows": 124750,
+ "single_core": true,
+ "restored_raw_sha": "ebca16299284edaf3240018da38b3b7c5a0ec58dcc1150616152d04c8d8f395c",
+ "old_raw_sha": "ebca16299284edaf3240018da38b3b7c5a0ec58dcc1150616152d04c8d8f395c",
+ "byte_identical_to_original_gzip": true,
+ "restored_uncompressed_sha": "df5bb507251e1596811b1e0a7fc7a9762ded15d6ef5088777843fe5a2e268188",
+ "source_byte_identical": true,
+ "header_byte_identical": true,
+ "new_binary_sha": "9b5a40b55f7d7141990a7a690d271b41711e77300e5fdcfd30e50e8f123d2eb5",
+ "recovered_original_driver_sha": "6ad3a9871217b702b50f1a20899febe3b11f3d96a00dda988fd9c6c207bbaf02",
+ "original_driver_sha_expected": "6ad3a9871217b702b50f1a20899febe3b11f3d96a00dda988fd9c6c207bbaf02",
+ "all_distinct": "816197773058235989091139504961476632070039020648378939781239890760606937105294198701057750550400389350579",
+ "unequal_nonidentity": "317312041053784937577377094195211086153983195849256989264150719855359854620126905802"
+}

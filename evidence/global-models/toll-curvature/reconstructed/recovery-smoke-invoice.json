@@ -1,0 +1,31 @@
+{
+  "recovered_small_only": true,
+  "new_independent_input_count": 27,
+  "literal_words": 5370,
+  "geo": 302,
+  "hard": 215,
+  "active_strict_edges": 195,
+  "native4_fixture_sha": "29f0a97cf72d0c74bc61462f9d0fe7aea1f40a5f44d76a009333241ca4110066",
+  "native4_ledger": [
+    {
+      "geometric": true,
+      "valid": true,
+      "C": 370,
+      "H": 400000,
+      "R": 0,
+      "points": 36.148433197832944
+    },
+    {
+      "geometric": true,
+      "valid": true,
+      "C": 808,
+      "H": 400000,
+      "R": 0,
+      "points": 21.021682352653848
+    }
+  ],
+  "native4_quotes": [
+    "1015/4",
+    "153"
+  ]
+}

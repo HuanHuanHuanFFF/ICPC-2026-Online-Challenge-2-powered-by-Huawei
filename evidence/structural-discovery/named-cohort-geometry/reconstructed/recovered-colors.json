@@ -1,0 +1,39 @@
+{
+  "scope": "new small independent recovery run; synthetic n=500 via proved closed form only",
+  "two_color_words": 8828,
+  "pair_sites_all_words": 221140,
+  "individual_pairs_checked_by_raw_matching": 11168,
+  "enumerated_extreme_ratios": {
+    "2": "1",
+    "3": "3/2",
+    "4": "5/3",
+    "5": "2",
+    "6": "11/5",
+    "7": "5/2",
+    "8": "19/7"
+  },
+  "fan_models": 69,
+  "all_fan_subsets_compared_matching_vs_forest": 31990,
+  "enumerated_spanning_trees": 2543,
+  "500_fans": {
+    "2": {
+      "spokes": [
+        249,
+        250
+      ],
+      "true_sets_exact_integer": 62749,
+      "two_end_only_exact_integer": 499
+    },
+    "5": {
+      "spokes": [
+        100,
+        99,
+        99,
+        99,
+        99
+      ],
+      "true_sets_exact_integer": 10401949801,
+      "two_end_only_exact_integer": 496
+    }
+  }
+}
