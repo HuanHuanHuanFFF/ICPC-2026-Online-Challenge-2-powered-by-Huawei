@@ -1,0 +1,111 @@
+{
+  "counts": {
+    "native_word_candidates": 370,
+    "arbitrary_nonnegative_unanimity_exact": 336,
+    "all_SCC_at_most_three_exact_native_fee": 313,
+    "triangle_reduction_strictly_raises_bound": 15,
+    "exact_native_threshold_when_certified": 319,
+    "native_signed_cyclic_lower_check": 336,
+    "true_dated_conditional_bounds": 288,
+    "self_built_native_models": 185,
+    "raw_permutations": 218670
+  },
+  "date_blind_strict_witness": {
+    "n": 4,
+    "O": [
+      35,
+      33,
+      36,
+      3
+    ],
+    "p": [
+      1,
+      1,
+      9,
+      10
+    ],
+    "q": [
+      5,
+      2,
+      5,
+      2
+    ],
+    "L0": 3,
+    "D": [],
+    "dates": [
+      [
+        0,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "word": [
+      3
+    ],
+    "open_lower": 628,
+    "true_dated_min": 1637,
+    "open_witness": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "dated_witness": [
+      2,
+      0,
+      1,
+      3
+    ]
+  },
+  "smallest_general_binary_submodularity_failure": {
+    "n": 4,
+    "D": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "O": [
+      10,
+      0,
+      10,
+      0
+    ],
+    "p": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "stage": "true pair-cost before constant L0/q",
+    "ideals": [
+      1,
+      4,
+      5,
+      0
+    ],
+    "fees": [
+      40,
+      40,
+      50,
+      40
+    ],
+    "submodular_violation": 10,
+    "interpretation": "two originally high\u2192low chains; paying one price unit for jointly split chains"
+  }
+}

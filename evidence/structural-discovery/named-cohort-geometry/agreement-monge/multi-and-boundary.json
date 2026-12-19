@@ -1,0 +1,41 @@
+{
+ "tiny": {
+  "literal_legal_multiword_roots": 16822,
+  "open_multiword_cases": 110
+ },
+ "sharp_family": [
+  {
+   "n": 6,
+   "h": 1,
+   "t": 2,
+   "raw_DAG_edges": 1,
+   "all_original_schedules_affordable_at_same_B": 6,
+   "native_marker_floor": 2,
+   "true_full_min": 3,
+   "zero_exterior_min": 4,
+   "proof": "every X has true release=1, so only Y or Z can precede all pinned W. Both displayed choices attain their respective marker-plus-exterior minima. O=0,p=q=L0=1 makes every raw invoice exactly n."
+  },
+  {
+   "n": 12,
+   "h": 3,
+   "t": 6,
+   "raw_DAG_edges": 5,
+   "all_original_schedules_affordable_at_same_B": 12,
+   "native_marker_floor": 18,
+   "true_full_min": 21,
+   "zero_exterior_min": 24,
+   "proof": "every X has true release=1, so only Y or Z can precede all pinned W. Both displayed choices attain their respective marker-plus-exterior minima. O=0,p=q=L0=1 makes every raw invoice exactly n."
+  },
+  {
+   "n": 500,
+   "h": 120,
+   "t": 377,
+   "raw_DAG_edges": 376,
+   "all_original_schedules_affordable_at_same_B": 500,
+   "native_marker_floor": 45240,
+   "true_full_min": 45360,
+   "zero_exterior_min": 45617,
+   "proof": "every X has true release=1, so only Y or Z can precede all pinned W. Both displayed choices attain their respective marker-plus-exterior minima. O=0,p=q=L0=1 makes every raw invoice exactly n."
+  }
+ ]
+}

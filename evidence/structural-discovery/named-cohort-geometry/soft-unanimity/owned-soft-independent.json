@@ -1,0 +1,66 @@
+[
+  {
+    "file": "wide-dag-0.in",
+    "replay": [
+      {
+        "k": 1,
+        "independent_reverse_transitions": 3355,
+        "independent_exact_count_by_spend": {
+          "0": "94568141211033600000",
+          "1": "19725890451515652096000"
+        },
+        "all_true_C_extrema_reproduced": true,
+        "mode": "true tangent",
+        "min_price_ways": 1,
+        "price": 111348406478172006032450000,
+        "next_distinct_native_price": 111353057514328137876400000
+      },
+      {
+        "k": 2,
+        "independent_reverse_transitions": 8760,
+        "independent_exact_count_by_spend": {
+          "0": "94568141211033600000",
+          "1": "19725890451515652096000",
+          "2": "2069345856281438916403200"
+        },
+        "all_true_C_extrema_reproduced": true,
+        "mode": "true tangent",
+        "min_price_ways": 1,
+        "price": 110919265864582255962500000,
+        "next_distinct_native_price": 110927726690984953400000000
+      }
+    ]
+  },
+  {
+    "file": "narrow-zip-0.in",
+    "replay": [
+      {
+        "k": 1,
+        "independent_reverse_transitions": 1511,
+        "independent_exact_count_by_spend": {
+          "0": "1",
+          "1": "212"
+        },
+        "all_true_C_extrema_reproduced": true,
+        "mode": "no second native invoice fits hard B",
+        "min_price_ways": 1,
+        "price": 43331633655,
+        "next_distinct_native_price": 43331633951
+      },
+      {
+        "k": 2,
+        "independent_reverse_transitions": 3676,
+        "independent_exact_count_by_spend": {
+          "0": "1",
+          "1": "212",
+          "2": "22466"
+        },
+        "all_true_C_extrema_reproduced": true,
+        "mode": "no second native invoice fits hard B",
+        "min_price_ways": 1,
+        "price": 43331633655,
+        "next_distinct_native_price": 43331633951
+      }
+    ]
+  }
+]

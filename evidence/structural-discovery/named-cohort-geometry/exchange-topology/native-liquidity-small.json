@@ -1,0 +1,53 @@
+{
+  "exhaustive": {
+    "native_room_products": 135,
+    "raw_complete_words": 1112,
+    "exact_anchor_routes": 1870,
+    "exact_component_projections": 873,
+    "budgeted_product_components": 343,
+    "true_minmax_barrier_pairs": 540
+  },
+  "overlapping_marginal_boxes": {
+    "n": 6,
+    "room_words": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        2,
+        0,
+        1
+      ]
+    ],
+    "first_native_local_fee": [
+      32,
+      34,
+      33
+    ],
+    "second_native_local_fee": [
+      74,
+      76,
+      75
+    ],
+    "B": 108,
+    "minima_word": [
+      0,
+      0
+    ],
+    "trap_word": [
+      2,
+      2
+    ],
+    "C_trap": 108,
+    "two_coordinate_local_projections_of_core_contain_trap": true,
+    "same_hard_component": false,
+    "extra_to_connect": 1
+  }
+}

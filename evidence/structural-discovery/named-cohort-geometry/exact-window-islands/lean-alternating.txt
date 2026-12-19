@@ -1,0 +1,3 @@
+'CfRecovered.Alternating.every_pair_of_real_spectra_gauge_submodular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

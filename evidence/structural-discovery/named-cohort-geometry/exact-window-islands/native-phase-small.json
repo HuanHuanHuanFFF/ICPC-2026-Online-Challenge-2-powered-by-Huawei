@@ -1,0 +1,87 @@
+{
+  "micro": {
+    "raw_permutations": 350448,
+    "models": 80,
+    "raw_correct_conditional_minima": 533,
+    "signed_weighted_cut_queries": 400
+  },
+  "boundary": {
+    "native_three_phase_obstruction": {
+      "n": 4,
+      "raw_empty_windows": true,
+      "only_native_arrow": [
+        0,
+        1
+      ],
+      "mobile_labels": [
+        2,
+        3
+      ],
+      "physical_fee_table": [
+        [
+          17,
+          14,
+          11
+        ],
+        [
+          18,
+          13,
+          10
+        ],
+        [
+          17,
+          14,
+          9
+        ]
+      ],
+      "all_nine_assignments_exist": true,
+      "distinct_row_column_reorders": 36,
+      "successful_Monge_reorders": 0,
+      "scope": "rules out ordered-label submodular/Monge extension retaining an independent linear order for each label; not impossibility of other algorithms"
+    },
+    "nonconsecutive_binary_subdomain": {
+      "home_interval_choices": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "mixed_fee_terms": [
+        [
+          0,
+          1,
+          -1
+        ],
+        [
+          0,
+          3,
+          -3
+        ],
+        [
+          1,
+          2,
+          -1
+        ],
+        [
+          2,
+          3,
+          1
+        ]
+      ],
+      "all_16_gauges_fail": true,
+      "explicit_scope": "conditional two-tier menu, not claimed enforced by raw interval/DAG alone"
+    }
+  }
+}

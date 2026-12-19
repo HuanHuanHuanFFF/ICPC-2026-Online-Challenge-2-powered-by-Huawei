@@ -1,0 +1,3 @@
+'CfRecovered.FeeWeave.native_four_swap' depends on axioms: [propext, Quot.sound]
+'CfRecovered.FeeWeave.incidence_crosses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CfRecovered.FeeWeave.all_unary_rectangles' depends on axioms: [propext, Quot.sound]

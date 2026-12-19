@@ -1,0 +1,38 @@
+[
+  {
+    "name": "phase-free.in.gz",
+    "raw_bytes": 2015445,
+    "raw_sha256": "abb969ce56bd875953bae8b52dac08df611720230e3885da094db9ed8fd7c4e1",
+    "gzip_bytes": 12349,
+    "gzip_sha256": "33969515e67583125035c54754fdbe4470d798f6dbc609a077701ab872ea208b",
+    "native_edges_checked": 960,
+    "native_windows_checked": 500,
+    "nondefault_native_dates": 0,
+    "all_500_per_500_integer_rewards_and_millirisk_bounds_verified": true,
+    "witness_C_Gm_Rm": [
+      64306741,
+      11964000,
+      47856
+    ],
+    "B": 64306741,
+    "score": 8.267329146977449
+  },
+  {
+    "name": "phase-quota.in.gz",
+    "raw_bytes": 2015487,
+    "raw_sha256": "d2a6bbf5b4f3c39bf888159278552f29b7719a93da1b665b4ac3cd433d956bef",
+    "gzip_bytes": 12456,
+    "gzip_sha256": "ba17fcbd112fdaf420c5790976df6747a94e9a9157443a1f8f47239b16f52161",
+    "native_edges_checked": 960,
+    "native_windows_checked": 500,
+    "nondefault_native_dates": 26,
+    "all_500_per_500_integer_rewards_and_millirisk_bounds_verified": true,
+    "witness_C_Gm_Rm": [
+      64309111,
+      11950000,
+      47800
+    ],
+    "B": 64309111,
+    "score": 8.258967946824605
+  }
+]

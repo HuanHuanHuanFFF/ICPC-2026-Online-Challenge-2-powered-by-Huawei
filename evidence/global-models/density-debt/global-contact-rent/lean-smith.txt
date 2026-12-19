@@ -1,0 +1,1 @@
+'CfRecovered.Spectrum.sorted_physical_minimum' depends on axioms: [propext, Quot.sound]

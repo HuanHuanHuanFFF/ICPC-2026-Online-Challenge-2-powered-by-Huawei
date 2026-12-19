@@ -1,0 +1,5 @@
+g++ (Debian 14.2.0-19) 14.2.0
+true_c=65850504 certificate=1 flexible_chains=50
+n=500 C=65850504 B=65850504 G_milli=29354000 R_milli=191229 score=17.719493354598
+true_c=4300 certificate=1 flexible_chains=5
+n=20 C=4300 B=4300 G_milli=203000 R_milli=4952 score=5.518447286020

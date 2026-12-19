@@ -1,0 +1,78 @@
+[
+  {
+    "filename": "wide-dag-0.in",
+    "sha256": "15eb59658cbe94b5712b7108a821d295f999c01fe44a618959bdddb7a7b8493e",
+    "geometry": {
+      "n": 358,
+      "longest_DAG_chain": 20,
+      "separator_count": 18,
+      "DAG_only_proves_exactly_one_tier": 3,
+      "DAG_only_proves_exactly_two_adjacent_tiers": 2,
+      "DAG_only_does_not_prove_width_at_most_two": 335,
+      "DAG_only_two_tier_max_cohort": 1,
+      "non_full_raw_windows_on_remaining": 340,
+      "largest_weak_residual_component": 340,
+      "residual_components": 1,
+      "residual_singletons": 0,
+      "potential_same_tier_arrows": 1259,
+      "among_them_strictly_contrary_key_ratios": 626,
+      "nonzero_directed_gains": 125576,
+      "nonzero_directed_risks": 127684
+    },
+    "invoice": {
+      "native_B": 8008802346975,
+      "unrestricted_Smith_Cmin": 4301161247311,
+      "slack": 3707641099664,
+      "strict_positive_inversion_floor": 1366,
+      "any_equal_ratio": false,
+      "Smith_order_actual_original_geometry_ok": false,
+      "unique_budget_order_via_trivial_Smith_check": false,
+      "directed_pairs": 127806,
+      "pair_inversion_cheap_rejects": 0,
+      "atlas_exact_free_contact_rejects": 0,
+      "atlas_extra_contact_beyond_pair": 0,
+      "atlas_extra_contact_surviving_cheap_native_geometry": 0,
+      "atlas_exact_free_directed_precedence_rejects": 0,
+      "atlas_extra_reversed_precedence_beyond_single_det": 0,
+      "passes_cheap_native_adjacency_geometry": 75826
+    }
+  },
+  {
+    "filename": "narrow-zip-0.in",
+    "sha256": "8c726dfff5ae6cfa1cba13f468503cf2530ddc9304fcc3886d6f16edd512b6b5",
+    "geometry": {
+      "n": 396,
+      "longest_DAG_chain": 8,
+      "separator_count": 6,
+      "DAG_only_proves_exactly_one_tier": 4,
+      "DAG_only_proves_exactly_two_adjacent_tiers": 4,
+      "DAG_only_does_not_prove_width_at_most_two": 382,
+      "DAG_only_two_tier_max_cohort": 4,
+      "non_full_raw_windows_on_remaining": 390,
+      "largest_weak_residual_component": 341,
+      "residual_components": 42,
+      "residual_singletons": 34,
+      "potential_same_tier_arrows": 430,
+      "among_them_strictly_contrary_key_ratios": 0,
+      "nonzero_directed_gains": 154888,
+      "nonzero_directed_risks": 156260
+    },
+    "invoice": {
+      "native_B": 43331633667,
+      "unrestricted_Smith_Cmin": 43331633655,
+      "slack": 12,
+      "strict_positive_inversion_floor": 296,
+      "any_equal_ratio": false,
+      "Smith_order_actual_original_geometry_ok": true,
+      "unique_budget_order_via_trivial_Smith_check": true,
+      "directed_pairs": 156420,
+      "pair_inversion_cheap_rejects": 78210,
+      "atlas_exact_free_contact_rejects": 156025,
+      "atlas_extra_contact_beyond_pair": 77815,
+      "atlas_extra_contact_surviving_cheap_native_geometry": 1217,
+      "atlas_exact_free_directed_precedence_rejects": 78210,
+      "atlas_extra_reversed_precedence_beyond_single_det": 0,
+      "passes_cheap_native_adjacency_geometry": 2469
+    }
+  }
+]

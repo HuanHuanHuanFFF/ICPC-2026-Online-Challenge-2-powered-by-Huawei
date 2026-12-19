@@ -1,0 +1,131 @@
+{
+ "raw_SHA256": "5e9f0219ce55d6362ba4060a20a9115f6f327f2d12eb4f7a0196643e31fc44a0",
+ "raw_replay": {
+  "labelled_transcripts_repriced": 12,
+  "genuine_arrows": 496,
+  "native_header_B": 25358218125000,
+  "matrix_validation": "two zero 500x500 native G/R matrices, all rows checked"
+ },
+ "independent_small_balanced_sign_bridges": [
+  {
+   "h": 1,
+   "word": "nested",
+   "native_sign_pairs": 4,
+   "area_max": 0,
+   "second_moment": [
+    0,
+    1
+   ]
+  },
+  {
+   "h": 1,
+   "word": "four",
+   "native_sign_pairs": 4,
+   "area_max": 1,
+   "second_moment": [
+    1,
+    1
+   ]
+  },
+  {
+   "h": 1,
+   "word": "interlace",
+   "native_sign_pairs": 4,
+   "area_max": 1,
+   "second_moment": [
+    1,
+    1
+   ]
+  },
+  {
+   "h": 2,
+   "word": "nested",
+   "native_sign_pairs": 36,
+   "area_max": 0,
+   "second_moment": [
+    0,
+    1
+   ]
+  },
+  {
+   "h": 2,
+   "word": "four",
+   "native_sign_pairs": 36,
+   "area_max": 4,
+   "second_moment": [
+    16,
+    9
+   ]
+  },
+  {
+   "h": 2,
+   "word": "interlace",
+   "native_sign_pairs": 36,
+   "area_max": 2,
+   "second_moment": [
+    20,
+    9
+   ]
+  },
+  {
+   "h": 3,
+   "word": "nested",
+   "native_sign_pairs": 400,
+   "area_max": 0,
+   "second_moment": [
+    0,
+    1
+   ]
+  },
+  {
+   "h": 3,
+   "word": "four",
+   "native_sign_pairs": 400,
+   "area_max": 9,
+   "second_moment": [
+    81,
+    25
+   ]
+  },
+  {
+   "h": 3,
+   "word": "interlace",
+   "native_sign_pairs": 400,
+   "area_max": 5,
+   "second_moment": [
+    21,
+    5
+   ]
+  },
+  {
+   "h": 4,
+   "word": "nested",
+   "native_sign_pairs": 4900,
+   "area_max": 0,
+   "second_moment": [
+    0,
+    1
+   ]
+  },
+  {
+   "h": 4,
+   "word": "four",
+   "native_sign_pairs": 4900,
+   "area_max": 16,
+   "second_moment": [
+    256,
+    49
+   ]
+  },
+  {
+   "h": 4,
+   "word": "interlace",
+   "native_sign_pairs": 4900,
+   "area_max": 8,
+   "second_moment": [
+    48,
+    7
+   ]
+  }
+ ]
+}

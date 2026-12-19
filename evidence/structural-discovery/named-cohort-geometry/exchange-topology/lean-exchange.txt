@@ -1,0 +1,3 @@
+'CfRecovered.PhysicalExchange.closed_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CfRecovered.PhysicalExchange.keeps_all_raw_arrows' depends on axioms: [propext, Quot.sound]
+'CfRecovered.PhysicalExchange.keeps_all_raw_dates' depends on axioms: [propext, Classical.choice, Quot.sound]

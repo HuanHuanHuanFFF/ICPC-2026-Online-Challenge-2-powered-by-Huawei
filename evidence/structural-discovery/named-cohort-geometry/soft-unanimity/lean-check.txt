@@ -1,0 +1,3 @@
+'CfRecovered.SingleAgreement.interveners_incomparable' depends on axioms: [propext, Quot.sound]
+'CfRecovered.SingleAgreement.one_cross_and_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CfRecovered.SingleAgreement.raw_clock_cuts_are_interval' depends on axioms: [propext, Quot.sound]

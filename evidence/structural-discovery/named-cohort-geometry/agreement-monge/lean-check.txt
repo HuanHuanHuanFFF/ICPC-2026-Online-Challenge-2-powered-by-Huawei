@@ -1,0 +1,3 @@
+'CfRecovered.AgreementMonge.any_marked_interval' depends on axioms: [propext, Quot.sound]
+'CfRecovered.AgreementMonge.uncross_never_costs' depends on axioms: [propext, Quot.sound]
+'CfRecovered.AgreementMonge.original_date_swap' depends on axioms: [propext, Classical.choice, Quot.sound]

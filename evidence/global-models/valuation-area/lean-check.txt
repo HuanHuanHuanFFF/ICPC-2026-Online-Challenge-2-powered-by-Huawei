@@ -1,0 +1,8 @@
+'CfRecovered.CenteredArea.native_area_split' depends on axioms: [propext, Quot.sound]
+'CfRecovered.CenteredArea.closed_rotation' depends on axioms: [propext, Quot.sound]
+'CfRecovered.CenteredArea.equal_ensemble_fee_bound' depends on axioms: [propext, Quot.sound]
+'CfRecovered.CenteredArea.all_table_radius' depends on axioms: [propext, Quot.sound]
+'CfRecovered.FourInvoiceTrade.every_local_table_cancels' depends on axioms: [propext, Quot.sound]
+'CfRecovered.FourInvoiceTrade.raw_keeps_triangle' depends on axioms: [propext, Quot.sound]
+'CfRecovered.FourInvoiceTrade.exact_table_requires_zero_curl' depends on axioms: [propext, Quot.sound]
+'CfRecovered.FourInvoiceTrade.actual_perm_table_requires_zero_curl' depends on axioms: [propext, Quot.sound]

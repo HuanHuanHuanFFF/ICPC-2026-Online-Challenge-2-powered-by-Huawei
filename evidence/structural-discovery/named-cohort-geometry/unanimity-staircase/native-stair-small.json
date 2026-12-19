@@ -1,0 +1,12 @@
+{
+  "exhaustive_relative_permutations": 5913,
+  "all_n_K_sharp_maxima_checked": 63,
+  "raw_subset_membership_comparisons": 50362,
+  "full_true_two_parent_arc_interface_counts": 1796,
+  "true_fee_and_price_conditionals": 3556,
+  "graded_weighted_interface_coefficients": 2119,
+  "graphs": 120,
+  "raw_permutations": 141840,
+  "consensus_words_unwindowed": 4778,
+  "consensus_words_true_dates": 2539
+}

@@ -1,0 +1,137 @@
+[
+  {
+    "file": "wide-dag-0.in",
+    "B": 8008802346975,
+    "min_C": 7617451525374,
+    "max_C": 7642812335965,
+    "all_words_within_B": true,
+    "hard_feasible_arc_set_exactly_winner_edges": false,
+    "tangent_upper_plus_hard_arc_set_exactly_winner_edges": true,
+    "exact_unique_conditional_feasible_order": false,
+    "exact_unique_conditional_score_maximizer": true,
+    "all_geometry_arc_count": 608,
+    "hard_edges": 608,
+    "arcs_not_strictly_ruled_out_against_incumbent": 357,
+    "winner_edges": 357,
+    "changes_in_neighboring_mask_runs": [
+      [
+        0,
+        1
+      ],
+      [
+        4
+      ],
+      [
+        6
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        13
+      ],
+      [
+        16
+      ],
+      [
+        18
+      ],
+      [
+        20
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        25,
+        26
+      ],
+      [
+        31,
+        32
+      ]
+    ],
+    "nested_domains": [
+      {
+        "domain": "freeze_all_transfers",
+        "tangent_upper_at_full_winner_approx": 19.29276311572497,
+        "primal_actual_score": 19.28840739775225,
+        "actual_C_Gm_Rm": [
+          7620009569516,
+          19871000,
+          169495
+        ],
+        "own_tangent_exact": true,
+        "upper_is_strictly_worse_than_full": true,
+        "rigorous_log_upper_minus_full_numerator": -28949737939275197209,
+        "rigorous_log_upper_minus_full_denominator": 1012152440610700500000,
+        "full_winner_score_minus_witness": 0.5641375819942311
+      },
+      {
+        "domain": "never_change_two_neighboring_transfers",
+        "tangent_upper_at_full_winner_approx": 19.738215087442555,
+        "primal_actual_score": 19.738089664413444,
+        "actual_C_Gm_Rm": [
+          7630109820782,
+          20536000,
+          166221
+        ],
+        "own_tangent_exact": true,
+        "upper_is_strictly_worse_than_full": true,
+        "rigorous_log_upper_minus_full_numerator": -389719220712810689,
+        "rigorous_log_upper_minus_full_denominator": 67476829374046700000,
+        "full_winner_score_minus_witness": 0.11445531533303566
+      }
+    ]
+  },
+  {
+    "file": "narrow-zip-0.in",
+    "B": 43331633667,
+    "min_C": 43331633655,
+    "max_C": 43331640111,
+    "all_words_within_B": false,
+    "hard_feasible_arc_set_exactly_winner_edges": true,
+    "tangent_upper_plus_hard_arc_set_exactly_winner_edges": true,
+    "exact_unique_conditional_feasible_order": true,
+    "exact_unique_conditional_score_maximizer": true,
+    "all_geometry_arc_count": 446,
+    "hard_edges": 395,
+    "arcs_not_strictly_ruled_out_against_incumbent": 395,
+    "winner_edges": 395,
+    "changes_in_neighboring_mask_runs": [],
+    "nested_domains": [
+      {
+        "domain": "freeze_all_transfers",
+        "tangent_upper_at_full_winner_approx": 16.28757538738414,
+        "primal_actual_score": 16.28475231138266,
+        "actual_C_Gm_Rm": [
+          43331633655,
+          19651000,
+          200712
+        ],
+        "own_tangent_exact": false,
+        "upper_is_strictly_worse_than_full": false,
+        "rigorous_log_upper_minus_full_numerator": 2021658055712529977,
+        "rigorous_log_upper_minus_full_denominator": 11662829567122125000000,
+        "full_winner_score_minus_witness": 0.0
+      },
+      {
+        "domain": "never_change_two_neighboring_transfers",
+        "tangent_upper_at_full_winner_approx": 16.28757538738414,
+        "primal_actual_score": 16.28475231138266,
+        "actual_C_Gm_Rm": [
+          43331633655,
+          19651000,
+          200712
+        ],
+        "own_tangent_exact": false,
+        "upper_is_strictly_worse_than_full": false,
+        "rigorous_log_upper_minus_full_numerator": 2021658055712529977,
+        "rigorous_log_upper_minus_full_denominator": 11662829567122125000000,
+        "full_winner_score_minus_witness": 0.0
+      }
+    ]
+  }
+]

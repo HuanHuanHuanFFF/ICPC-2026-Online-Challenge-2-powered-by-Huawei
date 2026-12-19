@@ -1,0 +1,219 @@
+{
+ "tiny": {
+  "instances": 105,
+  "native_permutations": 96920,
+  "zero_area_fixtures": 43,
+  "tested_even_losses": 315
+ },
+ "four": {
+  "positive_mass": 9,
+  "negative_mass": 9,
+  "physical_sequences": 16,
+  "pair_signed_contrast": {
+   "01": 1,
+   "02": -1,
+   "12": 1
+  },
+  "all_16_seat_marginals_cancel": true,
+  "all_12_directed_adjacency_marginals_cancel": true,
+  "normalized_skew_best_error": [
+   1,
+   6
+  ],
+  "upper_normalized_signed_errors_times_6": [
+   -1,
+   1,
+   1,
+   -1,
+   1,
+   -1,
+   1,
+   -1,
+   -1,
+   1,
+   -1,
+   1,
+   -1,
+   1,
+   1,
+   -1,
+   1,
+   -1,
+   -1,
+   1,
+   1,
+   -1,
+   -1,
+   1
+  ]
+ },
+ "native500": {
+  "n": 500,
+  "genuine_chain_DAG_arrows": 496,
+  "all_dates_full": true,
+  "synthetic": true,
+  "h": 125,
+  "macro_orders_replayed": 24,
+  "macro_vector_types": [
+   [
+    50000,
+    5000
+   ],
+   [
+    25000,
+    9999
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    25000,
+    5000
+   ]
+  ],
+  "all_24_feasible_at_same_B": 20468961875000,
+  "min_macro_invoice": 10702946250000,
+  "sharp_within_24_directed_local_error": [
+   976367187500,
+   3
+  ],
+  "corresponding_uniform_log_scale": 0.01589996264364368,
+  "both_distributions_equal_all_native_label_seat_and_directed_edge_marginals": true,
+  "positive_ensemble_mean": [
+   143201906875000,
+   9
+  ],
+  "negative_ensemble_mean": [
+   137343703750000,
+   9
+  ],
+  "raw_24_invoices": {
+   "0123": 18515836875000,
+   "0132": 18516227500000,
+   "0213": 18515446250000,
+   "0231": 20468180625000,
+   "0312": 20468961875000,
+   "0321": 20468571250000,
+   "1023": 12657243125000,
+   "1032": 12657633750000,
+   "1203": 12656461875000,
+   "1230": 10703336875000,
+   "1302": 10704508750000,
+   "1320": 10703727500000,
+   "2013": 18514665000000,
+   "2031": 20467399375000,
+   "2103": 12656071250000,
+   "2130": 10702946250000,
+   "2301": 18514274375000,
+   "2310": 12655680625000,
+   "3012": 18515836875000,
+   "3021": 18515446250000,
+   "3102": 12657243125000,
+   "3120": 12656461875000,
+   "3201": 18514665000000,
+   "3210": 12656071250000
+  },
+  "scope": "all 24 whole-macro words obey the original arrows and budget. Other interleavings may be feasible. Full problem inherits the lower bound only, not a sharp global upper. No original adjacency score loss asserted."
+ },
+ "ordinary_input_geometry_only": [
+  {
+   "file": "wide-dag-0.in",
+   "n": 358,
+   "input_sha": "15eb59658cbe94b5712b7108a821d295f999c01fe44a618959bdddb7a7b8493e",
+   "B": 8008802346975,
+   "source": "no new root or solver, input vector arithmetic only; original dates/DAG/B can remove the extremal words",
+   "slices": [
+    {
+     "scope": "all original labels",
+     "m": 358,
+     "raw_points_collinear": false,
+     "best_uniform_original_fee_error": [
+      250310674948867,
+      358
+     ],
+     "best_uniform_error_over_original_B": 0.0873029198591972,
+     "best_RMS_fee_error_sq": [
+      9129005830919033950594,
+      537
+     ],
+     "best_RMS_error_over_B": 0.0005148219126596089,
+     "actual_center_tariff_error_in_this_weak_order": [
+      -3603373762819,
+      358
+     ],
+     "max_possible_all_permutations_not_claimed_legal": true
+    },
+    {
+     "scope": "fixed original weak root 0-based even physical seats free",
+     "m": 179,
+     "raw_points_collinear": false,
+     "best_uniform_original_fee_error": [
+      32849208273847,
+      179
+     ],
+     "best_uniform_error_over_original_B": 0.02291417893348398,
+     "best_RMS_fee_error_sq": [
+      2517391000831947734680,
+      537
+     ],
+     "best_RMS_error_over_B": 0.0002703464176859674,
+     "actual_center_tariff_error_in_this_weak_order": [
+      -86553693309,
+      179
+     ],
+     "max_possible_all_permutations_not_claimed_legal": true
+    }
+   ]
+  },
+  {
+   "file": "narrow-zip-0.in",
+   "n": 396,
+   "input_sha": "8c726dfff5ae6cfa1cba13f468503cf2530ddc9304fcc3886d6f16edd512b6b5",
+   "B": 43331633667,
+   "source": "no new root or solver, input vector arithmetic only; original dates/DAG/B can remove the extremal words",
+   "slices": [
+    {
+     "scope": "all original labels",
+     "m": 396,
+     "raw_points_collinear": true,
+     "best_uniform_original_fee_error": [
+      0,
+      1
+     ],
+     "best_uniform_error_over_original_B": 0.0,
+     "best_RMS_fee_error_sq": [
+      0,
+      1
+     ],
+     "best_RMS_error_over_B": 0.0,
+     "actual_center_tariff_error_in_this_weak_order": [
+      0,
+      1
+     ],
+     "max_possible_all_permutations_not_claimed_legal": true
+    },
+    {
+     "scope": "fixed original weak root 0-based even physical seats free",
+     "m": 198,
+     "raw_points_collinear": true,
+     "best_uniform_original_fee_error": [
+      0,
+      1
+     ],
+     "best_uniform_error_over_original_B": 0.0,
+     "best_RMS_fee_error_sq": [
+      0,
+      1
+     ],
+     "best_RMS_error_over_B": 0.0,
+     "actual_center_tariff_error_in_this_weak_order": [
+      0,
+      1
+     ],
+     "max_possible_all_permutations_not_claimed_legal": true
+    }
+   ]
+  }
+ ]
+}

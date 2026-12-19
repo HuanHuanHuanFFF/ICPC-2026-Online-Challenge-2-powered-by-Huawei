@@ -1,0 +1,100 @@
+{
+ "tiny": {
+  "four_order_mixed_differences": 203,
+  "instances": 185,
+  "labeled_permutations": 58817,
+  "zero_variance_instances": 131,
+  "active_crossing_terms": 33
+ },
+ "native500": {
+  "n": 500,
+  "actual_edges": 496,
+  "all_original_seat_windows_open": true,
+  "original_B_max_over_all_untyped": 25358218125000,
+  "h": 125,
+  "native_vector_types": [
+   [
+    50000,
+    5000
+   ],
+   [
+    0,
+    5000
+   ],
+   [
+    25000,
+    9999
+   ],
+   [
+    25000,
+    1
+   ]
+  ],
+  "three_prescribed_type_words": [
+   {
+    "colorword": "nested",
+    "exact_minimax_any_seat_table": 0,
+    "uniform_type_signword_optimal_MSE": [
+     0,
+     1
+    ],
+    "uniform_RMS": 0.0,
+    "sup_over_B": 0.0,
+    "prob_alternates": [
+     0,
+     1
+    ],
+    "four_true_invoices": [
+     19500405625000,
+     11687124375000,
+     7781655625000,
+     23405874375000
+    ],
+    "all_four_assignments_fit_original_chain_DAG_and_B": true
+   },
+   {
+    "colorword": "four alternating runs",
+    "exact_minimax_any_seat_table": 1952734375000,
+    "uniform_type_signword_optimal_MSE": [
+     3813171539306640625000000,
+     62001
+    ],
+    "uniform_RMS": 7842306726.907631,
+    "sup_over_B": 0.0770059775246925,
+    "prob_alternates": [
+     15625,
+     62001
+    ],
+    "four_true_invoices": [
+     17547280625000,
+     17545718125000,
+     5829311875000,
+     21452749375000
+    ],
+    "all_four_assignments_fit_original_chain_DAG_and_B": true
+   },
+   {
+    "colorword": "strictly interlaced",
+    "exact_minimax_any_seat_table": 976429675000,
+    "uniform_type_signword_optimal_MSE": [
+     61254787607421875000000,
+     747
+    ],
+    "uniform_RMS": 9055443355.27929,
+    "sup_over_B": 0.03850545295362704,
+    "prob_alternates": [
+     251,
+     747
+    ],
+    "four_true_invoices": [
+     12695975925000,
+     20444413425000,
+     10680616575000,
+     18554054075000
+    ],
+    "all_four_assignments_fit_original_chain_DAG_and_B": true
+   }
+  ],
+  "scope": "Conditioning on the displayed type word is a research domain; original raw arrows do not require that type pattern. The four sign-chain DAG preserves every balanced pair of sign strings; all bounds checked on labeled native words, not on arbitrary directed neighbor prices."
+ }
+}

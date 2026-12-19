@@ -1,0 +1,3 @@
+'CfRecovered.DensityCut.genuine_ideal_stable_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CfRecovered.DensityCut.actual_gain' depends on axioms: [propext, Quot.sound]
+'CfRecovered.DensityCut.nonincreasing_physical_stable_move' depends on axioms: [propext, Quot.sound]

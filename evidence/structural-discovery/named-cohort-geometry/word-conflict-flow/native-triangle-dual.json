@@ -1,0 +1,15 @@
+{
+  "raw_sha": "ac10f1f15faf1afdd630aa79e5fdcf0f832734221630776a0cc712297fffa4ca",
+  "gzip_sha": "53bd83f27d4fdc7466384aad1636e9719fc7d0b9003f427be00f316c6b9bbad8",
+  "raw_bytes": 2015088,
+  "gzip_bytes": 9203,
+  "dual_sparse_file_sha256": "fc601eb72a6c23006f4f9dc2cadc2dcfaac1b59a637747563bdb20439c3195a4",
+  "sparse_nonzero_flow_arcs": 2360,
+  "network_nodes": 500,
+  "aggregate_positive_capacity_arcs": 124547,
+  "cut_value": 57188186850,
+  "physical_base_and_cycle_debt": 8271172904304,
+  "verified_complete_native_C_B": 8328361091154,
+  "all_flow_capacities_balances_and_matching_cut_verified": true,
+  "all_raw_500_square_entries_windows_arrows_and_named_contact_pass": true
+}

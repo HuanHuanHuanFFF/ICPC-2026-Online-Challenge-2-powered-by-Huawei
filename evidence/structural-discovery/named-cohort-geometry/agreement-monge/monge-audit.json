@@ -1,0 +1,59 @@
+{
+ "stat": {
+  "literal_fixedpin_permutations": 18368,
+  "original_legal_pinned_words": 3123,
+  "fixed_templates": 860,
+  "all_native_true_debt_solved_by_equality": 571,
+  "empty": 286,
+  "full_lower_strict_no_clean_completion": 3,
+  "literal_one_word_placements": 10744,
+  "single_all_clock_profiles": 90
+ },
+ "witnesses": {
+  "outside_flip_needed_for_any_completion": {
+   "n": 3,
+   "A": [
+    1,
+    0,
+    2
+   ],
+   "B": [
+    1,
+    0,
+    2
+   ],
+   "original_arrows": [],
+   "raw_windows": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "markers": {
+    "2": 1
+   },
+   "marker_min": 1,
+   "full_min": 2,
+   "best_zero_outside": null,
+   "floor_witness": [
+    0,
+    2,
+    1
+   ],
+   "cheapest_true_word": [
+    0,
+    2,
+    1
+   ],
+   "zero_exterior_best": null
+  }
+ }
+}

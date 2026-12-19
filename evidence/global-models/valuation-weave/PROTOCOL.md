@@ -1,0 +1,1 @@
+Pure extension to fixed physical color-position patterns, not another score comparison. Check the MSE/zero-iff and four-swap coefficients across small original permutations. Directly verify four original length-500 labeled sign schedules in each of three analytic patterns with 496 physical arrows; no strong solver, tuned threshold, ordinary cross-panel, or new external data.

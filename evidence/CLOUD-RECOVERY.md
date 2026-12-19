@@ -7,6 +7,8 @@
 - `structural-discovery/history-signal-lab/reconstructed/`：冻结旧结果，不含丢失的原始逐行输出。
 - `structural-discovery/named-cohort-geometry/reconstructed/`：具名短词精确判时窗、外部任务规范化、非交叉类型词和双亲本换轨的精确原分。
 - `structural-discovery/named-cohort-geometry/signed-cycles/`：任意交叉双亲本域的二元几何、二次原费用以及整数割的准确适用范围。
+- `global-models/needle-clock/`：限定域的独立 C++ 整链重排；原生 500/20 项输入回验、非线性优胜的有理数证书、非均匀固定任务的充分条件。
+- `structural-discovery/named-cohort-geometry/{certified-landmarks,unanimity-staircase,soft-unanimity,exchange-topology}/`：从任务/时钟自动建立精确窄域，及同一宽图上的弱亲本受控共识重组；没有同 5 秒强基线结果。
 - `global-models/whiteboard-lab/fee-stencil-spectrum/reconstructed/`：具名位移定理。计数源码和 n=500 表的具体字节身份见核验回执；未完整复原的对照不可冒充新证据。
 - `global-models/toll-curvature/reconstructed/`：真目标曲率漏洞、边费用发票、可重新生成的小实例。
 - `global-models/whiteboard-lab/fee-stencil-spectrum/ring-law/`：全域硬预算屏障，证明、全尺寸合成输入与独立费用核验；不是普通图分数提升。

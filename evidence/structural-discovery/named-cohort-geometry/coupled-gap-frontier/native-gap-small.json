@@ -1,0 +1,33 @@
+{
+  "raw_models": {
+    "all_arc_weighted_minima": 1902,
+    "raw_physical_permutations": 180864,
+    "models": 68,
+    "actual_accepted_words": 373,
+    "hard_fee_arc_minima": 634
+  },
+  "conditional_dominance_trap": {
+    "n": 3,
+    "only_restricted_window": "job 2 last",
+    "two_feasible_words": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        0,
+        2
+      ]
+    ],
+    "native_fees": [
+      7,
+      9
+    ],
+    "hard_B": 9,
+    "query": "1->0",
+    "correct_original_min": 9,
+    "incorrect_unconditioned_pareto_query": "absent"
+  }
+}

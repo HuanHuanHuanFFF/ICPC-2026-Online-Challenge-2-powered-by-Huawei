@@ -1,0 +1,13 @@
+{
+  "stat": {
+    "raw_permutations_with_pins": 40680,
+    "geometry_words": 4252,
+    "raw_instances": 100,
+    "raw_split_classes": 170,
+    "direct_subset_prices": 10968,
+    "minflows": 640,
+    "one_contact_certificates": 3548,
+    "price_instances": 160
+  },
+  "seed": 39018412
+}

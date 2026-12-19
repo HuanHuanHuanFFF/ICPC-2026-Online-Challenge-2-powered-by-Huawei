@@ -1,0 +1,11 @@
+{
+  "independent_raw_inputs": 2,
+  "native_words_repriced_twice": 12,
+  "all_pairs_native_invoice_per_word": 124750,
+  "maximal_labeled_observation_windows_per_budget": 468,
+  "smaller_intervals_certified_by_projection": true,
+  "lower_B_passing": 3,
+  "higher_B_passing": 6,
+  "hard_boolean_obstruction_verified": true,
+  "guaranteed_original_feasible": true
+}

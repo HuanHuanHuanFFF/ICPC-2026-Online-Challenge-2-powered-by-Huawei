@@ -1,0 +1,158 @@
+{
+  "counts": {
+    "graphs": 150,
+    "raw_permutations": 177300,
+    "legal_native_words": 1503,
+    "exact_semantic_relations_checked": 19350,
+    "brute_candidate_skeletons": 25343,
+    "exact_frontier_counts": 900,
+    "arc_conditioned_values": 30744
+  },
+  "loose_bound_witness": {
+    "n": 3,
+    "w": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "E": [],
+    "geometric_words": 1,
+    "native_explicit_closure_width": 2,
+    "exact_semantic_width": 0,
+    "actual_words": [
+      [
+        0,
+        1,
+        2
+      ]
+    ]
+  },
+  "semantic_force_despite_overlapping_exact_dates": {
+    "n": 6,
+    "w": [
+      [
+        1,
+        3
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "E": [
+      [
+        4,
+        0
+      ]
+    ],
+    "word_count": 36,
+    "forced_before": [
+      0,
+      1
+    ],
+    "exact_attainable_dates_a": [
+      1,
+      2,
+      3
+    ],
+    "exact_attainable_dates_b": [
+      3,
+      4,
+      5
+    ]
+  },
+  "hole_witness": {
+    "n": 7,
+    "w": [
+      [
+        0,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "E": [
+      [
+        6,
+        0
+      ]
+    ],
+    "u": 4,
+    "t": 4,
+    "attainable": [
+      3,
+      5
+    ],
+    "note": "label live across physical gap but cannot occupy its sole actual seat"
+  },
+  "minimal_calendar_seam": {
+    "n": 3,
+    "dates": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "required_true_gain": 230,
+    "wrong_reset_at_every_clock": 0,
+    "unattainable_middle_for_free_labels": [
+      0,
+      2
+    ]
+  }
+}

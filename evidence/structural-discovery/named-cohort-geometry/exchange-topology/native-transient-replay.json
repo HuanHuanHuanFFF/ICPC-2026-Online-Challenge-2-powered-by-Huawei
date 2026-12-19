@@ -1,0 +1,13 @@
+{
+  "raw_sha256": "16287080fecc3eeafcbf830d7345cdcab641a566f46530a68faff03d7b57ff68",
+  "gzip_sha256": "ffff22568ea1b9e61c47726e7fe05b36fbd0741614eabc02874172fb551ea198",
+  "raw_bytes": 2022271,
+  "gzip_bytes": 12341,
+  "B": 25105505,
+  "all_662_full_native_words_and_arrows_windows_C_checked": true,
+  "DAG_arrows": 1655,
+  "both_endpoints_and_all_250000_raw_reward_risk_entries_checked": true,
+  "minimum_on_path": 25105340,
+  "peak_B": 25105505,
+  "gate_required_all_165_rooms_cheaper": true
+}
