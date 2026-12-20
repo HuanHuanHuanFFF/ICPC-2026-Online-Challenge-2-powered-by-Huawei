@@ -1,0 +1,193 @@
+{
+  "submission_id": 402922248,
+  "source_name": "CaravanTerminalPay.cpp",
+  "source_sha256": "ade6994cc21605b0594dec2ec93a731304f1cc9b01b4fb875ecd8087bf3f227a",
+  "url": "https://codeforces.com/contest/2291/submission/402922248",
+  "contest": 2291,
+  "problem": "A",
+  "language": "C++23 (GCC 14-64, msys2)",
+  "submit_date_beijing": "2026-12-20 17:52",
+  "verdict": "PARTIAL",
+  "official_points": 911.44,
+  "passed_tests": 25,
+  "time_ms": 4453,
+  "memory_kb_display": 57776,
+  "per_test_source": "Own My Submissions > Judgement protocol. Aggregate reconciled after rounding each case to three decimals.",
+  "cases": [
+    {
+      "test": 1,
+      "verdict": "OK",
+      "time_ms": 3062,
+      "memory_mb_display": 54,
+      "score_display": "48.0911050641"
+    },
+    {
+      "test": 2,
+      "verdict": "OK",
+      "time_ms": 4453,
+      "memory_mb_display": 54,
+      "score_display": "43.8996832138"
+    },
+    {
+      "test": 3,
+      "verdict": "OK",
+      "time_ms": 3578,
+      "memory_mb_display": 55,
+      "score_display": "35.1945680202"
+    },
+    {
+      "test": 4,
+      "verdict": "OK",
+      "time_ms": 3531,
+      "memory_mb_display": 54,
+      "score_display": "33.0697987291"
+    },
+    {
+      "test": 5,
+      "verdict": "OK",
+      "time_ms": 4218,
+      "memory_mb_display": 55,
+      "score_display": "30.0873999820"
+    },
+    {
+      "test": 6,
+      "verdict": "OK",
+      "time_ms": 4062,
+      "memory_mb_display": 55,
+      "score_display": "38.6016090275"
+    },
+    {
+      "test": 7,
+      "verdict": "OK",
+      "time_ms": 4421,
+      "memory_mb_display": 53,
+      "score_display": "32.1149524413"
+    },
+    {
+      "test": 8,
+      "verdict": "OK",
+      "time_ms": 3718,
+      "memory_mb_display": 53,
+      "score_display": "39.8650422124"
+    },
+    {
+      "test": 9,
+      "verdict": "OK",
+      "time_ms": 1937,
+      "memory_mb_display": 54,
+      "score_display": "29.3467382892"
+    },
+    {
+      "test": 10,
+      "verdict": "OK",
+      "time_ms": 3625,
+      "memory_mb_display": 55,
+      "score_display": "37.0784884356"
+    },
+    {
+      "test": 11,
+      "verdict": "OK",
+      "time_ms": 3781,
+      "memory_mb_display": 53,
+      "score_display": "46.9708488705"
+    },
+    {
+      "test": 12,
+      "verdict": "OK",
+      "time_ms": 4359,
+      "memory_mb_display": 54,
+      "score_display": "27.5576572605"
+    },
+    {
+      "test": 13,
+      "verdict": "OK",
+      "time_ms": 4046,
+      "memory_mb_display": 56,
+      "score_display": "25.4636368856"
+    },
+    {
+      "test": 14,
+      "verdict": "OK",
+      "time_ms": 3843,
+      "memory_mb_display": 54,
+      "score_display": "46.8837706180"
+    },
+    {
+      "test": 15,
+      "verdict": "OK",
+      "time_ms": 4046,
+      "memory_mb_display": 55,
+      "score_display": "44.6808648910"
+    },
+    {
+      "test": 16,
+      "verdict": "OK",
+      "time_ms": 4296,
+      "memory_mb_display": 53,
+      "score_display": "36.1315052369"
+    },
+    {
+      "test": 17,
+      "verdict": "OK",
+      "time_ms": 2703,
+      "memory_mb_display": 55,
+      "score_display": "33.4393539758"
+    },
+    {
+      "test": 18,
+      "verdict": "OK",
+      "time_ms": 3312,
+      "memory_mb_display": 56,
+      "score_display": "30.1801916345"
+    },
+    {
+      "test": 19,
+      "verdict": "OK",
+      "time_ms": 4281,
+      "memory_mb_display": 53,
+      "score_display": "40.3470425254"
+    },
+    {
+      "test": 20,
+      "verdict": "OK",
+      "time_ms": 4406,
+      "memory_mb_display": 53,
+      "score_display": "29.2808911263"
+    },
+    {
+      "test": 21,
+      "verdict": "OK",
+      "time_ms": 3828,
+      "memory_mb_display": 54,
+      "score_display": "41.2211383340"
+    },
+    {
+      "test": 22,
+      "verdict": "OK",
+      "time_ms": 4453,
+      "memory_mb_display": 53,
+      "score_display": "29.8831561015"
+    },
+    {
+      "test": 23,
+      "verdict": "OK",
+      "time_ms": 3109,
+      "memory_mb_display": 55,
+      "score_display": "36.3671050485"
+    },
+    {
+      "test": 24,
+      "verdict": "OK",
+      "time_ms": 4265,
+      "memory_mb_display": 53,
+      "score_display": "47.8205830909"
+    },
+    {
+      "test": 25,
+      "verdict": "OK",
+      "time_ms": 4250,
+      "memory_mb_display": 56,
+      "score_display": "27.8607484150"
+    }
+  ]
+}
