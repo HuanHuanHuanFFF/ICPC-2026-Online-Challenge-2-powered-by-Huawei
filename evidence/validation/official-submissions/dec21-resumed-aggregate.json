@@ -1,0 +1,27 @@
+{
+  "scope": "Official visible aggregate results only; no inference from hidden tests.",
+  "verifiedAt": "2026-12-20T21:16:13Z",
+  "records": {
+    "402992961": {
+      "name": "CaravanPacketSnapshot",
+      "sourceGitBlob": "58f66c53d23baa7c2297f5ad7438ef6f2f378bc5",
+      "points": 911.166,
+      "timeMs": 4406,
+      "memoryKB": 57632
+    },
+    "402993396": {
+      "name": "CaravanLiveBounds",
+      "sourceGitBlob": "04f8d64a4a02e68666ee551099925e10e0d5f126",
+      "points": 911.815,
+      "timeMs": 4531,
+      "memoryKB": 57856
+    },
+    "402994091": {
+      "name": "CaravanAnchorBounds",
+      "sourceGitBlob": "57286dc4f58a3c3778b8250eaf5cb7e1545fa298",
+      "points": 911.596,
+      "timeMs": 4437,
+      "memoryKB": 57836
+    }
+  }
+}

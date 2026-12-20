@@ -19,7 +19,7 @@
 - [连续块的严格峰总数](peak-count.md)刻画极值峰集，另见[不交错接缝图的取等判据](../evidence/peak-count/cactus/one-plus/README.md)。[无混缝的联合增益](mosaic.md)、[有混缝的联合增益](seam-amplitude.md)和[中间各档](../evidence/mosaic/transition/README.md)区分峰的个数和它们能差多少。
 - [硬预算下逐位只翻一次](../evidence/interpolation/monotone-pressure/README.md)给出真实分和 500 任务上的常数。[恒费单对数的证明与限制](../evidence/seam-amplitude/monotone/README.md)区分真分保留与每一笔都追随插值。[梳形预算的门槛](../evidence/interpolation/nested-budget/sharp/comb-law.md)解释何时必须回退。
 - [预算删角后的仙人掌峰数](../evidence/peak-count/budget-cactus/proof.md)、[峰率的渐近刚性](../evidence/peak-count/four/CACTUS.md)、[四个三角形的有限缺口](../evidence/peak-count/four/README.md)。全图渐近结论不能代替 12 位的确切答案。
-- [充分多组不交三角形的精确峰数与取等分类](../evidence/peak-count/four/eventual/README.md)不指定生效组数。[四组的有限上界](../evidence/peak-count/four/mixed/DELTA.md)已压到 1146，仍与 1120 相隔。另见[恰有两个单极端组](../evidence/peak-count/four/eventual/TWO.md)从第四组起的严格界。
+- [充分多组不交三角形的精确峰数与取等分类](../evidence/peak-count/four/eventual/README.md)不指定生效组数。[四组的有限上界](../evidence/peak-count/four/mixed/NO-EQUALITY-1146.md)已压到 1145，仍与 1120 相隔。另见[恰有两个单极端组](../evidence/peak-count/four/eventual/TWO.md)从第四组起的严格界。
 - [缺少局部状态](../evidence/peak-count/four/eventual/MISSING.md)、[三个单极端组](../evidence/peak-count/four/eventual/THREE.md)有额外的有限规模界。
 - [三角形计数独立复算入口](../evidence/peak-count/four/READBACK.md)及[方向分类第三档](../evidence/peak-count/four/eventual/THIRD.md)区分有限缺口与充分大时的分类结论。
 
