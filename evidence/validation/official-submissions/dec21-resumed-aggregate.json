@@ -1,6 +1,6 @@
 {
   "scope": "Official visible aggregate results only; no inference from hidden tests.",
-  "verifiedAt": "2026-12-20T21:16:13Z",
+  "verifiedAt": "2026-12-20T21:26:08Z",
   "records": {
     "402992961": {
       "name": "CaravanPacketSnapshot",
@@ -22,6 +22,13 @@
       "points": 911.596,
       "timeMs": 4437,
       "memoryKB": 57836
+    },
+    "402995367": {
+      "name": "CaravanAnchorPrice",
+      "sourceGitBlob": "b9f7b8cf69597ba74d2c43bb3bdc4f0ac1fb0142",
+      "points": 912.016,
+      "timeMs": 4484,
+      "memoryKB": 57876
     }
   }
 }
