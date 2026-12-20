@@ -1,0 +1,147 @@
+{
+  "archive_rows": {
+    "left": {
+      "A": 16627879,
+      "B": 3408089380295,
+      "N": 55981615,
+      "W": 48390137,
+      "c_g_r": {
+        "H": [
+          3408089380155,
+          49900000,
+          499000
+        ],
+        "L": [
+          10118810,
+          1509863,
+          0
+        ],
+        "M": [
+          1171098549091,
+          18137742,
+          171467
+        ]
+      },
+      "chord_cross_fee_numerator": 358501242,
+      "chord_cross_risk_numerator": -21,
+      "excess_over_D": [
+        "0.000000000000084143806585542833940798637220747",
+        "0.000000000000084143806585542833940798637220748"
+      ],
+      "input_sha256": "5ac0634690880092eaf831739d615f5548eb428c31ed717657988ce588ea6d79",
+      "lost_champion_gap_M_minus_H": [
+        "8.213927409252464355669938575069219065348551149",
+        "8.213927409252464355669938575069219065348551150"
+      ],
+      "only_primary": [
+        19316960090285,
+        4771325132413,
+        11950041400000
+      ],
+      "primary_triplet_exact_quote": "2619493640868",
+      "reward_risk_case_lower_affine": [
+        "1138457813301408076/984078310763544601",
+        "3667165261159/3176225800000"
+      ],
+      "reward_risk_case_upper_affine": [
+        "13111884326989056763/11333859567346048861",
+        "1919799915841/1662787900000"
+      ],
+      "unique_capture_1based_by_archived_98_lists": {
+        "four": [
+          98
+        ],
+        "three": [
+          92
+        ]
+      },
+      "word_file_sha256": "84169a2ddb821444edc34a98d18b097426689252f14bac4f64351cea49ec144f"
+    },
+    "right": {
+      "A": 16631545,
+      "B": 3408073460273,
+      "N": 55994284,
+      "W": 48401088,
+      "c_g_r": {
+        "H": [
+          3408073460273,
+          49900000,
+          499000
+        ],
+        "L": [
+          10118764,
+          1498912,
+          0
+        ],
+        "M": [
+          1171086248853,
+          18130457,
+          171466
+        ]
+      },
+      "chord_cross_fee_numerator": -20164573,
+      "chord_cross_risk_numerator": 8,
+      "excess_over_D": [
+        "0.000000000000394381269230467125158599453191342",
+        "0.000000000000394381269230467125158599453191343"
+      ],
+      "input_sha256": "165bce8606334fcc4fb65154ecc6a6ff0bebf69a2af6b8080dd8b8beaf1bc63c",
+      "lost_champion_gap_M_minus_H": [
+        "8.213927409252774593132583499360436866164521744",
+        "8.213927409252774593132583499360436866164521745"
+      ],
+      "only_primary": [
+        5397806981887,
+        3408073460273,
+        1260285812500
+      ],
+      "primary_triplet_exact_quote": "731968280739",
+      "reward_risk_case_lower_affine": [
+        "9635269016970732560/8328687411023220403",
+        "2292503976957/1985596437500"
+      ],
+      "reward_risk_case_upper_affine": [
+        "65573569413824411276/56681527117836111785",
+        "1200139487543/1039471562500"
+      ],
+      "unique_capture_1based_by_archived_98_lists": {
+        "four": [
+          88
+        ],
+        "three": [
+          88
+        ]
+      },
+      "word_file_sha256": "f725a58499fb9b81b6e9cc2bd1c8f43c15d8728aeec9317f5fe2caf27b272257"
+    }
+  },
+  "known_D": [
+    "8.213927409252380211863353032235278266711330402",
+    "8.213927409252380211863353032235278266711330403"
+  ],
+  "source_git_blobs": {
+    "evidence/price-loss/chords/rigidity/upper.json": "d8728fa5919fe91de5075470a6a8d3d77297619a",
+    "evidence/price-loss/discrete-net/endpoints/four/four.txt": "8af944bf1eb03d919752cee364d3d4ae81adb655",
+    "evidence/price-loss/discrete-net/endpoints/four/three.txt": "b036467e7d0ac99cc6948463f1b8d2937b4abf4d",
+    "evidence/price-loss/inverse-check/universal/low-cut/readback.json": "2e1b1bce9326556cbd5a93095ff9cf5d20bca857",
+    "evidence/price-loss/inverse-check/universal/native/readback.json": "6f8d18e8eb081cfd71d265ef93df138647ba54f4"
+  },
+  "strict_separation_at_both_ends_of_allowed_omega": [
+    {
+      "decimal_enclosure": [
+        "0.000000000006248241890064582478174295328856874",
+        "0.000000000006248241890064582478174295328856875"
+      ],
+      "omega": "4771325132413/11950041400000",
+      "right_lower_minus_left_upper": "40421940949833510570057/6469330359010109511516354473000000"
+    },
+    {
+      "decimal_enclosure": [
+        "0.000000000078531088336345708056312184193856348",
+        "0.000000000078531088336345708056312184193856349"
+      ],
+      "omega": "3408073460273/1260285812500",
+      "right_lower_minus_left_upper": "8973843217837293931829/114271219308748909259600676500000"
+    }
+  ]
+}
