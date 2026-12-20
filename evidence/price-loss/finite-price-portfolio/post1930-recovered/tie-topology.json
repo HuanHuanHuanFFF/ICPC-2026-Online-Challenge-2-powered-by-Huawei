@@ -1,0 +1,308 @@
+{
+  "mandatory_turn_rounding_artifact": {
+    "H_minus": {
+      "H": [
+        0,
+        15,
+        48,
+        63,
+        64,
+        79,
+        112,
+        127
+      ],
+      "H_classes": [
+        15,
+        48,
+        64
+      ],
+      "monotone_inner_mandatory": [],
+      "monotone_parent_path_count": 6,
+      "origin_component": [
+        0,
+        15,
+        48,
+        63,
+        64,
+        79,
+        112,
+        127
+      ],
+      "parent_reachable_allowing_retract": true
+    },
+    "H_optional_same_display": [
+      95
+    ],
+    "H_plus": {
+      "H": [
+        0,
+        15,
+        48,
+        63,
+        64,
+        79,
+        95,
+        112,
+        127
+      ],
+      "H_classes": [
+        15,
+        16,
+        32,
+        64
+      ],
+      "monotone_inner_mandatory": [
+        79,
+        95
+      ],
+      "monotone_parent_path_count": 2,
+      "origin_component": [
+        0,
+        15,
+        48,
+        63,
+        64,
+        79,
+        95,
+        112,
+        127
+      ],
+      "parent_reachable_allowing_retract": true
+    },
+    "H_required_from_display": [
+      0,
+      15,
+      48,
+      63,
+      64,
+      79,
+      112,
+      127
+    ],
+    "added_same_display_but_true_low": 95,
+    "chart": "4/dev-risk-coupled-02/11654215392936181404",
+    "digits": 5,
+    "exact_loss_relative_to_H_floor": [
+      "0.0000024728426837431523568",
+      "0.0000024728426837431523569"
+    ],
+    "integer_display_cell": 2022678,
+    "lower_parent_mask": 0,
+    "lower_parent_raw_bounds": [
+      "20.2267811604332434338485556",
+      "20.2267811604332434338485557"
+    ],
+    "native_bills_C_X_r": [
+      [
+        9991423118640,
+        59771584,
+        248764
+      ],
+      [
+        9997037283178,
+        59651871,
+        247489
+      ]
+    ],
+    "plus_one_digit_cells": [
+      20226781,
+      20226779
+    ],
+    "true_H": {
+      "H": [
+        0,
+        15,
+        48,
+        63,
+        64,
+        79,
+        112,
+        127
+      ],
+      "H_classes": [
+        15,
+        48,
+        64
+      ],
+      "monotone_inner_mandatory": [],
+      "monotone_parent_path_count": 6,
+      "origin_component": [
+        0,
+        15,
+        48,
+        63,
+        64,
+        79,
+        112,
+        127
+      ],
+      "parent_reachable_allowing_retract": true
+    }
+  },
+  "parent_fixed_chart_rounded_disconnect": {
+    "H_minus": {
+      "H": [
+        0,
+        3,
+        60,
+        62,
+        63
+      ],
+      "H_classes": [
+        1,
+        2,
+        60
+      ],
+      "monotone_inner_mandatory": [
+        60,
+        62
+      ],
+      "monotone_parent_path_count": 1,
+      "origin_component": [
+        0,
+        3,
+        60,
+        62,
+        63
+      ],
+      "parent_reachable_allowing_retract": true
+    },
+    "H_optional_same_display": [
+      7
+    ],
+    "H_plus": {
+      "H": [
+        0,
+        3,
+        7,
+        60,
+        62,
+        63
+      ],
+      "H_classes": [
+        1,
+        2,
+        4,
+        56
+      ],
+      "monotone_inner_mandatory": [],
+      "monotone_parent_path_count": 0,
+      "origin_component": [
+        0
+      ],
+      "parent_reachable_allowing_retract": false
+    },
+    "H_required_from_display": [
+      0,
+      3,
+      60,
+      62,
+      63
+    ],
+    "added_same_display_but_true_low": 7,
+    "chart": "repeat__dev-risk-coupled-02__M4_to_Z",
+    "digits": 3,
+    "exact_loss_relative_to_H_floor": [
+      "0.0003598170213031105357804",
+      "0.0003598170213031105357805"
+    ],
+    "integer_display_cell": 20233,
+    "lower_parent_mask": 0,
+    "lower_parent_raw_bounds": [
+      "20.2334145128822257226594979",
+      "20.2334145128822257226594980"
+    ],
+    "native_bills_C_X_r": [
+      [
+        9993857911539,
+        59581477,
+        246889
+      ],
+      [
+        9991468595480,
+        59604966,
+        247211
+      ]
+    ],
+    "plus_one_digit_cells": [
+      202334,
+      202331
+    ],
+    "source_already_recorded_parent_receipts": [
+      [
+        [
+          1105,
+          "3.925575",
+          0
+        ]
+      ],
+      [
+        [
+          1109,
+          "4.425879",
+          2
+        ]
+      ]
+    ],
+    "true_H": {
+      "H": [
+        0,
+        3,
+        60,
+        62,
+        63
+      ],
+      "H_classes": [
+        1,
+        2,
+        60
+      ],
+      "monotone_inner_mandatory": [
+        60,
+        62
+      ],
+      "monotone_parent_path_count": 1,
+      "origin_component": [
+        0,
+        3,
+        60,
+        62,
+        63
+      ],
+      "parent_reachable_allowing_retract": true
+    }
+  },
+  "scope": "Three known complete charts. Parent routes are static adjacency/count statements; scores are hypothetical displays of directly archived legal rows.",
+  "unique_true_winner_hidden_by_tie": {
+    "actual_Z_bills_C_X_r": [
+      9996344332481,
+      59406211,
+      245220
+    ],
+    "chart": "repeat__dev-risk-coupled-02__A4_to_Z",
+    "display_maxima_at_4_digits": [
+      3,
+      15
+    ],
+    "exact_raw_win_margin_from_3_to_actual_Z_15": [
+      "0.000076666089253595228915003",
+      "0.000076666089253595228915004"
+    ],
+    "exact_winner": 3,
+    "integer_common_display_cell": 202365,
+    "no_trace_hit_for_3": true,
+    "original_Z_time": [
+      [
+        1109,
+        "4.425879",
+        2
+      ]
+    ],
+    "true_winner_bills_C_X_r": [
+      9992739231711,
+      59631051,
+      247282
+    ],
+    "unique_display_winner_at_5_digits": 3
+  }
+}
