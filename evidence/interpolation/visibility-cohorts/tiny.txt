@@ -1,0 +1,7 @@
+k 2 families 4 d,r 3 sharp observation widths 1 single projections 12
+k 3 families 9 d,r 5 sharp observation widths 2 single projections 45
+k 4 families 56 d,r 8 sharp observation widths 4 single projections 432
+k 5 families 126 d,r 11 sharp observation widths 6 single projections 1336
+k 6 families 732 d,r 15 sharp observation widths 9 single projections 10621
+k 7 families 1750 d,r 19 sharp observation widths 12 single projections 32142
+k 8 families 10201 d,r 24 sharp observation widths 16 single projections 238388

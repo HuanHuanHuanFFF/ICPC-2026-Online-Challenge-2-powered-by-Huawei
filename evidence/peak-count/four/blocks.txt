@@ -1,0 +1,6 @@
+graph=[(0, 1), (1, 2), (2, 0)] b=2 count=15637 live=3676 near=36 exact=24
+graph=[(0, 1), (0, 2), (0, 3)] b=3 count=78137 live=11716 near=76 exact=64
+graph=[(0, 1), (1, 2), (2, 3)] b=2 count=78137 live=12076 near=20 exact=8
+graph=[(0, 1), (1, 2), (2, 3), (3, 4), (4, 0)] b=3 count=8012 live=3489 near=12 exact=0
+graph=[(0, 1), (0, 2), (0, 3), (0, 4)] b=4 count=8012 live=3292 near=12 exact=0
+fixed bundle original mean 1953/2560 after moves 2401/1280 variance 211/100

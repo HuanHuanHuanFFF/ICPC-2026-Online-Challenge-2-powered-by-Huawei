@@ -1,0 +1,387 @@
+[
+  {
+    "candidates": 6,
+    "left_only": 1,
+    "max_degree": 2,
+    "outer_edge": 0,
+    "results": {
+      "comparison": 6
+    },
+    "right_only": 1,
+    "shared": 0,
+    "surviving_examples": []
+  },
+  {
+    "candidates": 6,
+    "left_only": 1,
+    "max_degree": 2,
+    "outer_edge": 1,
+    "results": {
+      "comparison": 6
+    },
+    "right_only": 1,
+    "shared": 0,
+    "surviving_examples": []
+  },
+  {
+    "candidates": 12,
+    "left_only": 1,
+    "max_degree": 2,
+    "outer_edge": 0,
+    "results": {
+      "comparison": 12
+    },
+    "right_only": 2,
+    "shared": 0,
+    "surviving_examples": []
+  },
+  {
+    "candidates": 12,
+    "left_only": 1,
+    "max_degree": 3,
+    "outer_edge": 1,
+    "results": {
+      "comparison": 12
+    },
+    "right_only": 2,
+    "shared": 0,
+    "surviving_examples": []
+  },
+  {
+    "candidates": 24,
+    "left_only": 1,
+    "max_degree": 3,
+    "outer_edge": 0,
+    "results": {
+      "comparison": 24
+    },
+    "right_only": 3,
+    "shared": 0,
+    "surviving_examples": []
+  },
+  {
+    "candidates": 24,
+    "left_only": 1,
+    "max_degree": 4,
+    "outer_edge": 1,
+    "results": {
+      "comparison": 24
+    },
+    "right_only": 3,
+    "shared": 0,
+    "surviving_examples": []
+  },
+  {
+    "candidates": 24,
+    "left_only": 2,
+    "max_degree": 2,
+    "outer_edge": 0,
+    "results": {
+      "comparison": 24
+    },
+    "right_only": 2,
+    "shared": 0,
+    "surviving_examples": []
+  },
+  {
+    "candidates": 24,
+    "left_only": 2,
+    "max_degree": 3,
+    "outer_edge": 1,
+    "results": {
+      "comparison": 16,
+      "mixed_orientation": 8
+    },
+    "right_only": 2,
+    "shared": 0,
+    "surviving_examples": []
+  },
+  {
+    "candidates": 22,
+    "left_only": 0,
+    "max_degree": 2,
+    "outer_edge": 0,
+    "results": {
+      "already_single_owner": 2,
+      "comparison": 20
+    },
+    "right_only": 1,
+    "shared": 1,
+    "surviving_examples": []
+  },
+  {
+    "candidates": 22,
+    "left_only": 0,
+    "max_degree": 3,
+    "outer_edge": 1,
+    "results": {
+      "already_single_owner": 2,
+      "comparison": 18,
+      "majorization": 2
+    },
+    "right_only": 1,
+    "shared": 1,
+    "surviving_examples": []
+  },
+  {
+    "candidates": 44,
+    "left_only": 0,
+    "max_degree": 3,
+    "outer_edge": 0,
+    "results": {
+      "already_single_owner": 4,
+      "comparison": 40
+    },
+    "right_only": 2,
+    "shared": 1,
+    "surviving_examples": []
+  },
+  {
+    "candidates": 44,
+    "left_only": 0,
+    "max_degree": 4,
+    "outer_edge": 1,
+    "results": {
+      "already_single_owner": 4,
+      "comparison": 36,
+      "majorization": 4
+    },
+    "right_only": 2,
+    "shared": 1,
+    "surviving_examples": []
+  },
+  {
+    "candidates": 88,
+    "left_only": 0,
+    "max_degree": 4,
+    "outer_edge": 0,
+    "results": {
+      "already_single_owner": 16,
+      "comparison": 72
+    },
+    "right_only": 3,
+    "shared": 1,
+    "surviving_examples": []
+  },
+  {
+    "candidates": 88,
+    "left_only": 0,
+    "max_degree": 5,
+    "outer_edge": 1,
+    "results": {
+      "already_single_owner": 16,
+      "comparison": 72
+    },
+    "right_only": 3,
+    "shared": 1,
+    "surviving_examples": []
+  },
+  {
+    "candidates": 50,
+    "left_only": 1,
+    "max_degree": 2,
+    "outer_edge": 0,
+    "results": {
+      "already_single_owner": 6,
+      "comparison": 44
+    },
+    "right_only": 1,
+    "shared": 1,
+    "surviving_examples": []
+  },
+  {
+    "candidates": 50,
+    "left_only": 1,
+    "max_degree": 3,
+    "outer_edge": 1,
+    "results": {
+      "already_single_owner": 6,
+      "comparison": 42,
+      "majorization": 2
+    },
+    "right_only": 1,
+    "shared": 1,
+    "surviving_examples": []
+  },
+  {
+    "candidates": 100,
+    "left_only": 1,
+    "max_degree": 3,
+    "outer_edge": 0,
+    "results": {
+      "already_single_owner": 12,
+      "comparison": 88
+    },
+    "right_only": 2,
+    "shared": 1,
+    "surviving_examples": []
+  },
+  {
+    "candidates": 100,
+    "left_only": 1,
+    "max_degree": 4,
+    "outer_edge": 1,
+    "results": {
+      "already_single_owner": 12,
+      "comparison": 56,
+      "majorization": 4,
+      "mixed_orientation": 12,
+      "survived": 16
+    },
+    "right_only": 2,
+    "shared": 1,
+    "surviving_examples": [
+      [
+        9,
+        8,
+        13,
+        12
+      ],
+      [
+        5,
+        4,
+        13,
+        12
+      ],
+      [
+        3,
+        2,
+        13,
+        12
+      ],
+      [
+        15,
+        14,
+        13,
+        12
+      ],
+      [
+        9,
+        8,
+        13,
+        14
+      ],
+      [
+        5,
+        4,
+        13,
+        14
+      ],
+      [
+        3,
+        2,
+        13,
+        14
+      ],
+      [
+        15,
+        14,
+        13,
+        14
+      ]
+    ]
+  },
+  {
+    "candidates": 84,
+    "left_only": 0,
+    "max_degree": 2,
+    "outer_edge": 0,
+    "results": {
+      "already_single_owner": 12,
+      "comparison": 72
+    },
+    "right_only": 0,
+    "shared": 2,
+    "surviving_examples": []
+  },
+  {
+    "candidates": 168,
+    "left_only": 0,
+    "max_degree": 3,
+    "outer_edge": 0,
+    "results": {
+      "already_single_owner": 24,
+      "comparison": 144
+    },
+    "right_only": 1,
+    "shared": 2,
+    "surviving_examples": []
+  },
+  {
+    "candidates": 336,
+    "left_only": 0,
+    "max_degree": 4,
+    "outer_edge": 0,
+    "results": {
+      "already_single_owner": 80,
+      "comparison": 256
+    },
+    "right_only": 2,
+    "shared": 2,
+    "surviving_examples": []
+  },
+  {
+    "candidates": 342,
+    "left_only": 1,
+    "max_degree": 3,
+    "outer_edge": 0,
+    "results": {
+      "already_single_owner": 54,
+      "comparison": 270,
+      "mixed_orientation": 2,
+      "survived": 16
+    },
+    "right_only": 1,
+    "shared": 2,
+    "surviving_examples": [
+      [
+        5,
+        4,
+        13,
+        8
+      ],
+      [
+        5,
+        4,
+        13,
+        12
+      ],
+      [
+        3,
+        2,
+        11,
+        8
+      ],
+      [
+        3,
+        2,
+        11,
+        12
+      ],
+      [
+        5,
+        4,
+        13,
+        10
+      ],
+      [
+        5,
+        4,
+        13,
+        14
+      ],
+      [
+        3,
+        2,
+        11,
+        10
+      ],
+      [
+        3,
+        2,
+        11,
+        14
+      ]
+    ]
+  }
+]

@@ -1,0 +1,842 @@
+[
+  {
+    "name": "thin",
+    "comb": true,
+    "leaf_count": 250,
+    "bounds": [
+      250,
+      2991
+    ],
+    "bins": [
+      4,
+      3
+    ],
+    "levels": 3,
+    "jump": 123,
+    "cuts": 3,
+    "max_error_fraction": [
+      "121/250",
+      "11/24"
+    ]
+  },
+  {
+    "name": "thin",
+    "comb": true,
+    "leaf_count": 250,
+    "bounds": [
+      250,
+      2991
+    ],
+    "bins": [
+      9,
+      3
+    ],
+    "levels": 9,
+    "jump": 54,
+    "cuts": 7,
+    "max_error_fraction": [
+      "951/2000",
+      "1/2"
+    ]
+  },
+  {
+    "name": "thin",
+    "comb": true,
+    "leaf_count": 250,
+    "bounds": [
+      250,
+      2991
+    ],
+    "bins": [
+      19,
+      3
+    ],
+    "levels": 16,
+    "jump": 26,
+    "cuts": 11,
+    "max_error_fraction": [
+      "3173/6000",
+      "7/12"
+    ]
+  },
+  {
+    "name": "thin",
+    "comb": false,
+    "leaf_count": 250,
+    "bounds": [
+      250,
+      3988
+    ],
+    "bins": [
+      4,
+      4
+    ],
+    "levels": 2,
+    "jump": 6,
+    "cuts": 2,
+    "max_error_fraction": [
+      "1/2",
+      "5/8"
+    ]
+  },
+  {
+    "name": "thin",
+    "comb": false,
+    "leaf_count": 250,
+    "bounds": [
+      250,
+      3988
+    ],
+    "bins": [
+      9,
+      4
+    ],
+    "levels": 4,
+    "jump": 4,
+    "cuts": 4,
+    "max_error_fraction": [
+      "297/1000",
+      "3/4"
+    ]
+  },
+  {
+    "name": "thin",
+    "comb": false,
+    "leaf_count": 250,
+    "bounds": [
+      250,
+      3988
+    ],
+    "bins": [
+      19,
+      4
+    ],
+    "levels": 5,
+    "jump": 3,
+    "cuts": 5,
+    "max_error_fraction": [
+      "76/125",
+      "7/12"
+    ]
+  },
+  {
+    "name": "offset",
+    "comb": true,
+    "leaf_count": 250,
+    "bounds": [
+      39,
+      3296
+    ],
+    "bins": [
+      4,
+      4
+    ],
+    "levels": 2,
+    "jump": 126,
+    "cuts": 1,
+    "max_error_fraction": [
+      "19/39",
+      "15/32"
+    ]
+  },
+  {
+    "name": "offset",
+    "comb": true,
+    "leaf_count": 250,
+    "bounds": [
+      39,
+      3296
+    ],
+    "bins": [
+      9,
+      11
+    ],
+    "levels": 9,
+    "jump": 56,
+    "cuts": 8,
+    "max_error_fraction": [
+      "25/52",
+      "121/256"
+    ]
+  },
+  {
+    "name": "offset",
+    "comb": true,
+    "leaf_count": 250,
+    "bounds": [
+      39,
+      3296
+    ],
+    "bins": [
+      19,
+      17
+    ],
+    "levels": 19,
+    "jump": 33,
+    "cuts": 15,
+    "max_error_fraction": [
+      "361/936",
+      "85/256"
+    ]
+  },
+  {
+    "name": "offset",
+    "comb": false,
+    "leaf_count": 250,
+    "bounds": [
+      40,
+      3502
+    ],
+    "bins": [
+      4,
+      4
+    ],
+    "levels": 2,
+    "jump": 7,
+    "cuts": 3,
+    "max_error_fraction": [
+      "19/40",
+      "15/34"
+    ]
+  },
+  {
+    "name": "offset",
+    "comb": false,
+    "leaf_count": 250,
+    "bounds": [
+      40,
+      3502
+    ],
+    "bins": [
+      9,
+      11
+    ],
+    "levels": 5,
+    "jump": 4,
+    "cuts": 6,
+    "max_error_fraction": [
+      "63/320",
+      "55/272"
+    ]
+  },
+  {
+    "name": "offset",
+    "comb": false,
+    "leaf_count": 250,
+    "bounds": [
+      40,
+      3502
+    ],
+    "bins": [
+      19,
+      17
+    ],
+    "levels": 6,
+    "jump": 4,
+    "cuts": 5,
+    "max_error_fraction": [
+      "209/960",
+      "1/2"
+    ]
+  },
+  {
+    "name": "oscillation",
+    "comb": true,
+    "leaf_count": 249,
+    "bounds": [
+      2000,
+      1
+    ],
+    "bins": [
+      4,
+      2
+    ],
+    "levels": 1,
+    "jump": 248,
+    "cuts": 0,
+    "max_error_fraction": [
+      "1/2",
+      "0"
+    ]
+  },
+  {
+    "name": "oscillation",
+    "comb": true,
+    "leaf_count": 249,
+    "bounds": [
+      2000,
+      1
+    ],
+    "bins": [
+      4,
+      2
+    ],
+    "levels": 1,
+    "jump": 248,
+    "cuts": 0,
+    "max_error_fraction": [
+      "1/2",
+      "0"
+    ]
+  },
+  {
+    "name": "oscillation",
+    "comb": true,
+    "leaf_count": 249,
+    "bounds": [
+      2000,
+      1
+    ],
+    "bins": [
+      4,
+      2
+    ],
+    "levels": 1,
+    "jump": 248,
+    "cuts": 0,
+    "max_error_fraction": [
+      "1/2",
+      "0"
+    ]
+  },
+  {
+    "name": "oscillation",
+    "comb": false,
+    "leaf_count": 249,
+    "bounds": [
+      2000,
+      1
+    ],
+    "bins": [
+      4,
+      2
+    ],
+    "levels": 1,
+    "jump": 8,
+    "cuts": 0,
+    "max_error_fraction": [
+      "1/2",
+      "0"
+    ]
+  },
+  {
+    "name": "oscillation",
+    "comb": false,
+    "leaf_count": 249,
+    "bounds": [
+      2000,
+      1
+    ],
+    "bins": [
+      4,
+      2
+    ],
+    "levels": 1,
+    "jump": 8,
+    "cuts": 0,
+    "max_error_fraction": [
+      "1/2",
+      "0"
+    ]
+  },
+  {
+    "name": "oscillation",
+    "comb": false,
+    "leaf_count": 249,
+    "bounds": [
+      2000,
+      1
+    ],
+    "bins": [
+      4,
+      2
+    ],
+    "levels": 1,
+    "jump": 8,
+    "cuts": 0,
+    "max_error_fraction": [
+      "1/2",
+      "0"
+    ]
+  },
+  {
+    "name": "plateau",
+    "comb": true,
+    "leaf_count": 250,
+    "bounds": [
+      126,
+      153
+    ],
+    "bins": [
+      4,
+      4
+    ],
+    "levels": 3,
+    "jump": 213,
+    "cuts": 3,
+    "max_error_fraction": [
+      "857/1512",
+      "151/306"
+    ]
+  },
+  {
+    "name": "plateau",
+    "comb": true,
+    "leaf_count": 250,
+    "bounds": [
+      126,
+      153
+    ],
+    "bins": [
+      9,
+      11
+    ],
+    "levels": 10,
+    "jump": 205,
+    "cuts": 9,
+    "max_error_fraction": [
+      "313/672",
+      "209/612"
+    ]
+  },
+  {
+    "name": "plateau",
+    "comb": true,
+    "leaf_count": 250,
+    "bounds": [
+      126,
+      153
+    ],
+    "bins": [
+      19,
+      17
+    ],
+    "levels": 16,
+    "jump": 204,
+    "cuts": 15,
+    "max_error_fraction": [
+      "475/864",
+      "1/2"
+    ]
+  },
+  {
+    "name": "plateau",
+    "comb": false,
+    "leaf_count": 250,
+    "bounds": [
+      126,
+      153
+    ],
+    "bins": [
+      4,
+      4
+    ],
+    "levels": 3,
+    "jump": 4,
+    "cuts": 5,
+    "max_error_fraction": [
+      "565/1512",
+      "50/153"
+    ]
+  },
+  {
+    "name": "plateau",
+    "comb": false,
+    "leaf_count": 250,
+    "bounds": [
+      126,
+      153
+    ],
+    "bins": [
+      9,
+      11
+    ],
+    "levels": 7,
+    "jump": 5,
+    "cuts": 6,
+    "max_error_fraction": [
+      "11/56",
+      "22/153"
+    ]
+  },
+  {
+    "name": "plateau",
+    "comb": false,
+    "leaf_count": 250,
+    "bounds": [
+      126,
+      153
+    ],
+    "bins": [
+      19,
+      17
+    ],
+    "levels": 7,
+    "jump": 3,
+    "cuts": 6,
+    "max_error_fraction": [
+      "95/504",
+      "1/6"
+    ]
+  },
+  {
+    "name": "two_rays",
+    "comb": true,
+    "leaf_count": 250,
+    "bounds": [
+      750,
+      625
+    ],
+    "bins": [
+      4,
+      4
+    ],
+    "levels": 4,
+    "jump": 74,
+    "cuts": 4,
+    "max_error_fraction": [
+      "949/1500",
+      "899/1875"
+    ]
+  },
+  {
+    "name": "two_rays",
+    "comb": true,
+    "leaf_count": 250,
+    "bounds": [
+      750,
+      625
+    ],
+    "bins": [
+      9,
+      11
+    ],
+    "levels": 11,
+    "jump": 32,
+    "cuts": 11,
+    "max_error_fraction": [
+      "441/1000",
+      "4499/7500"
+    ]
+  },
+  {
+    "name": "two_rays",
+    "comb": true,
+    "leaf_count": 250,
+    "bounds": [
+      750,
+      625
+    ],
+    "bins": [
+      19,
+      17
+    ],
+    "levels": 21,
+    "jump": 15,
+    "cuts": 20,
+    "max_error_fraction": [
+      "817/2000",
+      "697/1500"
+    ]
+  },
+  {
+    "name": "two_rays",
+    "comb": false,
+    "leaf_count": 250,
+    "bounds": [
+      750,
+      625
+    ],
+    "bins": [
+      4,
+      4
+    ],
+    "levels": 3,
+    "jump": 6,
+    "cuts": 3,
+    "max_error_fraction": [
+      "359/750",
+      "306/625"
+    ]
+  },
+  {
+    "name": "two_rays",
+    "comb": false,
+    "leaf_count": 250,
+    "bounds": [
+      750,
+      625
+    ],
+    "bins": [
+      9,
+      11
+    ],
+    "levels": 5,
+    "jump": 4,
+    "cuts": 5,
+    "max_error_fraction": [
+      "417/2000",
+      "891/2500"
+    ]
+  },
+  {
+    "name": "two_rays",
+    "comb": false,
+    "leaf_count": 250,
+    "bounds": [
+      750,
+      625
+    ],
+    "bins": [
+      19,
+      17
+    ],
+    "levels": 6,
+    "jump": 2,
+    "cuts": 5,
+    "max_error_fraction": [
+      "247/1200",
+      "391/1500"
+    ]
+  },
+  {
+    "name": "collinear",
+    "comb": true,
+    "leaf_count": 248,
+    "bounds": [
+      132,
+      132
+    ],
+    "bins": [
+      4,
+      4
+    ],
+    "levels": 1,
+    "jump": 247,
+    "cuts": 0,
+    "max_error_fraction": [
+      "4/33",
+      "4/33"
+    ]
+  },
+  {
+    "name": "collinear",
+    "comb": true,
+    "leaf_count": 248,
+    "bounds": [
+      132,
+      132
+    ],
+    "bins": [
+      9,
+      11
+    ],
+    "levels": 3,
+    "jump": 233,
+    "cuts": 2,
+    "max_error_fraction": [
+      "17/88",
+      "17/72"
+    ]
+  },
+  {
+    "name": "collinear",
+    "comb": true,
+    "leaf_count": 248,
+    "bounds": [
+      132,
+      132
+    ],
+    "bins": [
+      19,
+      17
+    ],
+    "levels": 3,
+    "jump": 240,
+    "cuts": 2,
+    "max_error_fraction": [
+      "19/44",
+      "17/44"
+    ]
+  },
+  {
+    "name": "collinear",
+    "comb": false,
+    "leaf_count": 248,
+    "bounds": [
+      124,
+      124
+    ],
+    "bins": [
+      4,
+      4
+    ],
+    "levels": 1,
+    "jump": 8,
+    "cuts": 0,
+    "max_error_fraction": [
+      "4/31",
+      "4/31"
+    ]
+  },
+  {
+    "name": "collinear",
+    "comb": false,
+    "leaf_count": 248,
+    "bounds": [
+      124,
+      124
+    ],
+    "bins": [
+      9,
+      11
+    ],
+    "levels": 2,
+    "jump": 4,
+    "cuts": 2,
+    "max_error_fraction": [
+      "33/248",
+      "121/744"
+    ]
+  },
+  {
+    "name": "collinear",
+    "comb": false,
+    "leaf_count": 248,
+    "bounds": [
+      124,
+      124
+    ],
+    "bins": [
+      19,
+      17
+    ],
+    "levels": 2,
+    "jump": 5,
+    "cuts": 2,
+    "max_error_fraction": [
+      "19/62",
+      "17/62"
+    ]
+  },
+  {
+    "name": "flat",
+    "comb": true,
+    "leaf_count": 250,
+    "bounds": [
+      1,
+      1
+    ],
+    "bins": [
+      2,
+      2
+    ],
+    "levels": 1,
+    "jump": 249,
+    "cuts": 0,
+    "max_error_fraction": [
+      "0",
+      "0"
+    ]
+  },
+  {
+    "name": "flat",
+    "comb": true,
+    "leaf_count": 250,
+    "bounds": [
+      1,
+      1
+    ],
+    "bins": [
+      2,
+      2
+    ],
+    "levels": 1,
+    "jump": 249,
+    "cuts": 0,
+    "max_error_fraction": [
+      "0",
+      "0"
+    ]
+  },
+  {
+    "name": "flat",
+    "comb": true,
+    "leaf_count": 250,
+    "bounds": [
+      1,
+      1
+    ],
+    "bins": [
+      2,
+      2
+    ],
+    "levels": 1,
+    "jump": 249,
+    "cuts": 0,
+    "max_error_fraction": [
+      "0",
+      "0"
+    ]
+  },
+  {
+    "name": "flat",
+    "comb": false,
+    "leaf_count": 250,
+    "bounds": [
+      1,
+      1
+    ],
+    "bins": [
+      2,
+      2
+    ],
+    "levels": 1,
+    "jump": 8,
+    "cuts": 0,
+    "max_error_fraction": [
+      "0",
+      "0"
+    ]
+  },
+  {
+    "name": "flat",
+    "comb": false,
+    "leaf_count": 250,
+    "bounds": [
+      1,
+      1
+    ],
+    "bins": [
+      2,
+      2
+    ],
+    "levels": 1,
+    "jump": 8,
+    "cuts": 0,
+    "max_error_fraction": [
+      "0",
+      "0"
+    ]
+  },
+  {
+    "name": "flat",
+    "comb": false,
+    "leaf_count": 250,
+    "bounds": [
+      1,
+      1
+    ],
+    "bins": [
+      2,
+      2
+    ],
+    "levels": 1,
+    "jump": 8,
+    "cuts": 0,
+    "max_error_fraction": [
+      "0",
+      "0"
+    ]
+  }
+]

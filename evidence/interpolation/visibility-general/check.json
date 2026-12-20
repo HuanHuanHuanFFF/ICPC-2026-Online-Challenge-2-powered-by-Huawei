@@ -1,0 +1,52 @@
+{
+  "red": [
+    3,
+    2,
+    1,
+    7,
+    11
+  ],
+  "blue": 12,
+  "checks": [
+    {
+      "tables": 36,
+      "thresholds": 132,
+      "different": 12,
+      "disconnected_at_one": 1,
+      "sharp": 1,
+      "asymmetric_sharp": 0
+    },
+    {
+      "tables": 120,
+      "thresholds": 747,
+      "different": 71,
+      "disconnected_at_one": 14,
+      "sharp": 5,
+      "asymmetric_sharp": 4
+    },
+    {
+      "tables": 330,
+      "thresholds": 3336,
+      "different": 453,
+      "disconnected_at_one": 84,
+      "sharp": 12,
+      "asymmetric_sharp": 10
+    },
+    {
+      "tables": 792,
+      "thresholds": 12623,
+      "different": 2381,
+      "disconnected_at_one": 416,
+      "sharp": 40,
+      "asymmetric_sharp": 40
+    },
+    {
+      "tables": 1716,
+      "thresholds": 42209,
+      "different": 9693,
+      "disconnected_at_one": 1645,
+      "sharp": 141,
+      "asymmetric_sharp": 141
+    }
+  ]
+}

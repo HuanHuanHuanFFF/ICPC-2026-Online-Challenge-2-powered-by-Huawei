@@ -1,0 +1,23 @@
+separator path cases 35 deleted 5427 retained 27480
+separator star cases 35 deleted 24 retained 32883
+separator ring cases 35 deleted 10862 retained 22045
+separator fan cases 35 deleted 4718 retained 28189
+separator mixed cases 35 deleted 9961 retained 22946
+separator disjoint cases 35 deleted 9839 retained 23068
+defect [(0, 1), (1, 2), (2, 0)] b 2 draws 1002 nonzero 669 repairs 638 with disagreement 637
+defect [(0, 1), (1, 2), (2, 3)] b 2 draws 1002 nonzero 593 repairs 100 with disagreement 565
+defect [(0, 1), (0, 2), (0, 3)] b 3 draws 1002 nonzero 571 repairs 131 with disagreement 513
+defect [(0, 1), (0, 2), (0, 3), (0, 4)] b 4 draws 1002 nonzero 470 repairs 387 with disagreement 455
+defect [(0, 1), (1, 2), (2, 0), (2, 3), (3, 4), (4, 2)] b 3 draws 1002 nonzero 361 repairs 349 with disagreement 361
+star leaves 2 angles 8 peaks 3 central ratio 3/4 best minimal-cover correlation 0.28867513
+star leaves 3 angles 16 peaks 6 central ratio 1 best minimal-cover correlation 0.43643578
+star leaves 4 angles 32 peaks 10 central ratio 5/6 best minimal-cover correlation 0.33541020
+star leaves 5 angles 64 peaks 20 central ratio 1 best minimal-cover correlation 0.39036003
+star leaves 6 angles 128 peaks 35 central ratio 7/8 best minimal-cover correlation 0.31497039
+star leaves 7 angles 256 peaks 70 central ratio 1 best minimal-cover correlation 0.34583425
+star leaves 8 angles 512 peaks 126 central ratio 9/10 best minimal-cover correlation 0.29166667
+star leaves 9 angles 1024 peaks 252 central ratio 1 best minimal-cover correlation 0.31210973
+star leaves 10 angles 2048 peaks 462 central ratio 11/12 best minimal-cover correlation 0.27136021
+star leaves 11 angles 4096 peaks 924 central ratio 1 best minimal-cover correlation 0.28618190
+star leaves 12 angles 8192 peaks 1716 central ratio 13/14 best minimal-cover correlation 0.25423759
+star leaves 13 angles 16384 peaks 3432 central ratio 1 best minimal-cover correlation 0.26561937

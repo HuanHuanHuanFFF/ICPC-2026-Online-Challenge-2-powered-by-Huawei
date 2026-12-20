@@ -1,0 +1,249 @@
+{
+  "reference": {
+    "small_gamma_margin": "4748969461287/608188100000000",
+    "uniform": {
+      "4": "14880211594483/2619887200000",
+      "5": "391817805861/172361000000",
+      "6": "2874990747793/3929830800000",
+      "7": "3532435967821/32093618200000",
+      "8": "-200001/2619887200000",
+      "9": "55991840123/280702200000",
+      "10": "3920964971761/6549718000000"
+    },
+    "r9_eighth": "1995823278437/2619887200000",
+    "r8_next": "1951019723130203899/119766272000000000000000"
+  },
+  "strong": {
+    "small_gamma_margin": "237408777746965128719/30409405000000000000000",
+    "uniform": {
+      "4": "3720042367418319929817/654971800000000000000",
+      "5": "19590762382396883681/8618050000000000000",
+      "6": "718733915126587969573/982457700000000000000",
+      "7": "883001247036303926157/8023404550000000000000",
+      "8": "-17112441393990671/1309943600000000000000",
+      "9": "13997072756916191867/70175550000000000000",
+      "10": "28006313996574972831/46783700000000000000"
+    },
+    "r9_eighth": "997896246763192469207/1309943600000000000000",
+    "r8_next": "865371920509549593727/261988720000000000000000000"
+  },
+  "tail": {
+    "whole4": 21001149995,
+    "margin4": 222978000000,
+    "marginT": 777500,
+    "trials": [
+      {
+        "h": [
+          3,
+          3,
+          3,
+          4
+        ],
+        "additional_charge": 10000939996,
+        "minimum_gain_change": 333347,
+        "maximum_gain_change": 333346,
+        "forced_tail_reward": null
+      },
+      {
+        "h": [
+          3,
+          3,
+          3,
+          5
+        ],
+        "additional_charge": 9500889996,
+        "minimum_gain_change": 316679,
+        "maximum_gain_change": 316679,
+        "forced_tail_reward": 383321
+      },
+      {
+        "h": [
+          3,
+          3,
+          3,
+          6
+        ],
+        "additional_charge": 9000839996,
+        "minimum_gain_change": 300012,
+        "maximum_gain_change": 300011,
+        "forced_tail_reward": null
+      },
+      {
+        "h": [
+          3,
+          3,
+          3,
+          7
+        ],
+        "additional_charge": 8500789996,
+        "minimum_gain_change": 283345,
+        "maximum_gain_change": 283344,
+        "forced_tail_reward": null
+      },
+      {
+        "h": [
+          3,
+          3,
+          4,
+          4
+        ],
+        "additional_charge": 9500889996,
+        "minimum_gain_change": 316679,
+        "maximum_gain_change": 316679,
+        "forced_tail_reward": 383321
+      },
+      {
+        "h": [
+          3,
+          3,
+          4,
+          5
+        ],
+        "additional_charge": 9000839996,
+        "minimum_gain_change": 300012,
+        "maximum_gain_change": 300011,
+        "forced_tail_reward": null
+      },
+      {
+        "h": [
+          3,
+          3,
+          4,
+          6
+        ],
+        "additional_charge": 8500789996,
+        "minimum_gain_change": 283345,
+        "maximum_gain_change": 283344,
+        "forced_tail_reward": null
+      },
+      {
+        "h": [
+          3,
+          3,
+          4,
+          7
+        ],
+        "additional_charge": 8000739996,
+        "minimum_gain_change": 266677,
+        "maximum_gain_change": 266676,
+        "forced_tail_reward": null
+      },
+      {
+        "h": [
+          3,
+          4,
+          4,
+          4
+        ],
+        "additional_charge": 9000839996,
+        "minimum_gain_change": 300012,
+        "maximum_gain_change": 300011,
+        "forced_tail_reward": null
+      },
+      {
+        "h": [
+          3,
+          4,
+          4,
+          5
+        ],
+        "additional_charge": 8500789996,
+        "minimum_gain_change": 283345,
+        "maximum_gain_change": 283344,
+        "forced_tail_reward": null
+      },
+      {
+        "h": [
+          3,
+          4,
+          4,
+          6
+        ],
+        "additional_charge": 8000739996,
+        "minimum_gain_change": 266677,
+        "maximum_gain_change": 266676,
+        "forced_tail_reward": null
+      },
+      {
+        "h": [
+          3,
+          4,
+          4,
+          7
+        ],
+        "additional_charge": 7500689996,
+        "minimum_gain_change": 250010,
+        "maximum_gain_change": 250009,
+        "forced_tail_reward": null
+      },
+      {
+        "h": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "additional_charge": 8000839996,
+        "minimum_gain_change": 266680,
+        "maximum_gain_change": 266680,
+        "forced_tail_reward": 433320
+      },
+      {
+        "h": [
+          4,
+          4,
+          4,
+          5
+        ],
+        "additional_charge": 7500789996,
+        "minimum_gain_change": 250013,
+        "maximum_gain_change": 250012,
+        "forced_tail_reward": null
+      },
+      {
+        "h": [
+          4,
+          4,
+          4,
+          6
+        ],
+        "additional_charge": 7000739996,
+        "minimum_gain_change": 233346,
+        "maximum_gain_change": 233345,
+        "forced_tail_reward": null
+      },
+      {
+        "h": [
+          4,
+          4,
+          4,
+          7
+        ],
+        "additional_charge": 6500689996,
+        "minimum_gain_change": 216678,
+        "maximum_gain_change": 216677,
+        "forced_tail_reward": null
+      }
+    ],
+    "feasible": [
+      [
+        3,
+        3,
+        3,
+        5
+      ],
+      [
+        3,
+        3,
+        4,
+        4
+      ],
+      [
+        4,
+        4,
+        4,
+        4
+      ]
+    ]
+  }
+}

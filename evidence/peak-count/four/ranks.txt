@@ -1,0 +1,21 @@
+0000 layers [16, 128, 448, 896, 1120, 896, 448, 128, 16] bound 1120 nonzero transport entries 92
++000 layers [24, 176, 560, 1008, 1120, 784, 336, 80, 8] bound 1120 nonzero transport entries 137
+++00 layers [36, 240, 688, 1104, 1080, 656, 240, 48, 4] bound 1104 nonzero transport entries 180
++-00 layers [12, 112, 432, 912, 1160, 912, 432, 112, 12] bound 1160 nonzero transport entries 182
++++0 layers [54, 324, 828, 1172, 1000, 524, 164, 28, 2] bound 1172 nonzero transport entries 217
+++-0 layers [18, 156, 548, 1036, 1160, 788, 316, 68, 6] bound 1160 nonzero transport entries 240
+++++ layers [81, 432, 972, 1200, 886, 400, 108, 16, 1] bound 1200 nonzero transport entries 251
++++- layers [27, 216, 684, 1144, 1114, 648, 220, 40, 3] bound 1144 nonzero transport entries 312
+++-- layers [9, 96, 412, 928, 1206, 928, 412, 96, 9] bound 1206 nonzero transport entries 323
+rest 0 special 0 reversed, marked chains [2, 2, 2, 1]: 1000
+rest 0 special 0 reversed, marked chains [4, 2, 2]: 1008
+rest 1 special 0 reversed, marked chains [2, 2, 2, 1]: 1060
+rest 1 special 0 reversed, marked chains [4, 2, 2]: 1064
+rest 2 special 0 reversed, marked chains [2, 2, 2, 1]: 1094
+rest 2 special 0 reversed, marked chains [4, 2, 2]: 1092
+rest 2 special 1 reversed, marked chains [2, 2, 2, 1]: 1062
+rest 2 special 1 reversed, marked chains [4, 2, 2]: 1056
+rest 3 special 0 reversed, marked chains [2, 2, 2, 1]: 1093
+rest 3 special 0 reversed, marked chains [4, 2, 2]: 1086
+rest 3 special 1 reversed, marked chains [2, 2, 2, 1]: 1116
+rest 3 special 1 reversed, marked chains [4, 2, 2]: 1102

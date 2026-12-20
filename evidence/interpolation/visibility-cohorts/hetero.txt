@@ -1,0 +1,6 @@
+k 3 rows, r>1, d_lost, 3+ gains, both 3+ and r>1 [400, 26, 173, 144, 3]
+k 4 rows, r>1, d_lost, 3+ gains, both 3+ and r>1 [400, 15, 218, 185, 0]
+k 5 rows, r>1, d_lost, 3+ gains, both 3+ and r>1 [400, 7, 230, 196, 0]
+k 6 rows, r>1, d_lost, 3+ gains, both 3+ and r>1 [400, 12, 245, 196, 0]
+k 7 rows, r>1, d_lost, 3+ gains, both 3+ and r>1 [400, 3, 262, 200, 0]
+k 8 rows, r>1, d_lost, 3+ gains, both 3+ and r>1 [400, 7, 258, 200, 0]

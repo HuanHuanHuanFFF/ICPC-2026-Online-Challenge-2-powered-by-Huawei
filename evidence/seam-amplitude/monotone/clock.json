@@ -1,0 +1,230 @@
+{
+  "coincident": {
+    "nodes": 1128,
+    "linear_segments": 565,
+    "peak_open": 563,
+    "nested_calls": 2,
+    "conflicts": 1,
+    "crossed": [
+      "lower"
+    ],
+    "requests": 2,
+    "positive_wait": 0,
+    "exceptions": [
+      {
+        "name": "outer",
+        "calls": 0,
+        "actual": "1/50",
+        "wait": "0",
+        "depth": 6,
+        "cap": 100,
+        "tied": [
+          "outer",
+          "lower"
+        ]
+      },
+      {
+        "name": "lower",
+        "calls": 1,
+        "actual": "1/50",
+        "wait": "0",
+        "depth": 0,
+        "cap": 460,
+        "tied": [
+          "lower"
+        ]
+      }
+    ]
+  },
+  "cross_field": {
+    "nodes": 1128,
+    "linear_segments": 566,
+    "peak_open": 564,
+    "nested_calls": 2,
+    "conflicts": 1,
+    "crossed": [
+      "lower"
+    ],
+    "requests": 2,
+    "positive_wait": 1,
+    "exceptions": [
+      {
+        "name": "outer",
+        "calls": 0,
+        "actual": "1/50",
+        "wait": "0",
+        "depth": 6,
+        "cap": 100,
+        "tied": [
+          "outer",
+          "lower"
+        ]
+      },
+      {
+        "name": "lower",
+        "calls": 1,
+        "actual": "725180406192492678744184431346303832514004470069974252474974396689617660396683595419869869759459718033256897858555222719619862989008496284207131277675980597853977628447256875051319470771/36259020309624633937209221567315191625700223503498712623748719834480883019834179770993493487972985901662844892927761135980993149450424814210356563883799029892698881422362843752565973538125",
+        "wait": "17/72518040619249267874418443134630383251400447006997425247497439668961766039668359541986986975945971803325689785855522271961986298900849628420713127767598059785397762844725687505131947076250",
+        "depth": 0,
+        "cap": 460,
+        "tied": [
+          "lower"
+        ]
+      }
+    ]
+  },
+  "deep_wait": {
+    "nodes": 315,
+    "linear_segments": 159,
+    "peak_open": 158,
+    "nested_calls": 1,
+    "conflicts": 0,
+    "crossed": [],
+    "requests": 1,
+    "positive_wait": 1,
+    "exceptions": [
+      {
+        "name": "deep",
+        "calls": 0,
+        "actual": "6338253001141147007483516027/316912650057057350374175801344",
+        "wait": "3/7922816251426433759354395033600",
+        "depth": 98,
+        "cap": 100,
+        "tied": [
+          "deep"
+        ]
+      }
+    ]
+  },
+  "park_A": {
+    "nodes": 316,
+    "linear_segments": 161,
+    "peak_open": 159,
+    "nested_calls": 1,
+    "conflicts": 0,
+    "crossed": [],
+    "requests": 2,
+    "positive_wait": 1,
+    "exceptions": [
+      {
+        "name": "insert/W",
+        "calls": 1,
+        "actual": "1267650600228229401496703205389/63382530011411470074835160268800",
+        "wait": "13/63382530011411470074835160268800",
+        "depth": 100,
+        "cap": 100,
+        "tied": [
+          "insert/W"
+        ]
+      }
+    ]
+  },
+  "both_sides": {
+    "nodes": 970,
+    "linear_segments": 1205,
+    "peak_open": 35,
+    "nested_calls": 5,
+    "conflicts": 5,
+    "crossed": [],
+    "requests": 484,
+    "positive_wait": 0,
+    "exceptions": [
+      {
+        "name": "Laaaa",
+        "calls": 0,
+        "actual": "1/50",
+        "wait": "0",
+        "depth": 6,
+        "cap": 520,
+        "tied": [
+          "Laaaa",
+          "Raaaa"
+        ]
+      },
+      {
+        "name": "Laaa",
+        "calls": 0,
+        "actual": "1/50",
+        "wait": "0",
+        "depth": 6,
+        "cap": 460,
+        "tied": [
+          "Laaa",
+          "Raaa"
+        ]
+      },
+      {
+        "name": "Laa",
+        "calls": 0,
+        "actual": "1/50",
+        "wait": "0",
+        "depth": 6,
+        "cap": 340,
+        "tied": [
+          "Laa",
+          "Raa"
+        ]
+      },
+      {
+        "name": "La",
+        "calls": 0,
+        "actual": "1/50",
+        "wait": "0",
+        "depth": 5,
+        "cap": 220,
+        "tied": [
+          "La",
+          "Ra"
+        ]
+      },
+      {
+        "name": "L",
+        "calls": 0,
+        "actual": "1/50",
+        "wait": "0",
+        "depth": 4,
+        "cap": 100,
+        "tied": [
+          "L",
+          "R"
+        ]
+      }
+    ]
+  },
+  "lopsided": {
+    "nodes": 502,
+    "linear_segments": 623,
+    "peak_open": 34,
+    "nested_calls": 5,
+    "conflicts": 2,
+    "crossed": [],
+    "requests": 250,
+    "positive_wait": 0,
+    "exceptions": [
+      {
+        "name": "Ha",
+        "calls": 0,
+        "actual": "1/50",
+        "wait": "0",
+        "depth": 3,
+        "cap": 220,
+        "tied": [
+          "Ha",
+          "Ja"
+        ]
+      },
+      {
+        "name": "H",
+        "calls": 0,
+        "actual": "1/50",
+        "wait": "0",
+        "depth": 3,
+        "cap": 100,
+        "tied": [
+          "H",
+          "J"
+        ]
+      }
+    ]
+  }
+}

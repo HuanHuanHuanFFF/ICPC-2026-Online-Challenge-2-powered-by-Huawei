@@ -1,0 +1,8 @@
+small full words 4096 both peak counts 1280
+n 24 budget 500800 bill range 168 180 Z,H grid 91 comparisons 144
+strict peaks unrounded and rounded 1280 max log coefficient 625/313
+raw gap lower 5.18777005944792e-09 ten-place gap units 52
+large local assignments 496 expanded SHA256 602669bb7b3f7c17254103155d837d21e867942b525599e8ced1209287f49d13
+n 496 budget 500800 bill range 62000 62248 Z,H grid 31125 comparisons 61504
+strict peaks unrounded and rounded 32343912940713723277800774349264210216190443100911009018236722337017757696 max log coefficient 625/313
+raw gap lower 2.0877128448633938e-10 ten-place gap units 2

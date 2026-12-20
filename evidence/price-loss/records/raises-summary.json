@@ -1,0 +1,682 @@
+{
+  "coverage": {
+    "eligible": 126,
+    "singleton": 3,
+    "tied": 1
+  },
+  "trials": {
+    "many-2-12": {
+      "count": 0,
+      "losses_at_least_requested": 0,
+      "native": 0,
+      "top": []
+    },
+    "many-2-3": {
+      "count": 0,
+      "losses_at_least_requested": 0,
+      "native": 0,
+      "top": []
+    },
+    "many-2-all": {
+      "count": 0,
+      "losses_at_least_requested": 0,
+      "native": 0,
+      "top": []
+    },
+    "many-3-12": {
+      "count": 2,
+      "losses_at_least_requested": 2,
+      "native": 2,
+      "top": [
+        [
+          "0.001000273067826586426",
+          "bench2-mix"
+        ],
+        [
+          "0.001000004332794006050",
+          "bench2-chains"
+        ]
+      ]
+    },
+    "many-3-3": {
+      "count": 0,
+      "losses_at_least_requested": 0,
+      "native": 0,
+      "top": []
+    },
+    "many-3-all": {
+      "count": 7,
+      "losses_at_least_requested": 7,
+      "native": 7,
+      "top": [
+        [
+          "0.001000525133951008791",
+          "bench1-sparse"
+        ],
+        [
+          "0.001000273067826586426",
+          "bench2-mix"
+        ],
+        [
+          "0.001000272551603525895",
+          "bench0-sparse"
+        ],
+        [
+          "0.001000199045287814403",
+          "bench0-small"
+        ],
+        [
+          "0.001000122348709251529",
+          "shock-35001"
+        ]
+      ]
+    },
+    "many-4-12": {
+      "count": 14,
+      "losses_at_least_requested": 14,
+      "native": 11,
+      "top": [
+        [
+          "0.000100362180471319190",
+          "bench2-dense"
+        ],
+        [
+          "0.000100338172834571662",
+          "bench3-dense"
+        ],
+        [
+          "0.000100289197306421575",
+          "bench0-cluster"
+        ],
+        [
+          "0.000100167055956697072",
+          "dev-wide-mesh-02"
+        ],
+        [
+          "0.000100162741783022686",
+          "bench2-chains"
+        ]
+      ]
+    },
+    "many-4-3": {
+      "count": 2,
+      "losses_at_least_requested": 2,
+      "native": 2,
+      "top": [
+        [
+          "0.000100362180471319190",
+          "bench2-dense"
+        ],
+        [
+          "0.000100338172834571662",
+          "bench3-dense"
+        ]
+      ]
+    },
+    "many-4-all": {
+      "count": 35,
+      "losses_at_least_requested": 35,
+      "native": 26,
+      "top": [
+        [
+          "0.000100578590393841819",
+          "switching-35001"
+        ],
+        [
+          "0.000100450892874657298",
+          "bench0-corr"
+        ],
+        [
+          "0.000100446219119201592",
+          "bench0-small"
+        ],
+        [
+          "0.000100362180471319190",
+          "bench2-dense"
+        ],
+        [
+          "0.000100338172834571662",
+          "bench3-dense"
+        ]
+      ]
+    },
+    "many-5-12": {
+      "count": 23,
+      "losses_at_least_requested": 23,
+      "native": 17,
+      "top": [
+        [
+          "0.000010295066553793269",
+          "bench2-sparse"
+        ],
+        [
+          "0.000010277903822464884",
+          "bench2-chains"
+        ],
+        [
+          "0.000010260276515777083",
+          "bench1-sparse"
+        ],
+        [
+          "0.000010253679078695998",
+          "bench3-risk"
+        ],
+        [
+          "0.000010224642720617381",
+          "braid60-35001"
+        ]
+      ]
+    },
+    "many-5-3": {
+      "count": 4,
+      "losses_at_least_requested": 4,
+      "native": 4,
+      "top": [
+        [
+          "0.000010158716616171785",
+          "bench3-dense"
+        ],
+        [
+          "0.000010135996575612929",
+          "bench2-dense"
+        ],
+        [
+          "0.000010050518544634301",
+          "bench1-corr"
+        ],
+        [
+          "0.000010034775657964952",
+          "bench1-tight"
+        ]
+      ]
+    },
+    "many-5-all": {
+      "count": 43,
+      "losses_at_least_requested": 43,
+      "native": 31,
+      "top": [
+        [
+          "0.000010337474854427100",
+          "saddle-35001"
+        ],
+        [
+          "0.000010333838175606122",
+          "bench0-small"
+        ],
+        [
+          "0.000010295066553793269",
+          "bench2-sparse"
+        ],
+        [
+          "0.000010277903822464884",
+          "bench2-chains"
+        ],
+        [
+          "0.000010253679078695998",
+          "bench3-risk"
+        ]
+      ]
+    },
+    "many-6-12": {
+      "count": 25,
+      "losses_at_least_requested": 25,
+      "native": 19,
+      "top": [
+        [
+          "0.000001452954977046279",
+          "bench2-sparse"
+        ],
+        [
+          "0.000001431026381200367",
+          "bench2-chains"
+        ],
+        [
+          "0.000001383638714161039",
+          "bench1-chains"
+        ],
+        [
+          "0.000001304416358717664",
+          "dev-wide-mesh-02"
+        ],
+        [
+          "0.000001277485123554316",
+          "bench3-dense"
+        ]
+      ]
+    },
+    "many-6-3": {
+      "count": 5,
+      "losses_at_least_requested": 5,
+      "native": 5,
+      "top": [
+        [
+          "0.000001277485123554316",
+          "bench3-dense"
+        ],
+        [
+          "0.000001216472157649688",
+          "bench2-dense"
+        ],
+        [
+          "0.000001161107096620296",
+          "bench1-corr"
+        ],
+        [
+          "0.000001132547552800957",
+          "bench1-tight"
+        ],
+        [
+          "0.000001073376456074025",
+          "pivot-1491"
+        ]
+      ]
+    },
+    "many-6-all": {
+      "count": 43,
+      "losses_at_least_requested": 43,
+      "native": 31,
+      "top": [
+        [
+          "0.000001528598301992356",
+          "bench0-small"
+        ],
+        [
+          "0.000001452954977046279",
+          "bench2-sparse"
+        ],
+        [
+          "0.000001438577626188104",
+          "bench0-risk"
+        ],
+        [
+          "0.000001431026381200367",
+          "bench2-chains"
+        ],
+        [
+          "0.000001405375570397641",
+          "switching-35001"
+        ]
+      ]
+    },
+    "many-7-12": {
+      "count": 26,
+      "losses_at_least_requested": 26,
+      "native": 20,
+      "top": [
+        [
+          "0.000000615061791102662",
+          "bench2-chains"
+        ],
+        [
+          "0.000000469720706002594",
+          "bench3-risk"
+        ],
+        [
+          "0.000000456093030751805",
+          "pivot-1491"
+        ],
+        [
+          "0.000000411044464133768",
+          "dev-directed-affinity-01"
+        ],
+        [
+          "0.000000398830705819253",
+          "bench1-sparse"
+        ]
+      ]
+    },
+    "many-7-3": {
+      "count": 5,
+      "losses_at_least_requested": 5,
+      "native": 5,
+      "top": [
+        [
+          "0.000000315073127188790",
+          "bench1-corr"
+        ],
+        [
+          "0.000000216227323132480",
+          "bench2-dense"
+        ],
+        [
+          "0.000000215240614363588",
+          "pivot-1491"
+        ],
+        [
+          "0.000000195470910152115",
+          "bench1-tight"
+        ],
+        [
+          "0.000000157745938857225",
+          "bench3-dense"
+        ]
+      ]
+    },
+    "many-7-all": {
+      "count": 44,
+      "losses_at_least_requested": 44,
+      "native": 32,
+      "top": [
+        [
+          "0.000001266010755557414",
+          "bench1-small"
+        ],
+        [
+          "0.000000906971550910732",
+          "bench0-small"
+        ],
+        [
+          "0.000000615061791102662",
+          "bench2-chains"
+        ],
+        [
+          "0.000000469720706002594",
+          "bench3-risk"
+        ],
+        [
+          "0.000000463475868360378",
+          "bench1-dense"
+        ]
+      ]
+    },
+    "one-2-12": {
+      "count": 0,
+      "losses_at_least_requested": 0,
+      "native": 0,
+      "top": []
+    },
+    "one-2-3": {
+      "count": 0,
+      "losses_at_least_requested": 0,
+      "native": 0,
+      "top": []
+    },
+    "one-2-all": {
+      "count": 0,
+      "losses_at_least_requested": 0,
+      "native": 0,
+      "top": []
+    },
+    "one-3-12": {
+      "count": 0,
+      "losses_at_least_requested": 0,
+      "native": 0,
+      "top": []
+    },
+    "one-3-3": {
+      "count": 0,
+      "losses_at_least_requested": 0,
+      "native": 0,
+      "top": []
+    },
+    "one-3-all": {
+      "count": 0,
+      "losses_at_least_requested": 0,
+      "native": 0,
+      "top": []
+    },
+    "one-4-12": {
+      "count": 2,
+      "losses_at_least_requested": 2,
+      "native": 1,
+      "top": [
+        [
+          "0.000100118964821027006",
+          "bench2-sparse"
+        ],
+        [
+          "0.000100113392646962202",
+          "feefront500-witness-plus-one"
+        ]
+      ]
+    },
+    "one-4-3": {
+      "count": 0,
+      "losses_at_least_requested": 0,
+      "native": 0,
+      "top": []
+    },
+    "one-4-all": {
+      "count": 5,
+      "losses_at_least_requested": 5,
+      "native": 3,
+      "top": [
+        [
+          "0.000100261410754975012",
+          "saddle-35001"
+        ],
+        [
+          "0.000100213021533276001",
+          "bench1-dense"
+        ],
+        [
+          "0.000100178978542321356",
+          "dev-risk-coupled-01"
+        ],
+        [
+          "0.000100118964821027006",
+          "bench2-sparse"
+        ],
+        [
+          "0.000100113392646962202",
+          "feefront500-witness-plus-one"
+        ]
+      ]
+    },
+    "one-5-12": {
+      "count": 7,
+      "losses_at_least_requested": 7,
+      "native": 4,
+      "top": [
+        [
+          "0.000010189803103665526",
+          "bench2-sparse"
+        ],
+        [
+          "0.000010145853759476734",
+          "feefront500-witness-plus-one"
+        ],
+        [
+          "0.000010114658218751127",
+          "dev-fee-front-02"
+        ],
+        [
+          "0.000010075507625679647",
+          "dev-wide-mesh-01"
+        ],
+        [
+          "0.000010050518544634301",
+          "bench1-corr"
+        ]
+      ]
+    },
+    "one-5-3": {
+      "count": 2,
+      "losses_at_least_requested": 2,
+      "native": 2,
+      "top": [
+        [
+          "0.000010050518544634301",
+          "bench1-corr"
+        ],
+        [
+          "0.000010034775657964952",
+          "bench1-tight"
+        ]
+      ]
+    },
+    "one-5-all": {
+      "count": 11,
+      "losses_at_least_requested": 11,
+      "native": 7,
+      "top": [
+        [
+          "0.000010213291440701985",
+          "bench1-small"
+        ],
+        [
+          "0.000010189803103665526",
+          "bench2-sparse"
+        ],
+        [
+          "0.000010151169527098309",
+          "dev-risk-coupled-01"
+        ],
+        [
+          "0.000010149440700992207",
+          "saddle-35001"
+        ],
+        [
+          "0.000010145853759476734",
+          "feefront500-witness-plus-one"
+        ]
+      ]
+    },
+    "one-6-12": {
+      "count": 9,
+      "losses_at_least_requested": 9,
+      "native": 6,
+      "top": [
+        [
+          "0.000001386604990189697",
+          "bench2-sparse"
+        ],
+        [
+          "0.000001181845342505090",
+          "hardcross-1491"
+        ],
+        [
+          "0.000001161107096620296",
+          "bench1-corr"
+        ],
+        [
+          "0.000001144138821582216",
+          "dev-wide-mesh-01"
+        ],
+        [
+          "0.000001132547552800957",
+          "bench1-tight"
+        ]
+      ]
+    },
+    "one-6-3": {
+      "count": 3,
+      "losses_at_least_requested": 3,
+      "native": 3,
+      "top": [
+        [
+          "0.000001161107096620296",
+          "bench1-corr"
+        ],
+        [
+          "0.000001132547552800957",
+          "bench1-tight"
+        ],
+        [
+          "0.000001073376456074025",
+          "pivot-1491"
+        ]
+      ]
+    },
+    "one-6-all": {
+      "count": 13,
+      "losses_at_least_requested": 13,
+      "native": 9,
+      "top": [
+        [
+          "0.000001386604990189697",
+          "bench2-sparse"
+        ],
+        [
+          "0.000001266010755557414",
+          "bench1-small"
+        ],
+        [
+          "0.000001181845342505090",
+          "hardcross-1491"
+        ],
+        [
+          "0.000001161107096620296",
+          "bench1-corr"
+        ],
+        [
+          "0.000001144138821582216",
+          "dev-wide-mesh-01"
+        ]
+      ]
+    },
+    "one-7-12": {
+      "count": 10,
+      "losses_at_least_requested": 10,
+      "native": 7,
+      "top": [
+        [
+          "0.000000456093030751805",
+          "pivot-1491"
+        ],
+        [
+          "0.000000315073127188790",
+          "bench1-corr"
+        ],
+        [
+          "0.000000220105490879682",
+          "pages-1491"
+        ],
+        [
+          "0.000000209522526539843",
+          "hardcross-1491"
+        ],
+        [
+          "0.000000209462727458479",
+          "bench2-sparse"
+        ]
+      ]
+    },
+    "one-7-3": {
+      "count": 3,
+      "losses_at_least_requested": 3,
+      "native": 3,
+      "top": [
+        [
+          "0.000000315073127188790",
+          "bench1-corr"
+        ],
+        [
+          "0.000000215240614363588",
+          "pivot-1491"
+        ],
+        [
+          "0.000000195470910152115",
+          "bench1-tight"
+        ]
+      ]
+    },
+    "one-7-all": {
+      "count": 14,
+      "losses_at_least_requested": 14,
+      "native": 10,
+      "top": [
+        [
+          "0.000000463475868360378",
+          "bench1-dense"
+        ],
+        [
+          "0.000000456093030751805",
+          "pivot-1491"
+        ],
+        [
+          "0.000000315073127188790",
+          "bench1-corr"
+        ],
+        [
+          "0.000000266012724021529",
+          "bench1-small"
+        ],
+        [
+          "0.000000220105490879682",
+          "pages-1491"
+        ]
+      ]
+    }
+  }
+}

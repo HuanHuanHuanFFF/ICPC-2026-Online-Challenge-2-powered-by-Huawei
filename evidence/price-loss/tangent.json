@@ -1,0 +1,66 @@
+[
+  {
+    "sha": "c9c0848cd49728976b41d53089400931ca2264531c3d3a695cd2e55be2e3866e",
+    "target": {
+      "valid": true,
+      "score": 99.99969908808339,
+      "cost": 10120013,
+      "budget": 3408509470013,
+      "quality_milli": 49899999,
+      "risk_milli": 0
+    },
+    "linear": {
+      "valid": true,
+      "score": 13.56062246541897,
+      "cost": 3408509470013,
+      "budget": 3408509470013,
+      "quality_milli": 49900001,
+      "risk_milli": 499000
+    },
+    "parent": {
+      "valid": true,
+      "score": 1.5614636783252413e-06,
+      "cost": 850510120013,
+      "budget": 3408509470013,
+      "quality_milli": 1,
+      "risk_milli": 0
+    },
+    "linear_margin_over_true": "3413569476513/1704254735006500",
+    "gap": [
+      "86.43907662266441323632716426",
+      "86.43907662266441323632716427"
+    ]
+  },
+  {
+    "sha": "08147d9f54dac70031ae806207fca67ef23f051670aa87552538f265782dc188",
+    "target": {
+      "valid": true,
+      "score": 99.99569918019826,
+      "cost": 10120013,
+      "budget": 3408509470013,
+      "quality_milli": 49899002,
+      "risk_milli": 0
+    },
+    "linear": {
+      "valid": true,
+      "score": 13.56062246541897,
+      "cost": 3408509470013,
+      "budget": 3408509470013,
+      "quality_milli": 49901000,
+      "risk_milli": 499000
+    },
+    "parent": {
+      "valid": true,
+      "score": 0.0015614324183862694,
+      "cost": 850510120013,
+      "budget": 3408509470013,
+      "quality_milli": 1000,
+      "risk_milli": 0
+    },
+    "linear_margin_over_true": "10120013/3408509470013",
+    "gap": [
+      "86.43507671477928479257930325",
+      "86.43507671477928479257930326"
+    ]
+  }
+]

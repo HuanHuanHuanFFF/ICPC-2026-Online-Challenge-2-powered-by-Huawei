@@ -1,0 +1,96 @@
+{
+  "upper_gap_curves": [
+    {
+      "tangent_at": "11333/25000",
+      "split": "21/50",
+      "size": 248,
+      "alpha": "248/247",
+      "beta": "246/247",
+      "mu": "1",
+      "tangent_left_floor": 44357652,
+      "tangent_right_floor": 77989707
+    },
+    {
+      "tangent_at": "45337/100000",
+      "split": "21/50",
+      "size": 248,
+      "alpha": "249/247",
+      "beta": "249/247",
+      "mu": "123255/122512",
+      "tangent_left_floor": 235008486,
+      "tangent_right_floor": 398121645
+    }
+  ],
+  "stability_curves": [
+    {
+      "tangent_at": "5383/12500",
+      "split": "7/20",
+      "size": 248,
+      "alpha": "496/741",
+      "beta": "490/741",
+      "mu": "1",
+      "tangent_left_floor": 11331541,
+      "tangent_right_floor": 21345078
+    },
+    {
+      "tangent_at": "23677/50000",
+      "split": "9/20",
+      "size": 495,
+      "alpha": "41085/30628",
+      "beta": "41085/30628",
+      "mu": "1",
+      "tangent_left_floor": 24469539465,
+      "tangent_right_floor": 40003403332
+    }
+  ],
+  "stability": [
+    {
+      "name": "lower-stability",
+      "lower": "0.000001197276772396",
+      "ceiling": "0.000001201196061019",
+      "relative_gap_cap": "0.003262821741"
+    },
+    {
+      "name": "lower-ranked",
+      "lower": "0.000001195207305835",
+      "ceiling": "0.000001198007686194",
+      "relative_gap_cap": "0.002337531212"
+    },
+    {
+      "name": "upper-stability",
+      "lower": "0.000101089304682572",
+      "ceiling": "0.000101340000000000",
+      "relative_gap_cap": "0.002473804199"
+    }
+  ],
+  "tradeoff": {
+    "negative_leaves_lower_center": "0.000307967893910733",
+    "negative_leaves_upper_center": "0.000638270091663018"
+  },
+  "results": [
+    {
+      "name": "lower-endpoints",
+      "lower": "0.000346742698709301",
+      "ceiling": "0.000347506206347034",
+      "relative_gap_cap": "0.002197105041"
+    },
+    {
+      "name": "upper-endpoints",
+      "lower": "0.000693741834073520",
+      "ceiling": "0.000695012412694068",
+      "relative_gap_cap": "0.001828138027"
+    },
+    {
+      "name": "lower-separation",
+      "lower": "0.000003583686234851",
+      "ceiling": "0.000003589081586984",
+      "relative_gap_cap": "0.001503268177"
+    },
+    {
+      "name": "upper-separation",
+      "lower": "0.000143690963550182",
+      "ceiling": "0.000144000000000000",
+      "relative_gap_cap": "0.002146086458"
+    }
+  ]
+}

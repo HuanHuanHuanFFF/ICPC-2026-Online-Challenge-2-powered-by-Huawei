@@ -1,0 +1,55 @@
+{
+  "marker": {
+    "base_permutations": 5912,
+    "labelled_cases": 25935016,
+    "marker_equalities": 23638
+  },
+  "port": [
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      2,
+      2
+    ],
+    [
+      3,
+      3,
+      6
+    ],
+    [
+      4,
+      5,
+      24
+    ],
+    [
+      5,
+      7,
+      62
+    ],
+    [
+      6,
+      11,
+      62
+    ],
+    [
+      7,
+      15,
+      62
+    ],
+    [
+      8,
+      22,
+      62
+    ]
+  ],
+  "small": {
+    "exact_profiles": 185,
+    "accepted_axis_labellings": 90898,
+    "forced_local_bounds": 34
+  },
+  "responses": 958
+}

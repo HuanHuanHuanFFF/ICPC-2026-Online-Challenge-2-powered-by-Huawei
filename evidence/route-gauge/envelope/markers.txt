@@ -1,0 +1,13 @@
+input 22942daa0f27150d1a2c7b077b9652bb76ada0ff7b874be78a07b165d6a7fd0f
+pairs 230 groups 10 all legal 109398513237988544377063089500448196333243829192342554655454894049332198273737293824
+C endpoints 97737742918 98536142918 crude all cost 185316563999
+local counts (pair distance, regular) [((1, 0), 189), ((1, 1), 567), ((4, 0), 7640), ((4, 1), 40)]
+profiles 388096 ticks 303755 max step 3 premiums 64 maximum 7840
+independent rows 2d821390ad3da10bb7bd1592fe944373c0a7aa90e28f58c8aed96c672d5c52ef
+common raw scale >= 36.837991771558
+endpoint neighbour j,code,r,fee,eta 200 388097 498998 200 1/8
+endpoint neighbour j,code,r,fee,eta 99999 1 2 200 1/8
+independent winners bcd1a1dd7ea5f5c36b30422bcd16c4c7f80615a5e34a2a0315adc48556f35fa7
+strict distinct 99802 local grid bound 0.00000000010800393124 first j,code,r,fee (75846, 196479, 120768, 2840)
+distinct small normalized gaps 35
+minimum raw gap 0.00000000011051802035965289318 0.00000000011051802035965289320 j 263 winner 1 189 896 498683 1400 runner 1 189 895 498680 200

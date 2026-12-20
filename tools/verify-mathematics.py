@@ -14,9 +14,10 @@ TOPICS = (
     'braid chord-inertia cut-law given-routes interleaving-law interpolation mosaic '
     'orbit-statistics panel-identification parent-circles peak-count prefix-transport '
     'receipt-audit route-gauge route-moments route-spectrum route-stability score-audit '
-    'seam-amplitude window-rigidity'
+    'seam-amplitude window-rigidity price-loss'
 ).split()
-NAMES = {'SHA256SUMS', 'sha256.txt', 'MANIFEST.sha256', 'DEPENDENCIES.sha256', 'INPUTS.sha256'}
+NAMES = {'SHA256SUMS', 'sha256.txt', 'MANIFEST.sha256', 'DEPENDENCIES.sha256', 'INPUTS.sha256',
+         'MATCH-SHA256SUMS'}
 counts = Counter()
 failures = []
 

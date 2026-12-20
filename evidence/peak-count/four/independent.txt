@@ -1,0 +1,2 @@
++2 target=1192 Q3^4=4096 profiles=240 arrows=748 exact min=0 scalar terms=[1192, 1191, 1192, 1192] => upper=1191
++4 target=1176 Q3^4=4096 profiles=120 arrows=320 exact min=0 scalar terms=[1176, 1176, 1176, 1176] => upper=1175

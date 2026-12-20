@@ -1,0 +1,628 @@
+{
+  "REC": {
+    "menus": {
+      "fee-twist-0": {
+        "counts": {
+          "enough_words": 6,
+          "intervals": 15
+        },
+        "findings": []
+      },
+      "fee-twist-1": {
+        "counts": {
+          "enough_words": 28,
+          "intervals": 45
+        },
+        "findings": []
+      },
+      "mixed-tilt-0": {
+        "counts": {
+          "enough_words": 91,
+          "intervals": 120
+        },
+        "findings": []
+      },
+      "mixed-tilt-1": {
+        "counts": {
+          "enough_words": 55,
+          "intervals": 78
+        },
+        "findings": []
+      },
+      "pinned-cross-0": {
+        "counts": {
+          "enough_words": 253,
+          "intervals": 300
+        },
+        "findings": []
+      },
+      "pinned-cross-1": {
+        "counts": {
+          "enough_words": 820,
+          "intervals": 903
+        },
+        "findings": []
+      },
+      "risk-balance-0": {
+        "counts": {
+          "enough_words": 91,
+          "intervals": 120
+        },
+        "findings": []
+      },
+      "risk-balance-1": {
+        "counts": {
+          "enough_words": 231,
+          "intervals": 276
+        },
+        "findings": []
+      },
+      "wide-dag-0": {
+        "counts": {
+          "enough_words": 21,
+          "intervals": 36
+        },
+        "findings": []
+      },
+      "wide-dag-1": {
+        "counts": {
+          "intervals": 3
+        },
+        "findings": []
+      }
+    },
+    "total": {
+      "enough_words": 1596,
+      "intervals": 1896
+    }
+  },
+  "clock-end": {
+    "menus": {
+      "atomic500-exact-min": {
+        "counts": {
+          "intervals": 666
+        },
+        "findings": []
+      },
+      "clockwall500-at-budget": {
+        "counts": {
+          "intervals": 630
+        },
+        "findings": []
+      },
+      "dense5000-smith-exact": {
+        "counts": {
+          "enough_words": 154,
+          "intervals": 630
+        },
+        "findings": []
+      },
+      "dev-chain-braid-01": {
+        "counts": {
+          "enough_words": 19306,
+          "intervals": 19701,
+          "tested": 5
+        },
+        "findings": []
+      },
+      "dev-chain-braid-01-cheap-plus-one": {
+        "counts": {
+          "enough_words": 3,
+          "intervals": 10
+        },
+        "findings": []
+      },
+      "dev-chain-braid-02": {
+        "counts": {
+          "enough_words": 3160,
+          "intervals": 3321
+        },
+        "findings": []
+      },
+      "dev-directed-affinity-01": {
+        "counts": {
+          "enough_words": 19306,
+          "intervals": 19701
+        },
+        "findings": []
+      },
+      "dev-directed-affinity-01-cheap-plus-one": {
+        "counts": {
+          "enough_words": 3,
+          "intervals": 10
+        },
+        "findings": []
+      },
+      "dev-directed-affinity-02": {
+        "counts": {
+          "enough_words": 3160,
+          "intervals": 3321,
+          "tested": 23
+        },
+        "findings": []
+      },
+      "dev-fee-front-01": {
+        "counts": {
+          "enough_words": 19306,
+          "intervals": 19701
+        },
+        "findings": []
+      },
+      "dev-fee-front-02": {
+        "counts": {
+          "enough_words": 3240,
+          "intervals": 3403
+        },
+        "findings": []
+      },
+      "dev-risk-coupled-01": {
+        "counts": {
+          "enough_words": 19306,
+          "fixed": 5,
+          "full": 0,
+          "intervals": 19701,
+          "tested": 317
+        },
+        "findings": [
+          {
+            "actual": {
+              "champions": [
+                95
+              ],
+              "fixed_loss": [
+                "0.000037669121911053795",
+                "0.000037669121911053796"
+              ],
+              "full_loss": [
+                "0.000000000000000000000",
+                "0.000000000000000000000"
+              ],
+              "hit": {
+                "fixed": [],
+                "full": [
+                  95
+                ]
+              },
+              "tangent": false,
+              "tangent_choice": 50,
+              "tangent_loss": [
+                "0.000037669121911053795",
+                "0.000037669121911053796"
+              ],
+              "top": [
+                95,
+                50,
+                95
+              ]
+            },
+            "distinct": 7,
+            "first": 112,
+            "last": 118,
+            "proof": {
+              "50": {
+                "fixed": {
+                  "s": [
+                    64797126785559743623,
+                    5232708503666525131855469499580
+                  ]
+                },
+                "full": {
+                  "uv": [
+                    32398563392779871811500000,
+                    790152110184750076283819927524819,
+                    5232708503666525131855469499580
+                  ]
+                }
+              },
+              "95": {
+                "fixed": {
+                  "excluded": [
+                    [
+                      50,
+                      1373725238219319
+                    ],
+                    [
+                      184,
+                      5911439919107320
+                    ]
+                  ]
+                },
+                "full": {
+                  "uv": [
+                    24525647063807646008026980,
+                    1186534326673127348557310039022738,
+                    9789683574640495734298068525720
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "actual": {
+              "champions": [
+                95
+              ],
+              "fixed_loss": [
+                "0.000037669121911053795",
+                "0.000037669121911053796"
+              ],
+              "full_loss": [
+                "0.000000000000000000000",
+                "0.000000000000000000000"
+              ],
+              "hit": {
+                "fixed": [],
+                "full": [
+                  95
+                ]
+              },
+              "tangent": false,
+              "tangent_choice": 50,
+              "tangent_loss": [
+                "0.000037669121911053795",
+                "0.000037669121911053796"
+              ],
+              "top": [
+                95,
+                50,
+                95
+              ]
+            },
+            "distinct": 8,
+            "first": 112,
+            "last": 119,
+            "proof": {
+              "50": {
+                "fixed": {
+                  "s": [
+                    64797126785559743623,
+                    5232708503666525131855469499580
+                  ]
+                },
+                "full": {
+                  "uv": [
+                    32398563392779871811500000,
+                    790152110184750076283819927524819,
+                    5232708503666525131855469499580
+                  ]
+                }
+              },
+              "95": {
+                "fixed": {
+                  "excluded": [
+                    [
+                      50,
+                      1373725238219319
+                    ],
+                    [
+                      184,
+                      5911439919107320
+                    ]
+                  ]
+                },
+                "full": {
+                  "uv": [
+                    23202609889203452348909820,
+                    1122027122856648772903190615074422,
+                    9261578637667199518734724269480
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "actual": {
+              "champions": [
+                95
+              ],
+              "fixed_loss": [
+                "0.000037669121911053795",
+                "0.000037669121911053796"
+              ],
+              "full_loss": [
+                "0.000000000000000000000",
+                "0.000000000000000000000"
+              ],
+              "hit": {
+                "fixed": [],
+                "full": [
+                  95
+                ]
+              },
+              "tangent": false,
+              "tangent_choice": 50,
+              "tangent_loss": [
+                "0.000037669121911053795",
+                "0.000037669121911053796"
+              ],
+              "top": [
+                95,
+                50,
+                95
+              ]
+            },
+            "distinct": 9,
+            "first": 112,
+            "last": 120,
+            "proof": {
+              "50": {
+                "fixed": {
+                  "s": [
+                    64797126785559743623,
+                    5232708503666525131855469499580
+                  ]
+                },
+                "full": {
+                  "uv": [
+                    32398563392779871811500000,
+                    790152110184750076283819927524819,
+                    5232708503666525131855469499580
+                  ]
+                }
+              },
+              "95": {
+                "fixed": {
+                  "excluded": [
+                    [
+                      50,
+                      1373725238219319
+                    ],
+                    [
+                      184,
+                      5911439919107320
+                    ]
+                  ]
+                },
+                "full": {
+                  "uv": [
+                    23202609889203452348909820,
+                    1122027122856648772903190615074422,
+                    9261578637667199518734724269480
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "actual": {
+              "champions": [
+                95
+              ],
+              "fixed_loss": [
+                "0.000037669121911053795",
+                "0.000037669121911053796"
+              ],
+              "full_loss": [
+                "0.000000000000000000000",
+                "0.000000000000000000000"
+              ],
+              "hit": {
+                "fixed": [],
+                "full": [
+                  95
+                ]
+              },
+              "tangent": false,
+              "tangent_choice": 50,
+              "tangent_loss": [
+                "0.000037669121911053795",
+                "0.000037669121911053796"
+              ],
+              "top": [
+                95,
+                50,
+                95
+              ]
+            },
+            "distinct": 10,
+            "first": 112,
+            "last": 121,
+            "proof": {
+              "50": {
+                "fixed": {
+                  "s": [
+                    64797126785559743623,
+                    5232708503666525131855469499580
+                  ]
+                },
+                "full": {
+                  "uv": [
+                    32398563392779871811500000,
+                    790152110184750076283819927524819,
+                    5232708503666525131855469499580
+                  ]
+                }
+              },
+              "95": {
+                "fixed": {
+                  "excluded": [
+                    [
+                      50,
+                      1373725238219319
+                    ],
+                    [
+                      184,
+                      5911439919107320
+                    ]
+                  ]
+                },
+                "full": {
+                  "uv": [
+                    18709680259321524320548993283332299130818736107780,
+                    566227131602832586790287340235351399502756814049019099218,
+                    4585554870664517917815692511854787916615166105457386520
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "actual": {
+              "champions": [
+                95
+              ],
+              "fixed_loss": [
+                "0.000037669121911053795",
+                "0.000037669121911053796"
+              ],
+              "full_loss": [
+                "0.000000000000000000000",
+                "0.000000000000000000000"
+              ],
+              "hit": {
+                "fixed": [],
+                "full": [
+                  95
+                ]
+              },
+              "tangent": false,
+              "tangent_choice": 50,
+              "tangent_loss": [
+                "0.000037669121911053795",
+                "0.000037669121911053796"
+              ],
+              "top": [
+                95,
+                50,
+                95
+              ]
+            },
+            "distinct": 11,
+            "first": 112,
+            "last": 122,
+            "proof": {
+              "50": {
+                "fixed": {
+                  "s": [
+                    64797126785559743623,
+                    5232708503666525131855469499580
+                  ]
+                },
+                "full": {
+                  "uv": [
+                    32398563392779871811500000,
+                    790152110184750076283819927524819,
+                    5232708503666525131855469499580
+                  ]
+                }
+              },
+              "95": {
+                "fixed": {
+                  "excluded": [
+                    [
+                      50,
+                      1373725238219319
+                    ],
+                    [
+                      184,
+                      5911439919107320
+                    ]
+                  ]
+                },
+                "full": {
+                  "uv": [
+                    18709680259321524320548993283332299130818736107780,
+                    566227131602832586790287340235351399502756814049019099218,
+                    4585554870664517917815692511854787916615166105457386520
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      },
+      "dev-risk-coupled-01-cheap-plus-one": {
+        "counts": {
+          "enough_words": 3,
+          "intervals": 10
+        },
+        "findings": []
+      },
+      "dev-risk-coupled-02": {
+        "counts": {
+          "enough_words": 3160,
+          "intervals": 3321,
+          "tested": 93
+        },
+        "findings": []
+      },
+      "dev-wide-mesh-01": {
+        "counts": {
+          "enough_words": 19306,
+          "intervals": 19701
+        },
+        "findings": []
+      },
+      "dev-wide-mesh-01-cheap-plus-one": {
+        "counts": {
+          "enough_words": 3,
+          "intervals": 10
+        },
+        "findings": []
+      },
+      "dev-wide-mesh-02": {
+        "counts": {
+          "enough_words": 3160,
+          "intervals": 3321
+        },
+        "findings": []
+      },
+      "dev-window-pins-01": {
+        "counts": {
+          "enough_words": 19306,
+          "intervals": 19701,
+          "tested": 45
+        },
+        "findings": []
+      },
+      "dev-window-pins-01-cheap-plus-one": {
+        "counts": {
+          "enough_words": 3,
+          "intervals": 10
+        },
+        "findings": []
+      },
+      "dev-window-pins-02": {
+        "counts": {
+          "enough_words": 3160,
+          "intervals": 3321
+        },
+        "findings": []
+      },
+      "feefront500-witness-plus-one": {
+        "counts": {
+          "enough_words": 703,
+          "intervals": 780,
+          "tested": 3
+        },
+        "findings": []
+      },
+      "open500-exact-constant": {
+        "counts": {
+          "intervals": 630
+        },
+        "findings": []
+      }
+    },
+    "total": {
+      "enough_words": 135748,
+      "fixed": 5,
+      "intervals": 141600,
+      "tested": 486
+    }
+  },
+  "fixed": {
+    "example": [
+      "bench1-fixed",
+      145
+    ],
+    "first_possible_rank": 11
+  },
+  "full": {
+    "example": [
+      "dev-risk-coupled-02",
+      135
+    ],
+    "first_possible_rank": 18
+  }
+}

@@ -1,0 +1,12 @@
+g=2 r=0 full words=1024 raw,rounded=(136, 136)
+g=2 r=1 full words=1024 raw,rounded=(252, 252)
+g=2 r=2 full words=1024 raw,rounded=(230, 230)
+g=2 r=5 full words=1024 raw,rounded=(208, 208)
+g=2 r=10 full words=1024 raw,rounded=(208, 208)
+g=2 r=25 full words=1024 raw,rounded=(208, 208)
+g=2 r=50 full words=1024 raw,rounded=(208, 208)
+g=2 r=125 full words=1024 raw,rounded=(208, 208)
+g=2 r=250 full words=1024 raw,rounded=(208, 136)
+g=44 r=50 local words=1408 expanded bytes hash=9013b1982d8e4fff10cbe11b13e8813c5389f88e53a0434be0bd544798b3f130
+g=44 r=125 local words=1408 expanded bytes hash=47fdbf106e4864929104bc69ba6ee596a7710387bc69336553f65cb9593a5daf
+g=44 r=250 local words=1408 expanded bytes hash=0b489159d4b31f59d015a770ad1039713381e762035b3575da3c27ce34e766f1

@@ -1,0 +1,6 @@
+small words 2048
+n 22 distinct totals 22 peak states [(4, 1), (6, 0)] counts 420 central ratio 10/11
+raw gap lower 1.290244884430784e-08 ten-place gap units 129 conditional variance ratio 1364022/1370005 0.9956328626537859
+expanded SHA256 c350e782b2a327757bbe421502fe27eae56fe1b46bf4650d39d21bfa9563968f
+n 498 distinct totals 498 peak states [(123, 1), (125, 0)] counts 45421034132911759993617980378508824804309840124465593652041742141340906752 central ratio 248/249
+raw gap lower 4.78720537589293e-10 ten-place gap units 4 conditional variance ratio 5146083/5166854 0.995979952210765

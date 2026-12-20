@@ -1,0 +1,65 @@
+{
+  "unpacked_sha": "1116508495179724df9e376bc60c37dcfc1ce02ee9e46087480fbfbbcc261184",
+  "geometry": 337959576966375,
+  "declared_slots": 723,
+  "declared_words": 3,
+  "maximum_local_debt_sum": 4365,
+  "prefix_suffix_cases": 1935,
+  "minimum_slack": 222978000000,
+  "third_row_envelopes": 217,
+  "smallest_tail_slack_and_cut": [
+    87896958175,
+    238
+  ],
+  "final_gain_milli": 100001,
+  "final_slack": 777500,
+  "any_other_below": "21.75",
+  "records": [
+    {
+      "judge": {
+        "valid": true,
+        "score": 13.560623279322055,
+        "cost": 6942732,
+        "budget": 1497088692262,
+        "quality_milli": 7828362,
+        "risk_milli": 0
+      },
+      "bounds": [
+        "13.560623279322054529566823",
+        "13.560623279322054529566824"
+      ]
+    },
+    {
+      "judge": {
+        "valid": true,
+        "score": 13.560623279325167,
+        "cost": 1497088602407,
+        "budget": 1497088692262,
+        "quality_milli": 57728362,
+        "risk_milli": 499000
+      },
+      "bounds": [
+        "13.560623279325169187098486",
+        "13.560623279325169187098487"
+      ]
+    },
+    {
+      "judge": {
+        "valid": true,
+        "score": 21.774534221311054,
+        "cost": 514436002731,
+        "budget": 1497088692262,
+        "quality_milli": 24975062,
+        "risk_milli": 171467
+      },
+      "bounds": [
+        "21.774534221311057198484941",
+        "21.774534221311057198484942"
+      ]
+    }
+  ],
+  "exact_gap_interval": [
+    "8.213910941985888011386454",
+    "8.213910941985888011386456"
+  ]
+}

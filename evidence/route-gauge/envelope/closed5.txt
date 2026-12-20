@@ -1,0 +1,7 @@
+det 1 side 1/2 checked 666 kept 68
+det 1 side 1/10 checked 1600 kept 258
+det 1 side 1/50 checked 6450 kept 920
+det 1 side 1/200 checked 14720 kept 912
+det 1 side 1/1000 checked 22800 kept 0
+det 2 side 1/2 checked 666 kept 20
+det 2 side 1/10 checked 500 kept 0

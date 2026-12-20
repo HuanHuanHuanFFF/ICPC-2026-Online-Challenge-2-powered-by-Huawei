@@ -1,0 +1,18 @@
+{
+  "sha256": "a0b985cb3ad00e6a6d34193dde7dea3d0bb40d505fb5851e9dc2c3e3ae5458b5",
+  "counts": {
+    "native_inputs": 32,
+    "positive_bounds": 16,
+    "positive_excess": 5,
+    "negative_excess": 9,
+    "swaps": 7,
+    "fee_rotations": 20,
+    "main_states": 2770,
+    "control_states": 2770,
+    "higher": 5,
+    "same": 19,
+    "lower": 1,
+    "private_over": 1890,
+    "private_legal": 4072
+  }
+}

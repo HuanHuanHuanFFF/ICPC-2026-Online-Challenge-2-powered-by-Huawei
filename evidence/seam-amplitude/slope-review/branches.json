@@ -1,0 +1,86 @@
+{
+  "counts": {
+    "certified_fragments": 107186,
+    "hidden_negative": 1201,
+    "ordinary": 102121,
+    "rounding_checks": 64978,
+    "word_edge_cuts": 8461,
+    "word_two_cuts": 55440,
+    "words": 625
+  },
+  "naive_stop": {
+    "immediate": [
+      1,
+      1
+    ],
+    "proper_descendant": 2,
+    "raw": [
+      1,
+      1,
+      -1,
+      -1,
+      1,
+      1
+    ],
+    "threshold": 2,
+    "tree": [
+      0,
+      [
+        1,
+        [
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      ]
+    ]
+  },
+  "negative_comb": {
+    "a": 2,
+    "minimal_F": 9,
+    "minimal_net": 2,
+    "selected": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  }
+}

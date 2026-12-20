@@ -1,0 +1,16 @@
+{
+  "data_sha256": "287687c2f354f99522c603f59f30b43aa257279180cba481f165b395fbe62a65",
+  "panel": {
+    "words_each": 2770,
+    "bound_positive": 19,
+    "bound_greater": 11,
+    "actual_greater": 4,
+    "actual_worse": 0,
+    "actual_tie": 21
+  },
+  "equal_case_words_each": 251,
+  "uniform": [
+    "0.540924997207808",
+    "0.768510109316066"
+  ]
+}

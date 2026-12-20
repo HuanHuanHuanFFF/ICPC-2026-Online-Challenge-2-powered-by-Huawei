@@ -1,0 +1,57 @@
+{
+  "signed_small_cases": 26132,
+  "checks": {
+    "conflict": 2,
+    "end": 464,
+    "opposite": 3,
+    "ordinary": 455,
+    "resize": 1,
+    "terminal_0": 26108,
+    "terminal_1": 32,
+    "terminal_2": 1,
+    "terminal_4": 1,
+    "terminal_5": 1
+  },
+  "symbolic": [
+    {
+      "name": "regular",
+      "leaf_count": 120000,
+      "net": 120000,
+      "max_side": 120000,
+      "compressed": 141,
+      "requests": 0,
+      "depth": 0,
+      "peak_open": 5
+    },
+    {
+      "name": "repeated",
+      "leaf_count": 2260000,
+      "net": 20000,
+      "max_side": 650000,
+      "compressed": 2072,
+      "requests": 2,
+      "depth": 1,
+      "peak_open": 18
+    },
+    {
+      "name": "ragged",
+      "leaf_count": 1573746,
+      "net": 32878,
+      "max_side": 695000,
+      "compressed": 1863,
+      "requests": 2,
+      "depth": 1,
+      "peak_open": 19
+    },
+    {
+      "name": "dilute",
+      "leaf_count": 454000,
+      "net": 30000,
+      "max_side": 191000,
+      "compressed": 50,
+      "requests": 0,
+      "depth": 0,
+      "peak_open": 3
+    }
+  ]
+}

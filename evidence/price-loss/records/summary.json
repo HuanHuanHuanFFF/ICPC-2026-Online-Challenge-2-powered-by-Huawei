@@ -1,0 +1,712 @@
+{
+  "by_minimum": {
+    "all": {
+      "10": {
+        "champions": 83,
+        "fixed_invisible_champions": 0,
+        "fixed_miss": 0,
+        "fixed_sweep_menus": 2,
+        "fixed_sweep_settings": 555,
+        "full_invisible_champions": 0,
+        "full_miss": 0,
+        "full_sweep_menus": 0,
+        "full_sweep_settings": 0,
+        "graphs": 83,
+        "tangent_miss": 1,
+        "tied": 0,
+        "words": 18024
+      },
+      "100": {
+        "champions": 55,
+        "fixed_invisible_champions": 0,
+        "fixed_miss": 0,
+        "fixed_sweep_menus": 2,
+        "fixed_sweep_settings": 555,
+        "full_invisible_champions": 0,
+        "full_miss": 0,
+        "full_sweep_menus": 0,
+        "full_sweep_settings": 0,
+        "graphs": 55,
+        "tangent_miss": 1,
+        "tied": 0,
+        "words": 17330
+      },
+      "3": {
+        "champions": 102,
+        "fixed_invisible_champions": 0,
+        "fixed_miss": 0,
+        "fixed_sweep_menus": 2,
+        "fixed_sweep_settings": 555,
+        "full_invisible_champions": 0,
+        "full_miss": 0,
+        "full_sweep_menus": 0,
+        "full_sweep_settings": 0,
+        "graphs": 102,
+        "tangent_miss": 1,
+        "tied": 0,
+        "words": 18134
+      },
+      "30": {
+        "champions": 59,
+        "fixed_invisible_champions": 0,
+        "fixed_miss": 0,
+        "fixed_sweep_menus": 2,
+        "fixed_sweep_settings": 555,
+        "full_invisible_champions": 0,
+        "full_miss": 0,
+        "full_sweep_menus": 0,
+        "full_sweep_settings": 0,
+        "graphs": 59,
+        "tangent_miss": 1,
+        "tied": 0,
+        "words": 17580
+      }
+    },
+    "no_internal": {
+      "10": {
+        "champions": 80,
+        "fixed_invisible_champions": 0,
+        "fixed_miss": 0,
+        "full_invisible_champions": 0,
+        "full_miss": 0,
+        "graphs": 80,
+        "tangent_miss": 1,
+        "tied": 0,
+        "words": 14280
+      },
+      "100": {
+        "champions": 39,
+        "fixed_invisible_champions": 0,
+        "fixed_miss": 0,
+        "full_invisible_champions": 0,
+        "full_miss": 0,
+        "graphs": 39,
+        "tangent_miss": 1,
+        "tied": 0,
+        "words": 12953
+      },
+      "3": {
+        "champions": 102,
+        "fixed_invisible_champions": 0,
+        "fixed_miss": 0,
+        "full_invisible_champions": 0,
+        "full_miss": 0,
+        "graphs": 102,
+        "tangent_miss": 1,
+        "tied": 0,
+        "words": 14408
+      },
+      "30": {
+        "champions": 50,
+        "fixed_invisible_champions": 0,
+        "fixed_miss": 0,
+        "full_invisible_champions": 0,
+        "full_miss": 0,
+        "graphs": 50,
+        "tangent_miss": 1,
+        "tied": 0,
+        "words": 13732
+      }
+    },
+    "pinned": {
+      "10": {
+        "champions": 44,
+        "fixed_invisible_champions": 0,
+        "fixed_miss": 0,
+        "fixed_sweep_menus": 0,
+        "fixed_sweep_settings": 0,
+        "full_invisible_champions": 0,
+        "full_miss": 0,
+        "full_sweep_menus": 0,
+        "full_sweep_settings": 0,
+        "graphs": 44,
+        "tangent_miss": 0,
+        "tied": 0,
+        "words": 5930
+      },
+      "100": {
+        "champions": 22,
+        "fixed_invisible_champions": 0,
+        "fixed_miss": 0,
+        "fixed_sweep_menus": 0,
+        "fixed_sweep_settings": 0,
+        "full_invisible_champions": 0,
+        "full_miss": 0,
+        "full_sweep_menus": 0,
+        "full_sweep_settings": 0,
+        "graphs": 22,
+        "tangent_miss": 0,
+        "tied": 0,
+        "words": 5565
+      },
+      "3": {
+        "champions": 77,
+        "fixed_invisible_champions": 0,
+        "fixed_miss": 0,
+        "fixed_sweep_menus": 0,
+        "fixed_sweep_settings": 0,
+        "full_invisible_champions": 0,
+        "full_miss": 0,
+        "full_sweep_menus": 0,
+        "full_sweep_settings": 0,
+        "graphs": 77,
+        "tangent_miss": 0,
+        "tied": 0,
+        "words": 6142
+      },
+      "30": {
+        "champions": 23,
+        "fixed_invisible_champions": 0,
+        "fixed_miss": 0,
+        "fixed_sweep_menus": 0,
+        "fixed_sweep_settings": 0,
+        "full_invisible_champions": 0,
+        "full_miss": 0,
+        "full_sweep_menus": 0,
+        "full_sweep_settings": 0,
+        "graphs": 23,
+        "tangent_miss": 0,
+        "tied": 0,
+        "words": 5604
+      }
+    }
+  },
+  "exceptions": [
+    {
+      "graph": "bench0-chains",
+      "menu": "all",
+      "raw": {
+        "champions": [
+          38
+        ],
+        "fixed_loss": [
+          "0.000000000000000000000",
+          "0.000000000000000000000"
+        ],
+        "full_loss": [
+          "0.000000000000000000000",
+          "0.000000000000000000000"
+        ],
+        "hit": {
+          "fixed": [
+            38
+          ],
+          "full": [
+            38
+          ]
+        },
+        "tangent": true,
+        "top": [
+          38,
+          38,
+          38
+        ]
+      },
+      "sweep": {
+        "fixed": {
+          "at": 2001,
+          "missed_settings": 348,
+          "peak": [
+            "0.000214307364577276411",
+            "0.000214307364577276412"
+          ]
+        },
+        "full": {
+          "at": null,
+          "missed_settings": 0,
+          "peak": [
+            "0.000000000000000000000",
+            "0.000000000000000000000"
+          ]
+        },
+        "runs": [
+          [
+            0,
+            1702,
+            [
+              333,
+              333,
+              333
+            ]
+          ],
+          [
+            1703,
+            2001,
+            [
+              110,
+              333,
+              110
+            ]
+          ],
+          [
+            2002,
+            2050,
+            [
+              110,
+              346,
+              110
+            ]
+          ],
+          [
+            2051,
+            7683,
+            [
+              346,
+              346,
+              346
+            ]
+          ],
+          [
+            7684,
+            49568,
+            [
+              578,
+              578,
+              578
+            ]
+          ],
+          [
+            49569,
+            100000,
+            [
+              38,
+              38,
+              38
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "graph": "bench1-fixed",
+      "menu": "all",
+      "raw": {
+        "champions": [
+          73
+        ],
+        "fixed_loss": [
+          "0.000000000000000000000",
+          "0.000000000000000000000"
+        ],
+        "full_loss": [
+          "0.000000000000000000000",
+          "0.000000000000000000000"
+        ],
+        "hit": {
+          "fixed": [
+            73
+          ],
+          "full": [
+            73
+          ]
+        },
+        "tangent": true,
+        "top": [
+          73,
+          73,
+          73
+        ]
+      },
+      "sweep": {
+        "fixed": {
+          "at": 48363,
+          "missed_settings": 207,
+          "peak": [
+            "0.000097455361958788697",
+            "0.000097455361958788698"
+          ]
+        },
+        "full": {
+          "at": null,
+          "missed_settings": 0,
+          "peak": [
+            "0.000000000000000000000",
+            "0.000000000000000000000"
+          ]
+        },
+        "runs": [
+          [
+            0,
+            48241,
+            [
+              80,
+              80,
+              80
+            ]
+          ],
+          [
+            48242,
+            48362,
+            [
+              44,
+              80,
+              44
+            ]
+          ],
+          [
+            48363,
+            48448,
+            [
+              44,
+              73,
+              44
+            ]
+          ],
+          [
+            48449,
+            100000,
+            [
+              73,
+              73,
+              73
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "prefix": {
+    "REC": {
+      "champions": 135,
+      "fixed_invisible_champions": 0,
+      "fixed_miss": 0,
+      "full_invisible_champions": 0,
+      "full_miss": 0,
+      "graphs": 135,
+      "tangent_miss": 0,
+      "tied": 0,
+      "words": 1866
+    },
+    "clock-end": {
+      "champions": 1699,
+      "fixed_invisible_champions": 0,
+      "fixed_miss": 0,
+      "full_invisible_champions": 0,
+      "full_miss": 0,
+      "graphs": 1699,
+      "tangent_miss": 140,
+      "tied": 0,
+      "words": 138916
+    }
+  },
+  "prefix_misses": {
+    "REC": [],
+    "clock-end": []
+  },
+  "summary": {
+    "HPU": {
+      "champions": 12,
+      "fixed_invisible_champions": 0,
+      "fixed_miss": 0,
+      "fixed_sweep_menus": 0,
+      "fixed_sweep_settings": 0,
+      "full_invisible_champions": 0,
+      "full_miss": 0,
+      "full_sweep_menus": 0,
+      "full_sweep_settings": 0,
+      "graphs": 12,
+      "tangent_miss": 0,
+      "tied": 0,
+      "words": 430
+    },
+    "REC": {
+      "champions": 10,
+      "fixed_invisible_champions": 0,
+      "fixed_miss": 0,
+      "fixed_sweep_menus": 0,
+      "fixed_sweep_settings": 0,
+      "full_invisible_champions": 0,
+      "full_miss": 0,
+      "full_sweep_menus": 0,
+      "full_sweep_settings": 0,
+      "graphs": 10,
+      "tangent_miss": 0,
+      "tied": 0,
+      "words": 155
+    },
+    "all": {
+      "champions": 131,
+      "fixed_invisible_champions": 0,
+      "fixed_miss": 0,
+      "fixed_sweep_menus": 2,
+      "fixed_sweep_settings": 555,
+      "full_invisible_champions": 0,
+      "full_miss": 0,
+      "full_sweep_menus": 0,
+      "full_sweep_settings": 0,
+      "graphs": 130,
+      "tangent_miss": 1,
+      "tied": 1,
+      "words": 18187
+    },
+    "archived": {
+      "champions": 48,
+      "fixed_invisible_champions": 0,
+      "fixed_miss": 0,
+      "fixed_sweep_menus": 0,
+      "fixed_sweep_settings": 0,
+      "full_invisible_champions": 0,
+      "full_miss": 0,
+      "full_sweep_menus": 0,
+      "full_sweep_settings": 0,
+      "graphs": 48,
+      "tangent_miss": 0,
+      "tied": 0,
+      "words": 514
+    },
+    "binary": {
+      "champions": 131,
+      "fixed_invisible_champions": 0,
+      "fixed_miss": 0,
+      "fixed_sweep_menus": 0,
+      "fixed_sweep_settings": 0,
+      "full_invisible_champions": 0,
+      "full_miss": 0,
+      "full_sweep_menus": 0,
+      "full_sweep_settings": 0,
+      "graphs": 130,
+      "tangent_miss": 1,
+      "tied": 1,
+      "words": 18187
+    },
+    "clipped": {
+      "champions": 131,
+      "fixed_invisible_champions": 0,
+      "fixed_miss": 0,
+      "fixed_sweep_menus": 0,
+      "fixed_sweep_settings": 0,
+      "full_invisible_champions": 0,
+      "full_miss": 0,
+      "full_sweep_menus": 0,
+      "full_sweep_settings": 0,
+      "graphs": 130,
+      "tangent_miss": 0,
+      "tied": 1,
+      "words": 18187
+    },
+    "clock-end": {
+      "champions": 23,
+      "fixed_invisible_champions": 0,
+      "fixed_miss": 0,
+      "fixed_sweep_menus": 0,
+      "fixed_sweep_settings": 0,
+      "full_invisible_champions": 0,
+      "full_miss": 0,
+      "full_sweep_menus": 0,
+      "full_sweep_settings": 0,
+      "graphs": 22,
+      "tangent_miss": 0,
+      "tied": 1,
+      "words": 1741
+    },
+    "family-bench": {
+      "champions": 72,
+      "fixed_invisible_champions": 0,
+      "fixed_miss": 0,
+      "fixed_sweep_menus": 2,
+      "fixed_sweep_settings": 555,
+      "full_invisible_champions": 0,
+      "full_miss": 0,
+      "full_sweep_menus": 0,
+      "full_sweep_settings": 0,
+      "graphs": 72,
+      "tangent_miss": 1,
+      "tied": 0,
+      "words": 7766
+    },
+    "family-dev": {
+      "champions": 12,
+      "fixed_invisible_champions": 0,
+      "fixed_miss": 0,
+      "fixed_sweep_menus": 0,
+      "fixed_sweep_settings": 0,
+      "full_invisible_champions": 0,
+      "full_miss": 0,
+      "full_sweep_menus": 0,
+      "full_sweep_settings": 0,
+      "graphs": 12,
+      "tangent_miss": 0,
+      "tied": 0,
+      "words": 2880
+    },
+    "family-poolDev": {
+      "champions": 14,
+      "fixed_invisible_champions": 0,
+      "fixed_miss": 0,
+      "fixed_sweep_menus": 0,
+      "fixed_sweep_settings": 0,
+      "full_invisible_champions": 0,
+      "full_miss": 0,
+      "full_sweep_menus": 0,
+      "full_sweep_settings": 0,
+      "graphs": 14,
+      "tangent_miss": 0,
+      "tied": 0,
+      "words": 266
+    },
+    "family-pressure": {
+      "champions": 11,
+      "fixed_invisible_champions": 0,
+      "fixed_miss": 0,
+      "fixed_sweep_menus": 0,
+      "fixed_sweep_settings": 0,
+      "full_invisible_champions": 0,
+      "full_miss": 0,
+      "full_sweep_menus": 0,
+      "full_sweep_settings": 0,
+      "graphs": 10,
+      "tangent_miss": 0,
+      "tied": 1,
+      "words": 67
+    },
+    "family-probes": {
+      "champions": 10,
+      "fixed_invisible_champions": 0,
+      "fixed_miss": 0,
+      "fixed_sweep_menus": 0,
+      "fixed_sweep_settings": 0,
+      "full_invisible_champions": 0,
+      "full_miss": 0,
+      "full_sweep_menus": 0,
+      "full_sweep_settings": 0,
+      "graphs": 10,
+      "tangent_miss": 0,
+      "tied": 0,
+      "words": 2685
+    },
+    "family-ridgeDev": {
+      "champions": 12,
+      "fixed_invisible_champions": 0,
+      "fixed_miss": 0,
+      "fixed_sweep_menus": 0,
+      "fixed_sweep_settings": 0,
+      "full_invisible_champions": 0,
+      "full_miss": 0,
+      "full_sweep_menus": 0,
+      "full_sweep_settings": 0,
+      "graphs": 12,
+      "tangent_miss": 0,
+      "tied": 0,
+      "words": 4523
+    },
+    "fixed": {
+      "champions": 12,
+      "fixed_invisible_champions": 0,
+      "fixed_miss": 0,
+      "fixed_sweep_menus": 0,
+      "fixed_sweep_settings": 0,
+      "full_invisible_champions": 0,
+      "full_miss": 0,
+      "full_sweep_menus": 0,
+      "full_sweep_settings": 0,
+      "graphs": 12,
+      "tangent_miss": 0,
+      "tied": 0,
+      "words": 317
+    },
+    "label": {
+      "champions": 36,
+      "fixed_invisible_champions": 0,
+      "fixed_miss": 0,
+      "full_invisible_champions": 0,
+      "full_miss": 0,
+      "graphs": 36,
+      "tangent_miss": 1,
+      "tied": 0,
+      "words": 6791
+    },
+    "no_internal": {
+      "champions": 131,
+      "fixed_invisible_champions": 0,
+      "fixed_miss": 0,
+      "full_invisible_champions": 0,
+      "full_miss": 0,
+      "graphs": 130,
+      "tangent_miss": 1,
+      "tied": 1,
+      "words": 14461
+    },
+    "obs-end": {
+      "champions": 12,
+      "fixed_invisible_champions": 0,
+      "fixed_miss": 0,
+      "full_invisible_champions": 0,
+      "full_miss": 0,
+      "graphs": 12,
+      "tangent_miss": 0,
+      "tied": 0,
+      "words": 464
+    },
+    "past": {
+      "champions": 10,
+      "fixed_invisible_champions": 0,
+      "fixed_miss": 0,
+      "full_invisible_champions": 0,
+      "full_miss": 0,
+      "graphs": 10,
+      "tangent_miss": 0,
+      "tied": 0,
+      "words": 2530
+    },
+    "pinned": {
+      "champions": 81,
+      "fixed_invisible_champions": 0,
+      "fixed_miss": 0,
+      "fixed_sweep_menus": 0,
+      "fixed_sweep_settings": 0,
+      "full_invisible_champions": 0,
+      "full_miss": 0,
+      "full_sweep_menus": 0,
+      "full_sweep_settings": 0,
+      "graphs": 80,
+      "tangent_miss": 0,
+      "tied": 1,
+      "words": 6146
+    },
+    "poolDev": {
+      "champions": 14,
+      "fixed_invisible_champions": 0,
+      "fixed_miss": 0,
+      "fixed_sweep_menus": 0,
+      "fixed_sweep_settings": 0,
+      "full_invisible_champions": 0,
+      "full_miss": 0,
+      "full_sweep_menus": 0,
+      "full_sweep_settings": 0,
+      "graphs": 14,
+      "tangent_miss": 0,
+      "tied": 0,
+      "words": 266
+    },
+    "ridgeDev": {
+      "champions": 12,
+      "fixed_invisible_champions": 0,
+      "fixed_miss": 0,
+      "fixed_sweep_menus": 0,
+      "fixed_sweep_settings": 0,
+      "full_invisible_champions": 0,
+      "full_miss": 0,
+      "full_sweep_menus": 0,
+      "full_sweep_settings": 0,
+      "graphs": 12,
+      "tangent_miss": 0,
+      "tied": 0,
+      "words": 4523
+    },
+    "root": {
+      "champions": 72,
+      "fixed_invisible_champions": 0,
+      "fixed_miss": 0,
+      "fixed_sweep_menus": 0,
+      "fixed_sweep_settings": 0,
+      "full_invisible_champions": 0,
+      "full_miss": 0,
+      "full_sweep_menus": 0,
+      "full_sweep_settings": 0,
+      "graphs": 72,
+      "tangent_miss": 0,
+      "tied": 0,
+      "words": 1012
+    }
+  }
+}

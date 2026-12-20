@@ -1,0 +1,5 @@
+'TwoCohorts.mixed_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCohorts.empty_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCohorts.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoCohorts.one_switch_cut' depends on axioms: [propext, Quot.sound]
+'TwoCohorts.separation' depends on axioms: [propext, Classical.choice, Quot.sound]

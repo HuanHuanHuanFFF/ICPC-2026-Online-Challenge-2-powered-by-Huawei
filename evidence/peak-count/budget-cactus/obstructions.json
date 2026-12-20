@@ -1,0 +1,19 @@
+{
+  "below": {
+    "excluded_four_peak_faces": 8,
+    "real_trigger": 24,
+    "square_choices": 512
+  },
+  "graph": {
+    "balanced_faces": 1109408,
+    "block_orders": 11780,
+    "even_universal": 39,
+    "odd_minimal_conditions": 17
+  },
+  "top": {
+    "excluded_four_peak_faces": 11,
+    "only_at_top": 2,
+    "real_trigger": 24,
+    "square_choices": 512
+  }
+}

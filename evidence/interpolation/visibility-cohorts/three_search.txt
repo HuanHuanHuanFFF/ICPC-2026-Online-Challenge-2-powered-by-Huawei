@@ -1,0 +1,13 @@
+k 3 distinct 5 disconnected 3 tight 1
+k 4 distinct 20 disconnected 11 tight 6
+k 5 distinct 77 disconnected 39 tight 10
+k 6 distinct 226 disconnected 112 tight 29
+k 7 distinct 576 disconnected 258 tight 34
+k 8 distinct 1267 disconnected 564 tight 82
+k 9 distinct 2468 disconnected 947 tight 72
+k 10 distinct 4266 disconnected 1502 tight 153
+k 11 distinct 6787 disconnected 2003 tight 104
+k 12 distinct 9964 disconnected 2673 tight 197
+k 13 distinct 13880 disconnected 3079 tight 127
+k 14 distinct 18492 disconnected 3786 tight 234
+k 15 distinct 23720 disconnected 4139 tight 124

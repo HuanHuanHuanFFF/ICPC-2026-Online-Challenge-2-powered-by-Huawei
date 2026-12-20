@@ -1,0 +1,38 @@
+++++ scaled integer bounds [108600000]
++++- scaled integer bounds [108700002]
++++0 scaled integer bounds [108600000, 108600000]
+++-+ scaled integer bounds [110800002]
+++-- scaled integer bounds [106700000, 111000000]
+++-0 scaled integer bounds [110600000, 109800003]
+++0+ scaled integer bounds [110600000]
+++0- scaled integer bounds [111800004]
++-++ scaled integer bounds [111700003]
++-+- scaled integer bounds [106700000, 110900001, 111000000]
++-+0 scaled integer bounds [111200000]
++--+ scaled integer bounds [106700000, 110400000, 111000000]
++-0+ scaled integer bounds [109800000]
++-00 scaled integer bounds [103600000, 110000000]
++0++ scaled integer bounds [108600000]
++0+- scaled integer bounds [109800000]
++0-+ scaled integer bounds [109800000]
++0-0 scaled integer bounds [111200000]
++00- scaled integer bounds [108000000]
+-+++ scaled integer bounds [111700000]
+-++0 scaled integer bounds [111200000]
+-+0+ scaled integer bounds [109800000]
+-0++ scaled integer bounds [109800001]
+0+++ scaled integer bounds [108600000]
+0++- scaled integer bounds [109800000]
+0+-+ scaled integer bounds [109800000]
+0+-0 scaled integer bounds [107200000]
+0+0- scaled integer bounds [104133335]
+0-++ scaled integer bounds [109800001]
+00+- scaled integer bounds [104000000]
+30 orders 38 subcones largest integral bound 1118
++-00 ratio <=1.5 exact scaled bound 104000000
++++0 ratio <=1.5 exact scaled bound 108600000
+++-0 ratio <=1.5 exact scaled bound 109800000
+++++ ratio <=1.5 exact scaled bound 108600000
++++-0 ratio <=1.5 exact scaled bound 108850000
++++-1 ratio <=1.5 exact scaled bound 99400000
+++-- ratio <=1.5 exact scaled bound 111000000

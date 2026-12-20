@@ -1,0 +1,12 @@
+{
+  "class_count": 42610,
+  "senders_placements": 19603978624036003204260,
+  "anchored_words": 1709041357164786006625111360512000,
+  "extrema": {
+    "expensive": 1,
+    "peak": 1,
+    "runner": 1
+  },
+  "other_tangent_lower_bound": "1235884194431928/1301987180847337991",
+  "digest": "bb65c83274de4aec822a2ade848e4a03e32e7619ce030c07a91861d52f6a76fb"
+}

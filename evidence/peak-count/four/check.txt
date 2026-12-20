@@ -1,0 +1,2 @@
+proof2-1192.json ordinary 1387 comparisons 11 min coefficients 2944814464 0 [1192, 1191, 1192, 1192] upper 1191
+proof4-1176.json ordinary 753 comparisons 9 min coefficients 854 0 [1176, 1176, 1176, 1176] upper 1175

@@ -1,0 +1,137 @@
+{
+  "clock": {
+    "nodes": 82,
+    "linear_segments": 45,
+    "peak_open": 13,
+    "nested_calls": 1,
+    "conflicts": 1,
+    "crossed": [],
+    "requests": 4,
+    "positive_wait": 0,
+    "exceptions": [
+      {
+        "name": "left",
+        "calls": 0,
+        "actual": "1/50",
+        "wait": "0",
+        "depth": 2,
+        "cap": 100,
+        "tied": [
+          "left",
+          "right"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "name": "left",
+      "calls": 0,
+      "actual": "1/50",
+      "wait": "0",
+      "depth": 2,
+      "cap": 100,
+      "tied": [
+        "left",
+        "right"
+      ]
+    },
+    {
+      "name": "left/W",
+      "calls": 1,
+      "actual": "1/50",
+      "wait": "0",
+      "depth": 1,
+      "cap": 280,
+      "tied": [
+        "left/W"
+      ]
+    },
+    {
+      "name": "right",
+      "calls": 0,
+      "actual": "1/50",
+      "wait": "0",
+      "depth": 2,
+      "cap": 100,
+      "tied": [
+        "right"
+      ]
+    },
+    {
+      "name": "right/W",
+      "calls": 1,
+      "actual": "1/50",
+      "wait": "0",
+      "depth": 1,
+      "cap": 280,
+      "tied": [
+        "right/W"
+      ]
+    }
+  ],
+  "aligned": {
+    "sha256": "c54f466ddc68ab245d82d52920538a2b1db716efafec5e8e2fe0fef70191e0ee",
+    "rotation": 64,
+    "first": {
+      "max_cut": 10,
+      "max_abs_signed": 66,
+      "max_quality_shortfall": "62",
+      "max_risk_excess": "70",
+      "old": "58.37104065502200100",
+      "new": "58.37104065502200100",
+      "lowest": "53.49388124160807540"
+    },
+    "before": {
+      "max_cut": 26,
+      "max_abs_signed": 7,
+      "max_quality_shortfall": "26",
+      "max_risk_excess": "27",
+      "old": "58.37104065502200100",
+      "new": "58.37104065502200100",
+      "lowest": "52.10965840864788725"
+    },
+    "rotated": {
+      "max_cut": 26,
+      "max_abs_signed": 13,
+      "max_quality_shortfall": "33",
+      "max_risk_excess": "21",
+      "old": "58.37104065502200100",
+      "new": "58.37104065502200100",
+      "lowest": "51.68697148899824623"
+    },
+    "steps_sha256": "d6e0d5a655cfb919bbde9b7c2be31b821ae4cef70e21c267d58f353d491ca72b"
+  },
+  "offset": {
+    "sha256": "29c77a1ba169812e72026ad56728260dd7be626b9722e05a43f060dcf69204c9",
+    "rotation": 7,
+    "first": {
+      "max_cut": 10,
+      "max_abs_signed": 66,
+      "max_quality_shortfall": "62",
+      "max_risk_excess": "396277/31250",
+      "old": "58.60757108561135585",
+      "new": "58.16954218807550490",
+      "lowest": "47.84885927661181032"
+    },
+    "before": {
+      "max_cut": 26,
+      "max_abs_signed": 7,
+      "max_quality_shortfall": "26",
+      "max_risk_excess": "356771/15625",
+      "old": "58.60757108561135585",
+      "new": "58.16954218807550490",
+      "lowest": "52.29006094412982805"
+    },
+    "rotated": {
+      "max_cut": 30,
+      "max_abs_signed": 13,
+      "max_quality_shortfall": "23",
+      "max_risk_excess": "6258843/250000",
+      "old": "58.60757108561135585",
+      "new": "58.16954218807550490",
+      "lowest": "52.51626879322476867"
+    },
+    "steps_sha256": "d54473818c8a7136c56cdcad6a8bf0b394994a578d771bd1f2117c6ba9ef4461"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "price-sparse": {
+    "quality_milli": 33159834,
+    "risk_milli": 248000,
+    "score10": "14.8870023605",
+    "forced": "0.969829357509894",
+    "guaranteed": "0.969817378400128",
+    "bonus_milli": "317",
+    "plus_milli": 134000,
+    "minus_milli": 114000,
+    "witness": {
+      "worst10": "14.8870023605",
+      "ratio": "1.000000000000000",
+      "cut": 6
+    },
+    "priced": {
+      "worst10": "14.4377849278",
+      "ratio": "0.969824856486876",
+      "cut": 6
+    }
+  },
+  "price-full": {
+    "quality_milli": 33290785,
+    "risk_milli": 249500,
+    "score10": "14.9010222085",
+    "forced": "0.969478761985259",
+    "guaranteed": "0.969458049405413",
+    "bonus_milli": "477",
+    "plus_milli": 135000,
+    "minus_milli": 114500,
+    "witness": {
+      "worst10": "14.9010222085",
+      "ratio": "1.000000000000000",
+      "cut": 6
+    },
+    "priced": {
+      "worst10": "14.4460504775",
+      "ratio": "0.969467079194026",
+      "cut": 4
+    }
+  },
+  "price-tight": {
+    "quality_milli": 49383280,
+    "risk_milli": 249500,
+    "score10": "14.7772235528",
+    "forced": "0.969458050251470",
+    "guaranteed": "0.969458049405413",
+    "bonus_milli": "15/499",
+    "plus_milli": 135075,
+    "minus_milli": 114425,
+    "witness": {
+      "worst10": "14.7769502355",
+      "ratio": "0.999981504148445",
+      "cut": 140
+    },
+    "priced": {
+      "worst10": "14.3258983282",
+      "ratio": "0.969458049881784",
+      "cut": 164
+    }
+  }
+}

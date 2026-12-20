@@ -1,0 +1,3 @@
+sum of two scaled curvature errors < 0.010839855654086562 det maxima 1,2,3
+width 1 checked 136 not excluded 25
+width 1/10 checked 2275 not excluded 0

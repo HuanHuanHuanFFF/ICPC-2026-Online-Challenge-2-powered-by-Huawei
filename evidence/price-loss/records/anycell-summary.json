@@ -1,0 +1,799 @@
+{
+  "fixed": {
+    "best": {
+      "all": {
+        "gap": [
+          "0.000605082446986756937",
+          "0.000605082446986756938"
+        ],
+        "graph": "dev-risk-coupled-02",
+        "group": "new",
+        "native": false,
+        "new": 60076,
+        "old": 23647,
+        "side": "up",
+        "unchanged_winner": 18,
+        "users": 4,
+        "visible": 18,
+        "winner": 160,
+        "x": 158,
+        "y": 36
+      },
+      "down": {
+        "gap": [
+          "0.000388316895010282331",
+          "0.000388316895010282332"
+        ],
+        "graph": "dev-risk-coupled-02",
+        "group": "new",
+        "native": false,
+        "new": 75244,
+        "old": 93115,
+        "side": "down",
+        "unchanged_winner": 18,
+        "users": 55,
+        "visible": 161,
+        "winner": 155,
+        "x": 155,
+        "y": 56
+      },
+      "native": {
+        "gap": [
+          "0.000138202276591833769",
+          "0.000138202276591833770"
+        ],
+        "graph": "bench0-dense",
+        "group": "old_shifted",
+        "native": true,
+        "new": 16840,
+        "old": 94291,
+        "side": "down",
+        "unchanged_winner": 422,
+        "users": 342,
+        "visible": 326,
+        "winner": 422,
+        "x": 262,
+        "y": 202
+      },
+      "new": {
+        "gap": [
+          "0.000605082446986756937",
+          "0.000605082446986756938"
+        ],
+        "graph": "dev-risk-coupled-02",
+        "group": "new",
+        "native": false,
+        "new": 60076,
+        "old": 23647,
+        "side": "up",
+        "unchanged_winner": 18,
+        "users": 4,
+        "visible": 18,
+        "winner": 160,
+        "x": 158,
+        "y": 36
+      },
+      "old_shifted": {
+        "gap": [
+          "0.000138202276591833769",
+          "0.000138202276591833770"
+        ],
+        "graph": "bench0-dense",
+        "group": "old_shifted",
+        "native": true,
+        "new": 16840,
+        "old": 94291,
+        "side": "down",
+        "unchanged_winner": 422,
+        "users": 342,
+        "visible": 326,
+        "winner": 422,
+        "x": 262,
+        "y": 202
+      },
+      "old_untouched": {
+        "gap": [
+          "0.000413361194614581748",
+          "0.000413361194614581749"
+        ],
+        "graph": "dev-risk-coupled-01",
+        "group": "old_untouched",
+        "native": false,
+        "new": 98202,
+        "old": 68185,
+        "side": "up",
+        "unchanged_winner": 292,
+        "users": 7,
+        "visible": 184,
+        "winner": 292,
+        "x": 427,
+        "y": 449
+      },
+      "up": {
+        "gap": [
+          "0.000605082446986756937",
+          "0.000605082446986756938"
+        ],
+        "graph": "dev-risk-coupled-02",
+        "group": "new",
+        "native": false,
+        "new": 60076,
+        "old": 23647,
+        "side": "up",
+        "unchanged_winner": 18,
+        "users": 4,
+        "visible": 18,
+        "winner": 160,
+        "x": 158,
+        "y": 36
+      }
+    },
+    "by_graph": {
+      "bench0-corr": {
+        "best": {
+          "gap": [
+            "0.000050851379427431609",
+            "0.000050851379427431610"
+          ],
+          "graph": "bench0-corr",
+          "group": "new",
+          "native": true,
+          "new": 3335,
+          "old": 86713,
+          "side": "down",
+          "unchanged_winner": 106,
+          "users": 283,
+          "visible": 106,
+          "winner": 160,
+          "x": 44,
+          "y": 353
+        },
+        "counts": {
+          "affected_classes": 45,
+          "alternatives": 15762,
+          "cells": 45,
+          "down": 15650,
+          "intervals": 45,
+          "new": 15627,
+          "old_shifted": 30,
+          "old_untouched": 105,
+          "pieces": 263,
+          "up": 112
+        }
+      },
+      "bench0-dense": {
+        "best": {
+          "gap": [
+            "0.000138202276591833769",
+            "0.000138202276591833770"
+          ],
+          "graph": "bench0-dense",
+          "group": "old_shifted",
+          "native": true,
+          "new": 16840,
+          "old": 94291,
+          "side": "down",
+          "unchanged_winner": 422,
+          "users": 342,
+          "visible": 326,
+          "winner": 422,
+          "x": 262,
+          "y": 202
+        },
+        "counts": {
+          "affected_classes": 4,
+          "alternatives": 1076,
+          "cells": 4,
+          "down": 1076,
+          "intervals": 4,
+          "old_shifted": 1076,
+          "pieces": 36
+        }
+      },
+      "bench0-fixed": {
+        "best": {
+          "gap": [
+            "0.000006631184463376534",
+            "0.000006631184463376535"
+          ],
+          "graph": "bench0-fixed",
+          "group": "old_shifted",
+          "native": true,
+          "new": 61796,
+          "old": 81405,
+          "side": "down",
+          "unchanged_winner": 208,
+          "users": 228,
+          "visible": 147,
+          "winner": 208,
+          "x": 133,
+          "y": 164
+        },
+        "counts": {
+          "affected_classes": 1,
+          "alternatives": 8,
+          "cells": 1,
+          "down": 8,
+          "intervals": 1,
+          "old_shifted": 8,
+          "pieces": 1
+        }
+      },
+      "bench0-small": {
+        "best": {
+          "gap": [
+            "0.000017980496438690337",
+            "0.000017980496438690338"
+          ],
+          "graph": "bench0-small",
+          "group": "new",
+          "native": true,
+          "new": 55802,
+          "old": 85398,
+          "side": "down",
+          "unchanged_winner": 20,
+          "users": 63,
+          "visible": 18,
+          "winner": 79,
+          "x": 99,
+          "y": 110
+        },
+        "counts": {
+          "affected_classes": 4,
+          "alternatives": 324,
+          "cells": 4,
+          "down": 324,
+          "intervals": 4,
+          "new": 324,
+          "pieces": 16
+        }
+      },
+      "bench0-wide": {
+        "best": {
+          "gap": [
+            "0.000017652854604324198",
+            "0.000017652854604324199"
+          ],
+          "graph": "bench0-wide",
+          "group": "new",
+          "native": true,
+          "new": 22785,
+          "old": 96985,
+          "side": "down",
+          "unchanged_winner": 220,
+          "users": 364,
+          "visible": 220,
+          "winner": 251,
+          "x": 210,
+          "y": 416
+        },
+        "counts": {
+          "affected_classes": 1,
+          "alternatives": 24,
+          "cells": 1,
+          "down": 24,
+          "intervals": 1,
+          "new": 24,
+          "pieces": 1
+        }
+      },
+      "bench1-fixed": {
+        "best": {
+          "gap": [
+            "0.000035070824186287369",
+            "0.000035070824186287370"
+          ],
+          "graph": "bench1-fixed",
+          "group": "new",
+          "native": true,
+          "new": 78407,
+          "old": 95207,
+          "side": "down",
+          "unchanged_winner": 73,
+          "users": 68,
+          "visible": 73,
+          "winner": 28,
+          "x": 87,
+          "y": 114
+        },
+        "counts": {
+          "affected_classes": 10,
+          "alternatives": 5371,
+          "cells": 10,
+          "down": 43,
+          "intervals": 10,
+          "new": 5371,
+          "pieces": 90,
+          "up": 5328
+        }
+      },
+      "braid60-35001": {
+        "best": {
+          "gap": [
+            "0.000057360122319075273",
+            "0.000057360122319075274"
+          ],
+          "graph": "braid60-35001",
+          "group": "new",
+          "native": true,
+          "new": 763,
+          "old": 99552,
+          "side": "down",
+          "unchanged_winner": 73,
+          "users": 310,
+          "visible": 73,
+          "winner": 277,
+          "x": 331,
+          "y": 40
+        },
+        "counts": {
+          "affected_classes": 1,
+          "alternatives": 110,
+          "cells": 1,
+          "down": 110,
+          "intervals": 1,
+          "new": 110,
+          "pieces": 1
+        }
+      },
+      "decline-1491": {
+        "best": {
+          "gap": [
+            "0.000004496831775180088",
+            "0.000004496831775180089"
+          ],
+          "graph": "decline-1491",
+          "group": "old_untouched",
+          "native": true,
+          "new": 95772,
+          "old": 58994,
+          "side": "up",
+          "unchanged_winner": 4,
+          "users": 5,
+          "visible": 6,
+          "winner": 4,
+          "x": 247,
+          "y": 280
+        },
+        "counts": {
+          "affected_classes": 1,
+          "alternatives": 10,
+          "cells": 1,
+          "intervals": 1,
+          "old_untouched": 10,
+          "pieces": 1,
+          "up": 10
+        }
+      },
+      "density-35001": {
+        "best": {
+          "gap": [
+            "0.000005751122793112849",
+            "0.000005751122793112850"
+          ],
+          "graph": "density-35001",
+          "group": "new",
+          "native": true,
+          "new": 34690,
+          "old": 90787,
+          "side": "down",
+          "unchanged_winner": 434,
+          "users": 348,
+          "visible": 434,
+          "winner": 237,
+          "x": 345,
+          "y": 120
+        },
+        "counts": {
+          "affected_classes": 1,
+          "alternatives": 12,
+          "cells": 1,
+          "down": 12,
+          "intervals": 1,
+          "new": 12,
+          "pieces": 1
+        }
+      },
+      "dev-risk-coupled-01": {
+        "best": {
+          "gap": [
+            "0.000413361194614581748",
+            "0.000413361194614581749"
+          ],
+          "graph": "dev-risk-coupled-01",
+          "group": "old_untouched",
+          "native": false,
+          "new": 98202,
+          "old": 68185,
+          "side": "up",
+          "unchanged_winner": 292,
+          "users": 7,
+          "visible": 184,
+          "winner": 292,
+          "x": 427,
+          "y": 449
+        },
+        "counts": {
+          "affected_classes": 64,
+          "alternatives": 118585,
+          "cells": 66,
+          "down": 1596,
+          "intervals": 68,
+          "new": 109574,
+          "old_shifted": 401,
+          "old_untouched": 8610,
+          "pieces": 233,
+          "up": 116989
+        }
+      },
+      "dev-risk-coupled-02": {
+        "best": {
+          "gap": [
+            "0.000605082446986756937",
+            "0.000605082446986756938"
+          ],
+          "graph": "dev-risk-coupled-02",
+          "group": "new",
+          "native": false,
+          "new": 60076,
+          "old": 23647,
+          "side": "up",
+          "unchanged_winner": 18,
+          "users": 4,
+          "visible": 18,
+          "winner": 160,
+          "x": 158,
+          "y": 36
+        },
+        "counts": {
+          "affected_classes": 31,
+          "alternatives": 236225,
+          "cells": 31,
+          "down": 212816,
+          "intervals": 31,
+          "new": 236225,
+          "pieces": 254,
+          "up": 23409
+        }
+      },
+      "dev-window-pins-01": {
+        "best": {
+          "gap": [
+            "0.000277455698754475270",
+            "0.000277455698754475271"
+          ],
+          "graph": "dev-window-pins-01",
+          "group": "old_untouched",
+          "native": false,
+          "new": 93136,
+          "old": 44537,
+          "side": "up",
+          "unchanged_winner": 325,
+          "users": 32,
+          "visible": 84,
+          "winner": 325,
+          "x": 338,
+          "y": 256
+        },
+        "counts": {
+          "affected_classes": 5,
+          "alternatives": 824,
+          "cells": 5,
+          "down": 53,
+          "intervals": 5,
+          "new": 46,
+          "old_shifted": 53,
+          "old_untouched": 725,
+          "pieces": 5,
+          "up": 771
+        }
+      },
+      "dev-window-pins-02": {
+        "best": {
+          "gap": [
+            "0.000039738303136920191",
+            "0.000039738303136920192"
+          ],
+          "graph": "dev-window-pins-02",
+          "group": "new",
+          "native": false,
+          "new": 33527,
+          "old": 79779,
+          "side": "down",
+          "unchanged_winner": 113,
+          "users": 117,
+          "visible": 113,
+          "winner": 140,
+          "x": 19,
+          "y": 60
+        },
+        "counts": {
+          "affected_classes": 2,
+          "alternatives": 122,
+          "cells": 2,
+          "down": 122,
+          "intervals": 2,
+          "new": 122,
+          "pieces": 2
+        }
+      },
+      "feefront500-witness-plus-one": {
+        "best": {
+          "gap": [
+            "0.000104935914093235432",
+            "0.000104935914093235433"
+          ],
+          "graph": "feefront500-witness-plus-one",
+          "group": "old_shifted",
+          "native": false,
+          "new": 13374,
+          "old": 89365,
+          "side": "down",
+          "unchanged_winner": 16,
+          "users": 35,
+          "visible": 34,
+          "winner": 16,
+          "x": 150,
+          "y": 293
+        },
+        "counts": {
+          "affected_classes": 1,
+          "alternatives": 242,
+          "cells": 1,
+          "down": 242,
+          "intervals": 1,
+          "old_shifted": 242,
+          "pieces": 1
+        }
+      },
+      "pages-1491": {
+        "best": {
+          "gap": [
+            "0.000000986438281096067",
+            "0.000000986438281096068"
+          ],
+          "graph": "pages-1491",
+          "group": "old_shifted",
+          "native": true,
+          "new": 82333,
+          "old": 97795,
+          "side": "down",
+          "unchanged_winner": 12,
+          "users": 17,
+          "visible": 14,
+          "winner": 12,
+          "x": 245,
+          "y": 272
+        },
+        "counts": {
+          "affected_classes": 1,
+          "alternatives": 4,
+          "cells": 2,
+          "down": 4,
+          "intervals": 1,
+          "old_shifted": 4,
+          "pieces": 1
+        }
+      }
+    },
+    "total": {
+      "affected_classes": 172,
+      "all_slots": 24424198,
+      "alternatives": 378699,
+      "cells": 175,
+      "classes": 240243,
+      "down": 232080,
+      "intervals": 176,
+      "native_alternatives": 22701,
+      "native_graphs": 10,
+      "new": 367435,
+      "old_shifted": 1814,
+      "old_untouched": 9450,
+      "pieces": 906,
+      "positive_graphs": 15,
+      "up": 146619,
+      "used_cells": 428119
+    }
+  },
+  "full": {
+    "best": {
+      "all": {
+        "gap": [
+          "0.000236093068430336792",
+          "0.000236093068430336793"
+        ],
+        "graph": "dev-risk-coupled-02",
+        "group": "new",
+        "native": false,
+        "new": 60099,
+        "old": 91264,
+        "side": "down",
+        "unchanged_winner": 18,
+        "users": 111,
+        "visible": 31,
+        "winner": 135,
+        "x": 108,
+        "y": 390
+      },
+      "down": {
+        "gap": [
+          "0.000236093068430336792",
+          "0.000236093068430336793"
+        ],
+        "graph": "dev-risk-coupled-02",
+        "group": "new",
+        "native": false,
+        "new": 60099,
+        "old": 91264,
+        "side": "down",
+        "unchanged_winner": 18,
+        "users": 111,
+        "visible": 31,
+        "winner": 135,
+        "x": 108,
+        "y": 390
+      },
+      "native": null,
+      "new": {
+        "gap": [
+          "0.000236093068430336792",
+          "0.000236093068430336793"
+        ],
+        "graph": "dev-risk-coupled-02",
+        "group": "new",
+        "native": false,
+        "new": 60099,
+        "old": 91264,
+        "side": "down",
+        "unchanged_winner": 18,
+        "users": 111,
+        "visible": 31,
+        "winner": 135,
+        "x": 108,
+        "y": 390
+      },
+      "old_shifted": {
+        "gap": [
+          "0.000093622616273024574",
+          "0.000093622616273024575"
+        ],
+        "graph": "feefront500-witness-plus-one",
+        "group": "old_shifted",
+        "native": false,
+        "new": 13348,
+        "old": 89365,
+        "side": "down",
+        "unchanged_winner": 16,
+        "users": 35,
+        "visible": 34,
+        "winner": 16,
+        "x": 150,
+        "y": 293
+      },
+      "old_untouched": null,
+      "up": {
+        "gap": [
+          "0.000194155643550197232",
+          "0.000194155643550197233"
+        ],
+        "graph": "dev-risk-coupled-02",
+        "group": "new",
+        "native": false,
+        "new": 98360,
+        "old": 69086,
+        "side": "up",
+        "unchanged_winner": 18,
+        "users": 29,
+        "visible": 31,
+        "winner": 135,
+        "x": 79,
+        "y": 366
+      }
+    },
+    "by_graph": {
+      "dev-risk-coupled-01": {
+        "best": {
+          "gap": [
+            "0.000004924465627251350",
+            "0.000004924465627251351"
+          ],
+          "graph": "dev-risk-coupled-01",
+          "group": "new",
+          "native": false,
+          "new": 70030,
+          "old": 55597,
+          "side": "up",
+          "unchanged_winner": 292,
+          "users": 49,
+          "visible": 262,
+          "winner": 197,
+          "x": 158,
+          "y": 402
+        },
+        "counts": {
+          "affected_classes": 4,
+          "alternatives": 8072,
+          "cells": 4,
+          "intervals": 4,
+          "new": 8072,
+          "pieces": 48,
+          "up": 8072
+        }
+      },
+      "dev-risk-coupled-02": {
+        "best": {
+          "gap": [
+            "0.000236093068430336792",
+            "0.000236093068430336793"
+          ],
+          "graph": "dev-risk-coupled-02",
+          "group": "new",
+          "native": false,
+          "new": 60099,
+          "old": 91264,
+          "side": "down",
+          "unchanged_winner": 18,
+          "users": 111,
+          "visible": 31,
+          "winner": 135,
+          "x": 108,
+          "y": 390
+        },
+        "counts": {
+          "affected_classes": 11,
+          "alternatives": 18836,
+          "cells": 11,
+          "down": 12886,
+          "intervals": 11,
+          "new": 18836,
+          "pieces": 94,
+          "up": 5950
+        }
+      },
+      "feefront500-witness-plus-one": {
+        "best": {
+          "gap": [
+            "0.000093622616273024574",
+            "0.000093622616273024575"
+          ],
+          "graph": "feefront500-witness-plus-one",
+          "group": "old_shifted",
+          "native": false,
+          "new": 13348,
+          "old": 89365,
+          "side": "down",
+          "unchanged_winner": 16,
+          "users": 35,
+          "visible": 34,
+          "winner": 16,
+          "x": 150,
+          "y": 293
+        },
+        "counts": {
+          "affected_classes": 1,
+          "alternatives": 216,
+          "cells": 1,
+          "down": 216,
+          "intervals": 1,
+          "old_shifted": 216,
+          "pieces": 1
+        }
+      }
+    },
+    "total": {
+      "affected_classes": 16,
+      "all_slots": 24424198,
+      "alternatives": 27124,
+      "cells": 16,
+      "classes": 240243,
+      "down": 13102,
+      "intervals": 16,
+      "new": 26908,
+      "old_shifted": 216,
+      "pieces": 143,
+      "positive_graphs": 3,
+      "up": 14022,
+      "used_cells": 428119
+    }
+  }
+}

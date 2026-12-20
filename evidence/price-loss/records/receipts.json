@@ -1,0 +1,133 @@
+{
+  "market_csv": "e8112a0bbc6523445c693bb8f111e1116c07022deebf690790f0c44561076bee",
+  "market_rows": {
+    "1": {
+      "file_sha": "a0e70107f9dae5581075337e2263df1636acc29c81d23eab018a1bd5db188e8c",
+      "path": "market13/fullwaiver/bench2-sparse.1.v11.out",
+      "reading": {
+        "cost": "4134144785406",
+        "gain": "25175.298000",
+        "mode": "v11",
+        "name": "bench2-sparse",
+        "points": "31.7955722467",
+        "risk": "60.039000",
+        "round": "1",
+        "time": "4.21974",
+        "valid": "1"
+      }
+    },
+    "2": {
+      "file_sha": "e6d530bb5d4e4bbdf67e37c938de4b61bd409dca74b5c2d96a45949cb1d51af4",
+      "path": "market13/fullwaiver/bench2-sparse.1.quick.out",
+      "reading": {
+        "cost": "4124686722457",
+        "gain": "25086.939000",
+        "mode": "quick",
+        "name": "bench2-sparse",
+        "points": "31.8130302739",
+        "risk": "59.677000",
+        "round": "1",
+        "time": "4.21577",
+        "valid": "1"
+      }
+    },
+    "3": {
+      "file_sha": "942278779cda9cd804c8bd04d96574dac7b75225a77242917b41c0d7979056ff",
+      "path": "market13/fullwaiver/bench2-sparse.0.quick.out",
+      "reading": {
+        "cost": "4137435245392",
+        "gain": "25396.215000",
+        "mode": "quick",
+        "name": "bench2-sparse",
+        "points": "31.7707465345",
+        "risk": "62.663000",
+        "round": "0",
+        "time": "4.21640",
+        "valid": "1"
+      }
+    },
+    "8": {
+      "file_sha": "da2de9b57589348915e9fbe040b1dbc483bb80c3099815baaa829df1f0743138",
+      "path": "market13/fullwaiver/bench2-sparse.1.waiver.out",
+      "reading": {
+        "cost": "4142979804696",
+        "gain": "25496.592000",
+        "mode": "waiver",
+        "name": "bench2-sparse",
+        "points": "31.8008731379",
+        "risk": "62.797000",
+        "round": "1",
+        "time": "4.21844",
+        "valid": "1"
+      }
+    },
+    "13": {
+      "file_sha": "1e3f4b66f48a510b5dda34753e5df808af206625e2de6a8480b665c8d034e4db",
+      "path": "market13/fullwaiver/bench2-sparse.0.v11.out",
+      "reading": {
+        "cost": "4092190007750",
+        "gain": "25317.547000",
+        "mode": "v11",
+        "name": "bench2-sparse",
+        "points": "31.8095170289",
+        "risk": "65.641000",
+        "round": "0",
+        "time": "4.21663",
+        "valid": "1"
+      }
+    },
+    "14": {
+      "file_sha": "97cae4cf15a81c484f7a6b15c1304323ff87f06243d7be85844950b07741ebac",
+      "path": "market13/fullwaiver/bench2-sparse.0.waiver.out",
+      "reading": {
+        "cost": "4104944832294",
+        "gain": "24762.462000",
+        "mode": "waiver",
+        "name": "bench2-sparse",
+        "points": "31.7734159468",
+        "risk": "58.470000",
+        "round": "0",
+        "time": "4.21857",
+        "valid": "1"
+      }
+    }
+  },
+  "reads": [
+    {
+      "arm": "active",
+      "case": "dev-risk-coupled-01",
+      "cpu_ms": 4523.463,
+      "line": 22,
+      "log_sha": "3f9a0909870341823d1dca4be937ba592dc23eb924980272cf857a8a62ac4eef",
+      "output_sha256": "797f3416f36cddcc2f2bc679751415e2ce8fd5e2288ecae9604ea94690578678",
+      "panel": "warmtriad-main-r1",
+      "plan_sha": "275f5cb65109e04eea4c8f34fd9cb4cf54590462c75cb1cabb377eaf4923e635",
+      "source_sha256": "a7a297a99f2af6b4ef1e08691aade45ed1055781756aab38c504f5d7da30f2dd",
+      "time_started_utc": "2026-12-19T08:30:59.846198+00:00"
+    },
+    {
+      "arm": "native1",
+      "case": "dev-risk-coupled-01",
+      "cpu_ms": 4522.691,
+      "line": 5,
+      "log_sha": "b8e344a1211b41e8dc56d7243e9dd94d90313569812e8124414457c7060767be",
+      "output_sha256": "28951f1ebf0c77b22585a05d4911697c55c624db0de69fe6f338dff8e4d71d7b",
+      "panel": "quoin-main-r0",
+      "plan_sha": "17c95d14cc884ec19ab12d18c65ea7204e8622bb19c118734b2c002c4717709c",
+      "source_sha256": "1f530676f841925e1b7d2f4e32ca1070b8981ae4b12101cf8dc2fe3106e30de3",
+      "time_started_utc": "2026-12-19T11:16:01.951898+00:00"
+    },
+    {
+      "arm": "active",
+      "case": "dev-risk-coupled-01",
+      "cpu_ms": 4521.928,
+      "line": 26,
+      "log_sha": "cc34745a3a48a0ded3ec7e269dd628ae23ed2e6c816036c9e6bfe1e6f3869bb3",
+      "output_sha256": "db449f6eea5c2ef10f2a48e88f5bfb9f377a98d3de91b0756e0b5e98910b5d53",
+      "panel": "debt-main-r0",
+      "plan_sha": "74658bf6e9c051f55e084b7288bf1442691106aefd353cbe7906cf652c70f379",
+      "source_sha256": "780b2488b0e5e17b8d6cc1b8fec16ece4ef7894acd835a216253cafad0d0ab90",
+      "time_started_utc": "2026-12-19T08:10:27.467471+00:00"
+    }
+  ]
+}

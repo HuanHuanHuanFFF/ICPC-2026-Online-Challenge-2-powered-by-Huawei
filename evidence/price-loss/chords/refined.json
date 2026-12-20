@@ -1,0 +1,146 @@
+{
+  "token": {
+    "input_sha": "7cbe4e1624940ef2ea9636faac3317558a37e92a659fe5a1d10ab7c7f52949c1",
+    "n": 500,
+    "r": 8,
+    "b": 242,
+    "quality_milli": 7828362,
+    "geometry": 337959576966375,
+    "classes": 1937,
+    "min_positive_slack": 100000000,
+    "witness": {
+      "xy": [
+        0,
+        86
+      ],
+      "judge": {
+        "valid": true,
+        "score": 21.774533632271023,
+        "cost": 514452892712,
+        "budget": 1497085342712,
+        "quality_milli": 24975662,
+        "risk_milli": 171473
+      },
+      "score_bounds": [
+        "21.774533632271019991444626",
+        "21.774533632271019991444627"
+      ]
+    },
+    "endpoint_results": [
+      {
+        "xy": [
+          0,
+          0
+        ],
+        "judge": {
+          "valid": true,
+          "score": 13.560623279362511,
+          "cost": 6942712,
+          "budget": 1497085342712,
+          "quality_milli": 7828362,
+          "risk_milli": 0
+        },
+        "score_bounds": [
+          "13.560623279362512154246194",
+          "13.560623279362512154246195"
+        ]
+      },
+      {
+        "xy": [
+          8,
+          242
+        ],
+        "judge": {
+          "valid": true,
+          "score": 13.56062246541897,
+          "cost": 1497085342712,
+          "budget": 1497085342712,
+          "quality_milli": 57728362,
+          "risk_milli": 499000
+        },
+        "score_bounds": [
+          "13.560622465418969444225471",
+          "13.560622465418969444225472"
+        ]
+      }
+    ],
+    "margin_other_classes_at_least": "0.022368919291562820030733",
+    "absolute_gap_bounds": [
+      "8.213910352908507837198431",
+      "8.213910352908507837198433"
+    ],
+    "winning_words": 1
+  },
+  "tight": {
+    "input_sha": "cdf1c6eefe51b558cb5917bfa44f3fd1d9eaa8156ab8c7a5d07703453aeb3626",
+    "n": 500,
+    "r": 8,
+    "b": 242,
+    "quality_milli": 7828362,
+    "geometry": 337959576966375,
+    "classes": 1937,
+    "min_positive_slack": 179230,
+    "witness": {
+      "xy": [
+        0,
+        86
+      ],
+      "judge": {
+        "valid": true,
+        "score": 21.77453422126903,
+        "cost": 514432771838,
+        "budget": 1497079289853,
+        "quality_milli": 24975062,
+        "risk_milli": 171467
+      },
+      "score_bounds": [
+        "21.774534221269030785120901",
+        "21.774534221269030785120902"
+      ]
+    },
+    "endpoint_results": [
+      {
+        "xy": [
+          0,
+          0
+        ],
+        "judge": {
+          "valid": true,
+          "score": 13.560623279298472,
+          "cost": 6942691,
+          "budget": 1497079289853,
+          "quality_milli": 7828362,
+          "risk_milli": 0
+        },
+        "score_bounds": [
+          "13.560623279298471289770200",
+          "13.560623279298471289770201"
+        ]
+      },
+      {
+        "xy": [
+          8,
+          242
+        ],
+        "judge": {
+          "valid": true,
+          "score": 13.560623279303108,
+          "cost": 1497079200001,
+          "budget": 1497079289853,
+          "quality_milli": 57728362,
+          "risk_milli": 499000
+        },
+        "score_bounds": [
+          "13.560623279303106768057263",
+          "13.560623279303106768057264"
+        ]
+      }
+    ],
+    "margin_other_classes_at_least": "0.023227471308678031862501",
+    "absolute_gap_bounds": [
+      "8.213910941965924017063637",
+      "8.213910941965924017063639"
+    ],
+    "winning_words": 1
+  }
+}
