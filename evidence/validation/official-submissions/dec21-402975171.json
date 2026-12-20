@@ -1,0 +1,192 @@
+{
+  "submission_id": 402975171,
+  "name": "CaravanArenaRelease",
+  "git_blob": "f6d1ab3248df72342574be68fe3f6b221df61a29",
+  "sha256": "d018055ddc891a891e7ef9b146487683e25f6f1d42d01aa2fd3ad28865db869f",
+  "contest": 2291,
+  "problem": "A",
+  "verdict": "PARTIAL",
+  "passed_tests": 25,
+  "total_score": 911.032,
+  "max_ms": 4453,
+  "peak_kb": 57844,
+  "observed_at": "2026-12-21 02:06 Asia/Shanghai",
+  "source": "Own Codeforces My Submissions, Judgement protocol",
+  "test_results": [
+    {
+      "test": 1,
+      "verdict": "OK",
+      "score": 48.0778076256,
+      "time_ms": 4109,
+      "memory_display_mb": 53
+    },
+    {
+      "test": 2,
+      "verdict": "OK",
+      "score": 43.9157459504,
+      "time_ms": 4187,
+      "memory_display_mb": 54
+    },
+    {
+      "test": 3,
+      "verdict": "OK",
+      "score": 35.169462765,
+      "time_ms": 3812,
+      "memory_display_mb": 55
+    },
+    {
+      "test": 4,
+      "verdict": "OK",
+      "score": 33.0313890493,
+      "time_ms": 4234,
+      "memory_display_mb": 53
+    },
+    {
+      "test": 5,
+      "verdict": "OK",
+      "score": 30.0553711011,
+      "time_ms": 4093,
+      "memory_display_mb": 55
+    },
+    {
+      "test": 6,
+      "verdict": "OK",
+      "score": 38.4965425182,
+      "time_ms": 4406,
+      "memory_display_mb": 55
+    },
+    {
+      "test": 7,
+      "verdict": "OK",
+      "score": 32.1149524413,
+      "time_ms": 4453,
+      "memory_display_mb": 53
+    },
+    {
+      "test": 8,
+      "verdict": "OK",
+      "score": 39.875877538,
+      "time_ms": 4281,
+      "memory_display_mb": 53
+    },
+    {
+      "test": 9,
+      "verdict": "OK",
+      "score": 29.4090024641,
+      "time_ms": 4296,
+      "memory_display_mb": 54
+    },
+    {
+      "test": 10,
+      "verdict": "OK",
+      "score": 36.9957341803,
+      "time_ms": 4187,
+      "memory_display_mb": 55
+    },
+    {
+      "test": 11,
+      "verdict": "OK",
+      "score": 47.0126463152,
+      "time_ms": 4328,
+      "memory_display_mb": 53
+    },
+    {
+      "test": 12,
+      "verdict": "OK",
+      "score": 27.5862116987,
+      "time_ms": 3031,
+      "memory_display_mb": 55
+    },
+    {
+      "test": 13,
+      "verdict": "OK",
+      "score": 25.4593493816,
+      "time_ms": 4125,
+      "memory_display_mb": 55
+    },
+    {
+      "test": 14,
+      "verdict": "OK",
+      "score": 46.943128433,
+      "time_ms": 3906,
+      "memory_display_mb": 54
+    },
+    {
+      "test": 15,
+      "verdict": "OK",
+      "score": 44.6268986989,
+      "time_ms": 4015,
+      "memory_display_mb": 55
+    },
+    {
+      "test": 16,
+      "verdict": "OK",
+      "score": 36.1315052369,
+      "time_ms": 4421,
+      "memory_display_mb": 53
+    },
+    {
+      "test": 17,
+      "verdict": "OK",
+      "score": 33.4547324713,
+      "time_ms": 3671,
+      "memory_display_mb": 55
+    },
+    {
+      "test": 18,
+      "verdict": "OK",
+      "score": 30.1819618844,
+      "time_ms": 4421,
+      "memory_display_mb": 56
+    },
+    {
+      "test": 19,
+      "verdict": "OK",
+      "score": 40.398950018,
+      "time_ms": 4406,
+      "memory_display_mb": 54
+    },
+    {
+      "test": 20,
+      "verdict": "OK",
+      "score": 29.2808911263,
+      "time_ms": 3875,
+      "memory_display_mb": 53
+    },
+    {
+      "test": 21,
+      "verdict": "OK",
+      "score": 41.2455801815,
+      "time_ms": 3906,
+      "memory_display_mb": 54
+    },
+    {
+      "test": 22,
+      "verdict": "OK",
+      "score": 29.890615643,
+      "time_ms": 4171,
+      "memory_display_mb": 55
+    },
+    {
+      "test": 23,
+      "verdict": "OK",
+      "score": 36.0205993526,
+      "time_ms": 2000,
+      "memory_display_mb": 55
+    },
+    {
+      "test": 24,
+      "verdict": "OK",
+      "score": 47.8205830909,
+      "time_ms": 4296,
+      "memory_display_mb": 53
+    },
+    {
+      "test": 25,
+      "verdict": "OK",
+      "score": 27.8341943167,
+      "time_ms": 4250,
+      "memory_display_mb": 55
+    }
+  ]
+}
