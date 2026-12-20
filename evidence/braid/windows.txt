@@ -1,0 +1,14 @@
+n=1 {'cases': 1, 'every': 1, 'none': 0, 'extensions': 1} detour_extra {}
+n=2 {'cases': 5, 'every': 5, 'none': 0, 'extensions': 3} detour_extra {}
+n=3 {'cases': 72, 'every': 69, 'none': 1, 'extensions': 17} detour_extra {}
+n=4 {'cases': 2309, 'every': 2014, 'none': 72, 'extensions': 151} detour_extra {2: 3}
+n=5 {'cases': 140400, 'every': 106655, 'none': 6265, 'extensions': 1899} detour_extra {2: 485, 4: 17, 6: 2}
+n=6 {'cases': 14495641, 'every': 9268131, 'none': 759463, 'extensions': 31711} detour_extra {2: 78255, 4: 3983, 6: 717, 8: 68, 10: 14, 12: 2}
+n=1 both one-sided constructions passed
+n=2 both one-sided constructions passed
+n=3 both one-sided constructions passed
+n=4 both one-sided constructions passed
+n=5 both one-sided constructions passed
+n=6 both one-sided constructions passed
+n=7 both one-sided constructions passed
+n=8 both one-sided constructions passed

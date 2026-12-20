@@ -1,0 +1,149 @@
+{
+  "record": {
+    "total": 145,
+    "one": 65,
+    "dip": 50,
+    "only_ends": 28,
+    "d_equals_r": 50,
+    "d1_obstructions": 0,
+    "lattice": 49,
+    "tasks_exact": 50,
+    "radius": {
+      "2": 32,
+      "3": 13,
+      "4": 3,
+      "5": 2
+    },
+    "max_gap": 0,
+    "max_task_gap": 0
+  },
+  "4": {
+    "total": 144,
+    "one": 27,
+    "dip": 73,
+    "only_ends": 9,
+    "d_equals_r": 72,
+    "d1_obstructions": 1,
+    "lattice": 51,
+    "tasks_exact": 73,
+    "radius": {
+      "2": 41,
+      "3": 19,
+      "4": 10,
+      "5": 2,
+      "6": 1
+    },
+    "max_gap": 1,
+    "max_task_gap": 0
+  },
+  "6": {
+    "total": 144,
+    "one": 22,
+    "dip": 89,
+    "only_ends": 22,
+    "d_equals_r": 87,
+    "d1_obstructions": 2,
+    "lattice": 65,
+    "tasks_exact": 88,
+    "radius": {
+      "2": 59,
+      "3": 19,
+      "4": 6,
+      "5": 2,
+      "6": 1,
+      "7": 1,
+      "8": 1
+    },
+    "max_gap": 1,
+    "max_task_gap": 4
+  },
+  "H": {
+    "total": 147,
+    "one": 36,
+    "dip": 88,
+    "only_ends": 27,
+    "d_equals_r": 87,
+    "d1_obstructions": 1,
+    "lattice": 62,
+    "tasks_exact": 88,
+    "radius": {
+      "2": 56,
+      "3": 22,
+      "4": 6,
+      "5": 2,
+      "6": 1,
+      "7": 1
+    },
+    "max_gap": 1,
+    "max_task_gap": 0
+  },
+  "P": {
+    "total": 147,
+    "one": 89,
+    "dip": 47,
+    "only_ends": 41,
+    "d_equals_r": 47,
+    "d1_obstructions": 0,
+    "lattice": 47,
+    "tasks_exact": 47,
+    "radius": {
+      "2": 38,
+      "3": 9
+    },
+    "max_gap": 0,
+    "max_task_gap": 0
+  },
+  "S": {
+    "total": 120,
+    "one": 41,
+    "dip": 20,
+    "only_ends": 7,
+    "d_equals_r": 19,
+    "d1_obstructions": 0,
+    "lattice": 16,
+    "tasks_exact": 19,
+    "radius": {
+      "2": 14,
+      "3": 5,
+      "4": 1
+    },
+    "max_gap": 1,
+    "max_task_gap": 3
+  },
+  "Z": {
+    "total": 96,
+    "one": 36,
+    "dip": 7,
+    "only_ends": 0,
+    "d_equals_r": 5,
+    "d1_obstructions": 2,
+    "lattice": 3,
+    "tasks_exact": 7,
+    "radius": {
+      "2": 7
+    },
+    "max_gap": 1,
+    "max_task_gap": 0
+  },
+  "total": {
+    "total": 943,
+    "one": 316,
+    "dip": 374,
+    "only_ends": 134,
+    "d_equals_r": 367,
+    "d1_obstructions": 6,
+    "lattice": 293,
+    "tasks_exact": 372,
+    "radius": {
+      "2": 247,
+      "3": 87,
+      "4": 26,
+      "5": 8,
+      "6": 3,
+      "7": 2,
+      "8": 1
+    },
+    "max_gap": 1,
+    "max_task_gap": 4
+  }
+}

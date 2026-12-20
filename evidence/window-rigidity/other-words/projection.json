@@ -1,0 +1,7014 @@
+{
+  "checked": 1148,
+  "also_recorded": 1,
+  "distinct": 1131,
+  "rows": [
+    {
+      "id": 0,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 57,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            113,
+            98
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            261,
+            357
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 2,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 93,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            140,
+            72
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            150,
+            26
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 3,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 244,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            151,
+            168
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            177,
+            291
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 4,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 27,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            26,
+            208
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            238,
+            137
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 5,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 322,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            129,
+            314
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            169,
+            267
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 8,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 1127,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            133,
+            60
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            4,
+            5
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 10,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 6,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            60,
+            133
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            5,
+            70
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 18,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 62,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            65,
+            150
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            437,
+            25
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 3
+      }
+    },
+    {
+      "id": 28,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 6,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            425,
+            169
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            171,
+            437
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 29,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 123,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            150,
+            65
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            437,
+            171
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 31,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        1,
+        0
+      ],
+      "slot_total": 555,
+      "slot_refuted": 5,
+      "task_pairs": [
+        {
+          "fixed": [
+            419,
+            174
+          ],
+          "refuted": [
+            107,
+            241,
+            "256410dd51a1b0a5f367b13473c4b11aff65dc54a4e0bcac057588565d9f6b8c"
+          ]
+        },
+        {
+          "fixed": [
+            180,
+            365
+          ],
+          "refuted": [
+            180,
+            245,
+            "434d3a24e2de4ee37ae37f0c9bf8c5c3807b785e4107677b1374c3ae7619ecd5"
+          ]
+        }
+      ],
+      "levels": {
+        "strict": 6
+      }
+    },
+    {
+      "id": 32,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 39,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            101,
+            307
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            107,
+            28
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 7
+      }
+    },
+    {
+      "id": 33,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 9,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            383,
+            87
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            353,
+            376
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 39,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        5,
+        0
+      ],
+      "slot_total": 96,
+      "slot_refuted": 15,
+      "task_pairs": [
+        {
+          "fixed": [
+            111,
+            358
+          ],
+          "refuted": [
+            272,
+            67,
+            "caf46dfa05ba69b4022c2b5ef1c0bc6de9da384f2ed31e0345053f7a524bb19c"
+          ]
+        },
+        {
+          "fixed": [
+            107,
+            241
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 4
+      }
+    },
+    {
+      "id": 46,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        1,
+        0
+      ],
+      "slot_total": 630,
+      "slot_refuted": 6,
+      "task_pairs": [
+        {
+          "fixed": [
+            262,
+            296
+          ],
+          "refuted": [
+            86,
+            314,
+            "dd6209e40cfbbbbbec534c29ee34287d18fa05964017b360fc3c07ffb2545bed"
+          ]
+        },
+        {
+          "fixed": [
+            141,
+            175
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 1
+      }
+    },
+    {
+      "id": 75,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 336,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            256,
+            298
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            81,
+            177
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 78,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 4980,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            398,
+            373
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            35,
+            230
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 82,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 8800,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            254,
+            319
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            363,
+            357
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 83,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": true,
+      "slot_hits": [
+        0,
+        11
+      ],
+      "slot_total": 294,
+      "slot_refuted": 231,
+      "task_pairs": [
+        {
+          "fixed": [
+            322,
+            360
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            83,
+            148
+          ],
+          "refuted": [
+            382,
+            148,
+            "47ab4f4ab42374585d682566efc0916e6198cc2135858fdf10d0de37ca121edb"
+          ]
+        }
+      ],
+      "levels": {
+        "strict": 1
+      }
+    },
+    {
+      "id": 84,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 520,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            169,
+            415
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            82,
+            243
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 89,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 1664,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            266,
+            27
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            196,
+            51
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 91,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 128,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            448,
+            467
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            247,
+            246
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 92,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 436,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            467,
+            448
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            330,
+            246
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 93,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 90,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            233,
+            386
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            115,
+            380
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 94,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 486,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            115,
+            14
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            466,
+            331
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 96,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": false,
+      "slot_hits": [
+        3,
+        0
+      ],
+      "slot_total": 132,
+      "slot_refuted": 9,
+      "task_pairs": [
+        {
+          "fixed": [
+            116,
+            97
+          ],
+          "refuted": [
+            116,
+            97,
+            "2b68a5802f51cc7d7ba98c0c37ffca18509ea3614398a439aaf7b5d9c632c6a6"
+          ]
+        },
+        {
+          "fixed": [
+            166,
+            443
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 1
+      }
+    },
+    {
+      "id": 97,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 442,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            215,
+            67
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            126,
+            419
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 98,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 652,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            33,
+            126
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            465,
+            12
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 100,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 34,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            276,
+            400
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            158,
+            471
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 105,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 5510,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            280,
+            69
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            155,
+            240
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 113,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 1705,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            280,
+            69
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            315,
+            64
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 115,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 1135,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            280,
+            69
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            159,
+            51
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 117,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 990,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            451,
+            58
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            261,
+            444
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 118,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 279,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            215,
+            56
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            233,
+            116
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 120,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 1818,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            32,
+            113
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            146,
+            405
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 1
+      }
+    },
+    {
+      "id": 121,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 1548,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            113,
+            32
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            405,
+            146
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 124,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": false,
+      "slot_hits": [
+        2,
+        0
+      ],
+      "slot_total": 1610,
+      "slot_refuted": 70,
+      "task_pairs": [
+        {
+          "fixed": [
+            476,
+            302
+          ],
+          "refuted": [
+            476,
+            302,
+            "991ee96b769cebabb9e6941f765aead6744c4662767271011a42d1598ce6ea15"
+          ]
+        },
+        {
+          "fixed": [
+            255,
+            460
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 3
+      }
+    },
+    {
+      "id": 126,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 952,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            210,
+            22
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            263,
+            447
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 2
+      }
+    },
+    {
+      "id": 128,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 3800,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            150,
+            86
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            83,
+            164
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 129,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 104,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            238,
+            94
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            452,
+            2
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 130,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 7326,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            111,
+            78
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            257,
+            292
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 131,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 1551,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            100,
+            304
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            1,
+            339
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 133,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 1100,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            152,
+            357
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            452,
+            287
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 134,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 2880,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            408,
+            216
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            221,
+            380
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 135,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 3192,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            410,
+            408
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            143,
+            435
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 136,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 11811,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            407,
+            282
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            298,
+            374
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 140,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 102,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            63,
+            301
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            456,
+            300
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 142,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 160,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            259,
+            247
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            79,
+            86
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 143,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 576,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            130,
+            205
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            479,
+            484
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 144,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 611,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            239,
+            416
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            246,
+            141
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 145,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": true,
+      "slot_hits": [
+        39,
+        0
+      ],
+      "slot_total": 471,
+      "slot_refuted": 117,
+      "task_pairs": [
+        {
+          "fixed": [
+            401,
+            367
+          ],
+          "refuted": [
+            401,
+            367,
+            "e47208bc650ba63b3284b35f3cb4bcbdb3f841511e766fc115d773815ad8d014"
+          ]
+        },
+        {
+          "fixed": [
+            101,
+            102
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 14
+      }
+    },
+    {
+      "id": 147,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 8,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            225,
+            41
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            447,
+            109
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 4
+      }
+    },
+    {
+      "id": 148,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 336,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            342,
+            113
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            42,
+            56
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 3
+      }
+    },
+    {
+      "id": 150,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 312,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            342,
+            113
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            42,
+            56
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 151,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": false,
+      "slot_hits": [
+        4,
+        0
+      ],
+      "slot_total": 2960,
+      "slot_refuted": 64,
+      "task_pairs": [
+        {
+          "fixed": [
+            225,
+            41
+          ],
+          "refuted": [
+            225,
+            41,
+            "d654ca40b8501600cd775df34bd8f460083ff7fd4469fc36f781e006c27050fc"
+          ]
+        },
+        {
+          "fixed": [
+            116,
+            37
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 3
+      }
+    },
+    {
+      "id": 153,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 847,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            64,
+            391
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            285,
+            340
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 154,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": true,
+      "slot_hits": [
+        0,
+        2
+      ],
+      "slot_total": 80,
+      "slot_refuted": 40,
+      "task_pairs": [
+        {
+          "fixed": [
+            14,
+            53
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            334,
+            150
+          ],
+          "refuted": [
+            334,
+            81,
+            "d57d4786af0d66e68c536b53b154517fabd3913c069594c1a84c7655dd9f371c"
+          ]
+        }
+      ],
+      "levels": {
+        "strict": 13
+      }
+    },
+    {
+      "id": 155,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": true,
+      "slot_hits": [
+        86,
+        0
+      ],
+      "slot_total": 390,
+      "slot_refuted": 258,
+      "task_pairs": [
+        {
+          "fixed": [
+            367,
+            401
+          ],
+          "refuted": [
+            367,
+            401,
+            "559c1843f02d6f9ecfec40bfac7ecc8b7077ea8afca1ce73d725e8d4f9973bd0"
+          ]
+        },
+        {
+          "fixed": [
+            102,
+            101
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 13
+      }
+    },
+    {
+      "id": 156,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": true,
+      "slot_hits": [
+        121,
+        0
+      ],
+      "slot_total": 408,
+      "slot_refuted": 242,
+      "task_pairs": [
+        {
+          "fixed": [
+            109,
+            73
+          ],
+          "refuted": [
+            109,
+            73,
+            "b95c982487fc4f69fcb3d0fd9e15114c32b16d28c9c000db5afbe9b0ab687771"
+          ]
+        },
+        {
+          "fixed": [
+            382,
+            293
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 6
+      }
+    },
+    {
+      "id": 290,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": false,
+      "slot_hits": [
+        1,
+        0
+      ],
+      "slot_total": 8,
+      "slot_refuted": 2,
+      "task_pairs": [
+        {
+          "fixed": [
+            225,
+            41
+          ],
+          "refuted": [
+            225,
+            41,
+            "8952cdf0d09b29c2249878283e82c97f537500805eee815252e69b5c43dcfca1"
+          ]
+        },
+        {
+          "fixed": [
+            447,
+            109
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 1
+      }
+    },
+    {
+      "id": 291,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": false,
+      "slot_hits": [
+        47,
+        0
+      ],
+      "slot_total": 268,
+      "slot_refuted": 188,
+      "task_pairs": [
+        {
+          "fixed": [
+            377,
+            380
+          ],
+          "refuted": [
+            377,
+            380,
+            "7eb9428b8ee8827f64b5ff92e4518dbfd46b2e483395ce195de23a23abc03c39"
+          ]
+        },
+        {
+          "fixed": [
+            150,
+            334
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 1
+      }
+    },
+    {
+      "id": 292,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": false,
+      "slot_hits": [
+        1,
+        0
+      ],
+      "slot_total": 8,
+      "slot_refuted": 2,
+      "task_pairs": [
+        {
+          "fixed": [
+            225,
+            41
+          ],
+          "refuted": [
+            225,
+            41,
+            "f3db13a8b34511fe4611a3a8233a424b7df86255923305bfa3b27cf94efd5a3d"
+          ]
+        },
+        {
+          "fixed": [
+            447,
+            109
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 24
+      }
+    },
+    {
+      "id": 293,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": true,
+      "slot_hits": [
+        116,
+        2
+      ],
+      "slot_total": 544,
+      "slot_refuted": 504,
+      "task_pairs": [
+        {
+          "fixed": [
+            248,
+            473
+          ],
+          "refuted": [
+            248,
+            473,
+            "a48599e969b030e98e71e8dacfac08f83b2f7d42692d7f557aeee8b93483277c"
+          ]
+        },
+        {
+          "fixed": [
+            334,
+            150
+          ],
+          "refuted": [
+            334,
+            81,
+            "cf2167eb4cc183206464c02c79823c65e6f6df42d8f8b0f6e480ebfbd877d114"
+          ]
+        }
+      ],
+      "levels": {
+        "strict": 2
+      }
+    },
+    {
+      "id": 294,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": false,
+      "slot_hits": [
+        13,
+        0
+      ],
+      "slot_total": 384,
+      "slot_refuted": 39,
+      "task_pairs": [
+        {
+          "fixed": [
+            401,
+            367
+          ],
+          "refuted": [
+            401,
+            367,
+            "3c50d3a044b8125057ff30ef3b425c4e4e95cbc808829df9dc952d925b0a40df"
+          ]
+        },
+        {
+          "fixed": [
+            101,
+            102
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 7
+      }
+    },
+    {
+      "id": 295,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": false,
+      "slot_hits": [
+        9,
+        0
+      ],
+      "slot_total": 235,
+      "slot_refuted": 45,
+      "task_pairs": [
+        {
+          "fixed": [
+            385,
+            339
+          ],
+          "refuted": [
+            385,
+            339,
+            "61b112dd114d54fb840ea164419c1d490cc456525d341eaa93395a5b236e49be"
+          ]
+        },
+        {
+          "fixed": [
+            246,
+            405
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 7
+      }
+    },
+    {
+      "id": 296,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": true,
+      "slot_hits": [
+        2,
+        0
+      ],
+      "slot_total": 270,
+      "slot_refuted": 6,
+      "task_pairs": [
+        {
+          "fixed": [
+            379,
+            54
+          ],
+          "refuted": [
+            350,
+            180,
+            "2392ed93b6e6b53b407729aa3262519885d41d06e46913b94c9c07025f7897b8"
+          ]
+        },
+        {
+          "fixed": [
+            156,
+            167
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 4
+      }
+    },
+    {
+      "id": 297,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": false,
+      "slot_hits": [
+        22,
+        0
+      ],
+      "slot_total": 128,
+      "slot_refuted": 88,
+      "task_pairs": [
+        {
+          "fixed": [
+            458,
+            462
+          ],
+          "refuted": [
+            458,
+            462,
+            "e608c47b359c290a458ff1bc2ad83b5edd111dde4b7cc938a27b6f819e6c5f3b"
+          ]
+        },
+        {
+          "fixed": [
+            30,
+            417
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 60
+      }
+    },
+    {
+      "id": 298,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": false,
+      "slot_hits": [
+        146,
+        0
+      ],
+      "slot_total": 664,
+      "slot_refuted": 584,
+      "task_pairs": [
+        {
+          "fixed": [
+            244,
+            251
+          ],
+          "refuted": [
+            244,
+            251,
+            "61152588fc0308e067794d841d65346f5f783d42f3682a19f9ea5082d74643d7"
+          ]
+        },
+        {
+          "fixed": [
+            334,
+            150
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 10
+      }
+    },
+    {
+      "id": 299,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": true,
+      "slot_hits": [
+        102,
+        2
+      ],
+      "slot_total": 488,
+      "slot_refuted": 448,
+      "task_pairs": [
+        {
+          "fixed": [
+            367,
+            401
+          ],
+          "refuted": [
+            367,
+            401,
+            "7819b07305feb1ba387c464a0134a4d14ce32bdcb8f9d2cd65a9f6736c41853f"
+          ]
+        },
+        {
+          "fixed": [
+            334,
+            150
+          ],
+          "refuted": [
+            334,
+            81,
+            "9808244730b3b8097d2eef915495a5649dcc142e92cec36ed933693df7554c0e"
+          ]
+        }
+      ],
+      "levels": {
+        "strict": 4
+      }
+    },
+    {
+      "id": 300,
+      "whole": false,
+      "contact": false,
+      "some_join": true,
+      "head": true,
+      "tail": true,
+      "slot_hits": [
+        170,
+        0
+      ],
+      "slot_total": 346,
+      "slot_refuted": 340,
+      "task_pairs": [
+        {
+          "fixed": [
+            225,
+            41
+          ],
+          "refuted": [
+            225,
+            41,
+            "a3b31272acceba5c9f2c784086592f619dcfbe896204b7fc130684c342b0b657"
+          ]
+        },
+        {
+          "fixed": [
+            447,
+            109
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 19
+      }
+    },
+    {
+      "id": 157,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": true,
+      "slot_hits": [
+        0,
+        12
+      ],
+      "slot_total": 32,
+      "slot_refuted": 24,
+      "task_pairs": [
+        {
+          "fixed": [
+            300,
+            343
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            449,
+            347
+          ],
+          "refuted": [
+            379,
+            347,
+            "8715519b781b96f9a3c2547d77369060fd7fa8f1298a653f18cb7a1c3d2dd99a"
+          ]
+        }
+      ],
+      "levels": {
+        "strict": 201
+      }
+    },
+    {
+      "id": 158,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": true,
+      "slot_hits": [
+        146,
+        0
+      ],
+      "slot_total": 657,
+      "slot_refuted": 438,
+      "task_pairs": [
+        {
+          "fixed": [
+            265,
+            458
+          ],
+          "refuted": [
+            265,
+            458,
+            "6f78639c09524bc93f718de98ef98b3214c6e342450c16dbdde1cb4056bd6c40"
+          ]
+        },
+        {
+          "fixed": [
+            108,
+            128
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 4
+      }
+    },
+    {
+      "id": 159,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": true,
+      "slot_hits": [
+        162,
+        0
+      ],
+      "slot_total": 328,
+      "slot_refuted": 324,
+      "task_pairs": [
+        {
+          "fixed": [
+            149,
+            297
+          ],
+          "refuted": [
+            149,
+            297,
+            "ba7274f0ea5591d28795ad324d4dd7b19f9d04beeedbcab63dd25793dd9b10d9"
+          ]
+        },
+        {
+          "fixed": [
+            394,
+            440
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 3
+      }
+    },
+    {
+      "id": 160,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 164,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            55,
+            118
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            456,
+            272
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 8
+      }
+    },
+    {
+      "id": 161,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": true,
+      "slot_hits": [
+        7,
+        0
+      ],
+      "slot_total": 1176,
+      "slot_refuted": 84,
+      "task_pairs": [
+        {
+          "fixed": [
+            385,
+            356
+          ],
+          "refuted": [
+            156,
+            190,
+            "f67e5e896395c2a06eb6173a104aaefa286c82f13cc498bab8340dfe71329dec"
+          ]
+        },
+        {
+          "fixed": [
+            440,
+            135
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 3
+      }
+    },
+    {
+      "id": 163,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 54,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            393,
+            208
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            165,
+            285
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 4
+      }
+    },
+    {
+      "id": 164,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": false,
+      "slot_hits": [
+        3,
+        0
+      ],
+      "slot_total": 140,
+      "slot_refuted": 42,
+      "task_pairs": [
+        {
+          "fixed": [
+            61,
+            434
+          ],
+          "refuted": [
+            61,
+            434,
+            "390e05b9bcd229fa0b7aa67ab9fe4b2c464ad306b441268b4ebc75fbd1fca719"
+          ]
+        },
+        {
+          "fixed": [
+            124,
+            258
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 11
+      }
+    },
+    {
+      "id": 165,
+      "whole": true,
+      "contact": true,
+      "some_join": true,
+      "head": true,
+      "tail": true,
+      "slot_hits": [
+        188,
+        0
+      ],
+      "slot_total": 28200,
+      "slot_refuted": 28200,
+      "task_pairs": [
+        {
+          "fixed": [
+            385,
+            356
+          ],
+          "refuted": [
+            385,
+            356,
+            "784ddb3b54219c38fed413c3aaaae259a8a0911655076dd8a88caca1e9313bab"
+          ]
+        },
+        {
+          "fixed": [
+            320,
+            264
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 3
+      }
+    },
+    {
+      "id": 166,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": true,
+      "slot_hits": [
+        0,
+        4
+      ],
+      "slot_total": 65,
+      "slot_refuted": 20,
+      "task_pairs": [
+        {
+          "fixed": [
+            57,
+            76
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            432,
+            402
+          ],
+          "refuted": [
+            455,
+            402,
+            "f66e0be9722ed60bd80ea26e18286b5c2be4c8af014077f39bb8030f823f10d1"
+          ]
+        }
+      ],
+      "levels": {
+        "strict": 194
+      }
+    },
+    {
+      "id": 167,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": false,
+      "slot_hits": [
+        12,
+        0
+      ],
+      "slot_total": 126,
+      "slot_refuted": 72,
+      "task_pairs": [
+        {
+          "fixed": [
+            323,
+            421
+          ],
+          "refuted": [
+            323,
+            421,
+            "873a5890a7ab6667c1c99ef0bafe1b6bd0c18936aa05e95574a1a95129db8625"
+          ]
+        },
+        {
+          "fixed": [
+            70,
+            411
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 18
+      }
+    },
+    {
+      "id": 168,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 324,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            391,
+            437
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            108,
+            128
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 301,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 170,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            351,
+            356
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            3,
+            158
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 62
+      }
+    },
+    {
+      "id": 302,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 380,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            276,
+            24
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            356,
+            321
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 303,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": true,
+      "slot_hits": [
+        153,
+        0
+      ],
+      "slot_total": 310,
+      "slot_refuted": 306,
+      "task_pairs": [
+        {
+          "fixed": [
+            149,
+            297
+          ],
+          "refuted": [
+            149,
+            297,
+            "d3ca27c11bb1362af896e7a3cf621b0c9f2cccc24c7f4da312dcbee265bf7801"
+          ]
+        },
+        {
+          "fixed": [
+            394,
+            440
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 34
+      }
+    },
+    {
+      "id": 304,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 960,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            351,
+            356
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            135,
+            440
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 2
+      }
+    },
+    {
+      "id": 306,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": false,
+      "slot_hits": [
+        45,
+        0
+      ],
+      "slot_total": 1050,
+      "slot_refuted": 945,
+      "task_pairs": [
+        {
+          "fixed": [
+            462,
+            368
+          ],
+          "refuted": [
+            462,
+            368,
+            "bf6d2ca22cac86d38ccf95ff220eca5adf6c9e0d49bef6a0c046a71244ff1ab4"
+          ]
+        },
+        {
+          "fixed": [
+            323,
+            421
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 2
+      }
+    },
+    {
+      "id": 308,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": true,
+      "slot_hits": [
+        0,
+        12
+      ],
+      "slot_total": 32,
+      "slot_refuted": 24,
+      "task_pairs": [
+        {
+          "fixed": [
+            343,
+            300
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            347,
+            449
+          ],
+          "refuted": [
+            347,
+            379,
+            "318090cbdfd2a41924e0eee463a792599985911f71ee00cd86d568483f4083ba"
+          ]
+        }
+      ],
+      "levels": {
+        "strict": 10
+      }
+    },
+    {
+      "id": 309,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": false,
+      "slot_hits": [
+        3,
+        0
+      ],
+      "slot_total": 1240,
+      "slot_refuted": 372,
+      "task_pairs": [
+        {
+          "fixed": [
+            61,
+            434
+          ],
+          "refuted": [
+            61,
+            434,
+            "1e067bcef903b09dcbaead6e0ab051e4948248cf0d2f22dd05d396b04fc63355"
+          ]
+        },
+        {
+          "fixed": [
+            124,
+            112
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 34
+      }
+    },
+    {
+      "id": 310,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": true,
+      "slot_hits": [
+        28,
+        4
+      ],
+      "slot_total": 416,
+      "slot_refuted": 380,
+      "task_pairs": [
+        {
+          "fixed": [
+            219,
+            435
+          ],
+          "refuted": [
+            219,
+            435,
+            "ef8b2c64b25abddd9cc233d8b4c0262b447cf0bd08212147872257c96068a931"
+          ]
+        },
+        {
+          "fixed": [
+            432,
+            402
+          ],
+          "refuted": [
+            455,
+            402,
+            "f66e0be9722ed60bd80ea26e18286b5c2be4c8af014077f39bb8030f823f10d1"
+          ]
+        }
+      ],
+      "levels": {
+        "strict": 18
+      }
+    },
+    {
+      "id": 311,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": true,
+      "slot_hits": [
+        10,
+        0
+      ],
+      "slot_total": 855,
+      "slot_refuted": 90,
+      "task_pairs": [
+        {
+          "fixed": [
+            405,
+            438
+          ],
+          "refuted": [
+            404,
+            368,
+            "cf20bedc35f5955545bbaaffc33034774369a1bbb876adcdecf1548898340e05"
+          ]
+        },
+        {
+          "fixed": [
+            425,
+            205
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 15
+      }
+    },
+    {
+      "id": 312,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 804,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            385,
+            356
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            440,
+            135
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 41
+      }
+    },
+    {
+      "id": 169,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": true,
+      "slot_hits": [
+        24,
+        2
+      ],
+      "slot_total": 378,
+      "slot_refuted": 252,
+      "task_pairs": [
+        {
+          "fixed": [
+            8,
+            397
+          ],
+          "refuted": [
+            8,
+            397,
+            "a65c28963aad07cfba35ea01481bc140ebd490a0198beb52fcb6824b5d1902c7"
+          ]
+        },
+        {
+          "fixed": [
+            270,
+            254
+          ],
+          "refuted": [
+            362,
+            254,
+            "864acc20d1ef67a4f309185f0508a371eb7621a2848a92059931fe7b1279e0f9"
+          ]
+        }
+      ],
+      "levels": {
+        "strict": 2
+      }
+    },
+    {
+      "id": 171,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 640,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            230,
+            186
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            49,
+            421
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 177,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": false,
+      "slot_hits": [
+        24,
+        0
+      ],
+      "slot_total": 378,
+      "slot_refuted": 216,
+      "task_pairs": [
+        {
+          "fixed": [
+            8,
+            397
+          ],
+          "refuted": [
+            8,
+            397,
+            "38f10ebe64fb843a498030e6ebf4014784258d71aed7476cde981a4d998c12bd"
+          ]
+        },
+        {
+          "fixed": [
+            270,
+            254
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 1
+      }
+    },
+    {
+      "id": 179,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 156,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            370,
+            280
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            353,
+            163
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 180,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 378,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            8,
+            397
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            270,
+            254
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 313,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 76,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            8,
+            397
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            225,
+            184
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 1
+      }
+    },
+    {
+      "id": 316,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 750,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            397,
+            8
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            57,
+            212
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 317,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 156,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            370,
+            280
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            353,
+            163
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 319,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 450,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            397,
+            8
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            184,
+            225
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 321,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 378,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            8,
+            397
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            270,
+            254
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 324,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 76,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            8,
+            397
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            225,
+            184
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 181,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 1224,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            134,
+            91
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            289,
+            240
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 182,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": true,
+      "slot_hits": [
+        0,
+        2
+      ],
+      "slot_total": 10944,
+      "slot_refuted": 128,
+      "task_pairs": [
+        {
+          "fixed": [
+            383,
+            78
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            86,
+            95
+          ],
+          "refuted": [
+            80,
+            313,
+            "bba21a0a5f92a01edbae02b24912e94d0d0020c8efe70af0c455e11dc537ca33"
+          ]
+        }
+      ],
+      "levels": {
+        "strict": 1
+      }
+    },
+    {
+      "id": 326,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 2508,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            83,
+            262
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            345,
+            379
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 331,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 1400,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            91,
+            134
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            64,
+            122
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 332,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 1720,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            134,
+            91
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            370,
+            10
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 193,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 925,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            10,
+            473
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            456,
+            255
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 195,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": true,
+      "slot_hits": [
+        0,
+        8
+      ],
+      "slot_total": 170,
+      "slot_refuted": 40,
+      "task_pairs": [
+        {
+          "fixed": [
+            267,
+            96
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            85,
+            497
+          ],
+          "refuted": [
+            182,
+            497,
+            "e738849cec1565181a575c545ba76d503f033896b5ce140daaec4ec153ef1995"
+          ]
+        }
+      ],
+      "levels": {
+        "strict": 1
+      }
+    },
+    {
+      "id": 197,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 295,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            362,
+            401
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            158,
+            89
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 204,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 4158,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            435,
+            374
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            457,
+            111
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 337,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 8028,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            413,
+            158
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            209,
+            462
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 338,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": true,
+      "slot_hits": [
+        0,
+        8
+      ],
+      "slot_total": 170,
+      "slot_refuted": 40,
+      "task_pairs": [
+        {
+          "fixed": [
+            267,
+            96
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            85,
+            497
+          ],
+          "refuted": [
+            182,
+            497,
+            "fbc4c9c2e3462df15de4b2a1b08cbe9c7fcb922d90a42c2bd6009ab899663935"
+          ]
+        }
+      ],
+      "levels": {
+        "strict": 2
+      }
+    },
+    {
+      "id": 341,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 295,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            362,
+            401
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            158,
+            89
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 342,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 925,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            10,
+            473
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            456,
+            255
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 343,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 925,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            473,
+            10
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            255,
+            456
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 1
+      }
+    },
+    {
+      "id": 345,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 20567,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            251,
+            408
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            164,
+            59
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 346,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 42462,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            339,
+            74
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            370,
+            448
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 348,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 8636,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            273,
+            267
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            427,
+            14
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 1
+      }
+    },
+    {
+      "id": 205,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 7140,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            253,
+            385
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            314,
+            329
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 216,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 1219,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            385,
+            253
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            336,
+            197
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 349,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 750,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            376,
+            175
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            355,
+            182
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 350,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 2688,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            253,
+            385
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            413,
+            285
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 351,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 29797,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            253,
+            385
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            449,
+            92
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 352,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 1750,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            135,
+            179
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            418,
+            392
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 353,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 27040,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            311,
+            103
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            324,
+            92
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 356,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 16994,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            282,
+            385
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            117,
+            179
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 217,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": true,
+      "slot_hits": [
+        25,
+        0
+      ],
+      "slot_total": 404,
+      "slot_refuted": 100,
+      "task_pairs": [
+        {
+          "fixed": [
+            83,
+            45
+          ],
+          "refuted": [
+            83,
+            45,
+            "c100331ec54894d321e7218910977fdfd7483cd7c12041b5ab6970e7600ffd58"
+          ]
+        },
+        {
+          "fixed": [
+            313,
+            474
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 43
+      }
+    },
+    {
+      "id": 218,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 1585,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            413,
+            306
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            199,
+            6
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 220,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": true,
+      "slot_hits": [
+        0,
+        195
+      ],
+      "slot_total": 36815,
+      "slot_refuted": 36075,
+      "task_pairs": [
+        {
+          "fixed": [
+            342,
+            295
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            290,
+            238
+          ],
+          "refuted": [
+            290,
+            104,
+            "688bb41ef3477594f6698750149aab70670cccad9e46080c270d1fd5b4ed225d"
+          ]
+        }
+      ],
+      "levels": {
+        "strict": 1
+      }
+    },
+    {
+      "id": 221,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 106,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            335,
+            131
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            159,
+            382
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 222,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 1134,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            281,
+            110
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            93,
+            180
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 2
+      }
+    },
+    {
+      "id": 224,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": true,
+      "slot_hits": [
+        3,
+        0
+      ],
+      "slot_total": 936,
+      "slot_refuted": 24,
+      "task_pairs": [
+        {
+          "fixed": [
+            248,
+            338
+          ],
+          "refuted": [
+            17,
+            26,
+            "704ca8360ecdbfe4fa4d633541325ba3e8bcd26b332bb0e73a1166351b9358b4"
+          ]
+        },
+        {
+          "fixed": [
+            281,
+            305
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 5
+      }
+    },
+    {
+      "id": 362,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 3497,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            413,
+            306
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            40,
+            312
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 365,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 1056,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            321,
+            157
+          ],
+          "refuted": [
+            158,
+            341,
+            "dcd60d5a3525992ec2b6c4b9c27426ef96af2b39a400d0bea90d6c5c2f96550a"
+          ]
+        },
+        {
+          "fixed": [
+            275,
+            461
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 11
+      }
+    },
+    {
+      "id": 367,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 1029,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            342,
+            392
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            449,
+            393
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 42
+      }
+    },
+    {
+      "id": 368,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 132,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            421,
+            85
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            159,
+            382
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 2
+      }
+    },
+    {
+      "id": 370,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": false,
+      "slot_hits": [
+        82,
+        0
+      ],
+      "slot_total": 824,
+      "slot_refuted": 328,
+      "task_pairs": [
+        {
+          "fixed": [
+            281,
+            110
+          ],
+          "refuted": [
+            281,
+            110,
+            "eb369e001acd1262d6206464060405b8389140c5d78f2a6f55f958e64ad4c71a"
+          ]
+        },
+        {
+          "fixed": [
+            395,
+            433
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 2
+      }
+    },
+    {
+      "id": 229,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 420,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            198,
+            280
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            12,
+            66
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 230,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 420,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            280,
+            198
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            397,
+            66
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 1
+      }
+    },
+    {
+      "id": 231,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 82,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            78,
+            389
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            188,
+            441
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 233,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 420,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            198,
+            280
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            12,
+            66
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 234,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 420,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            280,
+            198
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            397,
+            66
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 3
+      }
+    },
+    {
+      "id": 235,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": true,
+      "slot_hits": [
+        59,
+        1
+      ],
+      "slot_total": 483,
+      "slot_refuted": 423,
+      "task_pairs": [
+        {
+          "fixed": [
+            89,
+            62
+          ],
+          "refuted": [
+            89,
+            62,
+            "1bce308adc8b09bb666d3c1b8af2747690d9fb6de7b92cab75af3b4f975eabc4"
+          ]
+        },
+        {
+          "fixed": [
+            71,
+            417
+          ],
+          "refuted": [
+            176,
+            28,
+            "0038a9809a8c05da274dde90f5a9ce326f0961b5eb5865fbdbc1838fb57be97f"
+          ]
+        }
+      ],
+      "levels": {
+        "strict": 6
+      }
+    },
+    {
+      "id": 236,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 88,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            21,
+            420
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            41,
+            62
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 238,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 1188,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            89,
+            42
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            151,
+            75
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 239,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 329,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            21,
+            46
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            417,
+            71
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 240,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 420,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            280,
+            198
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            397,
+            66
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 4
+      }
+    },
+    {
+      "id": 373,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 420,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            198,
+            280
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            12,
+            66
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 374,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 420,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            280,
+            198
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            397,
+            66
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 376,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 2967,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            280,
+            198
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            391,
+            178
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 4
+      }
+    },
+    {
+      "id": 377,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 420,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            198,
+            280
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            12,
+            66
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 378,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 420,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            280,
+            198
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            397,
+            66
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 12
+      }
+    },
+    {
+      "id": 381,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 1188,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            42,
+            89
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            75,
+            151
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 382,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 420,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            280,
+            198
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            397,
+            66
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 383,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": true,
+      "slot_hits": [
+        0,
+        1
+      ],
+      "slot_total": 273,
+      "slot_refuted": 39,
+      "task_pairs": [
+        {
+          "fixed": [
+            77,
+            89
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            417,
+            71
+          ],
+          "refuted": [
+            28,
+            176,
+            "dfb87dc6b8fa408da6a9b1d34f0d20ffd08e0d431f5dc0d334fcd117a9766eca"
+          ]
+        }
+      ],
+      "levels": {
+        "strict": 1
+      }
+    },
+    {
+      "id": 384,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 624,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            250,
+            412
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            32,
+            106
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 4
+      }
+    },
+    {
+      "id": 241,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 440,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            414,
+            277
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            84,
+            47
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 244,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": true,
+      "slot_hits": [
+        139,
+        0
+      ],
+      "slot_total": 1296,
+      "slot_refuted": 1112,
+      "task_pairs": [
+        {
+          "fixed": [
+            117,
+            165
+          ],
+          "refuted": [
+            120,
+            36,
+            "175e517d8d9765b2f91f0cf40ce542dd1ca33e4bfedab9863b0adfcf5a22d92b"
+          ]
+        },
+        {
+          "fixed": [
+            3,
+            258
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 4
+      }
+    },
+    {
+      "id": 245,
+      "whole": false,
+      "contact": false,
+      "some_join": true,
+      "head": true,
+      "tail": true,
+      "slot_hits": [
+        207,
+        2
+      ],
+      "slot_total": 4284,
+      "slot_refuted": 2784,
+      "task_pairs": [
+        {
+          "fixed": [
+            190,
+            184
+          ],
+          "refuted": [
+            190,
+            251,
+            "4d6f432a65904a34cd82b990d1f4e84181d97b03504ae70e6ace4eea2bfec6b7"
+          ]
+        },
+        {
+          "fixed": [
+            117,
+            196
+          ],
+          "refuted": [
+            165,
+            196,
+            "f4e24685c21f5cee0af136e1872694b2d6e6afc6d18b15abd10c76dc8b23ae70"
+          ]
+        }
+      ],
+      "levels": {
+        "strict": 3
+      }
+    },
+    {
+      "id": 248,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 1680,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            165,
+            117
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            258,
+            3
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 385,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 2673,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            257,
+            10
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            411,
+            101
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 2
+      }
+    },
+    {
+      "id": 388,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 2028,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            44,
+            177
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            343,
+            368
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 389,
+      "whole": false,
+      "contact": false,
+      "some_join": true,
+      "head": true,
+      "tail": true,
+      "slot_hits": [
+        207,
+        2
+      ],
+      "slot_total": 4284,
+      "slot_refuted": 2784,
+      "task_pairs": [
+        {
+          "fixed": [
+            190,
+            184
+          ],
+          "refuted": [
+            190,
+            251,
+            "4d6f432a65904a34cd82b990d1f4e84181d97b03504ae70e6ace4eea2bfec6b7"
+          ]
+        },
+        {
+          "fixed": [
+            117,
+            196
+          ],
+          "refuted": [
+            165,
+            196,
+            "f4e24685c21f5cee0af136e1872694b2d6e6afc6d18b15abd10c76dc8b23ae70"
+          ]
+        }
+      ],
+      "levels": {
+        "strict": 3
+      }
+    },
+    {
+      "id": 391,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": true,
+      "slot_hits": [
+        26,
+        0
+      ],
+      "slot_total": 1564,
+      "slot_refuted": 104,
+      "task_pairs": [
+        {
+          "fixed": [
+            69,
+            16
+          ],
+          "refuted": [
+            69,
+            16,
+            "b8f983f0b1fdf6d3276d7033ac15ca41382a023d659238090c973b583008ca8b"
+          ]
+        },
+        {
+          "fixed": [
+            56,
+            57
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 4
+      }
+    },
+    {
+      "id": 395,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 270,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            275,
+            93
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            45,
+            73
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 396,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 5600,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            69,
+            16
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            232,
+            426
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 256,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": false,
+      "slot_hits": [
+        75,
+        0
+      ],
+      "slot_total": 5346,
+      "slot_refuted": 2025,
+      "task_pairs": [
+        {
+          "fixed": [
+            15,
+            226
+          ],
+          "refuted": [
+            15,
+            226,
+            "5ee913a864b154002ef27192b7c25910f1eea2f6924e7ed7c7ba5538e240a863"
+          ]
+        },
+        {
+          "fixed": [
+            13,
+            231
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 1
+      }
+    },
+    {
+      "id": 258,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 1102,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            226,
+            15
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            174,
+            88
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 261,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 318,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            226,
+            15
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            50,
+            213
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 398,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 5934,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            226,
+            15
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            247,
+            336
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 400,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 576,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            255,
+            281
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            88,
+            50
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 401,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": true,
+      "slot_hits": [
+        165,
+        0
+      ],
+      "slot_total": 1224,
+      "slot_refuted": 660,
+      "task_pairs": [
+        {
+          "fixed": [
+            226,
+            15
+          ],
+          "refuted": [
+            152,
+            119,
+            "8bafc833e2a4f062a85f1f3834526c3788da4058b150e6696f4dbb19f36993cc"
+          ]
+        },
+        {
+          "fixed": [
+            244,
+            199
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 2
+      }
+    },
+    {
+      "id": 402,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 1035,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            226,
+            15
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            139,
+            399
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 404,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 156,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            387,
+            309
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            116,
+            395
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 406,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 6356,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            167,
+            44
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            377,
+            152
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 407,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 1520,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            226,
+            15
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            88,
+            66
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 265,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        1,
+        0
+      ],
+      "slot_total": 480,
+      "slot_refuted": 4,
+      "task_pairs": [
+        {
+          "fixed": [
+            70,
+            103
+          ],
+          "refuted": [
+            100,
+            193,
+            "6dc86ccd6a9250d21e4d4a20b026daac9443ee452ad3c1c163b828c1c520bff3"
+          ]
+        },
+        {
+          "fixed": [
+            308,
+            287
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 2
+      }
+    },
+    {
+      "id": 267,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 394,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            314,
+            376
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            181,
+            274
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 268,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        1,
+        0
+      ],
+      "slot_total": 446,
+      "slot_refuted": 2,
+      "task_pairs": [
+        {
+          "fixed": [
+            238,
+            199
+          ],
+          "refuted": [
+            182,
+            177,
+            "ca0a7b30af056df16fb27080fb8453252063d236ed6eeec5685a11739a56f183"
+          ]
+        },
+        {
+          "fixed": [
+            274,
+            181
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 1
+      }
+    },
+    {
+      "id": 269,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 108,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            34,
+            79
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            354,
+            126
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 270,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 140,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            331,
+            205
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            354,
+            126
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 271,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 180,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            212,
+            67
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            234,
+            28
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 272,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 816,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            70,
+            103
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            137,
+            289
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 1
+      }
+    },
+    {
+      "id": 276,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 150,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            298,
+            70
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            92,
+            382
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 409,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": false,
+      "slot_hits": [
+        14,
+        0
+      ],
+      "slot_total": 754,
+      "slot_refuted": 182,
+      "task_pairs": [
+        {
+          "fixed": [
+            285,
+            341
+          ],
+          "refuted": [
+            285,
+            341,
+            "52a7c77e1d58aa5399dc5cda358f00091d241702eaa54a83c1959d26985058be"
+          ]
+        },
+        {
+          "fixed": [
+            142,
+            66
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 3
+      }
+    },
+    {
+      "id": 411,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": false,
+      "slot_hits": [
+        7,
+        0
+      ],
+      "slot_total": 74,
+      "slot_refuted": 14,
+      "task_pairs": [
+        {
+          "fixed": [
+            70,
+            298
+          ],
+          "refuted": [
+            70,
+            298,
+            "e32d9ea0f500ac1d8e76e15782a14386845824d6ddb1f4b67007c2ab48a16b3b"
+          ]
+        },
+        {
+          "fixed": [
+            308,
+            287
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 12
+      }
+    },
+    {
+      "id": 413,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 252,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            144,
+            205
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            354,
+            126
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 414,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": true,
+      "slot_hits": [
+        5,
+        0
+      ],
+      "slot_total": 138,
+      "slot_refuted": 10,
+      "task_pairs": [
+        {
+          "fixed": [
+            331,
+            205
+          ],
+          "refuted": [
+            276,
+            93,
+            "8b59de27ba53700532e541a8a4188095ad2209073a309775ab307d0b8b499506"
+          ]
+        },
+        {
+          "fixed": [
+            354,
+            126
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 1
+      }
+    },
+    {
+      "id": 415,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 180,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            212,
+            67
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            234,
+            28
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 417,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": true,
+      "slot_hits": [
+        3,
+        0
+      ],
+      "slot_total": 60,
+      "slot_refuted": 6,
+      "task_pairs": [
+        {
+          "fixed": [
+            103,
+            70
+          ],
+          "refuted": [
+            381,
+            59,
+            "f268f9478cc2868cd9382c95f1754136bea149f668fd66b1b32f6fcf7faf674b"
+          ]
+        },
+        {
+          "fixed": [
+            314,
+            106
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 3
+      }
+    },
+    {
+      "id": 419,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": false,
+      "slot_hits": [
+        19,
+        0
+      ],
+      "slot_total": 252,
+      "slot_refuted": 57,
+      "task_pairs": [
+        {
+          "fixed": [
+            54,
+            17
+          ],
+          "refuted": [
+            54,
+            17,
+            "710612af6936979698582f70023d5005d9771b67f91473be9411faa5994585b3"
+          ]
+        },
+        {
+          "fixed": [
+            73,
+            352
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 4
+      }
+    },
+    {
+      "id": 420,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 118,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            70,
+            103
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            106,
+            314
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 278,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 354,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            162,
+            213
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            129,
+            264
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    },
+    {
+      "id": 279,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": true,
+      "slot_hits": [
+        42,
+        0
+      ],
+      "slot_total": 288,
+      "slot_refuted": 84,
+      "task_pairs": [
+        {
+          "fixed": [
+            331,
+            213
+          ],
+          "refuted": [
+            214,
+            220,
+            "167749b61c90bfa1d058ce9724acf33585cdb92ef952651bfc55d48c8f6c2838"
+          ]
+        },
+        {
+          "fixed": [
+            243,
+            338
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 2
+      }
+    },
+    {
+      "id": 280,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": false,
+      "slot_hits": [
+        1,
+        0
+      ],
+      "slot_total": 330,
+      "slot_refuted": 6,
+      "task_pairs": [
+        {
+          "fixed": [
+            110,
+            259
+          ],
+          "refuted": [
+            110,
+            259,
+            "d071186c39a0abb1a0aa21cd658a09de0566b2323b9f42ab609bed0fc80bc222"
+          ]
+        },
+        {
+          "fixed": [
+            271,
+            134
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 2
+      }
+    },
+    {
+      "id": 282,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": false,
+      "slot_hits": [
+        1,
+        0
+      ],
+      "slot_total": 245,
+      "slot_refuted": 35,
+      "task_pairs": [
+        {
+          "fixed": [
+            110,
+            259
+          ],
+          "refuted": [
+            110,
+            259,
+            "a91e735f7fdd554a19f7aef3640f3b6c61d3f8570850455eb53f4b945a563e82"
+          ]
+        },
+        {
+          "fixed": [
+            2,
+            305
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 3
+      }
+    },
+    {
+      "id": 283,
+      "whole": false,
+      "contact": false,
+      "some_join": true,
+      "head": false,
+      "tail": true,
+      "slot_hits": [
+        0,
+        6
+      ],
+      "slot_total": 696,
+      "slot_refuted": 522,
+      "task_pairs": [
+        {
+          "fixed": [
+            162,
+            331
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            317,
+            50
+          ],
+          "refuted": [
+            315,
+            50,
+            "fa8e8c754d938c7d54d032bad13e1721627f6041dd325f339ef62a3fb46a6337"
+          ]
+        }
+      ],
+      "levels": {
+        "strict": 20
+      }
+    },
+    {
+      "id": 284,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": false,
+      "slot_hits": [
+        1,
+        0
+      ],
+      "slot_total": 245,
+      "slot_refuted": 35,
+      "task_pairs": [
+        {
+          "fixed": [
+            110,
+            259
+          ],
+          "refuted": [
+            110,
+            259,
+            "51930b1b966eca26854ae388fcc61084307daacf9611b3bc3c98f3f5cd99e95c"
+          ]
+        },
+        {
+          "fixed": [
+            2,
+            305
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 1
+      }
+    },
+    {
+      "id": 286,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": false,
+      "slot_hits": [
+        17,
+        0
+      ],
+      "slot_total": 340,
+      "slot_refuted": 68,
+      "task_pairs": [
+        {
+          "fixed": [
+            28,
+            130
+          ],
+          "refuted": [
+            28,
+            130,
+            "31f1c0a6f22faae4b2c0e7ed49c29a2606dd6df925a818d6f27ab935debb9750"
+          ]
+        },
+        {
+          "fixed": [
+            101,
+            95
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 6
+      }
+    },
+    {
+      "id": 288,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": false,
+      "slot_hits": [
+        1,
+        0
+      ],
+      "slot_total": 945,
+      "slot_refuted": 135,
+      "task_pairs": [
+        {
+          "fixed": [
+            110,
+            259
+          ],
+          "refuted": [
+            110,
+            259,
+            "70f5d33fa5a78e62469f08200af75bc2f68be9a65d3afee111536bd7bb33fa0b"
+          ]
+        },
+        {
+          "fixed": [
+            2,
+            87
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 2
+      }
+    },
+    {
+      "id": 421,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": true,
+      "slot_hits": [
+        59,
+        0
+      ],
+      "slot_total": 368,
+      "slot_refuted": 118,
+      "task_pairs": [
+        {
+          "fixed": [
+            87,
+            107
+          ],
+          "refuted": [
+            220,
+            319,
+            "5729e645ca98378b6111d64d87d1664bacf54c141304c804726acf1452d657d4"
+          ]
+        },
+        {
+          "fixed": [
+            243,
+            338
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 3
+      }
+    },
+    {
+      "id": 423,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": true,
+      "slot_hits": [
+        42,
+        0
+      ],
+      "slot_total": 288,
+      "slot_refuted": 84,
+      "task_pairs": [
+        {
+          "fixed": [
+            331,
+            213
+          ],
+          "refuted": [
+            214,
+            220,
+            "167749b61c90bfa1d058ce9724acf33585cdb92ef952651bfc55d48c8f6c2838"
+          ]
+        },
+        {
+          "fixed": [
+            243,
+            338
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 2
+      }
+    },
+    {
+      "id": 426,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": false,
+      "slot_hits": [
+        1,
+        0
+      ],
+      "slot_total": 245,
+      "slot_refuted": 35,
+      "task_pairs": [
+        {
+          "fixed": [
+            110,
+            259
+          ],
+          "refuted": [
+            110,
+            259,
+            "51930b1b966eca26854ae388fcc61084307daacf9611b3bc3c98f3f5cd99e95c"
+          ]
+        },
+        {
+          "fixed": [
+            2,
+            305
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 5
+      }
+    },
+    {
+      "id": 427,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 312,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            263,
+            331
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            137,
+            133
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 1
+      }
+    },
+    {
+      "id": 428,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": true,
+      "tail": false,
+      "slot_hits": [
+        1,
+        0
+      ],
+      "slot_total": 245,
+      "slot_refuted": 35,
+      "task_pairs": [
+        {
+          "fixed": [
+            110,
+            259
+          ],
+          "refuted": [
+            110,
+            259,
+            "51930b1b966eca26854ae388fcc61084307daacf9611b3bc3c98f3f5cd99e95c"
+          ]
+        },
+        {
+          "fixed": [
+            2,
+            305
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 1
+      }
+    },
+    {
+      "id": 430,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": true,
+      "slot_hits": [
+        1,
+        0
+      ],
+      "slot_total": 341,
+      "slot_refuted": 11,
+      "task_pairs": [
+        {
+          "fixed": [
+            1,
+            87
+          ],
+          "refuted": [
+            138,
+            95,
+            "15b2669d354778098d74d4bb08f6717e3d8aaf672f68e0a0ad8407c9dae711e2"
+          ]
+        },
+        {
+          "fixed": [
+            54,
+            73
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 2
+      }
+    },
+    {
+      "id": 431,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": true,
+      "slot_hits": [
+        11,
+        0
+      ],
+      "slot_total": 158,
+      "slot_refuted": 22,
+      "task_pairs": [
+        {
+          "fixed": [
+            331,
+            263
+          ],
+          "refuted": [
+            224,
+            117,
+            "1b36bdce6e771b16b2f621231d16670a11fb919d525424fc99e4fcc679b51be2"
+          ]
+        },
+        {
+          "fixed": [
+            306,
+            57
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {
+        "strict": 8
+      }
+    },
+    {
+      "id": 432,
+      "whole": false,
+      "contact": false,
+      "some_join": false,
+      "head": false,
+      "tail": false,
+      "slot_hits": [
+        0,
+        0
+      ],
+      "slot_total": 1616,
+      "slot_refuted": 0,
+      "task_pairs": [
+        {
+          "fixed": [
+            110,
+            259
+          ],
+          "refuted": null
+        },
+        {
+          "fixed": [
+            269,
+            41
+          ],
+          "refuted": null
+        }
+      ],
+      "levels": {}
+    }
+  ]
+}

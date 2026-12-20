@@ -1,0 +1,74 @@
+{
+  "record": {
+    "with_seams": 52,
+    "observed": 50,
+    "observed_cert": 50,
+    "null": 45.37890625,
+    "null_cert": 45.36328125,
+    "q025_q975": [
+      41,
+      49
+    ],
+    "changed": 7.04296875
+  },
+  "4": {
+    "with_seams": 82,
+    "observed": 73,
+    "observed_cert": 72,
+    "null": 69.37890625,
+    "null_cert": 68.40234375,
+    "q025_q975": [
+      64,
+      74
+    ],
+    "changed": 11.83984375
+  },
+  "6": {
+    "with_seams": 98,
+    "observed": 89,
+    "observed_cert": 87,
+    "null": 81.27734375,
+    "null_cert": 80.40625,
+    "q025_q975": [
+      75,
+      87
+    ],
+    "changed": 14.91796875
+  },
+  "H": {
+    "with_seams": 93,
+    "observed": 88,
+    "observed_cert": 87,
+    "null": 78.71875,
+    "null_cert": 77.61328125,
+    "q025_q975": [
+      73,
+      83
+    ],
+    "changed": 10.78125
+  },
+  "P": {
+    "with_seams": 56,
+    "observed": 47,
+    "observed_cert": 47,
+    "null": 43.76171875,
+    "null_cert": 43.40234375,
+    "q025_q975": [
+      38,
+      49
+    ],
+    "changed": 14.35546875
+  },
+  "all": {
+    "with_seams": 381,
+    "observed": 347,
+    "observed_cert": 343,
+    "null": 318.515625,
+    "null_cert": 315.1875,
+    "q025_q975": [
+      306,
+      330
+    ],
+    "changed": 58.9375
+  }
+}

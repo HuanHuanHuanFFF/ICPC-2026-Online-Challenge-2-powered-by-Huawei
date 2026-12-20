@@ -1,0 +1,290 @@
+{
+  "summary": {
+    "shapes": 15,
+    "orders": 183152,
+    "chain_checks": 109,
+    "pgf_checks": 11
+  },
+  "checks": [
+    {
+      "shape": [
+        3
+      ],
+      "full_orders": 2,
+      "middle_rings": {
+        "2": 1
+      },
+      "deletion_pgf_checked": true,
+      "chains_checked": 1,
+      "compressed_fixed": {
+        "1": 1
+      },
+      "two_total": 1
+    },
+    {
+      "shape": [
+        2,
+        2
+      ],
+      "full_orders": 6,
+      "middle_rings": {
+        "1": 2
+      },
+      "deletion_pgf_checked": true,
+      "chains_checked": 3,
+      "compressed_fixed": {
+        "0": 2
+      },
+      "two_total": 0
+    },
+    {
+      "shape": [
+        5
+      ],
+      "full_orders": 24,
+      "middle_rings": {
+        "1": 2,
+        "3": 6
+      },
+      "deletion_pgf_checked": true,
+      "chains_checked": 1,
+      "compressed_fixed": {
+        "0": 2,
+        "1": 4,
+        "2": 2
+      },
+      "two_total": 8
+    },
+    {
+      "shape": [
+        2,
+        4
+      ],
+      "full_orders": 120,
+      "middle_rings": {
+        "2": 32
+      },
+      "deletion_pgf_checked": true,
+      "chains_checked": 3,
+      "compressed_fixed": {
+        "0": 16,
+        "1": 16
+      },
+      "two_total": 12
+    },
+    {
+      "shape": [
+        3,
+        3
+      ],
+      "full_orders": 120,
+      "middle_rings": {
+        "1": 14,
+        "3": 22
+      },
+      "deletion_pgf_checked": true,
+      "chains_checked": 3,
+      "compressed_fixed": {
+        "0": 18,
+        "1": 12,
+        "2": 6
+      },
+      "two_total": 24
+    },
+    {
+      "shape": [
+        2,
+        2,
+        3
+      ],
+      "full_orders": 720,
+      "middle_rings": {
+        "2": 168
+      },
+      "deletion_pgf_checked": true,
+      "chains_checked": 13,
+      "compressed_fixed": {
+        "0": 128,
+        "1": 40
+      },
+      "two_total": 72
+    },
+    {
+      "shape": [
+        7
+      ],
+      "full_orders": 720,
+      "middle_rings": {
+        "2": 112,
+        "4": 68
+      },
+      "deletion_pgf_checked": true,
+      "chains_checked": 1,
+      "compressed_fixed": {
+        "0": 54,
+        "1": 78,
+        "2": 42,
+        "3": 6
+      },
+      "two_total": 136
+    },
+    {
+      "shape": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "full_orders": 5040,
+      "middle_rings": {
+        "1": 1008
+      },
+      "deletion_pgf_checked": true,
+      "chains_checked": 75,
+      "compressed_fixed": {
+        "0": 1008
+      },
+      "two_total": 0
+    },
+    {
+      "shape": [
+        2,
+        6
+      ],
+      "full_orders": 5040,
+      "middle_rings": {
+        "1": 292,
+        "3": 788
+      },
+      "deletion_pgf_checked": true,
+      "chains_checked": 3,
+      "compressed_fixed": {
+        "0": 480,
+        "1": 480,
+        "2": 120
+      },
+      "two_total": 568
+    },
+    {
+      "shape": [
+        3,
+        5
+      ],
+      "full_orders": 5040,
+      "middle_rings": {
+        "2": 784,
+        "4": 356
+      },
+      "deletion_pgf_checked": true,
+      "chains_checked": 3,
+      "compressed_fixed": {
+        "0": 496,
+        "1": 472,
+        "2": 148,
+        "3": 24
+      },
+      "two_total": 764
+    },
+    {
+      "shape": [
+        4,
+        4
+      ],
+      "full_orders": 5040,
+      "middle_rings": {
+        "1": 336,
+        "3": 768
+      },
+      "deletion_pgf_checked": true,
+      "chains_checked": 3,
+      "compressed_fixed": {
+        "0": 496,
+        "1": 448,
+        "2": 160
+      },
+      "two_total": 512
+    },
+    {
+      "shape": [
+        2,
+        2,
+        5
+      ],
+      "full_orders": 40320,
+      "middle_rings": {
+        "1": 2400,
+        "3": 5280
+      },
+      "deletion_pgf_checked": false,
+      "chains_checked": 0,
+      "compressed_fixed": {
+        "0": 4560,
+        "1": 2880,
+        "2": 240
+      },
+      "two_total": 4032
+    },
+    {
+      "shape": [
+        2,
+        3,
+        4
+      ],
+      "full_orders": 40320,
+      "middle_rings": {
+        "1": 2688,
+        "3": 5184
+      },
+      "deletion_pgf_checked": false,
+      "chains_checked": 0,
+      "compressed_fixed": {
+        "0": 4656,
+        "1": 2736,
+        "2": 480
+      },
+      "two_total": 3744
+    },
+    {
+      "shape": [
+        3,
+        3,
+        3
+      ],
+      "full_orders": 40320,
+      "middle_rings": {
+        "2": 6216,
+        "4": 2136
+      },
+      "deletion_pgf_checked": false,
+      "chains_checked": 0,
+      "compressed_fixed": {
+        "0": 4776,
+        "1": 2736,
+        "2": 720,
+        "3": 120
+      },
+      "two_total": 4752
+    },
+    {
+      "shape": [
+        9
+      ],
+      "full_orders": 40320,
+      "middle_rings": {
+        "1": 1424,
+        "3": 5460,
+        "5": 1180
+      },
+      "deletion_pgf_checked": false,
+      "chains_checked": 0,
+      "compressed_fixed": {
+        "0": 2568,
+        "1": 3360,
+        "2": 1728,
+        "3": 384,
+        "4": 24
+      },
+      "two_total": 5424
+    }
+  ]
+}

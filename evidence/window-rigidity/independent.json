@@ -1,0 +1,227 @@
+{
+  "direct": [
+    {
+      "n": 1,
+      "endpoint_pairs": 1,
+      "all_permutations": 1,
+      "window_pass": 1,
+      "common_and_window_pass": 1,
+      "distinct_sign_words": 1,
+      "violates_power": 0
+    },
+    {
+      "n": 2,
+      "endpoint_pairs": 2,
+      "all_permutations": 4,
+      "window_pass": 3,
+      "common_and_window_pass": 3,
+      "distinct_sign_words": 3,
+      "violates_power": 0
+    },
+    {
+      "n": 3,
+      "endpoint_pairs": 6,
+      "all_permutations": 36,
+      "window_pass": 13,
+      "common_and_window_pass": 13,
+      "distinct_sign_words": 13,
+      "violates_power": 0
+    },
+    {
+      "n": 4,
+      "endpoint_pairs": 24,
+      "all_permutations": 576,
+      "window_pass": 83,
+      "common_and_window_pass": 81,
+      "distinct_sign_words": 79,
+      "violates_power": 0
+    },
+    {
+      "n": 5,
+      "endpoint_pairs": 120,
+      "all_permutations": 14400,
+      "window_pass": 725,
+      "common_and_window_pass": 673,
+      "distinct_sign_words": 621,
+      "violates_power": 2
+    },
+    {
+      "n": 6,
+      "endpoint_pairs": 720,
+      "all_permutations": 518400,
+      "window_pass": 8363,
+      "common_and_window_pass": 7181,
+      "distinct_sign_words": 6047,
+      "violates_power": 14
+    },
+    {
+      "n": 7,
+      "endpoint_pairs": 5040,
+      "all_permutations": 25401600,
+      "window_pass": 123373,
+      "common_and_window_pass": 95417,
+      "distinct_sign_words": 70589,
+      "violates_power": 76
+    }
+  ],
+  "pair_words": [
+    {
+      "k": 2,
+      "all": 3,
+      "connected": 1,
+      "connected_word_equal": 1
+    },
+    {
+      "k": 3,
+      "all": 15,
+      "connected": 4,
+      "connected_word_equal": 3
+    },
+    {
+      "k": 4,
+      "all": 105,
+      "connected": 27,
+      "connected_word_equal": 12
+    },
+    {
+      "k": 5,
+      "all": 945,
+      "connected": 248,
+      "connected_word_equal": 55
+    },
+    {
+      "k": 6,
+      "all": 10395,
+      "connected": 2830,
+      "connected_word_equal": 273
+    }
+  ],
+  "edges": [
+    {
+      "k": 2,
+      "subsets": 4,
+      "min_by_edge_count": {
+        "0": 4,
+        "1": 3,
+        "2": 2
+      }
+    },
+    {
+      "k": 3,
+      "subsets": 64,
+      "min_by_edge_count": {
+        "0": 8,
+        "1": 6,
+        "2": 4,
+        "3": 2,
+        "4": 2,
+        "5": 2,
+        "6": 2
+      }
+    },
+    {
+      "k": 4,
+      "subsets": 4096,
+      "min_by_edge_count": {
+        "0": 16,
+        "1": 12,
+        "2": 8,
+        "3": 4,
+        "4": 2,
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 2,
+        "9": 2,
+        "10": 2,
+        "11": 2,
+        "12": 2
+      }
+    }
+  ],
+  "witnesses": {
+    "matching_2": {
+      "n": 4,
+      "B": 14,
+      "points": "0.4840518963"
+    },
+    "path_2": {
+      "n": 4,
+      "B": 14,
+      "points": "0.4840518963"
+    },
+    "matching_3": {
+      "n": 7,
+      "B": 35,
+      "points": "0.4242431776"
+    },
+    "path_3": {
+      "n": 6,
+      "B": 27,
+      "points": "0.4362206812"
+    },
+    "tight_span_4": {
+      "n": 8,
+      "B": 44,
+      "points": "0.4156829844"
+    },
+    "tight_span_5": {
+      "n": 10,
+      "B": 65,
+      "points": "0.4042631222"
+    },
+    "matching_249": {
+      "n": 499,
+      "B": 125249,
+      "points": "0.3649612142"
+    },
+    "matching_250": {
+      "n": 500,
+      "B": 125750,
+      "points": "0.3649597631"
+    },
+    "tight_span_250": {
+      "n": 500,
+      "B": 125750,
+      "points": "0.3649597631"
+    },
+    "path_250": {
+      "n": 500,
+      "B": 125750,
+      "points": "0.3649597631"
+    },
+    "branch": {
+      "cycles_one_based": [
+        [
+          2,
+          4,
+          7,
+          10,
+          13,
+          11,
+          8,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          12,
+          14
+        ]
+      ],
+      "n": 14,
+      "B": 119,
+      "points": "0.3919567866"
+    }
+  },
+  "multiple": {
+    "three_parent_families": 263,
+    "grid_checks": 4
+  }
+}

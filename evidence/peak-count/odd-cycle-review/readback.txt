@@ -1,0 +1,4 @@
+g=1 input=8b3ae0baa7f3330acbca7353a105508815aeef5e0ffe8f7a2d555bd75e98e79e states=8 peaks={'M': 4} min_gap_10=0.0000333789 HHLM corrections={}
+g=2 input=bf8b7cdaf94dd8ad0e2cf8f00635fd1bbfab631cb57b473cd7a3767b23654ce7 states=64 peaks={'MM': 16, 'HH': 9, 'LL': 1} min_gap_10=0.0000214290 HHLM corrections={}
+g=3 input=0013880ca199eec7aadaba78153a6164f1f5f49956d0876ce89cd8575808c2c2 states=512 peaks={'HMM': 144, 'HHL': 27} min_gap_10=1.06E-8 HHLM corrections={}
+g=4 input=e71309ca85c23615470c7f373fff99d8285cebe5e34bbd11144040d7923bc996 states=4096 peaks={'HMMM': 768, 'HHHL': 108} min_gap_10=8.3E-9 HHLM corrections={3: 108, 2: 324}

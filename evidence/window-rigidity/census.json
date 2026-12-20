@@ -1,0 +1,1129 @@
+[
+  {
+    "n": 1,
+    "stat": {
+      "all": 1
+    },
+    "first": {
+      "all": {
+        "b": [
+          0
+        ],
+        "parts": [],
+        "h": 1,
+        "s": 1,
+        "edges": []
+      }
+    },
+    "groups": {
+      "": {
+        "all": 1,
+        "min": 1,
+        "max": 1,
+        "min_count": 1,
+        "min_b": [
+          0
+        ],
+        "slot_min": 1,
+        "slot_min_count": 1
+      }
+    }
+  },
+  {
+    "n": 2,
+    "stat": {
+      "all": 2
+    },
+    "first": {
+      "all": {
+        "b": [
+          0,
+          1
+        ],
+        "parts": [],
+        "h": 1,
+        "s": 1,
+        "edges": []
+      }
+    },
+    "groups": {
+      "": {
+        "all": 1,
+        "min": 1,
+        "max": 1,
+        "min_count": 1,
+        "min_b": [
+          0,
+          1
+        ],
+        "slot_min": 1,
+        "slot_min_count": 1
+      },
+      "2": {
+        "all": 1,
+        "min": 2,
+        "max": 2,
+        "min_count": 1,
+        "min_b": [
+          1,
+          0
+        ],
+        "slot_min": 2,
+        "slot_min_count": 1
+      }
+    }
+  },
+  {
+    "n": 3,
+    "stat": {
+      "all": 6
+    },
+    "first": {
+      "all": {
+        "b": [
+          0,
+          1,
+          2
+        ],
+        "parts": [],
+        "h": 1,
+        "s": 1,
+        "edges": []
+      }
+    },
+    "groups": {
+      "": {
+        "all": 1,
+        "min": 1,
+        "max": 1,
+        "min_count": 1,
+        "min_b": [
+          0,
+          1,
+          2
+        ],
+        "slot_min": 1,
+        "slot_min_count": 1
+      },
+      "2": {
+        "all": 3,
+        "min": 2,
+        "max": 2,
+        "min_count": 3,
+        "min_b": [
+          0,
+          2,
+          1
+        ],
+        "slot_min": 2,
+        "slot_min_count": 3
+      },
+      "3": {
+        "all": 2,
+        "min": 3,
+        "max": 3,
+        "min_count": 2,
+        "min_b": [
+          1,
+          2,
+          0
+        ],
+        "slot_min": 2,
+        "slot_min_count": 2
+      }
+    }
+  },
+  {
+    "n": 4,
+    "stat": {
+      "all": 24,
+      "all_locked": 1,
+      "unexpected_equal": 1
+    },
+    "first": {
+      "all": {
+        "b": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "parts": [],
+        "h": 1,
+        "s": 1,
+        "edges": []
+      },
+      "all_locked": {
+        "b": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "parts": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "h": 6,
+        "s": 2,
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "unexpected_equal": {
+        "b": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "parts": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "h": 4,
+        "s": 4,
+        "edges": []
+      }
+    },
+    "groups": {
+      "": {
+        "all": 1,
+        "min": 1,
+        "max": 1,
+        "min_count": 1,
+        "min_b": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "slot_min": 1,
+        "slot_min_count": 1
+      },
+      "2": {
+        "all": 6,
+        "min": 2,
+        "max": 2,
+        "min_count": 6,
+        "min_b": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "slot_min": 2,
+        "slot_min_count": 6
+      },
+      "2,2": {
+        "all": 3,
+        "min": 4,
+        "max": 6,
+        "min_count": 2,
+        "min_b": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "slot_min": 2,
+        "slot_min_count": 1
+      },
+      "3": {
+        "all": 8,
+        "min": 3,
+        "max": 3,
+        "min_count": 8,
+        "min_b": [
+          0,
+          2,
+          3,
+          1
+        ],
+        "slot_min": 2,
+        "slot_min_count": 8
+      },
+      "4": {
+        "all": 6,
+        "min": 4,
+        "max": 6,
+        "min_count": 2,
+        "min_b": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "slot_min": 2,
+        "slot_min_count": 6
+      }
+    }
+  },
+  {
+    "n": 5,
+    "stat": {
+      "all": 120,
+      "all_locked": 15,
+      "unexpected_equal": 11,
+      "violates_power": 2
+    },
+    "first": {
+      "all": {
+        "b": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "parts": [],
+        "h": 1,
+        "s": 1,
+        "edges": []
+      },
+      "all_locked": {
+        "b": [
+          0,
+          3,
+          4,
+          1,
+          2
+        ],
+        "parts": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "h": 6,
+        "s": 2,
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "unexpected_equal": {
+        "b": [
+          0,
+          4,
+          3,
+          2,
+          1
+        ],
+        "parts": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "h": 4,
+        "s": 4,
+        "edges": []
+      },
+      "violates_power": {
+        "b": [
+          1,
+          2,
+          3,
+          4,
+          0
+        ],
+        "parts": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "h": 5,
+        "s": 2,
+        "edges": []
+      }
+    },
+    "groups": {
+      "": {
+        "all": 1,
+        "min": 1,
+        "max": 1,
+        "min_count": 1,
+        "min_b": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "slot_min": 1,
+        "slot_min_count": 1
+      },
+      "2": {
+        "all": 10,
+        "min": 2,
+        "max": 2,
+        "min_count": 10,
+        "min_b": [
+          0,
+          1,
+          2,
+          4,
+          3
+        ],
+        "slot_min": 2,
+        "slot_min_count": 10
+      },
+      "2,2": {
+        "all": 15,
+        "min": 4,
+        "max": 6,
+        "min_count": 10,
+        "min_b": [
+          0,
+          2,
+          1,
+          4,
+          3
+        ],
+        "slot_min": 2,
+        "slot_min_count": 5
+      },
+      "2,3": {
+        "all": 20,
+        "min": 6,
+        "max": 12,
+        "min_count": 10,
+        "min_b": [
+          1,
+          0,
+          3,
+          4,
+          2
+        ],
+        "slot_min": 2,
+        "slot_min_count": 10
+      },
+      "3": {
+        "all": 20,
+        "min": 3,
+        "max": 3,
+        "min_count": 20,
+        "min_b": [
+          0,
+          1,
+          3,
+          4,
+          2
+        ],
+        "slot_min": 2,
+        "slot_min_count": 20
+      },
+      "4": {
+        "all": 30,
+        "min": 4,
+        "max": 6,
+        "min_count": 10,
+        "min_b": [
+          0,
+          2,
+          3,
+          4,
+          1
+        ],
+        "slot_min": 2,
+        "slot_min_count": 30
+      },
+      "5": {
+        "all": 24,
+        "min": 5,
+        "max": 11,
+        "min_count": 2,
+        "min_b": [
+          1,
+          2,
+          3,
+          4,
+          0
+        ],
+        "slot_min": 2,
+        "slot_min_count": 24
+      }
+    }
+  },
+  {
+    "n": 6,
+    "stat": {
+      "all": 720,
+      "all_locked": 161,
+      "unexpected_equal": 71,
+      "violates_power": 14
+    },
+    "first": {
+      "all": {
+        "b": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "parts": [],
+        "h": 1,
+        "s": 1,
+        "edges": []
+      },
+      "all_locked": {
+        "b": [
+          0,
+          1,
+          4,
+          5,
+          2,
+          3
+        ],
+        "parts": [
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "h": 6,
+        "s": 2,
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "unexpected_equal": {
+        "b": [
+          0,
+          1,
+          5,
+          4,
+          3,
+          2
+        ],
+        "parts": [
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "h": 4,
+        "s": 4,
+        "edges": []
+      },
+      "violates_power": {
+        "b": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          1
+        ],
+        "parts": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "h": 5,
+        "s": 2,
+        "edges": []
+      }
+    },
+    "groups": {
+      "": {
+        "all": 1,
+        "min": 1,
+        "max": 1,
+        "min_count": 1,
+        "min_b": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "slot_min": 1,
+        "slot_min_count": 1
+      },
+      "2": {
+        "all": 15,
+        "min": 2,
+        "max": 2,
+        "min_count": 15,
+        "min_b": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          4
+        ],
+        "slot_min": 2,
+        "slot_min_count": 15
+      },
+      "2,2": {
+        "all": 45,
+        "min": 4,
+        "max": 6,
+        "min_count": 30,
+        "min_b": [
+          0,
+          1,
+          3,
+          2,
+          5,
+          4
+        ],
+        "slot_min": 2,
+        "slot_min_count": 15
+      },
+      "2,2,2": {
+        "all": 15,
+        "min": 8,
+        "max": 30,
+        "min_count": 5,
+        "min_b": [
+          1,
+          0,
+          3,
+          2,
+          5,
+          4
+        ],
+        "slot_min": 2,
+        "slot_min_count": 4
+      },
+      "2,3": {
+        "all": 120,
+        "min": 6,
+        "max": 12,
+        "min_count": 60,
+        "min_b": [
+          0,
+          2,
+          1,
+          4,
+          5,
+          3
+        ],
+        "slot_min": 2,
+        "slot_min_count": 60
+      },
+      "2,4": {
+        "all": 90,
+        "min": 8,
+        "max": 26,
+        "min_count": 12,
+        "min_b": [
+          1,
+          0,
+          3,
+          4,
+          5,
+          2
+        ],
+        "slot_min": 2,
+        "slot_min_count": 54
+      },
+      "3": {
+        "all": 40,
+        "min": 3,
+        "max": 3,
+        "min_count": 40,
+        "min_b": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          3
+        ],
+        "slot_min": 2,
+        "slot_min_count": 40
+      },
+      "3,3": {
+        "all": 40,
+        "min": 9,
+        "max": 31,
+        "min_count": 12,
+        "min_b": [
+          1,
+          2,
+          0,
+          4,
+          5,
+          3
+        ],
+        "slot_min": 2,
+        "slot_min_count": 28
+      },
+      "4": {
+        "all": 90,
+        "min": 4,
+        "max": 6,
+        "min_count": 30,
+        "min_b": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          2
+        ],
+        "slot_min": 2,
+        "slot_min_count": 90
+      },
+      "5": {
+        "all": 144,
+        "min": 5,
+        "max": 11,
+        "min_count": 12,
+        "min_b": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          1
+        ],
+        "slot_min": 2,
+        "slot_min_count": 144
+      },
+      "6": {
+        "all": 120,
+        "min": 6,
+        "max": 32,
+        "min_count": 2,
+        "min_b": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          0
+        ],
+        "slot_min": 2,
+        "slot_min_count": 120
+      }
+    }
+  },
+  {
+    "n": 7,
+    "stat": {
+      "all": 5040,
+      "all_locked": 1603,
+      "unexpected_equal": 367,
+      "violates_power": 76
+    },
+    "first": {
+      "all": {
+        "b": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [],
+        "h": 1,
+        "s": 1,
+        "edges": []
+      },
+      "all_locked": {
+        "b": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          3,
+          4
+        ],
+        "parts": [
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "h": 6,
+        "s": 2,
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      "unexpected_equal": {
+        "b": [
+          0,
+          1,
+          2,
+          6,
+          5,
+          4,
+          3
+        ],
+        "parts": [
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "h": 4,
+        "s": 4,
+        "edges": []
+      },
+      "violates_power": {
+        "b": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6,
+          2
+        ],
+        "parts": [
+          [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ],
+        "h": 5,
+        "s": 2,
+        "edges": []
+      }
+    },
+    "groups": {
+      "": {
+        "all": 1,
+        "min": 1,
+        "max": 1,
+        "min_count": 1,
+        "min_b": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "slot_min": 1,
+        "slot_min_count": 1
+      },
+      "2": {
+        "all": 21,
+        "min": 2,
+        "max": 2,
+        "min_count": 21,
+        "min_b": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6,
+          5
+        ],
+        "slot_min": 2,
+        "slot_min_count": 21
+      },
+      "2,2": {
+        "all": 105,
+        "min": 4,
+        "max": 6,
+        "min_count": 70,
+        "min_b": [
+          0,
+          1,
+          2,
+          4,
+          3,
+          6,
+          5
+        ],
+        "slot_min": 2,
+        "slot_min_count": 35
+      },
+      "2,2,2": {
+        "all": 105,
+        "min": 8,
+        "max": 30,
+        "min_count": 35,
+        "min_b": [
+          0,
+          2,
+          1,
+          4,
+          3,
+          6,
+          5
+        ],
+        "slot_min": 2,
+        "slot_min_count": 28
+      },
+      "2,2,3": {
+        "all": 210,
+        "min": 12,
+        "max": 66,
+        "min_count": 42,
+        "min_b": [
+          1,
+          0,
+          3,
+          2,
+          5,
+          6,
+          4
+        ],
+        "slot_min": 2,
+        "slot_min_count": 84
+      },
+      "2,3": {
+        "all": 420,
+        "min": 6,
+        "max": 12,
+        "min_count": 210,
+        "min_b": [
+          0,
+          1,
+          3,
+          2,
+          5,
+          6,
+          4
+        ],
+        "slot_min": 2,
+        "slot_min_count": 210
+      },
+      "2,4": {
+        "all": 630,
+        "min": 8,
+        "max": 26,
+        "min_count": 84,
+        "min_b": [
+          0,
+          2,
+          1,
+          4,
+          5,
+          6,
+          3
+        ],
+        "slot_min": 2,
+        "slot_min_count": 378
+      },
+      "2,5": {
+        "all": 504,
+        "min": 10,
+        "max": 77,
+        "min_count": 14,
+        "min_b": [
+          1,
+          0,
+          3,
+          4,
+          5,
+          6,
+          2
+        ],
+        "slot_min": 2,
+        "slot_min_count": 336
+      },
+      "3": {
+        "all": 70,
+        "min": 3,
+        "max": 3,
+        "min_count": 70,
+        "min_b": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6,
+          4
+        ],
+        "slot_min": 2,
+        "slot_min_count": 70
+      },
+      "3,3": {
+        "all": 280,
+        "min": 9,
+        "max": 31,
+        "min_count": 84,
+        "min_b": [
+          0,
+          2,
+          3,
+          1,
+          5,
+          6,
+          4
+        ],
+        "slot_min": 2,
+        "slot_min_count": 196
+      },
+      "3,4": {
+        "all": 420,
+        "min": 12,
+        "max": 68,
+        "min_count": 28,
+        "min_b": [
+          1,
+          2,
+          0,
+          4,
+          5,
+          6,
+          3
+        ],
+        "slot_min": 2,
+        "slot_min_count": 336
+      },
+      "4": {
+        "all": 210,
+        "min": 4,
+        "max": 6,
+        "min_count": 70,
+        "min_b": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          3
+        ],
+        "slot_min": 2,
+        "slot_min_count": 210
+      },
+      "5": {
+        "all": 504,
+        "min": 5,
+        "max": 11,
+        "min_count": 42,
+        "min_b": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6,
+          2
+        ],
+        "slot_min": 2,
+        "slot_min_count": 504
+      },
+      "6": {
+        "all": 840,
+        "min": 6,
+        "max": 32,
+        "min_count": 14,
+        "min_b": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          1
+        ],
+        "slot_min": 2,
+        "slot_min_count": 840
+      },
+      "7": {
+        "all": 720,
+        "min": 7,
+        "max": 69,
+        "min_count": 2,
+        "min_b": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          0
+        ],
+        "slot_min": 2,
+        "slot_min_count": 720
+      }
+    }
+  }
+]

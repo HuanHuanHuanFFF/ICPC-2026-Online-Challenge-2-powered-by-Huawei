@@ -1,0 +1,131 @@
+{
+  "cycles": [
+    {
+      "k": 3,
+      "peaks": 4
+    },
+    {
+      "k": 5,
+      "peaks": 12
+    },
+    {
+      "k": 7,
+      "peaks": 48
+    },
+    {
+      "k": 9,
+      "peaks": 160
+    },
+    {
+      "k": 11,
+      "peaks": 640
+    },
+    {
+      "k": 13,
+      "peaks": 2240
+    }
+  ],
+  "even_sizes": 124,
+  "five": {
+    "mixed": 12,
+    "orientations": 65536,
+    "survivors": 64
+  },
+  "paths": [
+    {
+      "distinct": 2,
+      "groups": 3,
+      "relations": {
+        "matching": 2
+      }
+    },
+    {
+      "distinct": 2,
+      "groups": 4,
+      "relations": {
+        "matching": 1
+      }
+    },
+    {
+      "distinct": 72,
+      "groups": 5,
+      "relations": {
+        "degree_0": 4,
+        "degree_2": 2,
+        "matching": 3
+      }
+    },
+    {
+      "distinct": 56,
+      "groups": 6,
+      "relations": {
+        "degree_0": 6,
+        "matching": 1
+      }
+    },
+    {
+      "distinct": 32,
+      "groups": 7,
+      "relations": {
+        "matching": 4
+      }
+    },
+    {
+      "distinct": 8,
+      "groups": 8,
+      "relations": {
+        "matching": 1
+      }
+    }
+  ],
+  "slices": [
+    {
+      "orientations": [
+        0,
+        0
+      ],
+      "targets": [
+        1,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "orientations": [
+        0,
+        1
+      ],
+      "targets": [
+        1,
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "orientations": [
+        1,
+        0
+      ],
+      "targets": [
+        1,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "orientations": [
+        1,
+        1
+      ],
+      "targets": [
+        1,
+        2,
+        2,
+        2
+      ]
+    }
+  ]
+}

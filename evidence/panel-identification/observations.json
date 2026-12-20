@@ -1,0 +1,492 @@
+{
+  "quartet": {
+    "joint_137_356": [
+      25,
+      355
+    ],
+    "native_sha": "cbd9eb9fa646c882ae237967370f05b0e5f080d57aeb88633ca19d9e86b5d4bc",
+    "ordinary_arcs": 440,
+    "original_sha": "a451be1bd88021e5de584df94c1cd06a0e36d597dae64805d3094a1882d4200d",
+    "positions_X": [
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137
+    ],
+    "positions_Y": [
+      356,
+      357
+    ]
+  },
+  "ranks": {
+    "dev-chain-braid-01": {
+      "arc_dependencies": [],
+      "arc_fee_dependencies": [],
+      "arc_fee_rank": 36,
+      "arc_rank": 36,
+      "case": "dev-chain-braid-01",
+      "distinct_arcs": 1484,
+      "first_rank": 36,
+      "min_width": 1,
+      "pool": 36,
+      "rank_at_previous_width": 1,
+      "rank_at_width": 36,
+      "slot_rank": 36
+    },
+    "dev-chain-braid-02": {
+      "arc_dependencies": [],
+      "arc_fee_dependencies": [],
+      "arc_fee_rank": 36,
+      "arc_rank": 36,
+      "case": "dev-chain-braid-02",
+      "distinct_arcs": 1533,
+      "first_rank": 36,
+      "min_width": 1,
+      "pool": 36,
+      "rank_at_previous_width": 1,
+      "rank_at_width": 36,
+      "slot_rank": 36
+    },
+    "dev-directed-affinity-01": {
+      "arc_dependencies": [
+        {
+          "2305159874271924643:4": -1,
+          "2305159874271924643:6": -1,
+          "5274812281693154610:1": 1,
+          "9330259598369933578:4": 1
+        },
+        {
+          "11654215392936181404:4": 1,
+          "2305159874271924643:4": -1,
+          "2305159874271924643:6": -2,
+          "5274812281693154610:1": 1,
+          "8681186804281067399:1": 1
+        },
+        {
+          "14912714412607550462:1": 1,
+          "2305159874271924643:6": 1,
+          "5274812281693154610:1": -1,
+          "8681186804281067399:1": -1
+        },
+        {
+          "13770187700417583193:1": -1,
+          "16582623052815959827:1": 1,
+          "2305159874271924643:4": -1,
+          "2305159874271924643:6": -1,
+          "5274812281693154610:1": 1,
+          "8681186804281067399:1": 1
+        }
+      ],
+      "arc_fee_dependencies": [
+        {
+          "2305159874271924643:4": -1,
+          "2305159874271924643:6": -1,
+          "5274812281693154610:1": 1,
+          "9330259598369933578:4": 1
+        },
+        {
+          "11654215392936181404:4": 1,
+          "2305159874271924643:4": -1,
+          "2305159874271924643:6": -2,
+          "5274812281693154610:1": 1,
+          "8681186804281067399:1": 1
+        },
+        {
+          "14912714412607550462:1": 1,
+          "2305159874271924643:6": 1,
+          "5274812281693154610:1": -1,
+          "8681186804281067399:1": -1
+        },
+        {
+          "13770187700417583193:1": -1,
+          "16582623052815959827:1": 1,
+          "2305159874271924643:4": -1,
+          "2305159874271924643:6": -1,
+          "5274812281693154610:1": 1,
+          "8681186804281067399:1": 1
+        }
+      ],
+      "arc_fee_rank": 16,
+      "arc_rank": 16,
+      "case": "dev-directed-affinity-01",
+      "distinct_arcs": 633,
+      "first_rank": 16,
+      "min_width": 196,
+      "pool": 20,
+      "rank_at_previous_width": 19,
+      "rank_at_width": 20,
+      "slot_rank": 17
+    },
+    "dev-directed-affinity-02": {
+      "arc_dependencies": [
+        {
+          "11654215392936181404:6": -1,
+          "13770187700417583193:4": 1,
+          "2305159874271924643:1": -1,
+          "2305159874271924643:6": 1
+        }
+      ],
+      "arc_fee_dependencies": [
+        {
+          "11654215392936181404:6": -1,
+          "13770187700417583193:4": 1,
+          "2305159874271924643:1": -1,
+          "2305159874271924643:6": 1
+        }
+      ],
+      "arc_fee_rank": 20,
+      "arc_rank": 20,
+      "case": "dev-directed-affinity-02",
+      "distinct_arcs": 730,
+      "first_rank": 20,
+      "min_width": 1,
+      "pool": 21,
+      "rank_at_previous_width": 1,
+      "rank_at_width": 21,
+      "slot_rank": 21
+    },
+    "dev-fee-front-01": {
+      "arc_dependencies": [],
+      "arc_fee_dependencies": [],
+      "arc_fee_rank": 23,
+      "arc_rank": 23,
+      "case": "dev-fee-front-01",
+      "distinct_arcs": 1051,
+      "first_rank": 23,
+      "min_width": 1,
+      "pool": 23,
+      "rank_at_previous_width": 1,
+      "rank_at_width": 23,
+      "slot_rank": 23
+    },
+    "dev-fee-front-02": {
+      "arc_dependencies": [],
+      "arc_fee_dependencies": [],
+      "arc_fee_rank": 18,
+      "arc_rank": 18,
+      "case": "dev-fee-front-02",
+      "distinct_arcs": 1216,
+      "first_rank": 18,
+      "min_width": 1,
+      "pool": 18,
+      "rank_at_previous_width": 1,
+      "rank_at_width": 18,
+      "slot_rank": 18
+    },
+    "dev-risk-coupled-01": {
+      "arc_dependencies": [],
+      "arc_fee_dependencies": [],
+      "arc_fee_rank": 34,
+      "arc_rank": 34,
+      "case": "dev-risk-coupled-01",
+      "distinct_arcs": 1526,
+      "first_rank": 34,
+      "min_width": 1,
+      "pool": 34,
+      "rank_at_previous_width": 1,
+      "rank_at_width": 34,
+      "slot_rank": 34
+    },
+    "dev-risk-coupled-02": {
+      "arc_dependencies": [
+        {
+          "5274812281693154610:1": -1,
+          "8681186804281067399:1": 1,
+          "8681186804281067399:6": -1,
+          "9330259598369933578:6": 1
+        },
+        {
+          "14912714412607550462:1": 1,
+          "2305159874271924643:1": 1,
+          "5274812281693154610:6": 1,
+          "8681186804281067399:1": -1,
+          "8681186804281067399:6": 1,
+          "8700330970979643733:6": -2,
+          "9330259598369933578:4": -1
+        },
+        {
+          "13642743282519047216:6": -1,
+          "13770187700417583193:6": 1,
+          "14912714412607550462:4": 1,
+          "2305159874271924643:1": 2,
+          "8681186804281067399:1": -2,
+          "8681186804281067399:6": 2,
+          "8700330970979643733:6": -2,
+          "9330259598369933578:4": -1
+        }
+      ],
+      "arc_fee_dependencies": [
+        {
+          "5274812281693154610:1": -1,
+          "8681186804281067399:1": 1,
+          "8681186804281067399:6": -1,
+          "9330259598369933578:6": 1
+        },
+        {
+          "14912714412607550462:1": 1,
+          "2305159874271924643:1": 1,
+          "5274812281693154610:6": 1,
+          "8681186804281067399:1": -1,
+          "8681186804281067399:6": 1,
+          "8700330970979643733:6": -2,
+          "9330259598369933578:4": -1
+        },
+        {
+          "13642743282519047216:6": -1,
+          "13770187700417583193:6": 1,
+          "14912714412607550462:4": 1,
+          "2305159874271924643:1": 2,
+          "8681186804281067399:1": -2,
+          "8681186804281067399:6": 2,
+          "8700330970979643733:6": -2,
+          "9330259598369933578:4": -1
+        }
+      ],
+      "arc_fee_rank": 29,
+      "arc_rank": 29,
+      "case": "dev-risk-coupled-02",
+      "distinct_arcs": 934,
+      "first_rank": 29,
+      "min_width": 220,
+      "pool": 32,
+      "rank_at_previous_width": 31,
+      "rank_at_width": 32,
+      "slot_rank": 29
+    },
+    "dev-wide-mesh-01": {
+      "arc_dependencies": [],
+      "arc_fee_dependencies": [],
+      "arc_fee_rank": 19,
+      "arc_rank": 19,
+      "case": "dev-wide-mesh-01",
+      "distinct_arcs": 1235,
+      "first_rank": 19,
+      "min_width": 1,
+      "pool": 19,
+      "rank_at_previous_width": 1,
+      "rank_at_width": 19,
+      "slot_rank": 19
+    },
+    "dev-wide-mesh-02": {
+      "arc_dependencies": [],
+      "arc_fee_dependencies": [],
+      "arc_fee_rank": 20,
+      "arc_rank": 20,
+      "case": "dev-wide-mesh-02",
+      "distinct_arcs": 870,
+      "first_rank": 20,
+      "min_width": 1,
+      "pool": 20,
+      "rank_at_previous_width": 1,
+      "rank_at_width": 20,
+      "slot_rank": 20
+    },
+    "dev-window-pins-01": {
+      "arc_dependencies": [
+        {
+          "11817949964510859231:4": -1,
+          "13642743282519047216:6": -1,
+          "14912714412607550462:1": 1,
+          "2305159874271924643:6": 1
+        }
+      ],
+      "arc_fee_dependencies": [
+        {
+          "11817949964510859231:4": -1,
+          "13642743282519047216:6": -1,
+          "14912714412607550462:1": 1,
+          "2305159874271924643:6": 1
+        }
+      ],
+      "arc_fee_rank": 31,
+      "arc_rank": 31,
+      "case": "dev-window-pins-01",
+      "distinct_arcs": 1414,
+      "first_rank": 31,
+      "min_width": 8,
+      "pool": 32,
+      "rank_at_previous_width": 31,
+      "rank_at_width": 32,
+      "slot_rank": 31
+    },
+    "dev-window-pins-02": {
+      "arc_dependencies": [],
+      "arc_fee_dependencies": [],
+      "arc_fee_rank": 26,
+      "arc_rank": 26,
+      "case": "dev-window-pins-02",
+      "distinct_arcs": 1297,
+      "first_rank": 25,
+      "min_width": 1,
+      "pool": 26,
+      "rank_at_previous_width": 1,
+      "rank_at_width": 26,
+      "slot_rank": 26
+    },
+    "fee-twist-0": {
+      "arc_dependencies": [],
+      "arc_fee_dependencies": [],
+      "arc_fee_rank": 5,
+      "arc_rank": 5,
+      "case": "fee-twist-0",
+      "distinct_arcs": 514,
+      "first_rank": 5,
+      "min_width": 1,
+      "pool": 5,
+      "rank_at_previous_width": 1,
+      "rank_at_width": 5,
+      "slot_rank": 5
+    },
+    "fee-twist-1": {
+      "arc_dependencies": [],
+      "arc_fee_dependencies": [],
+      "arc_fee_rank": 9,
+      "arc_rank": 9,
+      "case": "fee-twist-1",
+      "distinct_arcs": 676,
+      "first_rank": 9,
+      "min_width": 1,
+      "pool": 9,
+      "rank_at_previous_width": 1,
+      "rank_at_width": 9,
+      "slot_rank": 9
+    },
+    "mixed-tilt-0": {
+      "arc_dependencies": [],
+      "arc_fee_dependencies": [],
+      "arc_fee_rank": 15,
+      "arc_rank": 15,
+      "case": "mixed-tilt-0",
+      "distinct_arcs": 720,
+      "first_rank": 15,
+      "min_width": 1,
+      "pool": 15,
+      "rank_at_previous_width": 1,
+      "rank_at_width": 15,
+      "slot_rank": 15
+    },
+    "mixed-tilt-1": {
+      "arc_dependencies": [],
+      "arc_fee_dependencies": [],
+      "arc_fee_rank": 12,
+      "arc_rank": 12,
+      "case": "mixed-tilt-1",
+      "distinct_arcs": 752,
+      "first_rank": 12,
+      "min_width": 1,
+      "pool": 12,
+      "rank_at_previous_width": 1,
+      "rank_at_width": 12,
+      "slot_rank": 12
+    },
+    "pinned-cross-0": {
+      "arc_dependencies": [],
+      "arc_fee_dependencies": [],
+      "arc_fee_rank": 24,
+      "arc_rank": 24,
+      "case": "pinned-cross-0",
+      "distinct_arcs": 1112,
+      "first_rank": 23,
+      "min_width": 1,
+      "pool": 24,
+      "rank_at_previous_width": 1,
+      "rank_at_width": 24,
+      "slot_rank": 24
+    },
+    "pinned-cross-1": {
+      "arc_dependencies": [
+        {
+          "36": 1,
+          "37": -1,
+          "38": -1,
+          "39": 1
+        }
+      ],
+      "arc_fee_dependencies": [
+        {
+          "36": 1,
+          "37": -1,
+          "38": -1,
+          "39": 1
+        }
+      ],
+      "arc_fee_rank": 41,
+      "arc_rank": 41,
+      "case": "pinned-cross-1",
+      "distinct_arcs": 1193,
+      "first_rank": 40,
+      "min_width": 21,
+      "pool": 42,
+      "rank_at_previous_width": 41,
+      "rank_at_width": 42,
+      "slot_rank": 41
+    },
+    "risk-balance-0": {
+      "arc_dependencies": [],
+      "arc_fee_dependencies": [],
+      "arc_fee_rank": 15,
+      "arc_rank": 15,
+      "case": "risk-balance-0",
+      "distinct_arcs": 758,
+      "first_rank": 15,
+      "min_width": 1,
+      "pool": 15,
+      "rank_at_previous_width": 1,
+      "rank_at_width": 15,
+      "slot_rank": 15
+    },
+    "risk-balance-1": {
+      "arc_dependencies": [
+        {
+          "10": -1,
+          "11": 1,
+          "5": 1,
+          "6": -1
+        }
+      ],
+      "arc_fee_dependencies": [],
+      "arc_fee_rank": 23,
+      "arc_rank": 22,
+      "case": "risk-balance-1",
+      "distinct_arcs": 814,
+      "first_rank": 22,
+      "min_width": 1,
+      "pool": 23,
+      "rank_at_previous_width": 1,
+      "rank_at_width": 23,
+      "slot_rank": 23
+    },
+    "wide-dag-0": {
+      "arc_dependencies": [],
+      "arc_fee_dependencies": [],
+      "arc_fee_rank": 8,
+      "arc_rank": 8,
+      "case": "wide-dag-0",
+      "distinct_arcs": 452,
+      "first_rank": 8,
+      "min_width": 1,
+      "pool": 8,
+      "rank_at_previous_width": 1,
+      "rank_at_width": 8,
+      "slot_rank": 8
+    },
+    "wide-dag-1": {
+      "arc_dependencies": [],
+      "arc_fee_dependencies": [],
+      "arc_fee_rank": 2,
+      "arc_rank": 2,
+      "case": "wide-dag-1",
+      "distinct_arcs": 369,
+      "first_rank": 2,
+      "min_width": 1,
+      "pool": 2,
+      "rank_at_previous_width": 1,
+      "rank_at_width": 2,
+      "slot_rank": 2
+    }
+  }
+}

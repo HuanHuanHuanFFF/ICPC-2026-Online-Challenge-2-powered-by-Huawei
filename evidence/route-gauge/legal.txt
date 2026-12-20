@@ -1,0 +1,10 @@
+n=2 natural=2 classes=2 words=3 witnesses=0 hidden=1 free4_misses=0
+n=3 natural=7 classes=5 words=14 witnesses=0 hidden=7 free4_misses=0
+n=4 constraints=[(0, 1)] paths=12 A=9 joint=12 four=0
+n=4 natural=40 classes=16 words=96 witnesses=18 hidden=33 free4_misses=14
+n=5 constraints=[(0, 1), (2, 3)] paths=30 A=14 joint=22 four=0
+n=5 natural=357 classes=63 words=895 witnesses=207 hidden=165 free4_misses=227
+n=6 natural=4824 classes=318 words=11751 witnesses=2246 hidden=955 free4_misses=3825
+consecutive block compositions=62
+all-insertions families 131
+sharp local contrast (scaled): [-1, 1, 1, 1] range=1 twice contrast=5

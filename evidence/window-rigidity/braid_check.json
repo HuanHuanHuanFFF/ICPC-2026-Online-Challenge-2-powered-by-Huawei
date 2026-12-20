@@ -1,0 +1,123 @@
+{
+  "windows": [
+    {
+      "n": 1,
+      "windows": 1,
+      "extra": {}
+    },
+    {
+      "n": 2,
+      "windows": 5,
+      "extra": {}
+    },
+    {
+      "n": 3,
+      "windows": 72,
+      "blocked": 1,
+      "extra": {}
+    },
+    {
+      "n": 4,
+      "windows": 2309,
+      "blocked": 72,
+      "extra": {
+        "2": 3
+      }
+    },
+    {
+      "n": 5,
+      "windows": 140400,
+      "blocked": 6265,
+      "extra": {
+        "2": 485,
+        "4": 17,
+        "6": 2
+      }
+    }
+  ],
+  "swaps": [
+    {
+      "n": 2,
+      "shortest": 1,
+      "inversions": 1,
+      "extra": 0
+    },
+    {
+      "n": 3,
+      "shortest": 3,
+      "inversions": 3,
+      "extra": 0
+    },
+    {
+      "n": 4,
+      "shortest": 7,
+      "inversions": 5,
+      "extra": 2
+    },
+    {
+      "n": 5,
+      "shortest": 13,
+      "inversions": 7,
+      "extra": 6
+    },
+    {
+      "n": 6,
+      "shortest": 21,
+      "inversions": 9,
+      "extra": 12
+    },
+    {
+      "n": 7,
+      "shortest": 31,
+      "inversions": 11,
+      "extra": 20
+    },
+    {
+      "n": 8,
+      "shortest": 43,
+      "inversions": 13,
+      "extra": 30
+    },
+    {
+      "n": 9,
+      "shortest": 57,
+      "inversions": 15,
+      "extra": 42
+    }
+  ],
+  "large_constructed_path": {
+    "n": 500,
+    "witness_length": 248503,
+    "inversions": 997,
+    "extra": 247506
+  },
+  "prices": [
+    {
+      "m": 1,
+      "base": 10,
+      "dist_by_slack": {
+        "0": 6,
+        "1": 4
+      }
+    },
+    {
+      "m": 2,
+      "base": 30,
+      "dist_by_slack": {
+        "0": 20,
+        "1": 18,
+        "2": 18,
+        "3": 18,
+        "4": 16
+      }
+    },
+    {
+      "m": 3,
+      "base": 60,
+      "dist_by_slack": {
+        "2": 42,
+        "3": 40
+      }
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+seams {'slices': 618, 'nonempty': 334, 'complete': 53, 'complete_bad': 1, 'instances': 108, 'corners': 24528, 'peaks': 411}
+mix {'slices': 471, 'nonempty': 206, 'complete': 89, 'complete_bad': 9, 'instances': 108, 'corners': 24528, 'peaks': 439}
+noise {'slices': 638, 'nonempty': 286, 'complete': 50, 'complete_bad': 0, 'instances': 108, 'corners': 24528, 'peaks': 177}

@@ -1,0 +1,11 @@
+m=3 profiles=20 conditions=3 tested_pairs_with_H=8 formula_failures=0 extra_equalities=0
+m=4 profiles=70 conditions=8 tested_pairs_with_H=49 formula_failures=0 extra_equalities=0
+m=5 profiles=252 conditions=15 tested_pairs_with_H=359 formula_failures=0 extra_equalities=0
+first non-template optimum candidate m=6 t=3 d=3 K=10 a=566666 b=333666
+m=6 profiles=924 conditions=24 tested_pairs_with_H=2951 formula_failures=0 extra_equalities=2
+first non-template optimum candidate m=7 t=3 d=3 K=10 a=6777777 b=4447777
+m=7 profiles=3432 conditions=35 tested_pairs_with_H=25215 formula_failures=0 extra_equalities=1
+first non-template optimum candidate m=8 t=3 d=3 K=10 a=78888888 b=55588888
+m=8 profiles=12870 conditions=48 tested_pairs_with_H=224851 formula_failures=0 extra_equalities=1
+first non-template optimum candidate m=9 t=3 d=3 K=10 a=899999999 b=666999999
+m=9 profiles=48620 conditions=63 tested_pairs_with_H=2102732 formula_failures=0 extra_equalities=1

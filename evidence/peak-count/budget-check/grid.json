@@ -1,0 +1,963 @@
+[
+  {
+    "m": 0,
+    "n": 0,
+    "optimal_count": 1,
+    "after_feasibility": [
+      [
+        0
+      ]
+    ],
+    "mixed": [],
+    "central": 1
+  },
+  {
+    "m": 0,
+    "n": 1,
+    "optimal_count": 2,
+    "after_feasibility": [
+      [
+        0
+      ],
+      [
+        1
+      ]
+    ],
+    "mixed": [],
+    "central": 1
+  },
+  {
+    "m": 1,
+    "n": 1,
+    "optimal_count": 2,
+    "after_feasibility": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "mixed": [],
+    "central": 2
+  },
+  {
+    "m": 0,
+    "n": 2,
+    "optimal_count": 1,
+    "after_feasibility": [
+      [
+        1
+      ]
+    ],
+    "mixed": [],
+    "central": 2
+  },
+  {
+    "m": 1,
+    "n": 2,
+    "optimal_count": 4,
+    "after_feasibility": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "mixed": [],
+    "central": 3
+  },
+  {
+    "m": 2,
+    "n": 2,
+    "optimal_count": 2,
+    "after_feasibility": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ],
+    "mixed": [],
+    "central": 6
+  },
+  {
+    "m": 0,
+    "n": 3,
+    "optimal_count": 2,
+    "after_feasibility": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "mixed": [],
+    "central": 3
+  },
+  {
+    "m": 1,
+    "n": 3,
+    "optimal_count": 2,
+    "after_feasibility": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "mixed": [],
+    "central": 6
+  },
+  {
+    "m": 2,
+    "n": 3,
+    "optimal_count": 8,
+    "after_feasibility": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        2,
+        1,
+        0
+      ],
+      [
+        3,
+        1,
+        2
+      ],
+      [
+        3,
+        2,
+        1
+      ]
+    ],
+    "mixed": [
+      [
+        3,
+        1,
+        2
+      ]
+    ],
+    "central": 10
+  },
+  {
+    "m": 3,
+    "n": 3,
+    "optimal_count": 4,
+    "after_feasibility": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        3,
+        2,
+        1,
+        0
+      ]
+    ],
+    "mixed": [],
+    "central": 20
+  },
+  {
+    "m": 0,
+    "n": 4,
+    "optimal_count": 1,
+    "after_feasibility": [
+      [
+        2
+      ]
+    ],
+    "mixed": [],
+    "central": 6
+  },
+  {
+    "m": 1,
+    "n": 4,
+    "optimal_count": 4,
+    "after_feasibility": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "mixed": [],
+    "central": 10
+  },
+  {
+    "m": 2,
+    "n": 4,
+    "optimal_count": 2,
+    "after_feasibility": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        3,
+        2,
+        1
+      ]
+    ],
+    "mixed": [],
+    "central": 20
+  },
+  {
+    "m": 3,
+    "n": 4,
+    "optimal_count": 16,
+    "after_feasibility": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        2,
+        1,
+        0
+      ],
+      [
+        4,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        3,
+        2,
+        1
+      ]
+    ],
+    "mixed": [
+      [
+        4,
+        1,
+        2,
+        3
+      ]
+    ],
+    "central": 35
+  },
+  {
+    "m": 4,
+    "n": 4,
+    "optimal_count": 4,
+    "after_feasibility": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    ],
+    "mixed": [],
+    "central": 70
+  },
+  {
+    "m": 0,
+    "n": 5,
+    "optimal_count": 2,
+    "after_feasibility": [
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "mixed": [],
+    "central": 10
+  },
+  {
+    "m": 1,
+    "n": 5,
+    "optimal_count": 2,
+    "after_feasibility": [
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "mixed": [],
+    "central": 20
+  },
+  {
+    "m": 2,
+    "n": 5,
+    "optimal_count": 8,
+    "after_feasibility": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        2,
+        1
+      ],
+      [
+        4,
+        2,
+        3
+      ],
+      [
+        4,
+        3,
+        2
+      ]
+    ],
+    "mixed": [
+      [
+        4,
+        2,
+        3
+      ]
+    ],
+    "central": 35
+  },
+  {
+    "m": 3,
+    "n": 5,
+    "optimal_count": 4,
+    "after_feasibility": [
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        4,
+        3,
+        2,
+        1
+      ]
+    ],
+    "mixed": [],
+    "central": 70
+  },
+  {
+    "m": 4,
+    "n": 5,
+    "optimal_count": 32,
+    "after_feasibility": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      [
+        5,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        5,
+        4,
+        3,
+        2,
+        1
+      ]
+    ],
+    "mixed": [
+      [
+        5,
+        1,
+        2,
+        3,
+        4
+      ]
+    ],
+    "central": 126
+  },
+  {
+    "m": 5,
+    "n": 5,
+    "optimal_count": 8,
+    "after_feasibility": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    ],
+    "mixed": [],
+    "central": 252
+  },
+  {
+    "m": 0,
+    "n": 6,
+    "optimal_count": 1,
+    "after_feasibility": [
+      [
+        3
+      ]
+    ],
+    "mixed": [],
+    "central": 20
+  },
+  {
+    "m": 1,
+    "n": 6,
+    "optimal_count": 4,
+    "after_feasibility": [
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        3
+      ]
+    ],
+    "mixed": [],
+    "central": 35
+  },
+  {
+    "m": 2,
+    "n": 6,
+    "optimal_count": 2,
+    "after_feasibility": [
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        4,
+        3,
+        2
+      ]
+    ],
+    "mixed": [],
+    "central": 70
+  },
+  {
+    "m": 3,
+    "n": 6,
+    "optimal_count": 16,
+    "after_feasibility": [
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        4,
+        3,
+        2,
+        1
+      ],
+      [
+        5,
+        2,
+        3,
+        4
+      ],
+      [
+        5,
+        4,
+        3,
+        2
+      ]
+    ],
+    "mixed": [
+      [
+        5,
+        2,
+        3,
+        4
+      ]
+    ],
+    "central": 126
+  },
+  {
+    "m": 4,
+    "n": 6,
+    "optimal_count": 4,
+    "after_feasibility": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        5,
+        4,
+        3,
+        2,
+        1
+      ]
+    ],
+    "mixed": [],
+    "central": 252
+  },
+  {
+    "m": 5,
+    "n": 6,
+    "optimal_count": 64,
+    "after_feasibility": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      [
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      [
+        6,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ]
+    ],
+    "mixed": [
+      [
+        6,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    ],
+    "central": 462
+  },
+  {
+    "m": 6,
+    "n": 6,
+    "optimal_count": 8,
+    "after_feasibility": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    ],
+    "mixed": [],
+    "central": 924
+  },
+  {
+    "m": 0,
+    "n": 7,
+    "optimal_count": 2,
+    "after_feasibility": [
+      [
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "mixed": [],
+    "central": 35
+  },
+  {
+    "m": 1,
+    "n": 7,
+    "optimal_count": 2,
+    "after_feasibility": [
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        3
+      ]
+    ],
+    "mixed": [],
+    "central": 70
+  },
+  {
+    "m": 2,
+    "n": 7,
+    "optimal_count": 8,
+    "after_feasibility": [
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        4,
+        3,
+        2
+      ],
+      [
+        5,
+        3,
+        4
+      ],
+      [
+        5,
+        4,
+        3
+      ]
+    ],
+    "mixed": [
+      [
+        5,
+        3,
+        4
+      ]
+    ],
+    "central": 126
+  },
+  {
+    "m": 3,
+    "n": 7,
+    "optimal_count": 4,
+    "after_feasibility": [
+      [
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        5,
+        4,
+        3,
+        2
+      ]
+    ],
+    "mixed": [],
+    "central": 252
+  },
+  {
+    "m": 4,
+    "n": 7,
+    "optimal_count": 32,
+    "after_feasibility": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      [
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      [
+        6,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        6,
+        5,
+        4,
+        3,
+        2
+      ]
+    ],
+    "mixed": [
+      [
+        6,
+        2,
+        3,
+        4,
+        5
+      ]
+    ],
+    "central": 462
+  },
+  {
+    "m": 5,
+    "n": 7,
+    "optimal_count": 8,
+    "after_feasibility": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ]
+    ],
+    "mixed": [],
+    "central": 924
+  },
+  {
+    "m": 6,
+    "n": 7,
+    "optimal_count": 128,
+    "after_feasibility": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      [
+        7,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      [
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ]
+    ],
+    "mixed": [
+      [
+        7,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    ],
+    "central": 1716
+  },
+  {
+    "m": 7,
+    "n": 7,
+    "optimal_count": 16,
+    "after_feasibility": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    ],
+    "mixed": [],
+    "central": 3432
+  }
+]

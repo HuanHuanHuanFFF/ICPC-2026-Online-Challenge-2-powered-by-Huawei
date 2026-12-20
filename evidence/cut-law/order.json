@@ -1,0 +1,247 @@
+{
+  "small": [
+    {
+      "n": 3,
+      "masks": 52,
+      "trials": 8664,
+      "min_strict_gap": "1.835538515579826205330118937",
+      "sha256": "25615d2f775d3530f94383b41274a0ff3e7d9f7227a81e0e4be77990049ff388"
+    },
+    {
+      "n": 4,
+      "masks": 203,
+      "trials": 203,
+      "min_strict_gap": "0.8731748651342821090108855384",
+      "sha256": "a1d80547527e2abc459c70f7a3a8af0a9e89b868d6f35bb80a872d68ad67e269"
+    },
+    {
+      "n": 5,
+      "masks": 906,
+      "trials": 906,
+      "min_strict_gap": "0.5088530853276489522672210711",
+      "sha256": "80c8a8241a4f563e320d49510580a8c27ea74096ccd8e37dd03e74c4ef7908cf"
+    },
+    {
+      "n": 6,
+      "masks": 3580,
+      "trials": 3580,
+      "min_strict_gap": "0.3326613641098891502399846211",
+      "sha256": "99f83a554998f2011fc223812608ad100559d4869ed17259c84592bc22c3679d"
+    },
+    {
+      "n": 7,
+      "masks": 14498,
+      "trials": 14498,
+      "min_strict_gap": "0.2343391471144855035548095743",
+      "sha256": "ea7034f49724981b6288d5462755fedfcd43a70f1cde7d63d1e11a522912d9d1"
+    }
+  ],
+  "large": {
+    "cases": [
+      {
+        "n": 3,
+        "name": "all",
+        "valid": 6,
+        "ranks": 6,
+        "min_strict_gap": "1.835538515579826205330118937"
+      },
+      {
+        "n": 3,
+        "name": "paired",
+        "valid": 6,
+        "ranks": 6,
+        "min_strict_gap": "1.835538515579826205330118937"
+      },
+      {
+        "n": 3,
+        "name": "opposite-single",
+        "valid": 3,
+        "ranks": 3,
+        "min_strict_gap": "1.835538515579826205330118937"
+      },
+      {
+        "n": 3,
+        "name": "many-one-way",
+        "valid": 5,
+        "ranks": 5,
+        "min_strict_gap": "1.839194874095924877330006196"
+      },
+      {
+        "n": 3,
+        "name": "few-one-way",
+        "valid": 5,
+        "ranks": 5,
+        "min_strict_gap": "1.839194874095924877330006196"
+      },
+      {
+        "n": 125,
+        "name": "all",
+        "valid": 250,
+        "ranks": 250,
+        "min_strict_gap": "0.0005241569067839742470217470790"
+      },
+      {
+        "n": 125,
+        "name": "paired",
+        "valid": 250,
+        "ranks": 250,
+        "min_strict_gap": "0.0005241569067839742470217470790"
+      },
+      {
+        "n": 125,
+        "name": "opposite-single",
+        "valid": 125,
+        "ranks": 7,
+        "min_strict_gap": "0.0005241569067839742470217470790"
+      },
+      {
+        "n": 125,
+        "name": "many-one-way",
+        "valid": 127,
+        "ranks": 7,
+        "min_strict_gap": "0.0005930585206773448348329225897"
+      },
+      {
+        "n": 125,
+        "name": "few-one-way",
+        "valid": 249,
+        "ranks": 7,
+        "min_strict_gap": "0.0005580993984414952049237034785"
+      },
+      {
+        "n": 126,
+        "name": "all",
+        "valid": 252,
+        "ranks": 252,
+        "min_strict_gap": "0.0005142495082956259719985559298"
+      },
+      {
+        "n": 126,
+        "name": "paired",
+        "valid": 252,
+        "ranks": 252,
+        "min_strict_gap": "0.0005142495082956259719985559298"
+      },
+      {
+        "n": 126,
+        "name": "opposite-single",
+        "valid": 126,
+        "ranks": 7,
+        "min_strict_gap": "0.0005142495082956259719985559298"
+      },
+      {
+        "n": 126,
+        "name": "many-one-way",
+        "valid": 128,
+        "ranks": 7,
+        "min_strict_gap": "0.0005824285822678183092487593186"
+      },
+      {
+        "n": 126,
+        "name": "few-one-way",
+        "valid": 251,
+        "ranks": 7,
+        "min_strict_gap": "0.0005475537182344573808041495006"
+      },
+      {
+        "n": 499,
+        "name": "all",
+        "valid": 998,
+        "ranks": 998,
+        "min_strict_gap": "0.00002199852707692456074676960583"
+      },
+      {
+        "n": 499,
+        "name": "paired",
+        "valid": 998,
+        "ranks": 998,
+        "min_strict_gap": "0.00002199852707692456074676960583"
+      },
+      {
+        "n": 499,
+        "name": "opposite-single",
+        "valid": 499,
+        "ranks": 7,
+        "min_strict_gap": "0.00002199852707692456074676960583"
+      },
+      {
+        "n": 499,
+        "name": "many-one-way",
+        "valid": 501,
+        "ranks": 7,
+        "min_strict_gap": "0.00003612486827532311975724335486"
+      },
+      {
+        "n": 499,
+        "name": "few-one-way",
+        "valid": 997,
+        "ranks": 7,
+        "min_strict_gap": "0.00001343626641592279472459108274"
+      },
+      {
+        "n": 499,
+        "name": "alternating",
+        "valid": 749,
+        "ranks": 7,
+        "min_strict_gap": "0.00002203141743936051984537856516"
+      },
+      {
+        "n": 500,
+        "name": "all",
+        "valid": 1000,
+        "ranks": 1000,
+        "min_strict_gap": "0.00002193249838403195111348383193"
+      },
+      {
+        "n": 500,
+        "name": "paired",
+        "valid": 1000,
+        "ranks": 1000,
+        "min_strict_gap": "0.00002193249838403195111348383193"
+      },
+      {
+        "n": 500,
+        "name": "opposite-single",
+        "valid": 500,
+        "ranks": 7,
+        "min_strict_gap": "0.00002193249838403195111348383193"
+      },
+      {
+        "n": 500,
+        "name": "many-one-way",
+        "valid": 502,
+        "ranks": 7,
+        "min_strict_gap": "0.00003605232954011469033820924493"
+      },
+      {
+        "n": 500,
+        "name": "few-one-way",
+        "valid": 999,
+        "ranks": 7,
+        "min_strict_gap": "0.00001335599678467476877434456039"
+      },
+      {
+        "n": 500,
+        "name": "one-edge",
+        "valid": 499,
+        "ranks": 7,
+        "min_strict_gap": "0.00001335599678467476877434456039"
+      },
+      {
+        "n": 500,
+        "name": "all-reversed",
+        "valid": 502,
+        "ranks": 1,
+        "min_strict_gap": null
+      },
+      {
+        "n": 500,
+        "name": "one-survivor",
+        "valid": 1,
+        "ranks": 1,
+        "min_strict_gap": null
+      }
+    ],
+    "sha256": "860f0bb4ebca9d2933e38b1613441220c3ec9a32c0db8def26f5e7fa587f5c51"
+  }
+}

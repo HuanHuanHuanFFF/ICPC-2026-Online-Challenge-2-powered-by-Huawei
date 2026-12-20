@@ -1,0 +1,208 @@
+{
+  "failed_variants": {
+    "average": {
+      "b": 1,
+      "expected": 1,
+      "marked": 63,
+      "word": "(()()()()())",
+      "wrong": 2
+    },
+    "downward": {
+      "b": 1,
+      "expected": 2,
+      "marked": 63,
+      "word": "(((())(())))",
+      "wrong": 1
+    },
+    "drop": {
+      "b": 1,
+      "expected": 2,
+      "marked": 63,
+      "word": "(((())(())))",
+      "wrong": 1
+    },
+    "split": {
+      "b": 1,
+      "expected": 1,
+      "marked": 21,
+      "word": "(((())(())))"
+    }
+  },
+  "rows": [
+    {
+      "cap_tests": 4,
+      "corners": 2,
+      "distribution_b1_b2": [
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ],
+      "labels": 1,
+      "literal_tests": 4,
+      "projections": 2,
+      "trees": 1
+    },
+    {
+      "cap_tests": 8,
+      "corners": 4,
+      "distribution_b1_b2": [
+        [
+          1,
+          1,
+          4
+        ],
+        [
+          2,
+          1,
+          4
+        ]
+      ],
+      "labels": 2,
+      "literal_tests": 8,
+      "projections": 4,
+      "trees": 1
+    },
+    {
+      "cap_tests": 32,
+      "corners": 16,
+      "distribution_b1_b2": [
+        [
+          1,
+          1,
+          16
+        ],
+        [
+          2,
+          1,
+          16
+        ]
+      ],
+      "labels": 3,
+      "literal_tests": 32,
+      "projections": 16,
+      "trees": 2
+    },
+    {
+      "cap_tests": 160,
+      "corners": 80,
+      "distribution_b1_b2": [
+        [
+          1,
+          1,
+          80
+        ],
+        [
+          2,
+          1,
+          80
+        ]
+      ],
+      "labels": 4,
+      "literal_tests": 160,
+      "projections": 80,
+      "trees": 5
+    },
+    {
+      "cap_tests": 896,
+      "corners": 448,
+      "distribution_b1_b2": [
+        [
+          1,
+          1,
+          448
+        ],
+        [
+          2,
+          1,
+          448
+        ]
+      ],
+      "labels": 5,
+      "literal_tests": 896,
+      "projections": 448,
+      "trees": 14
+    },
+    {
+      "cap_tests": 5376,
+      "corners": 2688,
+      "distribution_b1_b2": [
+        [
+          1,
+          1,
+          2687
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          1,
+          2688
+        ]
+      ],
+      "labels": 6,
+      "literal_tests": 0,
+      "projections": 2688,
+      "trees": 42
+    },
+    {
+      "cap_tests": 33792,
+      "corners": 16896,
+      "distribution_b1_b2": [
+        [
+          1,
+          1,
+          16860
+        ],
+        [
+          1,
+          2,
+          36
+        ],
+        [
+          2,
+          1,
+          16896
+        ]
+      ],
+      "labels": 7,
+      "literal_tests": 0,
+      "projections": 16896,
+      "trees": 132
+    },
+    {
+      "cap_tests": 219648,
+      "corners": 109824,
+      "distribution_b1_b2": [
+        [
+          1,
+          1,
+          109079
+        ],
+        [
+          1,
+          2,
+          745
+        ],
+        [
+          2,
+          1,
+          109824
+        ]
+      ],
+      "labels": 8,
+      "literal_tests": 0,
+      "projections": 109824,
+      "trees": 429
+    }
+  ]
+}

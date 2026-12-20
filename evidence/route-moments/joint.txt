@@ -1,0 +1,38 @@
+overlap-same forests=39 knots=276 stoploss checks=10764
+  lambda=0 centered exponential difference=9.78265525e-05 ratio=1.01066005
+  lambda=0.002 centered exponential difference=9.89805575e-05 ratio=1.01065931
+  lambda=2 centered exponential difference=0.00130142043 ratio=1.01071162
+matching-same forests=8 knots=311 stoploss checks=2488
+  lambda=0 centered exponential difference=0.000143441873 ratio=1.00697657
+  lambda=0.002 centered exponential difference=0.000144400114 ratio=1.00697748
+  lambda=2 centered exponential difference=0.001180624 ratio=1.00716145
+matching-extreme forests=8 knots=148 stoploss checks=1184
+  lambda=0 centered exponential difference=-0.000134111942 ratio=1.00954693
+  lambda=0.002 centered exponential difference=-0.000135199 ratio=1.00954964
+  lambda=2 centered exponential difference=-0.0013137762 ratio=1.00977162
+scale=1 first positive variance L=2999 first positive interaction at min full B L=3009
+  L=2999 first positive B=67154 score effects at min full B and triple that B=-3.605077099e-10, -4.388669514e-12
+  L=3000 first positive B=38747 score effects at min full B and triple that B=-3.223992485e-10, 2.786614651e-12
+  L=3001 first positive B=30017 score effects at min full B and triple that B=-2.843161677e-10, 9.957119935e-12
+  L=3002 first positive B=25374 score effects at min full B and triple that B=-2.462584423e-10, 1.712285111e-11
+  L=3003 first positive B=22384 score effects at min full B and triple that B=-2.082260470e-10, 2.428381295e-11
+  L=3004 first positive B=20252 score effects at min full B and triple that B=-1.702189563e-10, 3.144001020e-11
+  L=3005 first positive B=18635 score effects at min full B and triple that B=-1.322371452e-10, 3.859144762e-11
+  L=3006 first positive B=17353 score effects at min full B and triple that B=-9.428058835e-11, 4.573812997e-11
+  L=3007 first positive B=16305 score effects at min full B and triple that B=-5.634926062e-11, 5.288006197e-11
+  L=3008 first positive B=15427 score effects at min full B and triple that B=-1.844313685e-11, 6.001724837e-11
+  L=1 score effect=-0.0001040714086
+  L=10 score effect=-0.00002849913931
+  L=3009 score effect=1.943780806e-11
+  L=10000 score effect=7.971508804e-8
+scale=2 first positive variance L=1501 first positive interaction at min full B L=1505
+  L=1501 first positive B=16801 score effects at min full B and triple that B=-1.770032637e-7, 3.710600479e-9
+  L=1502 first positive B=11883 score effects at min full B and triple that B=-1.326092082e-7, 1.206949323e-8
+  L=1503 first positive B=9707 score effects at min full B and triple that B=-8.827415008e-8, 2.041727718e-8
+  L=1504 first positive B=8411 score effects at min full B and triple that B=-4.399797185e-8, 2.875397446e-8
+  L=1 score effect=-0.03039805542
+  L=10 score effect=-0.008297317823
+  L=1505 score effect=2.194437130e-10
+  L=10000 score effect=0.00005655669450
+same-ratio pair n=3 B=5 gated factor change=-0.04773831970
+same-ratio pair n=3 B=6 gated factor change=0.002016690532

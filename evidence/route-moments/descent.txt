@@ -1,0 +1,13 @@
+n=2 words=2 count=[1, 1] T=[-38, 38] two invoices and 12 directed edge coefficients OK
+n=3 words=6 count=[1, 4, 1] T=[-469, 0, 469] two invoices and 36 directed edge coefficients OK
+n=4 words=24 count=[1, 11, 11, 1] T=[-380, -1140, 1140, 380] two invoices and 80 directed edge coefficients OK
+n=5 words=120 count=[1, 26, 66, 26, 1] T=[-673, -6730, 0, 6730, 673] two invoices and 150 directed edge coefficients OK
+n=6 words=720 count=[1, 57, 302, 302, 57, 1] T=[-366, -9150, -14640, 14640, 9150, 366] two invoices and 252 directed edge coefficients OK
+n=7 words=5040 count=[1, 120, 1191, 2416, 1191, 120, 1] T=[-1006, -56336, -246470, 0, 246470, 56336, 1006] two invoices and 392 directed edge coefficients OK
+n=8 words=40320 count=[1, 247, 4293, 15619, 15619, 4293, 247, 1] T=[-1278, -152082, -1368738, -1565550, 1565550, 1368738, 152082, 1278] two invoices and 576 directed edge coefficients OK
+n=2 digits=33 a1/(lambda/n)-1=-3.333332000001E-7 conservative_bound=5.555555555556E-7
+n=3 digits=37 a1/(lambda/n)-1=-8.888884656086E-14 conservative_bound=1.851851851852E-10
+n=5 digits=45 a1/(lambda/n)-1=1.269840084657E-20 conservative_bound=2.057613168724E-17
+n=6 digits=49 a1/(lambda/n)-1=-2.116396190481E-21 conservative_bound=6.858710562414E-21
+n=50 digits=225 a1/(lambda/n)-1=-2.776374265083E-175 conservative_bound=6.964777845493E-174
+n=500 digits=2025 a1/(lambda/n)-1=5.254563336532E-1749 conservative_bound=1.375126478102E-1738

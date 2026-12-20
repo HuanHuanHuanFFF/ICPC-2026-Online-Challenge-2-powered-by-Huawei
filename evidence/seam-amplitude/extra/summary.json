@@ -1,0 +1,152 @@
+{
+  "record": {
+    "true_gain": "0.79840266453532189",
+    "true_gap": "0.79840266453542109",
+    "strict_real_record_limit": "0.7984026646",
+    "strict_record_limit": "0.7984026645"
+  },
+  "original": [
+    {
+      "k": 2,
+      "positive_slopes_1based": [
+        1,
+        2
+      ],
+      "native_sha256": "97653666ba70b839b822be64514f90f59c19314b94df50a11cc947a81007efd2",
+      "base_fee": 8,
+      "orders_graded": 4,
+      "first_singleton_ties": false,
+      "strict_omissions": 2,
+      "full_minus_base": "66.79973368853288319",
+      "full_minus_best_omission": "66.79973368853291639"
+    },
+    {
+      "k": 3,
+      "positive_slopes_1based": [
+        1,
+        3
+      ],
+      "native_sha256": "9ad59012f27f2075a80be37ecc549d56e1d240cbf719a1c04f5d3b46ccca7386",
+      "base_fee": 12,
+      "orders_graded": 8,
+      "first_singleton_ties": false,
+      "strict_omissions": 3,
+      "full_minus_base": "40.23952063935982878",
+      "full_minus_best_omission": "40.23952063935988855"
+    },
+    {
+      "k": 4,
+      "positive_slopes_1based": [
+        1,
+        4
+      ],
+      "native_sha256": "dccee83d3314a5f0e8b716ec6944a1c9f14df3840bbff189c29d832d1d99a64b",
+      "base_fee": 16,
+      "orders_graded": 16,
+      "first_singleton_ties": false,
+      "strict_omissions": 4,
+      "full_minus_base": "28.85657218971423313",
+      "full_minus_best_omission": "28.85657218971430427"
+    },
+    {
+      "k": 10,
+      "positive_slopes_1based": [
+        1,
+        10
+      ],
+      "native_sha256": "afab1ca6bc7ed1cb54dfa082fc3da4be940c3b0c96717789000181e04fd91242",
+      "base_fee": 40,
+      "orders_graded": 1024,
+      "first_singleton_ties": false,
+      "strict_omissions": 10,
+      "full_minus_base": "10.88349569027381187",
+      "full_minus_best_omission": "10.88349569027390099"
+    },
+    {
+      "k": 25,
+      "positive_slopes_1based": [
+        1,
+        25
+      ],
+      "native_sha256": "bf3fd9d16e4b93958e9d3e33e4e5951e804c25e478350605aa35d7470c9caef9",
+      "base_fee": 100,
+      "orders_graded": 120,
+      "first_singleton_ties": false,
+      "strict_omissions": 25,
+      "full_minus_base": "4.46453979761649803",
+      "full_minus_best_omission": "4.46453979761659357"
+    },
+    {
+      "k": 250,
+      "positive_slopes_1based": [
+        1,
+        250
+      ],
+      "native_sha256": "1885957e005855260c24ebe99c84b00c29655d54f4265b2d112092831c6c55f0",
+      "base_fee": 1000,
+      "orders_graded": 1245,
+      "first_singleton_ties": false,
+      "strict_omissions": 250,
+      "full_minus_base": "0.79840266453532189",
+      "full_minus_best_omission": "0.79840266453542109"
+    }
+  ],
+  "rightmost": [
+    {
+      "k": 2,
+      "positive_slopes_1based": [
+        1,
+        2
+      ],
+      "native_sha256": "97653666ba70b839b822be64514f90f59c19314b94df50a11cc947a81007efd2",
+      "base_fee": 8,
+      "orders_graded": 4,
+      "first_singleton_ties": false,
+      "strict_omissions": 2,
+      "full_minus_base": "66.79973368853288319",
+      "full_minus_best_omission": "66.79973368853291639"
+    },
+    {
+      "k": 3,
+      "positive_slopes_1based": [
+        2,
+        3
+      ],
+      "native_sha256": "d6f95e0f7f17ff3d86aec1457323d2b11fad6bd3f7f30634be3d08bc90b1987c",
+      "base_fee": 10,
+      "orders_graded": 8,
+      "first_singleton_ties": true,
+      "strict_omissions": 3,
+      "full_minus_base": "40.23952063935990926",
+      "full_minus_best_omission": "40.23952063935996902"
+    },
+    {
+      "k": 10,
+      "positive_slopes_1based": [
+        9,
+        10
+      ],
+      "native_sha256": "b9762a84a7728a2c75c0e5d7cab1fddb91f719bd329b84c2abb6099d313ec522",
+      "base_fee": 24,
+      "orders_graded": 1024,
+      "first_singleton_ties": true,
+      "strict_omissions": 10,
+      "full_minus_base": "10.88349569027398601",
+      "full_minus_best_omission": "10.88349569027407512"
+    },
+    {
+      "k": 250,
+      "positive_slopes_1based": [
+        249,
+        250
+      ],
+      "native_sha256": "5d7661aa30fd5cdc525efbfd8a40388440015aa659e6351fbef364a35db5efb1",
+      "base_fee": 504,
+      "orders_graded": 751,
+      "first_singleton_ties": true,
+      "strict_omissions": 250,
+      "full_minus_base": "0.79840266453571789",
+      "full_minus_best_omission": "0.79840266453581710"
+    }
+  ]
+}

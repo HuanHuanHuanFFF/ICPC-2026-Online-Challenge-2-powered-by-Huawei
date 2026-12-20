@@ -1,0 +1,82 @@
+{
+  "totals": {
+    "all_subsets_tasks_le_5": 1701,
+    "single": 14135,
+    "parent_pairs": 5913,
+    "pairs": 11573,
+    "multiple": 6676,
+    "proper_violates_budget": 398,
+    "mixed": 967,
+    "mixed_nonzero": 728,
+    "proper_violates_dag": 1228,
+    "proper_violates_windows": 1938
+  },
+  "sizes": [
+    {
+      "tasks": 1,
+      "all_subsets_tasks_le_5": 1,
+      "single": 1,
+      "parent_pairs": 1
+    },
+    {
+      "tasks": 2,
+      "all_subsets_tasks_le_5": 5,
+      "single": 3,
+      "parent_pairs": 2,
+      "pairs": 1
+    },
+    {
+      "tasks": 3,
+      "all_subsets_tasks_le_5": 21,
+      "single": 11,
+      "parent_pairs": 6,
+      "pairs": 5,
+      "multiple": 2
+    },
+    {
+      "tasks": 4,
+      "all_subsets_tasks_le_5": 189,
+      "single": 47,
+      "parent_pairs": 24,
+      "pairs": 23,
+      "multiple": 10
+    },
+    {
+      "tasks": 5,
+      "all_subsets_tasks_le_5": 1485,
+      "single": 259,
+      "parent_pairs": 120,
+      "pairs": 168,
+      "multiple": 82,
+      "proper_violates_budget": 6,
+      "mixed": 9,
+      "mixed_nonzero": 6,
+      "proper_violates_dag": 8,
+      "proper_violates_windows": 16
+    },
+    {
+      "tasks": 6,
+      "single": 1649,
+      "parent_pairs": 720,
+      "pairs": 1230,
+      "multiple": 658,
+      "mixed": 91,
+      "mixed_nonzero": 63,
+      "proper_violates_dag": 96,
+      "proper_violates_windows": 168,
+      "proper_violates_budget": 71
+    },
+    {
+      "tasks": 7,
+      "single": 12165,
+      "parent_pairs": 5040,
+      "pairs": 10146,
+      "multiple": 5924,
+      "mixed": 867,
+      "mixed_nonzero": 659,
+      "proper_violates_dag": 1124,
+      "proper_violates_windows": 1754,
+      "proper_violates_budget": 321
+    }
+  ]
+}

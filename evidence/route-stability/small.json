@@ -1,0 +1,54 @@
+{
+  "seed": 8410971,
+  "fee": [
+    {
+      "n": 2,
+      "orders": 2,
+      "signs": 32,
+      "mixed": 2,
+      "masks": 8,
+      "interior": 0,
+      "boundary": 0,
+      "boxes": 2,
+      "checked_points": 261
+    },
+    {
+      "n": 3,
+      "orders": 6,
+      "signs": 384,
+      "mixed": 4,
+      "masks": 60,
+      "interior": 0,
+      "boundary": 2,
+      "boxes": 10,
+      "checked_points": 27306
+    },
+    {
+      "n": 4,
+      "orders": 24,
+      "signs": 6144,
+      "mixed": 8,
+      "masks": 673,
+      "interior": 1,
+      "boundary": 4,
+      "boxes": 46,
+      "checked_points": 11776
+    },
+    {
+      "n": 5,
+      "orders": 120,
+      "signs": 122880,
+      "mixed": 12,
+      "masks": 10024,
+      "interior": 2,
+      "boundary": 6,
+      "boxes": 238,
+      "checked_points": 243712
+    }
+  ],
+  "quality": {
+    "boxes": 9,
+    "points": 62193,
+    "zero_denominator_routes": 105
+  }
+}

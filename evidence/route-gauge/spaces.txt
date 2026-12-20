@@ -1,0 +1,40 @@
+n=2 permutations=2 ranks A=2 P=1 joint=2
+n=2 masks=4 min_full=2 max_bad=1
+  0 r0=1
+  1 r1=2
+  2 r2=1
+n=3 permutations=6 ranks A=6 P=3 joint=6
+n=3 masks=64 min_full=4 max_bad=4
+  0 r0=1
+  1 r2=6
+  2 r3=6 r4=9
+  3 r3=2 r5=18
+  4 r5=6 r6=9
+  5 r6=6
+  6 r6=1
+n=4 permutations=24 ranks A=12 P=6 joint=18
+n=4 masks=4096 min_full=4 max_bad=6
+  0 r0=1
+  1 r6=12
+  2 r10=36 r11=6 r12=24
+  3 r12=8 r13=36 r14=72 r15=48 r16=48 r17=8
+  4 r14=3 r15=54 r16=72 r17=216 r18=150
+  5 r16=12 r17=120 r18=660
+  6 r17=12 r18=912
+  7 r18=792
+  8 r18=495
+  9 r18=220
+  10 r18=66
+  11 r18=12
+  12 r18=1
+n=4 singleton block spaces equal 12/12
+n=5 permutations=120 ranks A=20 P=10 joint=30
+n=5 singleton block spaces equal 20/20
+n=5 graph dimension agreement 300 masks, extremal rank=29
+n=5 three marks: 240/1140 full, 16 labelled-orbit checks
+n=6 permutations=720 ranks A=30 P=15 joint=45
+n=6 singleton block spaces equal 30/30
+n=6 graph dimension agreement 564 masks, extremal rank=44
+n=6 three marks: 1200/4060 full, 17 labelled-orbit checks
+n=7 permutations=5040 ranks A=42 P=21 joint=63
+positive numerator pairs: 84 (n,k,cap) grids exact

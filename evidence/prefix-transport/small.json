@@ -1,0 +1,216 @@
+{
+  "unit": 5913,
+  "weighted": 31287,
+  "full_corners": 129444,
+  "price_corners_n6": 46080,
+  "per_n": [
+    {
+      "n": 1,
+      "pairs": 1,
+      "no_321": 1,
+      "diagonal_exact": 1,
+      "no_4321": 1,
+      "coarse_exact": 1,
+      "max_K_and_maximum_by_breaks": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "n": 2,
+      "pairs": 2,
+      "no_321": 2,
+      "diagonal_exact": 2,
+      "no_4321": 2,
+      "coarse_exact": 2,
+      "max_K_and_maximum_by_breaks": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          10000
+        ]
+      ]
+    },
+    {
+      "n": 3,
+      "pairs": 6,
+      "no_321": 5,
+      "diagonal_exact": 4,
+      "no_4321": 6,
+      "coarse_exact": 6,
+      "max_K_and_maximum_by_breaks": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          20000
+        ],
+        [
+          3,
+          29999
+        ]
+      ]
+    },
+    {
+      "n": 4,
+      "pairs": 24,
+      "no_321": 14,
+      "diagonal_exact": 9,
+      "no_4321": 23,
+      "coarse_exact": 22,
+      "max_K_and_maximum_by_breaks": [
+        [
+          0,
+          0
+        ],
+        [
+          4,
+          40000
+        ],
+        [
+          5,
+          49999
+        ],
+        [
+          6,
+          49999
+        ]
+      ]
+    },
+    {
+      "n": 5,
+      "pairs": 120,
+      "no_321": 42,
+      "diagonal_exact": 21,
+      "no_4321": 103,
+      "coarse_exact": 91,
+      "max_K_and_maximum_by_breaks": [
+        [
+          0,
+          0
+        ],
+        [
+          6,
+          60000
+        ],
+        [
+          8,
+          79998
+        ],
+        [
+          9,
+          79998
+        ],
+        [
+          10,
+          79998
+        ]
+      ]
+    },
+    {
+      "n": 6,
+      "pairs": 720,
+      "no_321": 132,
+      "diagonal_exact": 51,
+      "no_4321": 513,
+      "coarse_exact": 410,
+      "max_K_and_maximum_by_breaks": [
+        [
+          0,
+          0
+        ],
+        [
+          9,
+          90000
+        ],
+        [
+          12,
+          119996
+        ],
+        [
+          13,
+          119996
+        ],
+        [
+          14,
+          119996
+        ],
+        [
+          15,
+          119996
+        ]
+      ]
+    },
+    {
+      "n": 7,
+      "pairs": 5040,
+      "no_321": 429,
+      "diagonal_exact": 127
+    }
+  ],
+  "first_short_coarse_failure": {
+    "word": [
+      3,
+      4,
+      2,
+      1
+    ],
+    "K": 5,
+    "A": 4,
+    "breaks": 2,
+    "maximum": 49998,
+    "upper": 49998,
+    "coarse": 49999
+  },
+  "different_maximum_same_counts": [
+    {
+      "word": [
+        3,
+        4,
+        2,
+        1
+      ],
+      "K": 5,
+      "A": 4,
+      "breaks": 2,
+      "maximum": 49998,
+      "upper": 49998,
+      "coarse": 49999
+    },
+    {
+      "word": [
+        4,
+        3,
+        1,
+        2
+      ],
+      "K": 5,
+      "A": 4,
+      "breaks": 2,
+      "maximum": 49999,
+      "upper": 49999,
+      "coarse": 49999
+    }
+  ],
+  "first_upper_failure": {
+    "word": [
+      4,
+      3,
+      2,
+      1
+    ],
+    "K": 6,
+    "A": 4,
+    "breaks": 3,
+    "maximum": 49999,
+    "upper": 59997,
+    "coarse": 59998
+  }
+}

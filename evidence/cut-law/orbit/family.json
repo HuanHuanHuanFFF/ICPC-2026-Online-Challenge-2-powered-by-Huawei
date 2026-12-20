@@ -1,0 +1,214 @@
+{
+  "unit_cases": 248,
+  "unit_native": 186,
+  "direct_readings": 4475,
+  "selected": [
+    {
+      "m": 3,
+      "output": 1,
+      "denominator": 1,
+      "native": true,
+      "phases": 9,
+      "direct_costs": [
+        9,
+        14
+      ],
+      "tick_bound_ceiling": 19
+    },
+    {
+      "m": 4,
+      "output": 1,
+      "denominator": 5,
+      "native": false,
+      "phases": 16,
+      "direct_costs": [
+        11,
+        18
+      ],
+      "tick_bound_ceiling": 7
+    },
+    {
+      "m": 5,
+      "output": 1,
+      "denominator": 1,
+      "native": true,
+      "phases": 25,
+      "direct_costs": [
+        13,
+        22
+      ],
+      "tick_bound_ceiling": 16
+    },
+    {
+      "m": 8,
+      "output": 1,
+      "denominator": 15,
+      "native": false,
+      "phases": 64,
+      "direct_costs": [
+        19,
+        34
+      ],
+      "tick_bound_ceiling": 11
+    },
+    {
+      "m": 12,
+      "output": 1,
+      "denominator": 5,
+      "native": false,
+      "phases": 144,
+      "direct_costs": [
+        27,
+        50
+      ],
+      "tick_bound_ceiling": 15
+    },
+    {
+      "m": 16,
+      "output": 1,
+      "denominator": 255,
+      "native": false,
+      "phases": 256,
+      "direct_costs": [
+        35,
+        66
+      ],
+      "tick_bound_ceiling": 19
+    },
+    {
+      "m": 24,
+      "output": 1,
+      "denominator": 15,
+      "native": false,
+      "phases": 6,
+      "direct_costs": [
+        51,
+        98
+      ],
+      "tick_bound_ceiling": 27
+    },
+    {
+      "m": 32,
+      "output": 1,
+      "denominator": 65535,
+      "native": false,
+      "phases": 6,
+      "direct_costs": [
+        67,
+        130
+      ],
+      "tick_bound_ceiling": 35
+    },
+    {
+      "m": 64,
+      "output": 1,
+      "denominator": 4294967295,
+      "native": false,
+      "phases": 6,
+      "direct_costs": [
+        131,
+        258
+      ],
+      "tick_bound_ceiling": 67
+    },
+    {
+      "m": 128,
+      "output": 1,
+      "denominator": 18446744073709551615,
+      "native": false,
+      "phases": 6,
+      "direct_costs": [
+        259,
+        514
+      ],
+      "tick_bound_ceiling": 131
+    },
+    {
+      "m": 248,
+      "output": 1,
+      "denominator": 21267647932558653966460912964485513215,
+      "native": false,
+      "phases": 6,
+      "direct_costs": [
+        499,
+        994
+      ],
+      "tick_bound_ceiling": 251
+    },
+    {
+      "m": 249,
+      "output": 1,
+      "denominator": 1,
+      "native": true,
+      "phases": 6,
+      "direct_costs": [
+        501,
+        998
+      ],
+      "tick_bound_ceiling": 259
+    },
+    {
+      "m": 250,
+      "output": 1,
+      "denominator": 1,
+      "native": true,
+      "phases": 6,
+      "direct_costs": [
+        503,
+        1002
+      ],
+      "tick_bound_ceiling": 258
+    }
+  ],
+  "nonunit_examples": [
+    {
+      "m": 4,
+      "output": 5,
+      "denominator": 1,
+      "native": true,
+      "phases": 16,
+      "direct_costs": [
+        19,
+        54
+      ],
+      "tick_bound_ceiling": 33
+    },
+    {
+      "m": 8,
+      "output": 15,
+      "denominator": 1,
+      "native": true,
+      "phases": 64,
+      "direct_costs": [
+        47,
+        272
+      ],
+      "tick_bound_ceiling": 157
+    },
+    {
+      "m": 12,
+      "output": 5,
+      "denominator": 1,
+      "native": true,
+      "phases": 144,
+      "direct_costs": [
+        35,
+        150
+      ],
+      "tick_bound_ceiling": 71
+    },
+    {
+      "m": 24,
+      "output": 15,
+      "denominator": 1,
+      "native": true,
+      "phases": 6,
+      "direct_costs": [
+        79,
+        784
+      ],
+      "tick_bound_ceiling": 399
+    }
+  ],
+  "sha256": "399b2d607bd4b64deb101d71f345f2ee734c3f720b2652a2021ae45492a55074"
+}

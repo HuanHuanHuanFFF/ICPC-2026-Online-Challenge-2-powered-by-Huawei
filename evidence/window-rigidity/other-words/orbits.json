@@ -1,0 +1,14 @@
+{
+  "counts": {
+    "pairs": 209,
+    "scripts_before_dedup": 404488,
+    "singles_before_dedup": 15850,
+    "expanded": 16176752,
+    "hidden": 11685012,
+    "visible": 4491740
+  },
+  "largest": {
+    "local_word": 1789,
+    "single": 86
+  }
+}

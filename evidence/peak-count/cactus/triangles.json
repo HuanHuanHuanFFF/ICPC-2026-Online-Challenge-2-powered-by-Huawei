@@ -1,0 +1,23 @@
+{
+  "1": {
+    "shapes": 2,
+    "peaks": 4,
+    "minimum_recorded_gap": "0.0000333789"
+  },
+  "2": {
+    "shapes": 64,
+    "peaks": 26,
+    "minimum_recorded_gap": "0.0000214290"
+  },
+  "3": {
+    "shapes": 512,
+    "peaks": 171,
+    "minimum_recorded_gap": "1.06E-8"
+  },
+  "4": {
+    "shapes": 1,
+    "peaks": 876,
+    "minimum_recorded_gap": "8.3E-9",
+    "rejected_forecast": 1200
+  }
+}

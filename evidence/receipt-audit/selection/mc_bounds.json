@@ -1,0 +1,254 @@
+{
+  "active_activity_up": {
+    "groups": 33,
+    "maximum": 1.411764705882353,
+    "stats": {
+      "common": {
+        "estimate": 17.304818943706515,
+        "observed": 83,
+        "upper": 51.968351588987275
+      },
+      "physical": {
+        "estimate": 17.304818943706515,
+        "observed": 83,
+        "upper": 51.968351588987275
+      },
+      "protected": {
+        "estimate": 11.80099126344086,
+        "observed": 67,
+        "upper": 43.523239175727056
+      }
+    }
+  },
+  "active_matched": {
+    "groups": 36,
+    "maximum": 1.411764705882353,
+    "stats": {
+      "common": {
+        "estimate": 18.632943943706515,
+        "observed": 84,
+        "upper": 53.95176258436693
+      },
+      "physical": {
+        "estimate": 18.632943943706515,
+        "observed": 84,
+        "upper": 53.95176258436693
+      },
+      "protected": {
+        "estimate": 12.34786626344086,
+        "observed": 68,
+        "upper": 44.38128446503449
+      }
+    }
+  },
+  "active_strict": {
+    "groups": 32,
+    "maximum": 1.411764705882353,
+    "stats": {
+      "common": {
+        "estimate": 16.843881443706515,
+        "observed": 82,
+        "upper": 51.2756030615826
+      },
+      "physical": {
+        "estimate": 16.843881443706515,
+        "observed": 82,
+        "upper": 51.2756030615826
+      },
+      "protected": {
+        "estimate": 11.50411626344086,
+        "observed": 66,
+        "upper": 43.0554148932561
+      }
+    }
+  },
+  "active_uncapped": {
+    "groups": 33,
+    "maximum": 0.9921875,
+    "stats": {
+      "common": {
+        "estimate": 17.671875,
+        "observed": 77,
+        "upper": 44.58937821195778
+      },
+      "physical": {
+        "estimate": 17.671875,
+        "observed": 77,
+        "upper": 44.58937821195778
+      },
+      "protected": {
+        "estimate": 11.8828125,
+        "observed": 63,
+        "upper": 36.10410859906069
+      }
+    }
+  },
+  "both_activity_up": {
+    "groups": 74,
+    "maximum": 3.15,
+    "stats": {
+      "common": {
+        "estimate": 36.11883275266936,
+        "observed": 176,
+        "upper": 112.19913281447874
+      },
+      "physical": {
+        "estimate": 36.10320775266936,
+        "observed": 176,
+        "upper": 112.17549226872305
+      },
+      "protected": {
+        "estimate": 24.826921806112473,
+        "observed": 146,
+        "upper": 94.73636041471127
+      }
+    }
+  },
+  "both_matched": {
+    "groups": 79,
+    "maximum": 3.15,
+    "stats": {
+      "common": {
+        "estimate": 38.95477025266936,
+        "observed": 184,
+        "upper": 116.46932210522948
+      },
+      "physical": {
+        "estimate": 38.93914525266936,
+        "observed": 184,
+        "upper": 116.44590387246372
+      },
+      "protected": {
+        "estimate": 26.772234306112473,
+        "observed": 154,
+        "upper": 97.80481275512389
+      }
+    }
+  },
+  "both_strict": {
+    "groups": 72,
+    "maximum": 3.15,
+    "stats": {
+      "common": {
+        "estimate": 35.19695775266936,
+        "observed": 170,
+        "upper": 110.80213371302841
+      },
+      "physical": {
+        "estimate": 35.18133275266936,
+        "observed": 170,
+        "upper": 110.77841669802423
+      },
+      "protected": {
+        "estimate": 24.358171806112473,
+        "observed": 141,
+        "upper": 93.99267245558417
+      }
+    }
+  },
+  "both_uncapped": {
+    "groups": 72,
+    "maximum": 0.9921875,
+    "stats": {
+      "common": {
+        "estimate": 37.546875,
+        "observed": 176,
+        "upper": 71.67401891584419
+      },
+      "physical": {
+        "estimate": 37.53125,
+        "observed": 176,
+        "upper": 71.65351127229584
+      },
+      "protected": {
+        "estimate": 26.0859375,
+        "observed": 149,
+        "upper": 56.34417025405985
+      }
+    }
+  },
+  "discard_activity_up": {
+    "groups": 41,
+    "maximum": 3.15,
+    "stats": {
+      "common": {
+        "estimate": 18.814013808962844,
+        "observed": 93,
+        "upper": 85.05515026396645
+      },
+      "physical": {
+        "estimate": 18.798388808962844,
+        "observed": 93,
+        "upper": 85.02955940650182
+      },
+      "protected": {
+        "estimate": 13.025930542671615,
+        "observed": 79,
+        "upper": 75.38997349170754
+      }
+    }
+  },
+  "discard_matched": {
+    "groups": 43,
+    "maximum": 3.15,
+    "stats": {
+      "common": {
+        "estimate": 20.321826308962844,
+        "observed": 100,
+        "upper": 87.51338301705775
+      },
+      "physical": {
+        "estimate": 20.306201308962844,
+        "observed": 100,
+        "upper": 87.48802101590579
+      },
+      "protected": {
+        "estimate": 14.424368042671615,
+        "observed": 86,
+        "upper": 77.76184142682258
+      }
+    }
+  },
+  "discard_strict": {
+    "groups": 40,
+    "maximum": 3.15,
+    "stats": {
+      "common": {
+        "estimate": 18.353076308962844,
+        "observed": 88,
+        "upper": 84.29918015321914
+      },
+      "physical": {
+        "estimate": 18.337451308962844,
+        "observed": 88,
+        "upper": 84.2735160489637
+      },
+      "protected": {
+        "estimate": 12.854055542671615,
+        "observed": 75,
+        "upper": 75.09666506773894
+      }
+    }
+  },
+  "discard_uncapped": {
+    "groups": 39,
+    "maximum": 0.8828125,
+    "stats": {
+      "common": {
+        "estimate": 19.875,
+        "observed": 99,
+        "upper": 45.532733373645684
+      },
+      "physical": {
+        "estimate": 19.859375,
+        "observed": 99,
+        "upper": 45.51097807751015
+      },
+      "protected": {
+        "estimate": 14.203125,
+        "observed": 86,
+        "upper": 37.48245220442217
+      }
+    }
+  }
+}

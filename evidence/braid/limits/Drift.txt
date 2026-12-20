@@ -1,0 +1,6 @@
+'Drift.local_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.end_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.cut' depends on axioms: [propext, Classical.choice, Quot.sound]

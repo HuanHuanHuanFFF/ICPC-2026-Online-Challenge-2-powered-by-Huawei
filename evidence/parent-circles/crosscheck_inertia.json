@@ -1,0 +1,443 @@
+{
+  "upper": [
+    {
+      "lower_price": 60,
+      "floor_ratio_times_1000": 2342,
+      "numerator": 1244351699220013097272088662669741163352648630469835279953420944458042678832266226041595864254571209182842716160000000000,
+      "denominator": 18897476176221981199046389181262107611130049654904283960939669525779219239047353675041306949618497906278400000000000
+    },
+    {
+      "lower_price": 62,
+      "floor_ratio_times_1000": 5523,
+      "numerator": 26789543795293678433118676269948921318485029321790389568891842803731128238498855376351899197136431907223952451015016448,
+      "denominator": 184195507263817670331992704913475000630747624239992362071048949495525644442338456405162945298126408751372201623552
+    },
+    {
+      "lower_price": 65,
+      "floor_ratio_times_1000": 2094,
+      "numerator": 10191320817684175862272412924104903795961684285260352826766553505153174016440776585991883923876590533748981760000000000,
+      "denominator": 202955111281491537416580972925352542760113910672119639462650434456135767463768117671624629947677120921600000000000
+    }
+  ],
+  "count": {
+    "one_gap_intervals": 521855
+  },
+  "construct": [
+    {
+      "size": 2,
+      "budget": 82,
+      "minimum_gap": 24,
+      "central": 24
+    },
+    {
+      "size": 3,
+      "budget": 305,
+      "minimum_gap": 45,
+      "central": 45
+    },
+    {
+      "size": 4,
+      "budget": 840,
+      "minimum_gap": 4,
+      "central": 240
+    },
+    {
+      "size": 5,
+      "budget": 3129,
+      "minimum_gap": 6,
+      "central": 343
+    },
+    {
+      "size": 6,
+      "budget": 9345,
+      "minimum_gap": 5,
+      "central": 1842
+    },
+    {
+      "size": 7,
+      "budget": 31503,
+      "minimum_gap": 4,
+      "central": 2072
+    },
+    {
+      "size": 8,
+      "budget": 78575,
+      "minimum_gap": 3,
+      "central": 7824
+    },
+    {
+      "size": 9,
+      "budget": 207479,
+      "minimum_gap": 5,
+      "central": 7317
+    },
+    {
+      "size": 10,
+      "budget": 441942,
+      "minimum_gap": 6,
+      "central": 24060
+    },
+    {
+      "size": 11,
+      "budget": 987102,
+      "minimum_gap": 6,
+      "central": 20304
+    },
+    {
+      "size": 12,
+      "budget": 1881748,
+      "minimum_gap": 5,
+      "central": 62588
+    },
+    {
+      "size": 13,
+      "budget": 3661218,
+      "minimum_gap": 1,
+      "central": 46795
+    },
+    {
+      "size": 14,
+      "budget": 6360502,
+      "minimum_gap": 2,
+      "central": 137524
+    },
+    {
+      "size": 15,
+      "budget": 11264517,
+      "minimum_gap": 5,
+      "central": 100015
+    },
+    {
+      "size": 16,
+      "budget": 18291485,
+      "minimum_gap": 5,
+      "central": 270178
+    },
+    {
+      "size": 17,
+      "budget": 30108837,
+      "minimum_gap": 4,
+      "central": 184898
+    },
+    {
+      "size": 18,
+      "budget": 46345951,
+      "minimum_gap": 5,
+      "central": 494482
+    },
+    {
+      "size": 19,
+      "budget": 72222889,
+      "minimum_gap": 7,
+      "central": 323051
+    },
+    {
+      "size": 20,
+      "budget": 106610440,
+      "minimum_gap": 6,
+      "central": 847844
+    },
+    {
+      "size": 21,
+      "budget": 158754094,
+      "minimum_gap": 5,
+      "central": 537603
+    },
+    {
+      "size": 22,
+      "budget": 226588869,
+      "minimum_gap": 7,
+      "central": 1342464
+    },
+    {
+      "size": 23,
+      "budget": 325018009,
+      "minimum_gap": 6,
+      "central": 848523
+    },
+    {
+      "size": 24,
+      "budget": 450370458,
+      "minimum_gap": 8,
+      "central": 2078394
+    },
+    {
+      "size": 25,
+      "budget": 626738073,
+      "minimum_gap": 3,
+      "central": 1304793
+    },
+    {
+      "size": 26,
+      "budget": 847216492,
+      "minimum_gap": 5,
+      "central": 3146784
+    },
+    {
+      "size": 27,
+      "budget": 1151346923,
+      "minimum_gap": 8,
+      "central": 1876568
+    },
+    {
+      "size": 28,
+      "budget": 1521834794,
+      "minimum_gap": 6,
+      "central": 4535594
+    },
+    {
+      "size": 29,
+      "budget": 2020960576,
+      "minimum_gap": 6,
+      "central": 2737158
+    },
+    {
+      "size": 30,
+      "budget": 2624757070,
+      "minimum_gap": 8,
+      "central": 6425256
+    },
+    {
+      "size": 31,
+      "budget": 3422437142,
+      "minimum_gap": 7,
+      "central": 3787423
+    },
+    {
+      "size": 32,
+      "budget": 4370595009,
+      "minimum_gap": 6,
+      "central": 8923326
+    },
+    {
+      "size": 33,
+      "budget": 5605274587,
+      "minimum_gap": 8,
+      "central": 5186859
+    },
+    {
+      "size": 34,
+      "budget": 7060262809,
+      "minimum_gap": 7,
+      "central": 12124042
+    },
+    {
+      "size": 35,
+      "budget": 8919028433,
+      "minimum_gap": 6,
+      "central": 7087104
+    },
+    {
+      "size": 36,
+      "budget": 11095153142,
+      "minimum_gap": 8,
+      "central": 16051308
+    },
+    {
+      "size": 37,
+      "budget": 13836763828,
+      "minimum_gap": 7,
+      "central": 9225079
+    },
+    {
+      "size": 38,
+      "budget": 17011747257,
+      "minimum_gap": 6,
+      "central": 21188002
+    },
+    {
+      "size": 39,
+      "budget": 20974664197,
+      "minimum_gap": 8,
+      "central": 12047602
+    },
+    {
+      "size": 40,
+      "budget": 25522741464,
+      "minimum_gap": 7,
+      "central": 27669052
+    },
+    {
+      "size": 41,
+      "budget": 31145395313,
+      "minimum_gap": 9,
+      "central": 15449043
+    },
+    {
+      "size": 42,
+      "budget": 37556639977,
+      "minimum_gap": 7,
+      "central": 34940024
+    },
+    {
+      "size": 43,
+      "budget": 45019269741,
+      "minimum_gap": 7,
+      "central": 18425187
+    },
+    {
+      "size": 44,
+      "budget": 53166722734,
+      "minimum_gap": 9,
+      "central": 36949088
+    },
+    {
+      "size": 45,
+      "budget": 61782967613,
+      "minimum_gap": 8,
+      "central": 18017496
+    },
+    {
+      "size": 46,
+      "budget": 70995723030,
+      "minimum_gap": 7,
+      "central": 34272854
+    },
+    {
+      "size": 47,
+      "budget": 80857619268,
+      "minimum_gap": 9,
+      "central": 16396039
+    },
+    {
+      "size": 48,
+      "budget": 91350056297,
+      "minimum_gap": 8,
+      "central": 31147800
+    },
+    {
+      "size": 49,
+      "budget": 102418826075,
+      "minimum_gap": 7,
+      "central": 14689778
+    },
+    {
+      "size": 50,
+      "budget": 113831870521,
+      "minimum_gap": 9,
+      "central": 27420864
+    },
+    {
+      "size": 51,
+      "budget": 125902808641,
+      "minimum_gap": 8,
+      "central": 12527937
+    },
+    {
+      "size": 52,
+      "budget": 138539641653,
+      "minimum_gap": 7,
+      "central": 22860664
+    },
+    {
+      "size": 53,
+      "budget": 151829808337,
+      "minimum_gap": 9,
+      "central": 10182122
+    },
+    {
+      "size": 54,
+      "budget": 165704404887,
+      "minimum_gap": 8,
+      "central": 17729784
+    },
+    {
+      "size": 55,
+      "budget": 179759348414,
+      "minimum_gap": 10,
+      "central": 7526508
+    },
+    {
+      "size": 56,
+      "budget": 194440421747,
+      "minimum_gap": 9,
+      "central": 12086884
+    },
+    {
+      "size": 57,
+      "budget": 209702304132,
+      "minimum_gap": 8,
+      "central": 4504902
+    },
+    {
+      "size": 58,
+      "budget": 225544086873,
+      "minimum_gap": 10,
+      "central": 5926036
+    },
+    {
+      "size": 59,
+      "budget": 241929487150,
+      "minimum_gap": 9,
+      "central": 1368092
+    },
+    {
+      "size": 60,
+      "budget": 258906584200,
+      "minimum_gap": -584526,
+      "central": -584526
+    }
+  ],
+  "inverse": {
+    "counts": {
+      "all": 15625,
+      "admissible": 4185,
+      "wrong_without_row_reduction": 2025,
+      "wrong_without_edge_product": 480
+    },
+    "examples": {
+      "row_reduction": [
+        [
+          0,
+          -2,
+          -2,
+          -2
+        ],
+        [
+          -2,
+          0,
+          -2,
+          -2
+        ],
+        [
+          -2,
+          -2,
+          0,
+          0
+        ],
+        [
+          -2,
+          -2,
+          0,
+          0
+        ]
+      ],
+      "edge_product": [
+        [
+          0,
+          -2,
+          -2,
+          0
+        ],
+        [
+          -2,
+          0,
+          0,
+          -2
+        ],
+        [
+          -2,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          -2,
+          -1,
+          0
+        ]
+      ]
+    }
+  }
+}

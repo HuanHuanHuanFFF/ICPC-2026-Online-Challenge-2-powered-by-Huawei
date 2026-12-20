@@ -1,0 +1,374 @@
+[
+  {
+    "h": 1,
+    "path": "L",
+    "mode": "proposal",
+    "degree": 2,
+    "frames": 11,
+    "assignments": 4,
+    "probability": [
+      "0",
+      "1/2"
+    ]
+  },
+  {
+    "h": 1,
+    "path": "L",
+    "mode": "exact",
+    "degree": 1,
+    "frames": 20,
+    "assignments": 2,
+    "probability": [
+      "1",
+      "0"
+    ]
+  },
+  {
+    "h": 1,
+    "path": "M",
+    "mode": "proposal",
+    "degree": 2,
+    "frames": 19,
+    "assignments": 4,
+    "probability": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "h": 1,
+    "path": "M",
+    "mode": "both",
+    "degree": 1,
+    "frames": 18,
+    "assignments": 2,
+    "probability": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "h": 1,
+    "path": "R",
+    "mode": "proposal",
+    "degree": 2,
+    "frames": 11,
+    "assignments": 4,
+    "probability": [
+      "0",
+      "1/2"
+    ]
+  },
+  {
+    "h": 1,
+    "path": "R",
+    "mode": "exact",
+    "degree": 1,
+    "frames": 20,
+    "assignments": 2,
+    "probability": [
+      "1",
+      "0"
+    ]
+  },
+  {
+    "h": 2,
+    "path": "L",
+    "mode": "proposal",
+    "degree": 2,
+    "frames": 11,
+    "assignments": 4,
+    "probability": [
+      "0",
+      "1/2"
+    ]
+  },
+  {
+    "h": 2,
+    "path": "L",
+    "mode": "exact",
+    "degree": 1,
+    "frames": 20,
+    "assignments": 2,
+    "probability": [
+      "1",
+      "0"
+    ]
+  },
+  {
+    "h": 2,
+    "path": "M",
+    "mode": "proposal",
+    "degree": 2,
+    "frames": 19,
+    "assignments": 4,
+    "probability": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "h": 2,
+    "path": "M",
+    "mode": "both",
+    "degree": 1,
+    "frames": 18,
+    "assignments": 2,
+    "probability": [
+      "0",
+      "1"
+    ]
+  },
+  {
+    "h": 2,
+    "path": "R",
+    "mode": "proposal",
+    "degree": 2,
+    "frames": 11,
+    "assignments": 4,
+    "probability": [
+      "0",
+      "1/2"
+    ]
+  },
+  {
+    "h": 2,
+    "path": "R",
+    "mode": "exact",
+    "degree": 1,
+    "frames": 20,
+    "assignments": 2,
+    "probability": [
+      "1",
+      "0"
+    ]
+  },
+  {
+    "h": 2,
+    "path": "LL",
+    "mode": "exact",
+    "degree": 3,
+    "frames": 53,
+    "assignments": 8,
+    "probability": [
+      "1/4",
+      "1/2"
+    ]
+  },
+  {
+    "h": 2,
+    "path": "LM",
+    "mode": "proposal",
+    "degree": 4,
+    "frames": 52,
+    "assignments": 16,
+    "probability": [
+      "1/2",
+      "1/4"
+    ]
+  },
+  {
+    "h": 2,
+    "path": "LM",
+    "mode": "both",
+    "degree": 3,
+    "frames": 51,
+    "assignments": 8,
+    "probability": [
+      "1/2",
+      "1/4"
+    ]
+  },
+  {
+    "h": 2,
+    "path": "LM",
+    "mode": "exact",
+    "degree": 2,
+    "frames": 51,
+    "assignments": 4,
+    "probability": [
+      "1/2",
+      "1"
+    ]
+  },
+  {
+    "h": 2,
+    "path": "LR",
+    "mode": "exact",
+    "degree": 3,
+    "frames": 53,
+    "assignments": 8,
+    "probability": [
+      "1/4",
+      "1/2"
+    ]
+  },
+  {
+    "h": 2,
+    "path": "ML",
+    "mode": "exact",
+    "degree": 3,
+    "frames": 53,
+    "assignments": 8,
+    "probability": [
+      "1/4",
+      "1/2"
+    ]
+  },
+  {
+    "h": 2,
+    "path": "MM",
+    "mode": "proposal",
+    "degree": 4,
+    "frames": 52,
+    "assignments": 16,
+    "probability": [
+      "1/2",
+      "1/4"
+    ]
+  },
+  {
+    "h": 2,
+    "path": "MM",
+    "mode": "both",
+    "degree": 3,
+    "frames": 51,
+    "assignments": 8,
+    "probability": [
+      "1/2",
+      "1/4"
+    ]
+  },
+  {
+    "h": 2,
+    "path": "MM",
+    "mode": "exact",
+    "degree": 2,
+    "frames": 51,
+    "assignments": 4,
+    "probability": [
+      "1/2",
+      "1"
+    ]
+  },
+  {
+    "h": 2,
+    "path": "MR",
+    "mode": "exact",
+    "degree": 3,
+    "frames": 53,
+    "assignments": 8,
+    "probability": [
+      "1/4",
+      "1/2"
+    ]
+  },
+  {
+    "h": 2,
+    "path": "RL",
+    "mode": "exact",
+    "degree": 3,
+    "frames": 53,
+    "assignments": 8,
+    "probability": [
+      "1/4",
+      "1/2"
+    ]
+  },
+  {
+    "h": 2,
+    "path": "RM",
+    "mode": "proposal",
+    "degree": 4,
+    "frames": 52,
+    "assignments": 16,
+    "probability": [
+      "1/2",
+      "1/4"
+    ]
+  },
+  {
+    "h": 2,
+    "path": "RM",
+    "mode": "both",
+    "degree": 3,
+    "frames": 51,
+    "assignments": 8,
+    "probability": [
+      "1/2",
+      "1/4"
+    ]
+  },
+  {
+    "h": 2,
+    "path": "RM",
+    "mode": "exact",
+    "degree": 2,
+    "frames": 51,
+    "assignments": 4,
+    "probability": [
+      "1/2",
+      "1"
+    ]
+  },
+  {
+    "h": 2,
+    "path": "RR",
+    "mode": "exact",
+    "degree": 3,
+    "frames": 53,
+    "assignments": 8,
+    "probability": [
+      "1/4",
+      "1/2"
+    ]
+  },
+  {
+    "h": 4,
+    "path": "LRM",
+    "mode": "proposal",
+    "degree": 6,
+    "frames": 157,
+    "assignments": 64,
+    "probability": [
+      "1/4",
+      "5/16"
+    ]
+  },
+  {
+    "h": 4,
+    "path": "LRM",
+    "mode": "both",
+    "degree": 5,
+    "frames": 156,
+    "assignments": 32,
+    "probability": [
+      "1/4",
+      "5/16"
+    ]
+  },
+  {
+    "h": 4,
+    "path": "LRM",
+    "mode": "exact",
+    "degree": 4,
+    "frames": 156,
+    "assignments": 16,
+    "probability": [
+      "5/8",
+      "1/2"
+    ]
+  },
+  {
+    "h": 4,
+    "path": "RLR",
+    "mode": "exact",
+    "degree": 5,
+    "frames": 158,
+    "assignments": 32,
+    "probability": [
+      "5/16",
+      "1/4"
+    ]
+  }
+]

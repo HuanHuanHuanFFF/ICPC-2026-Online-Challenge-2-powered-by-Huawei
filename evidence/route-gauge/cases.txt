@@ -1,0 +1,14 @@
+n1 equal routes=1 valid_y=1 pos=1 dT=0 equal=1 rounded=1
+all_zero equal routes=6 valid_y=6 pos=0 dT=6 equal=6 rounded=6
+n2 equal routes=2 valid_y=2 pos=2 dT=0 equal=2 rounded=2
+n3 equal routes=6 valid_y=6 pos=6 dT=0 equal=6 rounded=6
+normalized equal routes=24 valid_y=24 pos=24 dT=0 equal=24 rounded=24
+scaled ratio routes=24 valid_y=24 pos=24 dT=24 equal=0 rounded=0
+order order routes=6 valid_y=6 pos=6 dT=0 equal=0 rounded=0
+mask4 equal routes=24 valid_y=24 pos=22 dT=2 equal=24 rounded=24
+single equal routes=120 valid_y=120 pos=24 dT=96 equal=120 rounded=120
+triangle equal routes=120 valid_y=120 pos=54 dT=60 equal=120 rounded=120
+disjoint equal routes=120 valid_y=120 pos=72 dT=40 equal=120 rounded=120
+extremal equal routes=120 valid_y=120 pos=90 dT=24 equal=120 rounded=120
+rounding order routes=2 valid_y=2 pos=2 dT=2 equal=0 rounded=2
+budget budget routes=2 valid_y=1 pos=2 dT=0 equal=2 rounded=2

@@ -1,0 +1,68 @@
+{
+  "probes-4": {
+    "with_dip": 50,
+    "with_cut": 52,
+    "dip_size": {
+      "2": 50
+    },
+    "dip_by_seam": 50,
+    "tight_size": {
+      "2": 48,
+      "3": 1,
+      "4": 1
+    },
+    "tight_by_seam": 48,
+    "G_clipped": 51,
+    "G_eliminated": 7,
+    "G_created": 0,
+    "R_clipped": 62,
+    "R_eliminated": 18,
+    "R_created": 0
+  },
+  "dev-4": {
+    "with_dip": 73,
+    "with_cut": 82,
+    "dip_size": {
+      "2": 72,
+      "4": 1
+    },
+    "dip_by_seam": 72,
+    "tight_size": {
+      "2": 52,
+      "3": 9,
+      "4": 8,
+      "5": 3,
+      "6": 1
+    },
+    "tight_by_seam": 52,
+    "G_clipped": 111,
+    "G_eliminated": 20,
+    "G_created": 0,
+    "R_clipped": 119,
+    "R_eliminated": 26,
+    "R_created": 2
+  },
+  "dev-6": {
+    "with_dip": 89,
+    "with_cut": 98,
+    "dip_size": {
+      "2": 87,
+      "3": 1,
+      "4": 1
+    },
+    "dip_by_seam": 87,
+    "tight_size": {
+      "2": 64,
+      "3": 13,
+      "4": 11,
+      "5": 1
+    },
+    "tight_by_seam": 64,
+    "G_clipped": 123,
+    "G_eliminated": 28,
+    "G_created": 0,
+    "R_clipped": 138,
+    "R_eliminated": 37,
+    "R_created": 2
+  }
+}

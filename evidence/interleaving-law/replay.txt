@@ -1,0 +1,7 @@
+single {'families': 91, 'words': 32738, 'D_strata': 343}
+repeated {'families': 52, 'words': 14006, 'budgets': 548, 'max_conditional_points_error': 1.311771204480185e-14}
+geometry {'families': 180, 'words': 1840, 'free': 728, 'nontrivial': 147, 'mixed': 205, 'constrained': 125}
+hard_cut {'words': ['AABB', 'ABAB', 'ABBA', 'BAAB'], 'truth': '0', 'invalid_markov_formula': '4/27'}
+finite_bounds {'rows': 60, 'partial': 3}
+finite.json matched
+repeated_480 {'rows': 16, 'max_conditional_points_error': 3.765876499528531e-13}

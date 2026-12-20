@@ -1,0 +1,6 @@
+'FourBlocks.product_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBlocks.product_three_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBlocks.area_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBlocks.product_five_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourBlocks.exceptional_six' depends on axioms: [propext, Quot.sound]
+'FourBlocks.product_seven' depends on axioms: [propext, Classical.choice, Quot.sound]

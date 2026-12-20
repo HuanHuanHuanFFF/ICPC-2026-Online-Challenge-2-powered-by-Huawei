@@ -1,0 +1,87 @@
+{
+  "counts": {
+    "different_words": 1581,
+    "fixed_slot_words": 2645,
+    "inside_terminal": 379,
+    "multislot_words": 2148,
+    "orders": 18328,
+    "overlays": 3010,
+    "parallel_words": 1931,
+    "physical_assignments": 2949
+  },
+  "examples": [
+    {
+      "b": 1,
+      "n": 1,
+      "peaks": 7,
+      "rest": "empty"
+    },
+    {
+      "b": 1,
+      "n": 1,
+      "peaks": 7,
+      "rest": "path"
+    },
+    {
+      "b": 1,
+      "n": 1,
+      "peaks": 7,
+      "rest": "pairs"
+    },
+    {
+      "b": 1,
+      "n": 2,
+      "peaks": 14,
+      "rest": "path"
+    },
+    {
+      "b": 1,
+      "n": 2,
+      "peaks": 14,
+      "rest": "pairs"
+    },
+    {
+      "b": 3,
+      "n": 3,
+      "peaks": 22,
+      "rest": "empty"
+    },
+    {
+      "b": 5,
+      "n": 5,
+      "peaks": 75,
+      "rest": "empty"
+    },
+    {
+      "b": 3,
+      "n": 5,
+      "peaks": 88,
+      "rest": "path"
+    },
+    {
+      "b": 3,
+      "n": 5,
+      "peaks": 88,
+      "rest": "pairs"
+    },
+    {
+      "b": 3,
+      "n": 6,
+      "peaks": 176,
+      "rest": "path"
+    },
+    {
+      "b": 3,
+      "n": 6,
+      "peaks": 176,
+      "rest": "pairs"
+    },
+    {
+      "b": 7,
+      "n": 7,
+      "peaks": 266,
+      "rest": "empty"
+    }
+  ],
+  "minimum": "4.02067939053637544728211855679582725080639122859312262602760E-10"
+}

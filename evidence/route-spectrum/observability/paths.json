@@ -1,0 +1,577 @@
+[
+  {
+    "h": 2,
+    "b": 1,
+    "tasks": 26,
+    "kind": "levels",
+    "free_bits": 1,
+    "trajectories_per_side": 1,
+    "frames": 15,
+    "mark": 5,
+    "moments_total_and_different": [
+      [
+        4,
+        2
+      ]
+    ],
+    "first_difference": 1,
+    "targets": {
+      "layer_0": [
+        "1",
+        "0"
+      ],
+      "layer_1": [
+        "0",
+        "1"
+      ]
+    }
+  },
+  {
+    "h": 2,
+    "b": 1,
+    "tasks": 26,
+    "kind": "peaks",
+    "free_bits": 3,
+    "trajectories_per_side": 4,
+    "frames": 17,
+    "mark": 6,
+    "moments_total_and_different": [
+      [
+        20,
+        0
+      ],
+      [
+        28,
+        8
+      ]
+    ],
+    "first_difference": 2,
+    "targets": {
+      "all_0": [
+        "1/4",
+        "0"
+      ],
+      "all_1": [
+        "0",
+        "1/4"
+      ]
+    }
+  },
+  {
+    "h": 2,
+    "b": 1,
+    "tasks": 26,
+    "kind": "vote",
+    "free_bits": 2,
+    "trajectories_per_side": 2,
+    "frames": 19,
+    "mark": 7,
+    "moments_total_and_different": [
+      [
+        6,
+        0
+      ],
+      [
+        10,
+        4
+      ]
+    ],
+    "first_difference": 2,
+    "targets": {
+      "vote_1": [
+        "1/2",
+        "0"
+      ],
+      "proposed_critical": [
+        "0",
+        "1"
+      ]
+    }
+  },
+  {
+    "h": 2,
+    "b": 1,
+    "tasks": 26,
+    "kind": "outer",
+    "free_bits": 1,
+    "trajectories_per_side": 1,
+    "frames": 20,
+    "mark": 7,
+    "moments_total_and_different": [
+      [
+        4,
+        2
+      ]
+    ],
+    "first_difference": 1,
+    "targets": {
+      "observed_critical": [
+        "1",
+        "0"
+      ]
+    }
+  },
+  {
+    "h": 2,
+    "b": 1,
+    "tasks": 26,
+    "kind": "middle",
+    "free_bits": 1,
+    "trajectories_per_side": 1,
+    "frames": 18,
+    "mark": 6,
+    "moments_total_and_different": [
+      [
+        4,
+        2
+      ]
+    ],
+    "first_difference": 1,
+    "targets": {
+      "observed_critical": [
+        "0",
+        "1"
+      ]
+    }
+  },
+  {
+    "h": 2,
+    "b": 2,
+    "tasks": 26,
+    "kind": "levels",
+    "free_bits": 2,
+    "trajectories_per_side": 2,
+    "frames": 44,
+    "mark": 15,
+    "moments_total_and_different": [
+      [
+        6,
+        0
+      ],
+      [
+        10,
+        4
+      ]
+    ],
+    "first_difference": 2,
+    "targets": {
+      "layer_0": [
+        "1/2",
+        "0"
+      ],
+      "layer_1": [
+        "0",
+        "1"
+      ],
+      "layer_2": [
+        "1/2",
+        "0"
+      ]
+    }
+  },
+  {
+    "h": 2,
+    "b": 2,
+    "tasks": 26,
+    "kind": "peaks",
+    "free_bits": 5,
+    "trajectories_per_side": 16,
+    "frames": 48,
+    "mark": 17,
+    "moments_total_and_different": [
+      [
+        36,
+        0
+      ],
+      [
+        212,
+        0
+      ],
+      [
+        244,
+        32
+      ]
+    ],
+    "first_difference": 3,
+    "targets": {
+      "all_0": [
+        "1/16",
+        "0"
+      ],
+      "all_1": [
+        "0",
+        "1/16"
+      ]
+    }
+  },
+  {
+    "h": 2,
+    "b": 2,
+    "tasks": 26,
+    "kind": "vote",
+    "free_bits": 4,
+    "trajectories_per_side": 8,
+    "frames": 70,
+    "mark": 28,
+    "moments_total_and_different": [
+      [
+        10,
+        0
+      ],
+      [
+        34,
+        0
+      ],
+      [
+        66,
+        0
+      ],
+      [
+        82,
+        16
+      ]
+    ],
+    "first_difference": 4,
+    "targets": {
+      "vote_1": [
+        "1/4",
+        "1/2"
+      ],
+      "proposed_critical": [
+        "1/2",
+        "0"
+      ]
+    }
+  },
+  {
+    "h": 2,
+    "b": 2,
+    "tasks": 26,
+    "kind": "outer",
+    "free_bits": 3,
+    "trajectories_per_side": 4,
+    "frames": 71,
+    "mark": 28,
+    "moments_total_and_different": [
+      [
+        8,
+        0
+      ],
+      [
+        20,
+        0
+      ],
+      [
+        28,
+        8
+      ]
+    ],
+    "first_difference": 3,
+    "targets": {
+      "observed_critical": [
+        "0",
+        "1/2"
+      ]
+    }
+  },
+  {
+    "h": 2,
+    "b": 2,
+    "tasks": 26,
+    "kind": "middle",
+    "free_bits": 3,
+    "trajectories_per_side": 4,
+    "frames": 69,
+    "mark": 27,
+    "moments_total_and_different": [
+      [
+        8,
+        0
+      ],
+      [
+        20,
+        0
+      ],
+      [
+        28,
+        8
+      ]
+    ],
+    "first_difference": 3,
+    "targets": {
+      "observed_critical": [
+        "1/2",
+        "0"
+      ]
+    }
+  },
+  {
+    "h": 2,
+    "b": 2,
+    "tasks": 26,
+    "kind": "middle_exact",
+    "free_bits": 2,
+    "trajectories_per_side": 2,
+    "frames": 69,
+    "mark": 27,
+    "moments_total_and_different": [
+      [
+        6,
+        0
+      ],
+      [
+        10,
+        4
+      ]
+    ],
+    "first_difference": 2,
+    "targets": {
+      "observed_critical": [
+        "0",
+        "1"
+      ]
+    }
+  },
+  {
+    "h": 4,
+    "b": 3,
+    "tasks": 242,
+    "kind": "levels",
+    "free_bits": 3,
+    "trajectories_per_side": 4,
+    "frames": 127,
+    "mark": 43,
+    "moments_total_and_different": [
+      [
+        8,
+        0
+      ],
+      [
+        20,
+        0
+      ],
+      [
+        28,
+        8
+      ]
+    ],
+    "first_difference": 3,
+    "targets": {
+      "layer_0": [
+        "1/4",
+        "0"
+      ],
+      "layer_1": [
+        "0",
+        "3/4"
+      ],
+      "layer_2": [
+        "3/4",
+        "0"
+      ],
+      "layer_3": [
+        "0",
+        "1/4"
+      ]
+    }
+  },
+  {
+    "h": 4,
+    "b": 3,
+    "tasks": 242,
+    "kind": "peaks",
+    "free_bits": 7,
+    "trajectories_per_side": 64,
+    "frames": 133,
+    "mark": 46,
+    "moments_total_and_different": [
+      [
+        52,
+        0
+      ],
+      [
+        556,
+        0
+      ],
+      [
+        2060,
+        0
+      ],
+      [
+        2188,
+        128
+      ]
+    ],
+    "first_difference": 4,
+    "targets": {
+      "all_0": [
+        "1/64",
+        "0"
+      ],
+      "all_1": [
+        "0",
+        "1/64"
+      ]
+    }
+  },
+  {
+    "h": 4,
+    "b": 3,
+    "tasks": 242,
+    "kind": "vote",
+    "free_bits": 6,
+    "trajectories_per_side": 32,
+    "frames": 229,
+    "mark": 94,
+    "moments_total_and_different": [
+      [
+        14,
+        0
+      ],
+      [
+        74,
+        0
+      ],
+      [
+        234,
+        0
+      ],
+      [
+        474,
+        0
+      ],
+      [
+        666,
+        0
+      ],
+      [
+        730,
+        64
+      ]
+    ],
+    "first_difference": 6,
+    "targets": {
+      "vote_1": [
+        "1/2",
+        "3/8"
+      ],
+      "proposed_critical": [
+        "0",
+        "1/4"
+      ]
+    }
+  },
+  {
+    "h": 4,
+    "b": 3,
+    "tasks": 242,
+    "kind": "outer",
+    "free_bits": 5,
+    "trajectories_per_side": 16,
+    "frames": 230,
+    "mark": 94,
+    "moments_total_and_different": [
+      [
+        12,
+        0
+      ],
+      [
+        52,
+        0
+      ],
+      [
+        132,
+        0
+      ],
+      [
+        212,
+        0
+      ],
+      [
+        244,
+        32
+      ]
+    ],
+    "first_difference": 5,
+    "targets": {
+      "observed_critical": [
+        "1/4",
+        "0"
+      ]
+    }
+  },
+  {
+    "h": 4,
+    "b": 3,
+    "tasks": 242,
+    "kind": "middle",
+    "free_bits": 5,
+    "trajectories_per_side": 16,
+    "frames": 228,
+    "mark": 93,
+    "moments_total_and_different": [
+      [
+        12,
+        0
+      ],
+      [
+        52,
+        0
+      ],
+      [
+        132,
+        0
+      ],
+      [
+        212,
+        0
+      ],
+      [
+        244,
+        32
+      ]
+    ],
+    "first_difference": 5,
+    "targets": {
+      "observed_critical": [
+        "0",
+        "1/4"
+      ]
+    }
+  },
+  {
+    "h": 4,
+    "b": 3,
+    "tasks": 242,
+    "kind": "middle_exact",
+    "free_bits": 4,
+    "trajectories_per_side": 8,
+    "frames": 228,
+    "mark": 93,
+    "moments_total_and_different": [
+      [
+        10,
+        0
+      ],
+      [
+        34,
+        0
+      ],
+      [
+        66,
+        0
+      ],
+      [
+        82,
+        16
+      ]
+    ],
+    "first_difference": 4,
+    "targets": {
+      "observed_critical": [
+        "1/2",
+        "0"
+      ]
+    }
+  }
+]

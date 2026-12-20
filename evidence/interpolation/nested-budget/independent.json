@@ -1,0 +1,104 @@
+[
+  {
+    "caps": [
+      {
+        "backward": {
+          "connected": false,
+          "size": 11
+        },
+        "cap": 1,
+        "legal": 50,
+        "monotone": {
+          "connected": false,
+          "size": 11
+        },
+        "total": 82
+      },
+      {
+        "backward": {
+          "connected": false,
+          "size": 276
+        },
+        "cap": 2,
+        "legal": 938,
+        "monotone": {
+          "connected": false,
+          "size": 216
+        },
+        "total": 1594
+      },
+      {
+        "backward": {
+          "connected": true,
+          "size": 10222
+        },
+        "cap": 3,
+        "legal": 10714,
+        "monotone": {
+          "connected": false,
+          "size": 5196
+        },
+        "total": 19562
+      }
+    ],
+    "file": "comb-8.in",
+    "max_charge": 8,
+    "sha256": "ea14148ca48a4133cd74d9e30f6a704ab7e5ab355ec973876cbb682065157f0d"
+  },
+  {
+    "caps": [
+      {
+        "backward": {
+          "connected": false,
+          "size": 13
+        },
+        "cap": 1,
+        "legal": 62,
+        "monotone": {
+          "connected": false,
+          "size": 13
+        },
+        "total": 102
+      },
+      {
+        "backward": {
+          "connected": false,
+          "size": 391
+        },
+        "cap": 2,
+        "legal": 1472,
+        "monotone": {
+          "connected": false,
+          "size": 319
+        },
+        "total": 2492
+      },
+      {
+        "backward": {
+          "connected": false,
+          "size": 12530
+        },
+        "cap": 3,
+        "legal": 21312,
+        "monotone": {
+          "connected": false,
+          "size": 9461
+        },
+        "total": 38852
+      }
+    ],
+    "file": "comb-10.in",
+    "max_charge": 8,
+    "sha256": "3a727aab0db58f220bbaf946f7600aa3e0f630d91269e1193d2deadd7022eb6b"
+  },
+  {
+    "file": "dense.in",
+    "max_charge": 18,
+    "sha256": "12ccc6fff81df796abd6a55560b4ac595bb6044c905de8f744611c48a268c233"
+  },
+  {
+    "file": "anchor-434.in",
+    "max_charge": 216,
+    "sha256": "a06885f319e916e0ac14fe531910f5fe9bb1b598b1a96ed4f346829fe1e412ae"
+  }
+]

@@ -1,0 +1,1 @@
+thresholds=925 sizes_with_threshold=46799 nodes=1803 size_splits=7 gates=10026 strict_reductions=6084

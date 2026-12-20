@@ -1,0 +1,25 @@
+n=2 balanced=False directed columns=2 normal equations OK X^2 fit=None
+n=2 balanced=True directed columns=2 normal equations OK X^2 fit=None
+n=3 balanced=False directed columns=6 normal equations OK X^2 fit=1.0
+n=4 balanced=False directed columns=12 normal equations OK X^2 fit=0.8539366667104321
+n=4 balanced=True directed columns=12 normal equations OK X^2 fit=0.5192307692307693
+n=5 balanced=False directed columns=20 normal equations OK X^2 fit=0.48023544467592316
+n=6 balanced=False directed columns=30 normal equations OK X^2 fit=0.42396951145846445
+n=6 balanced=True directed columns=30 normal equations OK X^2 fit=0.3527336860670194
+n=7 balanced=False directed columns=42 normal equations OK X^2 fit=0.3290951409703891
+n=8 balanced=False directed columns=56 normal equations OK X^2 fit=0.30220632392120866
+n=8 balanced=True directed columns=56 normal equations OK X^2 fit=0.26419082125603865
+n=20 t=0.0755928946 n*odd/t^2=5.4256184700 n*even/t^4=0.93775381735 n*fit=5.4187846802 n*odd_fit=5.4274862072 n*even_fit=2.0656472337 n*square_fit=2.0655884996
+n=20 t=1 n*odd/t^2=4.9505087497 n*even/t^4=0.83956608388 n*fit=3.9324312320 n*odd_fit=4.7169712141 n*even_fit=1.9853504270 n*square_fit=2.0655884996
+n=20 t=3 n*odd/t^2=2.7862806820 n*even/t^4=0.41015663250 n*fit=0.48459958557 n*odd_fit=0.41345080776 n*even_fit=0.55694069551 n*square_fit=2.0655884996
+n=100 t=0.0374341832 n*odd/t^2=5.8810249263 n*even/t^4=0.98947403890 n*fit=5.8784645680 n*odd_fit=5.8811223250 n*even_fit=2.0154114610 n*square_fit=2.0154111063
+n=100 t=1 n*odd/t^2=5.7666592569 n*even/t^4=0.96640813134 n*fit=4.0487728933 n*odd_fit=5.0275852217 n*even_fit=1.8729352913 n*square_fit=2.0154111063
+n=100 t=3 n*odd/t^2=4.9723129045 n*even/t^4=0.80775085587 n*fit=0.054986172910 n*odd_fit=0.044644751186 n*even_fit=0.065337920239 n*square_fit=2.0154111063
+n=250 t=0.0240709171 n*odd/t^2=5.9521637551 n*even/t^4=0.99591493014 n*fit=5.9510454384 n*odd_fit=5.9521800051 n*even_fit=2.0063054684 n*square_fit=2.0063054787
+n=250 t=1 n*odd/t^2=5.9050826522 n*even/t^4=0.98646599372 n*fit=4.0640342196 n*odd_fit=5.0743591562 n*even_fit=1.8541521438 n*square_fit=2.0063054787
+n=250 t=3 n*odd/t^2=5.5499756851 n*even/t^4=0.91548382932 n*fit=0.028620864085 n*odd_fit=0.023033530794 n*even_fit=0.034210774722 n*square_fit=2.0063054787
+n=500 t=0.0171163549 n*odd/t^2=5.9760409150 n*even/t^4=0.99797865537 n*fit=5.9754652517 n*odd_fit=5.9760450351 n*even_fit=2.0031763363 n*square_fit=2.0031763448
+n=500 t=1 n*odd/t^2=5.9522721239 n*even/t^4=0.99321655745 n*fit=4.0689737443 n*odd_fit=5.0899384375 n*even_fit=1.8477780455 n*square_fit=2.0031763448
+n=500 t=3 n*odd/t^2=5.7677172393 n*even/t^4=0.95631593749 n*fit=0.022115820754 n*odd_fit=0.017744681621 n*even_fit=0.026488454431 n*square_fit=2.0031763448
+limit t=1 n*fit=4.0738369481
+limit t=3 n*fit=0.016662379853

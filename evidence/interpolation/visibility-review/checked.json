@@ -1,0 +1,226 @@
+{
+  "record": {
+    "all": {
+      "records": 145,
+      "corners": 1022,
+      "high": 430,
+      "high_pairs": 775,
+      "lattice": 141,
+      "equal_arcs": 145,
+      "max_arc_gap": 0,
+      "all_three": 145,
+      "joint": 145,
+      "joint_mono": 145,
+      "tight_but_not_lattice": 4
+    },
+    "dip": {
+      "records": 50,
+      "corners": 688,
+      "high": 161,
+      "high_pairs": 376,
+      "lattice": 49,
+      "equal_arcs": 50,
+      "max_arc_gap": 0,
+      "all_three": 50,
+      "joint": 50,
+      "joint_mono": 50,
+      "tight_but_not_lattice": 1
+    }
+  },
+  "4": {
+    "all": {
+      "records": 144,
+      "corners": 9263,
+      "high": 836,
+      "high_pairs": 8706,
+      "lattice": 114,
+      "equal_arcs": 144,
+      "max_arc_gap": 0,
+      "all_three": 143,
+      "joint": 143,
+      "joint_mono": 143,
+      "tight_but_not_lattice": 29
+    },
+    "dip": {
+      "records": 73,
+      "corners": 8852,
+      "high": 597,
+      "high_pairs": 7820,
+      "lattice": 51,
+      "equal_arcs": 73,
+      "max_arc_gap": 0,
+      "all_three": 72,
+      "joint": 72,
+      "joint_mono": 72,
+      "tight_but_not_lattice": 21
+    }
+  },
+  "6": {
+    "all": {
+      "records": 144,
+      "corners": 7919,
+      "high": 817,
+      "high_pairs": 6225,
+      "lattice": 113,
+      "equal_arcs": 143,
+      "max_arc_gap": 1,
+      "all_three": 142,
+      "joint": 144,
+      "joint_mono": 144,
+      "tight_but_not_lattice": 29
+    },
+    "dip": {
+      "records": 89,
+      "corners": 7448,
+      "high": 579,
+      "high_pairs": 4453,
+      "lattice": 65,
+      "equal_arcs": 88,
+      "max_arc_gap": 1,
+      "all_three": 87,
+      "joint": 89,
+      "joint_mono": 89,
+      "tight_but_not_lattice": 22
+    }
+  },
+  "H": {
+    "all": {
+      "records": 147,
+      "corners": 218464,
+      "high": 3171,
+      "high_pairs": 497072,
+      "lattice": 114,
+      "equal_arcs": 147,
+      "max_arc_gap": 0,
+      "all_three": 146,
+      "joint": 147,
+      "joint_mono": 147,
+      "tight_but_not_lattice": 32
+    },
+    "dip": {
+      "records": 88,
+      "corners": 201472,
+      "high": 2464,
+      "high_pairs": 399233,
+      "lattice": 62,
+      "equal_arcs": 88,
+      "max_arc_gap": 0,
+      "all_three": 87,
+      "joint": 88,
+      "joint_mono": 88,
+      "tight_but_not_lattice": 25
+    }
+  },
+  "P": {
+    "all": {
+      "records": 147,
+      "corners": 618,
+      "high": 338,
+      "high_pairs": 420,
+      "lattice": 144,
+      "equal_arcs": 147,
+      "max_arc_gap": 0,
+      "all_three": 147,
+      "joint": 147,
+      "joint_mono": 147,
+      "tight_but_not_lattice": 3
+    },
+    "dip": {
+      "records": 47,
+      "corners": 260,
+      "high": 101,
+      "high_pairs": 62,
+      "lattice": 47,
+      "equal_arcs": 47,
+      "max_arc_gap": 0,
+      "all_three": 47,
+      "joint": 47,
+      "joint_mono": 47,
+      "tight_but_not_lattice": 0
+    }
+  },
+  "S": {
+    "all": {
+      "records": 120,
+      "corners": 4386,
+      "high": 1456,
+      "high_pairs": 78899,
+      "lattice": 101,
+      "equal_arcs": 119,
+      "max_arc_gap": 2,
+      "all_three": 119,
+      "joint": 120,
+      "joint_mono": 120,
+      "tight_but_not_lattice": 18
+    },
+    "dip": {
+      "records": 20,
+      "corners": 2472,
+      "high": 351,
+      "high_pairs": 31106,
+      "lattice": 16,
+      "equal_arcs": 19,
+      "max_arc_gap": 2,
+      "all_three": 19,
+      "joint": 20,
+      "joint_mono": 20,
+      "tight_but_not_lattice": 3
+    }
+  },
+  "Z": {
+    "all": {
+      "records": 96,
+      "corners": 8575,
+      "high": 3754,
+      "high_pairs": 754621,
+      "lattice": 66,
+      "equal_arcs": 96,
+      "max_arc_gap": 0,
+      "all_three": 94,
+      "joint": 96,
+      "joint_mono": 96,
+      "tight_but_not_lattice": 28
+    },
+    "dip": {
+      "records": 7,
+      "corners": 3392,
+      "high": 464,
+      "high_pairs": 55127,
+      "lattice": 3,
+      "equal_arcs": 7,
+      "max_arc_gap": 0,
+      "all_three": 5,
+      "joint": 7,
+      "joint_mono": 7,
+      "tight_but_not_lattice": 2
+    }
+  },
+  "total": {
+    "all": {
+      "records": 943,
+      "corners": 250247,
+      "high": 10802,
+      "high_pairs": 1346718,
+      "lattice": 793,
+      "equal_arcs": 941,
+      "max_arc_gap": 2,
+      "all_three": 936,
+      "joint": 942,
+      "joint_mono": 942,
+      "tight_but_not_lattice": 143
+    },
+    "dip": {
+      "records": 374,
+      "corners": 224584,
+      "high": 4717,
+      "high_pairs": 498177,
+      "lattice": 293,
+      "equal_arcs": 372,
+      "max_arc_gap": 2,
+      "all_three": 367,
+      "joint": 373,
+      "joint_mono": 373,
+      "tight_but_not_lattice": 74
+    }
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "bounds": [
+    {
+      "apex_splits": [
+        4,
+        4
+      ],
+      "chain_upper": 4,
+      "groups": 1,
+      "independent": 4,
+      "matching": 4,
+      "mixed_chain_upper": 4
+    },
+    {
+      "apex_splits": [
+        25,
+        26,
+        25
+      ],
+      "chain_upper": 26,
+      "groups": 2,
+      "independent": 32,
+      "matching": 24,
+      "mixed_chain_upper": 25
+    },
+    {
+      "apex_splits": [
+        172,
+        171,
+        171,
+        172
+      ],
+      "chain_upper": 176,
+      "groups": 3,
+      "independent": 192,
+      "matching": 160,
+      "mixed_chain_upper": 168
+    },
+    {
+      "apex_splits": [
+        1201,
+        1195,
+        1212,
+        1195,
+        1201
+      ],
+      "chain_upper": 1246,
+      "groups": 4,
+      "independent": 1536,
+      "matching": 1120,
+      "mixed_chain_upper": 1200
+    },
+    {
+      "apex_splits": [
+        8566,
+        8687,
+        8665,
+        8665,
+        8687,
+        8566
+      ],
+      "chain_upper": 9032,
+      "groups": 5,
+      "independent": 10240,
+      "matching": 8064,
+      "mixed_chain_upper": 8760
+    },
+    {
+      "apex_splits": [
+        63199,
+        63687,
+        63363,
+        63866,
+        63363,
+        63687,
+        63199
+      ],
+      "chain_upper": 66548,
+      "groups": 6,
+      "independent": 81920,
+      "matching": 59136,
+      "mixed_chain_upper": 64848
+    },
+    {
+      "apex_splits": [
+        472522,
+        469648,
+        473124,
+        472586,
+        472586,
+        473124,
+        469648,
+        472522
+      ],
+      "chain_upper": 496064,
+      "groups": 7,
+      "independent": 573440,
+      "matching": 439296,
+      "mixed_chain_upper": 485072
+    },
+    {
+      "apex_splits": [
+        3531049,
+        3530048,
+        3548590,
+        3537698,
+        3554632,
+        3537698,
+        3548590,
+        3530048,
+        3531049
+      ],
+      "chain_upper": 3730294,
+      "groups": 8,
+      "independent": 4587520,
+      "matching": 3294720,
+      "mixed_chain_upper": 3657312
+    },
+    {
+      "apex_splits": [
+        26637202,
+        26777310,
+        26682306,
+        26808780,
+        26796765,
+        26796765,
+        26808780,
+        26682306,
+        26777310,
+        26637202
+      ],
+      "chain_upper": 28243064,
+      "groups": 9,
+      "independent": 33030144,
+      "matching": 24893440,
+      "mixed_chain_upper": 27748440
+    },
+    {
+      "apex_splits": [
+        203088901,
+        203296081,
+        202983210,
+        203727792,
+        203410902,
+        204024330,
+        203410902,
+        203727792,
+        202983210,
+        203296081,
+        203088901
+      ],
+      "chain_upper": 215008364,
+      "groups": 10,
+      "independent": 264241152,
+      "matching": 189190144,
+      "mixed_chain_upper": 211600400
+    }
+  ],
+  "orientations": {
+    "apex": 16,
+    "two_paths": 1148
+  }
+}

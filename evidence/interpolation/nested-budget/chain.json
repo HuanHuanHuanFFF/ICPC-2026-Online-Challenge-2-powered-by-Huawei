@@ -1,0 +1,64 @@
+{
+  "chain": [
+    {
+      "directions_differ": 0,
+      "endpoint_cap_not_enough": 0,
+      "n": 1,
+      "tests": 3,
+      "words": 1
+    },
+    {
+      "directions_differ": 0,
+      "endpoint_cap_not_enough": 0,
+      "n": 2,
+      "tests": 9,
+      "words": 1
+    },
+    {
+      "directions_differ": 10,
+      "endpoint_cap_not_enough": 0,
+      "n": 3,
+      "tests": 54,
+      "words": 2
+    },
+    {
+      "directions_differ": 126,
+      "endpoint_cap_not_enough": 2,
+      "n": 4,
+      "tests": 405,
+      "words": 5
+    },
+    {
+      "directions_differ": 1366,
+      "endpoint_cap_not_enough": 60,
+      "n": 5,
+      "tests": 3402,
+      "words": 14
+    },
+    {
+      "directions_differ": 13938,
+      "endpoint_cap_not_enough": 1072,
+      "n": 6,
+      "tests": 29889,
+      "words": 41
+    },
+    {
+      "directions_differ": 1149,
+      "endpoint_cap_not_enough": 308,
+      "n": 7,
+      "tests": 1452,
+      "words": 121
+    },
+    {
+      "directions_differ": 3466,
+      "endpoint_cap_not_enough": 1056,
+      "n": 8,
+      "tests": 4260,
+      "words": 355
+    }
+  ],
+  "grids": {
+    "rectangle": 63972,
+    "triangle": 9840
+  }
+}

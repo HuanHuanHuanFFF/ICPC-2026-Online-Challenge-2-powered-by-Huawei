@@ -1,0 +1,30 @@
+[
+  {
+    "case": "quality",
+    "valid": 31,
+    "exact_peak_mask": "0x68161601",
+    "legal_unordered_edges": 75,
+    "rational_width_below": "1e-39"
+  },
+  {
+    "case": "fee",
+    "valid": 16,
+    "exact_peak_mask": "0x1161668",
+    "legal_unordered_edges": 25,
+    "rational_width_below": "1e-39"
+  },
+  {
+    "case": "extra-split",
+    "valid": 26,
+    "exact_peak_mask": "0x16686892",
+    "legal_unordered_edges": 55,
+    "rational_width_below": "1e-39"
+  },
+  {
+    "case": "extra-path",
+    "valid": 26,
+    "exact_peak_mask": "0x16686892",
+    "legal_unordered_edges": 55,
+    "rational_width_below": "1e-39"
+  }
+]

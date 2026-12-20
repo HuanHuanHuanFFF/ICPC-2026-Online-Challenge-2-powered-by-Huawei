@@ -1,0 +1,141 @@
+{
+  "small": [
+    {
+      "n": 2,
+      "gcd_histogram": {
+        "1": 1
+      },
+      "absolute": 1,
+      "total": 1,
+      "max_tick_change": 2
+    },
+    {
+      "n": 3,
+      "gcd_histogram": {
+        "2": 2
+      },
+      "absolute": 2,
+      "total": 2,
+      "max_tick_change": 2
+    },
+    {
+      "n": 4,
+      "gcd_histogram": {
+        "1": 4,
+        "3": 2
+      },
+      "absolute": 4,
+      "total": 6,
+      "max_tick_change": 3
+    },
+    {
+      "n": 5,
+      "gcd_histogram": {
+        "1": 16,
+        "2": 4,
+        "4": 4
+      },
+      "absolute": 16,
+      "total": 24,
+      "max_tick_change": 3
+    },
+    {
+      "n": 6,
+      "gcd_histogram": {
+        "1": 118,
+        "5": 2
+      },
+      "absolute": 118,
+      "total": 120,
+      "max_tick_change": 4
+    },
+    {
+      "n": 7,
+      "gcd_histogram": {
+        "1": 636,
+        "2": 78,
+        "6": 6
+      },
+      "absolute": 714,
+      "total": 720,
+      "max_tick_change": 5
+    },
+    {
+      "n": 8,
+      "gcd_histogram": {
+        "1": 5036,
+        "7": 4
+      },
+      "absolute": 5036,
+      "total": 5040,
+      "max_tick_change": 5
+    }
+  ],
+  "large": [
+    {
+      "n": 499,
+      "name": "natural",
+      "g": 498,
+      "absolute": false,
+      "shift": -248,
+      "max_tick_change": 250
+    },
+    {
+      "n": 499,
+      "name": "end-transposition",
+      "g": 1,
+      "absolute": true,
+      "shift": 0,
+      "max_tick_change": 250
+    },
+    {
+      "n": 499,
+      "name": "two-jumps",
+      "g": 2,
+      "absolute": true,
+      "shift": 0,
+      "max_tick_change": 372
+    },
+    {
+      "n": 499,
+      "name": "parities",
+      "g": 498,
+      "absolute": false,
+      "shift": -248,
+      "max_tick_change": 250
+    },
+    {
+      "n": 500,
+      "name": "natural",
+      "g": 499,
+      "absolute": false,
+      "shift": 1,
+      "max_tick_change": 250
+    },
+    {
+      "n": 500,
+      "name": "end-transposition",
+      "g": 1,
+      "absolute": true,
+      "shift": 0,
+      "max_tick_change": 251
+    },
+    {
+      "n": 500,
+      "name": "two-jumps",
+      "g": 1,
+      "absolute": true,
+      "shift": 0,
+      "max_tick_change": 497
+    },
+    {
+      "n": 500,
+      "name": "parities",
+      "g": 1,
+      "absolute": true,
+      "shift": 0,
+      "max_tick_change": 251
+    }
+  ],
+  "sha256": "cde243d05b4a4391ccc13c0ffbfece62a84556f8ca3b3c7444050f70b660af9d"
+}

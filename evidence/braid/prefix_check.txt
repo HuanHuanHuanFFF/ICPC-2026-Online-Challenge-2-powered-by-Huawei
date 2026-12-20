@@ -1,0 +1,8 @@
+1 angles 2 A,K classes 1 A,b classes 1
+2 angles 8 A,K classes 2 A,b classes 2
+3 angles 48 A,K classes 4 A,b classes 4
+4 angles 384 A,K classes 10 A,b classes 11
+5 angles 3840 A,K classes 20 A,b classes 19
+6 angles 46080 A,K classes 41 A,b classes 37
+7 angles 645120 A,K classes 71 A,b classes 59
+A=9, b=2..6 [90000, 119997, 129996, 139995, 129996]

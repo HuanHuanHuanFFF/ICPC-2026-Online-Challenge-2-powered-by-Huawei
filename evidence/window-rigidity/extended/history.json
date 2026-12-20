@@ -1,0 +1,7518 @@
+{
+  "sources": {
+    "observed.tsv": "ed8769b74878e6ba6105b060ddf99bc0f71928ac81c66df1b62604426b561658",
+    "certificates.tsv": "5eeb2f8a680ac73e863016a03e6b4e7563179dc66a3a40109ee1a7f54969623c",
+    "route_sources.py": "b48c100e19f0ddd16239159d0b2d9847a0a38cb85aa22d88690e36e27671395b"
+  },
+  "finite": {
+    "pairs": 5913,
+    "positions": 40319,
+    "joins": 1884
+  },
+  "summary": {
+    "record": {
+      "all": 145,
+      "same_domain": 3,
+      "has_dip": 50,
+      "dip": {
+        "certified": 50,
+        "same_domain": 0,
+        "min_options_4": 32,
+        "max_options_4": 30,
+        "physical_joins": 61,
+        "joins_with_4": 32,
+        "newly_visible": 176,
+        "max_options": 20,
+        "at_least_100_fold": 43
+      },
+      "tight": {
+        "certified": 48,
+        "same_domain": 0,
+        "min_options_4": 29,
+        "max_options_4": 26,
+        "physical_joins": 63,
+        "joins_with_4": 29,
+        "newly_visible": 200,
+        "max_options": 20,
+        "at_least_100_fold": 41
+      }
+    },
+    "4": {
+      "all": 144,
+      "same_domain": 21,
+      "has_dip": 73,
+      "dip": {
+        "certified": 72,
+        "same_domain": 0,
+        "min_options_4": 37,
+        "max_options_4": 34,
+        "physical_joins": 109,
+        "joins_with_4": 37,
+        "newly_visible": 562,
+        "max_options": 34,
+        "at_least_100_fold": 72
+      },
+      "tight": {
+        "certified": 52,
+        "same_domain": 0,
+        "min_options_4": 27,
+        "max_options_4": 24,
+        "physical_joins": 80,
+        "joins_with_4": 27,
+        "newly_visible": 416,
+        "max_options": 30,
+        "at_least_100_fold": 52
+      }
+    },
+    "6": {
+      "all": 144,
+      "same_domain": 12,
+      "has_dip": 89,
+      "dip": {
+        "certified": 87,
+        "same_domain": 0,
+        "min_options_4": 46,
+        "max_options_4": 43,
+        "physical_joins": 119,
+        "joins_with_4": 46,
+        "newly_visible": 524,
+        "max_options": 26,
+        "at_least_100_fold": 87
+      },
+      "tight": {
+        "certified": 64,
+        "same_domain": 0,
+        "min_options_4": 28,
+        "max_options_4": 27,
+        "physical_joins": 94,
+        "joins_with_4": 28,
+        "newly_visible": 480,
+        "max_options": 26,
+        "at_least_100_fold": 64
+      }
+    },
+    "total": {
+      "all": 433,
+      "same_domain": 36,
+      "has_dip": 212,
+      "dip": {
+        "certified": 209,
+        "same_domain": 0,
+        "min_options_4": 115,
+        "max_options_4": 107,
+        "physical_joins": 289,
+        "joins_with_4": 115,
+        "newly_visible": 1262,
+        "max_options": 34,
+        "at_least_100_fold": 202
+      },
+      "tight": {
+        "certified": 164,
+        "same_domain": 0,
+        "min_options_4": 84,
+        "max_options_4": 77,
+        "physical_joins": 237,
+        "joins_with_4": 84,
+        "newly_visible": 1096,
+        "max_options": 30,
+        "at_least_100_fold": 157
+      }
+    }
+  },
+  "rows": [
+    {
+      "case": "wide-dag-0",
+      "arm": "record",
+      "index": "1",
+      "k": 3,
+      "moved": 129,
+      "same_domain": 0,
+      "full_count_lb": 134274672,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "wide-dag-0",
+      "arm": "record",
+      "index": "2",
+      "k": 1,
+      "moved": 19,
+      "same_domain": 0,
+      "full_count_lb": 19,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "wide-dag-0",
+      "arm": "record",
+      "index": "3",
+      "k": 2,
+      "moved": 34,
+      "same_domain": 0,
+      "full_count_lb": 450,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "wide-dag-0",
+      "arm": "record",
+      "index": "4",
+      "k": 6,
+      "moved": 123,
+      "same_domain": 0,
+      "full_count_lb": 956261376,
+      "slot_count": 64,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "wide-dag-0",
+      "arm": "record",
+      "index": "5",
+      "k": 2,
+      "moved": 12,
+      "same_domain": 0,
+      "full_count_lb": 27,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "wide-dag-0",
+      "arm": "record",
+      "index": "6",
+      "k": 3,
+      "moved": 43,
+      "same_domain": 0,
+      "full_count_lb": 2898,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4,
+        6
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4,
+        6
+      ]
+    },
+    {
+      "case": "wide-dag-0",
+      "arm": "record",
+      "index": "7",
+      "k": 1,
+      "moved": 26,
+      "same_domain": 0,
+      "full_count_lb": 69,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "wide-dag-1",
+      "arm": "record",
+      "index": "1",
+      "k": 2,
+      "moved": 22,
+      "same_domain": 0,
+      "full_count_lb": 144,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-0",
+      "arm": "record",
+      "index": "1",
+      "k": 3,
+      "moved": 172,
+      "same_domain": 0,
+      "full_count_lb": 134946000,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "pinned-cross-0",
+      "arm": "record",
+      "index": "2",
+      "k": 1,
+      "moved": 6,
+      "same_domain": 0,
+      "full_count_lb": 6,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-0",
+      "arm": "record",
+      "index": "3",
+      "k": 2,
+      "moved": 5,
+      "same_domain": 0,
+      "full_count_lb": 6,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "pinned-cross-0",
+      "arm": "record",
+      "index": "4",
+      "k": 2,
+      "moved": 114,
+      "same_domain": 0,
+      "full_count_lb": 92806560,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-0",
+      "arm": "record",
+      "index": "5",
+      "k": 1,
+      "moved": 112,
+      "same_domain": 0,
+      "full_count_lb": 1149603840,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-0",
+      "arm": "record",
+      "index": "6",
+      "k": 1,
+      "moved": 7,
+      "same_domain": 0,
+      "full_count_lb": 7,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-0",
+      "arm": "record",
+      "index": "7",
+      "k": 1,
+      "moved": 4,
+      "same_domain": 0,
+      "full_count_lb": 4,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-0",
+      "arm": "record",
+      "index": "8",
+      "k": 1,
+      "moved": 5,
+      "same_domain": 0,
+      "full_count_lb": 6,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-0",
+      "arm": "record",
+      "index": "9",
+      "k": 1,
+      "moved": 8,
+      "same_domain": 0,
+      "full_count_lb": 8,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-0",
+      "arm": "record",
+      "index": "10",
+      "k": 1,
+      "moved": 5,
+      "same_domain": 0,
+      "full_count_lb": 5,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-0",
+      "arm": "record",
+      "index": "11",
+      "k": 4,
+      "moved": 60,
+      "same_domain": 0,
+      "full_count_lb": 152100,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        12
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        12
+      ]
+    },
+    {
+      "case": "pinned-cross-0",
+      "arm": "record",
+      "index": "12",
+      "k": 1,
+      "moved": 4,
+      "same_domain": 0,
+      "full_count_lb": 4,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-0",
+      "arm": "record",
+      "index": "13",
+      "k": 1,
+      "moved": 6,
+      "same_domain": 0,
+      "full_count_lb": 6,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-0",
+      "arm": "record",
+      "index": "14",
+      "k": 3,
+      "moved": 46,
+      "same_domain": 0,
+      "full_count_lb": 12960,
+      "slot_count": 8,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-0",
+      "arm": "record",
+      "index": "15",
+      "k": 1,
+      "moved": 5,
+      "same_domain": 0,
+      "full_count_lb": 5,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-0",
+      "arm": "record",
+      "index": "16",
+      "k": 2,
+      "moved": 43,
+      "same_domain": 0,
+      "full_count_lb": 43120,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-0",
+      "arm": "record",
+      "index": "17",
+      "k": 1,
+      "moved": 6,
+      "same_domain": 0,
+      "full_count_lb": 6,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-0",
+      "arm": "record",
+      "index": "18",
+      "k": 2,
+      "moved": 50,
+      "same_domain": 0,
+      "full_count_lb": 3150,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-0",
+      "arm": "record",
+      "index": "19",
+      "k": 1,
+      "moved": 10,
+      "same_domain": 0,
+      "full_count_lb": 10,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-0",
+      "arm": "record",
+      "index": "20",
+      "k": 2,
+      "moved": 14,
+      "same_domain": 0,
+      "full_count_lb": 72,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-0",
+      "arm": "record",
+      "index": "21",
+      "k": 3,
+      "moved": 7,
+      "same_domain": 0,
+      "full_count_lb": 12,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "pinned-cross-0",
+      "arm": "record",
+      "index": "22",
+      "k": 2,
+      "moved": 44,
+      "same_domain": 0,
+      "full_count_lb": 4032,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        18,
+        20
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        18,
+        20
+      ]
+    },
+    {
+      "case": "pinned-cross-0",
+      "arm": "record",
+      "index": "23",
+      "k": 1,
+      "moved": 146,
+      "same_domain": 0,
+      "full_count_lb": 47345760,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "1",
+      "k": 3,
+      "moved": 147,
+      "same_domain": 0,
+      "full_count_lb": 97020000,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        20
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        20
+      ]
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "2",
+      "k": 6,
+      "moved": 37,
+      "same_domain": 0,
+      "full_count_lb": 88200,
+      "slot_count": 64,
+      "has_dip": 1,
+      "dip_mask": 12,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 12,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "3",
+      "k": 3,
+      "moved": 12,
+      "same_domain": 0,
+      "full_count_lb": 54,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "4",
+      "k": 4,
+      "moved": 22,
+      "same_domain": 0,
+      "full_count_lb": 840,
+      "slot_count": 16,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "5",
+      "k": 1,
+      "moved": 4,
+      "same_domain": 0,
+      "full_count_lb": 4,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "6",
+      "k": 1,
+      "moved": 16,
+      "same_domain": 0,
+      "full_count_lb": 28,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "7",
+      "k": 3,
+      "moved": 51,
+      "same_domain": 0,
+      "full_count_lb": 4032,
+      "slot_count": 8,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "8",
+      "k": 2,
+      "moved": 11,
+      "same_domain": 0,
+      "full_count_lb": 28,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "9",
+      "k": 4,
+      "moved": 45,
+      "same_domain": 0,
+      "full_count_lb": 475200,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 5,
+      "dip_edge_options": [
+        8
+      ],
+      "tight_mask": 5,
+      "tight_edge_options": [
+        8
+      ]
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "10",
+      "k": 1,
+      "moved": 7,
+      "same_domain": 0,
+      "full_count_lb": 7,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "11",
+      "k": 2,
+      "moved": 25,
+      "same_domain": 0,
+      "full_count_lb": 450,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "12",
+      "k": 1,
+      "moved": 134,
+      "same_domain": 0,
+      "full_count_lb": 104101200,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "13",
+      "k": 1,
+      "moved": 13,
+      "same_domain": 0,
+      "full_count_lb": 13,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "14",
+      "k": 1,
+      "moved": 4,
+      "same_domain": 0,
+      "full_count_lb": 4,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "15",
+      "k": 1,
+      "moved": 2,
+      "same_domain": 1,
+      "full_count_lb": 2,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "16",
+      "k": 2,
+      "moved": 111,
+      "same_domain": 0,
+      "full_count_lb": 12092976,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        8
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        8
+      ]
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "17",
+      "k": 4,
+      "moved": 36,
+      "same_domain": 0,
+      "full_count_lb": 14976,
+      "slot_count": 16,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "18",
+      "k": 1,
+      "moved": 3,
+      "same_domain": 0,
+      "full_count_lb": 3,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "19",
+      "k": 1,
+      "moved": 7,
+      "same_domain": 0,
+      "full_count_lb": 7,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "20",
+      "k": 1,
+      "moved": 14,
+      "same_domain": 0,
+      "full_count_lb": 14,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "21",
+      "k": 2,
+      "moved": 25,
+      "same_domain": 0,
+      "full_count_lb": 136,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "22",
+      "k": 1,
+      "moved": 6,
+      "same_domain": 0,
+      "full_count_lb": 6,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "23",
+      "k": 1,
+      "moved": 13,
+      "same_domain": 0,
+      "full_count_lb": 13,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "24",
+      "k": 3,
+      "moved": 37,
+      "same_domain": 0,
+      "full_count_lb": 8640,
+      "slot_count": 8,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "25",
+      "k": 1,
+      "moved": 3,
+      "same_domain": 0,
+      "full_count_lb": 3,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "26",
+      "k": 3,
+      "moved": 12,
+      "same_domain": 0,
+      "full_count_lb": 32,
+      "slot_count": 8,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "27",
+      "k": 1,
+      "moved": 2,
+      "same_domain": 1,
+      "full_count_lb": 2,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "28",
+      "k": 1,
+      "moved": 8,
+      "same_domain": 0,
+      "full_count_lb": 8,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "29",
+      "k": 1,
+      "moved": 48,
+      "same_domain": 0,
+      "full_count_lb": 45000,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "30",
+      "k": 2,
+      "moved": 9,
+      "same_domain": 0,
+      "full_count_lb": 14,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "31",
+      "k": 1,
+      "moved": 7,
+      "same_domain": 0,
+      "full_count_lb": 7,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "32",
+      "k": 1,
+      "moved": 101,
+      "same_domain": 0,
+      "full_count_lb": 927987840,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "33",
+      "k": 4,
+      "moved": 33,
+      "same_domain": 0,
+      "full_count_lb": 9828,
+      "slot_count": 16,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "34",
+      "k": 1,
+      "moved": 2,
+      "same_domain": 1,
+      "full_count_lb": 2,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "35",
+      "k": 2,
+      "moved": 19,
+      "same_domain": 0,
+      "full_count_lb": 324,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "36",
+      "k": 2,
+      "moved": 18,
+      "same_domain": 0,
+      "full_count_lb": 288,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "37",
+      "k": 1,
+      "moved": 6,
+      "same_domain": 0,
+      "full_count_lb": 9,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "38",
+      "k": 2,
+      "moved": 52,
+      "same_domain": 0,
+      "full_count_lb": 113724,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "39",
+      "k": 1,
+      "moved": 6,
+      "same_domain": 0,
+      "full_count_lb": 9,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "40",
+      "k": 1,
+      "moved": 5,
+      "same_domain": 0,
+      "full_count_lb": 5,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "pinned-cross-1",
+      "arm": "record",
+      "index": "41",
+      "k": 1,
+      "moved": 76,
+      "same_domain": 0,
+      "full_count_lb": 11136,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "fee-twist-0",
+      "arm": "record",
+      "index": "1",
+      "k": 3,
+      "moved": 234,
+      "same_domain": 0,
+      "full_count_lb": 10912255200,
+      "slot_count": 8,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "fee-twist-0",
+      "arm": "record",
+      "index": "2",
+      "k": 1,
+      "moved": 6,
+      "same_domain": 0,
+      "full_count_lb": 9,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "fee-twist-0",
+      "arm": "record",
+      "index": "3",
+      "k": 1,
+      "moved": 7,
+      "same_domain": 0,
+      "full_count_lb": 7,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "fee-twist-0",
+      "arm": "record",
+      "index": "4",
+      "k": 3,
+      "moved": 188,
+      "same_domain": 0,
+      "full_count_lb": 1278720,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        8,
+        8
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        8,
+        8
+      ]
+    },
+    {
+      "case": "fee-twist-1",
+      "arm": "record",
+      "index": "1",
+      "k": 1,
+      "moved": 406,
+      "same_domain": 0,
+      "full_count_lb": 6308723356416000,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "fee-twist-1",
+      "arm": "record",
+      "index": "2",
+      "k": 2,
+      "moved": 37,
+      "same_domain": 0,
+      "full_count_lb": 312,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "fee-twist-1",
+      "arm": "record",
+      "index": "3",
+      "k": 4,
+      "moved": 378,
+      "same_domain": 0,
+      "full_count_lb": 27428073480007200,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        8
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        8
+      ]
+    },
+    {
+      "case": "fee-twist-1",
+      "arm": "record",
+      "index": "4",
+      "k": 1,
+      "moved": 289,
+      "same_domain": 0,
+      "full_count_lb": 115112907000,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "fee-twist-1",
+      "arm": "record",
+      "index": "5",
+      "k": 1,
+      "moved": 135,
+      "same_domain": 0,
+      "full_count_lb": 1694,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "fee-twist-1",
+      "arm": "record",
+      "index": "6",
+      "k": 1,
+      "moved": 7,
+      "same_domain": 0,
+      "full_count_lb": 7,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "fee-twist-1",
+      "arm": "record",
+      "index": "7",
+      "k": 4,
+      "moved": 345,
+      "same_domain": 0,
+      "full_count_lb": 46201840828416000,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        4,
+        8
+      ]
+    },
+    {
+      "case": "fee-twist-1",
+      "arm": "record",
+      "index": "8",
+      "k": 4,
+      "moved": 65,
+      "same_domain": 0,
+      "full_count_lb": 63504,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "risk-balance-0",
+      "arm": "record",
+      "index": "1",
+      "k": 5,
+      "moved": 251,
+      "same_domain": 0,
+      "full_count_lb": 1907981252100000,
+      "slot_count": 32,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        6
+      ],
+      "tight_mask": 12,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "risk-balance-0",
+      "arm": "record",
+      "index": "2",
+      "k": 3,
+      "moved": 206,
+      "same_domain": 0,
+      "full_count_lb": 22795819200,
+      "slot_count": 8,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "risk-balance-0",
+      "arm": "record",
+      "index": "3",
+      "k": 1,
+      "moved": 23,
+      "same_domain": 0,
+      "full_count_lb": 325,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "risk-balance-0",
+      "arm": "record",
+      "index": "4",
+      "k": 3,
+      "moved": 80,
+      "same_domain": 0,
+      "full_count_lb": 7938000,
+      "slot_count": 8,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "risk-balance-0",
+      "arm": "record",
+      "index": "5",
+      "k": 1,
+      "moved": 161,
+      "same_domain": 0,
+      "full_count_lb": 318,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "risk-balance-0",
+      "arm": "record",
+      "index": "6",
+      "k": 2,
+      "moved": 141,
+      "same_domain": 0,
+      "full_count_lb": 102960,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        8
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        8
+      ]
+    },
+    {
+      "case": "risk-balance-0",
+      "arm": "record",
+      "index": "7",
+      "k": 1,
+      "moved": 92,
+      "same_domain": 0,
+      "full_count_lb": 33320,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "risk-balance-0",
+      "arm": "record",
+      "index": "8",
+      "k": 4,
+      "moved": 122,
+      "same_domain": 0,
+      "full_count_lb": 6393816,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "risk-balance-0",
+      "arm": "record",
+      "index": "9",
+      "k": 4,
+      "moved": 136,
+      "same_domain": 0,
+      "full_count_lb": 56680,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        6,
+        6
+      ]
+    },
+    {
+      "case": "risk-balance-0",
+      "arm": "record",
+      "index": "10",
+      "k": 5,
+      "moved": 48,
+      "same_domain": 0,
+      "full_count_lb": 48510,
+      "slot_count": 32,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 28,
+      "tight_edge_options": []
+    },
+    {
+      "case": "risk-balance-0",
+      "arm": "record",
+      "index": "11",
+      "k": 2,
+      "moved": 63,
+      "same_domain": 0,
+      "full_count_lb": 486,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "risk-balance-0",
+      "arm": "record",
+      "index": "12",
+      "k": 3,
+      "moved": 90,
+      "same_domain": 0,
+      "full_count_lb": 2450000,
+      "slot_count": 8,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "risk-balance-0",
+      "arm": "record",
+      "index": "13",
+      "k": 3,
+      "moved": 83,
+      "same_domain": 0,
+      "full_count_lb": 207360,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        8,
+        4
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        8,
+        4
+      ]
+    },
+    {
+      "case": "risk-balance-0",
+      "arm": "record",
+      "index": "14",
+      "k": 3,
+      "moved": 55,
+      "same_domain": 0,
+      "full_count_lb": 98175,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "risk-balance-1",
+      "arm": "record",
+      "index": "1",
+      "k": 3,
+      "moved": 351,
+      "same_domain": 0,
+      "full_count_lb": 184976313679872,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        14
+      ],
+      "tight_mask": 5,
+      "tight_edge_options": [
+        16,
+        16
+      ]
+    },
+    {
+      "case": "risk-balance-1",
+      "arm": "record",
+      "index": "2",
+      "k": 1,
+      "moved": 73,
+      "same_domain": 0,
+      "full_count_lb": 276,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "risk-balance-1",
+      "arm": "record",
+      "index": "3",
+      "k": 2,
+      "moved": 19,
+      "same_domain": 0,
+      "full_count_lb": 34,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        6
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        6
+      ]
+    },
+    {
+      "case": "risk-balance-1",
+      "arm": "record",
+      "index": "4",
+      "k": 1,
+      "moved": 55,
+      "same_domain": 0,
+      "full_count_lb": 204,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "risk-balance-1",
+      "arm": "record",
+      "index": "5",
+      "k": 1,
+      "moved": 102,
+      "same_domain": 0,
+      "full_count_lb": 11928,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "risk-balance-1",
+      "arm": "record",
+      "index": "6",
+      "k": 1,
+      "moved": 9,
+      "same_domain": 0,
+      "full_count_lb": 9,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "risk-balance-1",
+      "arm": "record",
+      "index": "7",
+      "k": 1,
+      "moved": 61,
+      "same_domain": 0,
+      "full_count_lb": 61,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "risk-balance-1",
+      "arm": "record",
+      "index": "8",
+      "k": 3,
+      "moved": 221,
+      "same_domain": 0,
+      "full_count_lb": 318465675000,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "risk-balance-1",
+      "arm": "record",
+      "index": "9",
+      "k": 2,
+      "moved": 93,
+      "same_domain": 0,
+      "full_count_lb": 52864,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "risk-balance-1",
+      "arm": "record",
+      "index": "10",
+      "k": 1,
+      "moved": 14,
+      "same_domain": 0,
+      "full_count_lb": 14,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "risk-balance-1",
+      "arm": "record",
+      "index": "11",
+      "k": 1,
+      "moved": 8,
+      "same_domain": 0,
+      "full_count_lb": 8,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "risk-balance-1",
+      "arm": "record",
+      "index": "12",
+      "k": 4,
+      "moved": 90,
+      "same_domain": 0,
+      "full_count_lb": 90478080,
+      "slot_count": 16,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "risk-balance-1",
+      "arm": "record",
+      "index": "13",
+      "k": 1,
+      "moved": 47,
+      "same_domain": 0,
+      "full_count_lb": 3300,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "risk-balance-1",
+      "arm": "record",
+      "index": "14",
+      "k": 1,
+      "moved": 33,
+      "same_domain": 0,
+      "full_count_lb": 270,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "risk-balance-1",
+      "arm": "record",
+      "index": "15",
+      "k": 1,
+      "moved": 128,
+      "same_domain": 0,
+      "full_count_lb": 1792,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "risk-balance-1",
+      "arm": "record",
+      "index": "16",
+      "k": 3,
+      "moved": 181,
+      "same_domain": 0,
+      "full_count_lb": 352650375,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        8,
+        10
+      ],
+      "tight_mask": 5,
+      "tight_edge_options": [
+        8,
+        8
+      ]
+    },
+    {
+      "case": "risk-balance-1",
+      "arm": "record",
+      "index": "17",
+      "k": 1,
+      "moved": 64,
+      "same_domain": 0,
+      "full_count_lb": 6804,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "risk-balance-1",
+      "arm": "record",
+      "index": "18",
+      "k": 2,
+      "moved": 232,
+      "same_domain": 0,
+      "full_count_lb": 66830400,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        14,
+        12
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        14,
+        12
+      ]
+    },
+    {
+      "case": "risk-balance-1",
+      "arm": "record",
+      "index": "19",
+      "k": 2,
+      "moved": 73,
+      "same_domain": 0,
+      "full_count_lb": 87120,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "risk-balance-1",
+      "arm": "record",
+      "index": "20",
+      "k": 2,
+      "moved": 67,
+      "same_domain": 0,
+      "full_count_lb": 990,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        8,
+        6
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        8,
+        6
+      ]
+    },
+    {
+      "case": "risk-balance-1",
+      "arm": "record",
+      "index": "21",
+      "k": 6,
+      "moved": 149,
+      "same_domain": 0,
+      "full_count_lb": 557107200,
+      "slot_count": 64,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "risk-balance-1",
+      "arm": "record",
+      "index": "22",
+      "k": 1,
+      "moved": 22,
+      "same_domain": 0,
+      "full_count_lb": 22,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "mixed-tilt-0",
+      "arm": "record",
+      "index": "1",
+      "k": 4,
+      "moved": 216,
+      "same_domain": 0,
+      "full_count_lb": 147400560000,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "mixed-tilt-0",
+      "arm": "record",
+      "index": "2",
+      "k": 2,
+      "moved": 104,
+      "same_domain": 0,
+      "full_count_lb": 1548,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "mixed-tilt-0",
+      "arm": "record",
+      "index": "3",
+      "k": 1,
+      "moved": 16,
+      "same_domain": 0,
+      "full_count_lb": 64,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "mixed-tilt-0",
+      "arm": "record",
+      "index": "4",
+      "k": 2,
+      "moved": 105,
+      "same_domain": 0,
+      "full_count_lb": 6720,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "mixed-tilt-0",
+      "arm": "record",
+      "index": "5",
+      "k": 4,
+      "moved": 235,
+      "same_domain": 0,
+      "full_count_lb": 315904106496,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 12,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 12,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "mixed-tilt-0",
+      "arm": "record",
+      "index": "6",
+      "k": 3,
+      "moved": 199,
+      "same_domain": 0,
+      "full_count_lb": 648454702896,
+      "slot_count": 8,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "mixed-tilt-0",
+      "arm": "record",
+      "index": "7",
+      "k": 4,
+      "moved": 192,
+      "same_domain": 0,
+      "full_count_lb": 2405630500,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 12,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 12,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "mixed-tilt-0",
+      "arm": "record",
+      "index": "8",
+      "k": 1,
+      "moved": 14,
+      "same_domain": 0,
+      "full_count_lb": 14,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "mixed-tilt-0",
+      "arm": "record",
+      "index": "9",
+      "k": 3,
+      "moved": 283,
+      "same_domain": 0,
+      "full_count_lb": 257058672640,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        10,
+        10
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        10,
+        10
+      ]
+    },
+    {
+      "case": "mixed-tilt-0",
+      "arm": "record",
+      "index": "10",
+      "k": 2,
+      "moved": 30,
+      "same_domain": 0,
+      "full_count_lb": 104,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "mixed-tilt-0",
+      "arm": "record",
+      "index": "11",
+      "k": 4,
+      "moved": 356,
+      "same_domain": 0,
+      "full_count_lb": 172736542765987200,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 12,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 12,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "mixed-tilt-0",
+      "arm": "record",
+      "index": "12",
+      "k": 5,
+      "moved": 315,
+      "same_domain": 0,
+      "full_count_lb": 37780098174720,
+      "slot_count": 32,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        8,
+        6
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        8,
+        6
+      ]
+    },
+    {
+      "case": "mixed-tilt-0",
+      "arm": "record",
+      "index": "13",
+      "k": 1,
+      "moved": 158,
+      "same_domain": 0,
+      "full_count_lb": 158,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "mixed-tilt-0",
+      "arm": "record",
+      "index": "14",
+      "k": 2,
+      "moved": 69,
+      "same_domain": 0,
+      "full_count_lb": 5544,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "mixed-tilt-1",
+      "arm": "record",
+      "index": "1",
+      "k": 2,
+      "moved": 368,
+      "same_domain": 0,
+      "full_count_lb": 217628011560960,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "mixed-tilt-1",
+      "arm": "record",
+      "index": "2",
+      "k": 3,
+      "moved": 416,
+      "same_domain": 0,
+      "full_count_lb": 31160576232,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        14,
+        14
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        14,
+        14
+      ]
+    },
+    {
+      "case": "mixed-tilt-1",
+      "arm": "record",
+      "index": "3",
+      "k": 3,
+      "moved": 426,
+      "same_domain": 0,
+      "full_count_lb": 1183582912512,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        8,
+        6
+      ]
+    },
+    {
+      "case": "mixed-tilt-1",
+      "arm": "record",
+      "index": "4",
+      "k": 1,
+      "moved": 10,
+      "same_domain": 0,
+      "full_count_lb": 25,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "mixed-tilt-1",
+      "arm": "record",
+      "index": "5",
+      "k": 1,
+      "moved": 8,
+      "same_domain": 0,
+      "full_count_lb": 16,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "mixed-tilt-1",
+      "arm": "record",
+      "index": "6",
+      "k": 2,
+      "moved": 157,
+      "same_domain": 0,
+      "full_count_lb": 3175200,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "mixed-tilt-1",
+      "arm": "record",
+      "index": "7",
+      "k": 2,
+      "moved": 23,
+      "same_domain": 0,
+      "full_count_lb": 102,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "mixed-tilt-1",
+      "arm": "record",
+      "index": "8",
+      "k": 1,
+      "moved": 10,
+      "same_domain": 0,
+      "full_count_lb": 10,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "mixed-tilt-1",
+      "arm": "record",
+      "index": "9",
+      "k": 2,
+      "moved": 26,
+      "same_domain": 0,
+      "full_count_lb": 640,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "mixed-tilt-1",
+      "arm": "record",
+      "index": "10",
+      "k": 3,
+      "moved": 269,
+      "same_domain": 0,
+      "full_count_lb": 3670876661760,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        6,
+        8
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        6,
+        8
+      ]
+    },
+    {
+      "case": "mixed-tilt-1",
+      "arm": "record",
+      "index": "11",
+      "k": 5,
+      "moved": 146,
+      "same_domain": 0,
+      "full_count_lb": 151222500,
+      "slot_count": 32,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 27,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "arm": "4",
+      "index": "2305159874271924643",
+      "k": 7,
+      "moved": 312,
+      "same_domain": 0,
+      "full_count_lb": 2411542052688384000000,
+      "slot_count": 128,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        6,
+        8
+      ],
+      "tight_mask": 63,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "arm": "4",
+      "index": "5274812281693154610",
+      "k": 3,
+      "moved": 252,
+      "same_domain": 0,
+      "full_count_lb": 11609505792000,
+      "slot_count": 8,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "arm": "4",
+      "index": "8681186804281067399",
+      "k": 5,
+      "moved": 210,
+      "same_domain": 0,
+      "full_count_lb": 83128550400,
+      "slot_count": 32,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 12,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "arm": "4",
+      "index": "8700330970979643733",
+      "k": 6,
+      "moved": 227,
+      "same_domain": 0,
+      "full_count_lb": 1052356695293952000,
+      "slot_count": 64,
+      "has_dip": 1,
+      "dip_mask": 24,
+      "dip_edge_options": [
+        8,
+        12
+      ],
+      "tight_mask": 56,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "arm": "4",
+      "index": "9330259598369933578",
+      "k": 8,
+      "moved": 288,
+      "same_domain": 0,
+      "full_count_lb": 85121777664000000,
+      "slot_count": 256,
+      "has_dip": 1,
+      "dip_mask": 99,
+      "dip_edge_options": [],
+      "tight_mask": 199,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "arm": "4",
+      "index": "11654215392936181404",
+      "k": 6,
+      "moved": 148,
+      "same_domain": 0,
+      "full_count_lb": 45899384832,
+      "slot_count": 64,
+      "has_dip": 1,
+      "dip_mask": 12,
+      "dip_edge_options": [
+        8,
+        12
+      ],
+      "tight_mask": 60,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "arm": "4",
+      "index": "11817949964510859231",
+      "k": 4,
+      "moved": 269,
+      "same_domain": 0,
+      "full_count_lb": 1164838150586880,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        8,
+        6
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        8,
+        6
+      ]
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "arm": "4",
+      "index": "13642743282519047216",
+      "k": 3,
+      "moved": 245,
+      "same_domain": 0,
+      "full_count_lb": 68558192640000,
+      "slot_count": 8,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "arm": "4",
+      "index": "13770187700417583193",
+      "k": 7,
+      "moved": 244,
+      "same_domain": 0,
+      "full_count_lb": 30701518848000,
+      "slot_count": 128,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 80,
+      "tight_edge_options": [
+        10,
+        8
+      ]
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "arm": "4",
+      "index": "14912714412607550462",
+      "k": 5,
+      "moved": 147,
+      "same_domain": 0,
+      "full_count_lb": 775290880,
+      "slot_count": 32,
+      "has_dip": 1,
+      "dip_mask": 12,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 12,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "arm": "4",
+      "index": "15890483739553499579",
+      "k": 5,
+      "moved": 273,
+      "same_domain": 0,
+      "full_count_lb": 3215484518400,
+      "slot_count": 32,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        6,
+        8
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        6,
+        8
+      ]
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "arm": "4",
+      "index": "16582623052815959827",
+      "k": 5,
+      "moved": 290,
+      "same_domain": 0,
+      "full_count_lb": 374908366356480000,
+      "slot_count": 32,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        8,
+        6
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        8,
+        6
+      ]
+    },
+    {
+      "case": "dev-chain-braid-02",
+      "arm": "4",
+      "index": "2305159874271924643",
+      "k": 11,
+      "moved": 217,
+      "same_domain": 0,
+      "full_count_lb": 143608799093760000,
+      "slot_count": 2048,
+      "has_dip": 1,
+      "dip_mask": 24,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 24,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-chain-braid-02",
+      "arm": "4",
+      "index": "5274812281693154610",
+      "k": 4,
+      "moved": 315,
+      "same_domain": 0,
+      "full_count_lb": 3975094102936320,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        12,
+        12
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        12,
+        12
+      ]
+    },
+    {
+      "case": "dev-chain-braid-02",
+      "arm": "4",
+      "index": "8681186804281067399",
+      "k": 6,
+      "moved": 280,
+      "same_domain": 0,
+      "full_count_lb": 73175158425600,
+      "slot_count": 64,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        12,
+        14
+      ],
+      "tight_mask": 15,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-chain-braid-02",
+      "arm": "4",
+      "index": "8700330970979643733",
+      "k": 9,
+      "moved": 190,
+      "same_domain": 0,
+      "full_count_lb": 145169613987840000,
+      "slot_count": 512,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        12,
+        12
+      ],
+      "tight_mask": 102,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-chain-braid-02",
+      "arm": "4",
+      "index": "9330259598369933578",
+      "k": 3,
+      "moved": 210,
+      "same_domain": 0,
+      "full_count_lb": 10713710592000000,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        8,
+        8
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        8,
+        8
+      ]
+    },
+    {
+      "case": "dev-chain-braid-02",
+      "arm": "4",
+      "index": "11654215392936181404",
+      "k": 7,
+      "moved": 277,
+      "same_domain": 0,
+      "full_count_lb": 54715138798320000000,
+      "slot_count": 128,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-chain-braid-02",
+      "arm": "4",
+      "index": "11817949964510859231",
+      "k": 3,
+      "moved": 250,
+      "same_domain": 0,
+      "full_count_lb": 36904569408000,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-chain-braid-02",
+      "arm": "4",
+      "index": "13642743282519047216",
+      "k": 10,
+      "moved": 274,
+      "same_domain": 0,
+      "full_count_lb": 2743235247287808000,
+      "slot_count": 1024,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 12,
+      "tight_edge_options": [
+        8,
+        6
+      ]
+    },
+    {
+      "case": "dev-chain-braid-02",
+      "arm": "4",
+      "index": "13770187700417583193",
+      "k": 2,
+      "moved": 338,
+      "same_domain": 0,
+      "full_count_lb": 45353986759065600,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-chain-braid-02",
+      "arm": "4",
+      "index": "14912714412607550462",
+      "k": 10,
+      "moved": 303,
+      "same_domain": 0,
+      "full_count_lb": 342611774937169920000000,
+      "slot_count": 1024,
+      "has_dip": 1,
+      "dip_mask": 48,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 240,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-chain-braid-02",
+      "arm": "4",
+      "index": "15890483739553499579",
+      "k": 8,
+      "moved": 227,
+      "same_domain": 0,
+      "full_count_lb": 163467166954291200,
+      "slot_count": 256,
+      "has_dip": 1,
+      "dip_mask": 12,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 192,
+      "tight_edge_options": [
+        8,
+        4
+      ]
+    },
+    {
+      "case": "dev-chain-braid-02",
+      "arm": "4",
+      "index": "16582623052815959827",
+      "k": 9,
+      "moved": 232,
+      "same_domain": 0,
+      "full_count_lb": 26833478031360,
+      "slot_count": 512,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        14,
+        14
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        14,
+        14
+      ]
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "arm": "4",
+      "index": "2305159874271924643",
+      "k": 9,
+      "moved": 255,
+      "same_domain": 0,
+      "full_count_lb": 387748801440000,
+      "slot_count": 512,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "arm": "4",
+      "index": "5274812281693154610",
+      "k": 1,
+      "moved": 9,
+      "same_domain": 0,
+      "full_count_lb": 9,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "arm": "4",
+      "index": "8681186804281067399",
+      "k": 7,
+      "moved": 208,
+      "same_domain": 0,
+      "full_count_lb": 886837248000,
+      "slot_count": 128,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "arm": "4",
+      "index": "8700330970979643733",
+      "k": 3,
+      "moved": 65,
+      "same_domain": 0,
+      "full_count_lb": 1431,
+      "slot_count": 8,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "arm": "4",
+      "index": "9330259598369933578",
+      "k": 1,
+      "moved": 9,
+      "same_domain": 0,
+      "full_count_lb": 9,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "arm": "4",
+      "index": "11654215392936181404",
+      "k": 1,
+      "moved": 3,
+      "same_domain": 0,
+      "full_count_lb": 3,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "arm": "4",
+      "index": "11817949964510859231",
+      "k": 1,
+      "moved": 104,
+      "same_domain": 0,
+      "full_count_lb": 2640,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "arm": "4",
+      "index": "13642743282519047216",
+      "k": 0,
+      "moved": 0,
+      "same_domain": 1,
+      "full_count_lb": 1,
+      "slot_count": 1,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "arm": "4",
+      "index": "13770187700417583193",
+      "k": 7,
+      "moved": 208,
+      "same_domain": 0,
+      "full_count_lb": 1466025561000,
+      "slot_count": 128,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "arm": "4",
+      "index": "14912714412607550462",
+      "k": 0,
+      "moved": 0,
+      "same_domain": 1,
+      "full_count_lb": 1,
+      "slot_count": 1,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "arm": "4",
+      "index": "15890483739553499579",
+      "k": 5,
+      "moved": 42,
+      "same_domain": 0,
+      "full_count_lb": 112320,
+      "slot_count": 32,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "arm": "4",
+      "index": "16582623052815959827",
+      "k": 6,
+      "moved": 227,
+      "same_domain": 0,
+      "full_count_lb": 897566670000,
+      "slot_count": 64,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-directed-affinity-02",
+      "arm": "4",
+      "index": "2305159874271924643",
+      "k": 3,
+      "moved": 317,
+      "same_domain": 0,
+      "full_count_lb": 129802176000,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 5,
+      "dip_edge_options": [
+        14,
+        14
+      ],
+      "tight_mask": 5,
+      "tight_edge_options": [
+        14,
+        14
+      ]
+    },
+    {
+      "case": "dev-directed-affinity-02",
+      "arm": "4",
+      "index": "5274812281693154610",
+      "k": 4,
+      "moved": 248,
+      "same_domain": 0,
+      "full_count_lb": 653837184000,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-directed-affinity-02",
+      "arm": "4",
+      "index": "8681186804281067399",
+      "k": 2,
+      "moved": 159,
+      "same_domain": 0,
+      "full_count_lb": 15415680,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-02",
+      "arm": "4",
+      "index": "8700330970979643733",
+      "k": 1,
+      "moved": 352,
+      "same_domain": 0,
+      "full_count_lb": 207662400,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-02",
+      "arm": "4",
+      "index": "9330259598369933578",
+      "k": 3,
+      "moved": 276,
+      "same_domain": 0,
+      "full_count_lb": 4291056000,
+      "slot_count": 8,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-02",
+      "arm": "4",
+      "index": "11654215392936181404",
+      "k": 2,
+      "moved": 100,
+      "same_domain": 0,
+      "full_count_lb": 369600,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-02",
+      "arm": "4",
+      "index": "11817949964510859231",
+      "k": 1,
+      "moved": 200,
+      "same_domain": 0,
+      "full_count_lb": 7560,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-02",
+      "arm": "4",
+      "index": "13642743282519047216",
+      "k": 1,
+      "moved": 7,
+      "same_domain": 0,
+      "full_count_lb": 7,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-02",
+      "arm": "4",
+      "index": "13770187700417583193",
+      "k": 1,
+      "moved": 326,
+      "same_domain": 0,
+      "full_count_lb": 498739200,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-02",
+      "arm": "4",
+      "index": "14912714412607550462",
+      "k": 2,
+      "moved": 315,
+      "same_domain": 0,
+      "full_count_lb": 886144896000,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-02",
+      "arm": "4",
+      "index": "15890483739553499579",
+      "k": 1,
+      "moved": 260,
+      "same_domain": 0,
+      "full_count_lb": 5457196800,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-02",
+      "arm": "4",
+      "index": "16582623052815959827",
+      "k": 2,
+      "moved": 253,
+      "same_domain": 0,
+      "full_count_lb": 13908787200,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-01",
+      "arm": "4",
+      "index": "2305159874271924643",
+      "k": 4,
+      "moved": 143,
+      "same_domain": 0,
+      "full_count_lb": 5642500,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-fee-front-01",
+      "arm": "4",
+      "index": "5274812281693154610",
+      "k": 0,
+      "moved": 0,
+      "same_domain": 1,
+      "full_count_lb": 1,
+      "slot_count": 1,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-01",
+      "arm": "4",
+      "index": "8681186804281067399",
+      "k": 3,
+      "moved": 100,
+      "same_domain": 0,
+      "full_count_lb": 10370,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-fee-front-01",
+      "arm": "4",
+      "index": "8700330970979643733",
+      "k": 0,
+      "moved": 0,
+      "same_domain": 1,
+      "full_count_lb": 1,
+      "slot_count": 1,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-01",
+      "arm": "4",
+      "index": "9330259598369933578",
+      "k": 6,
+      "moved": 392,
+      "same_domain": 0,
+      "full_count_lb": 3228450650964000000,
+      "slot_count": 64,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4,
+        8
+      ],
+      "tight_mask": 15,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-01",
+      "arm": "4",
+      "index": "11654215392936181404",
+      "k": 2,
+      "moved": 149,
+      "same_domain": 0,
+      "full_count_lb": 1267200,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-01",
+      "arm": "4",
+      "index": "11817949964510859231",
+      "k": 4,
+      "moved": 147,
+      "same_domain": 0,
+      "full_count_lb": 14444800,
+      "slot_count": 16,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-01",
+      "arm": "4",
+      "index": "13642743282519047216",
+      "k": 1,
+      "moved": 164,
+      "same_domain": 0,
+      "full_count_lb": 85470,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-01",
+      "arm": "4",
+      "index": "13770187700417583193",
+      "k": 1,
+      "moved": 490,
+      "same_domain": 0,
+      "full_count_lb": 50188437076377600,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-01",
+      "arm": "4",
+      "index": "14912714412607550462",
+      "k": 1,
+      "moved": 441,
+      "same_domain": 0,
+      "full_count_lb": 53252033891696640000,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-01",
+      "arm": "4",
+      "index": "15890483739553499579",
+      "k": 1,
+      "moved": 60,
+      "same_domain": 0,
+      "full_count_lb": 60,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-01",
+      "arm": "4",
+      "index": "16582623052815959827",
+      "k": 4,
+      "moved": 483,
+      "same_domain": 0,
+      "full_count_lb": 17021689538179969843200,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        34,
+        32
+      ],
+      "tight_mask": 15,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-02",
+      "arm": "4",
+      "index": "2305159874271924643",
+      "k": 2,
+      "moved": 437,
+      "same_domain": 0,
+      "full_count_lb": 53423167430500560000,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        10,
+        10
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        10,
+        10
+      ]
+    },
+    {
+      "case": "dev-fee-front-02",
+      "arm": "4",
+      "index": "5274812281693154610",
+      "k": 0,
+      "moved": 0,
+      "same_domain": 1,
+      "full_count_lb": 1,
+      "slot_count": 1,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-02",
+      "arm": "4",
+      "index": "8681186804281067399",
+      "k": 0,
+      "moved": 0,
+      "same_domain": 1,
+      "full_count_lb": 1,
+      "slot_count": 1,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-02",
+      "arm": "4",
+      "index": "8700330970979643733",
+      "k": 1,
+      "moved": 57,
+      "same_domain": 0,
+      "full_count_lb": 2583,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-02",
+      "arm": "4",
+      "index": "9330259598369933578",
+      "k": 1,
+      "moved": 359,
+      "same_domain": 0,
+      "full_count_lb": 14602445455104,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-02",
+      "arm": "4",
+      "index": "11654215392936181404",
+      "k": 1,
+      "moved": 455,
+      "same_domain": 0,
+      "full_count_lb": 24347485274112000,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-02",
+      "arm": "4",
+      "index": "11817949964510859231",
+      "k": 0,
+      "moved": 0,
+      "same_domain": 1,
+      "full_count_lb": 1,
+      "slot_count": 1,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-02",
+      "arm": "4",
+      "index": "13642743282519047216",
+      "k": 1,
+      "moved": 432,
+      "same_domain": 0,
+      "full_count_lb": 421758296064,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-02",
+      "arm": "4",
+      "index": "13770187700417583193",
+      "k": 0,
+      "moved": 0,
+      "same_domain": 1,
+      "full_count_lb": 1,
+      "slot_count": 1,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-02",
+      "arm": "4",
+      "index": "14912714412607550462",
+      "k": 2,
+      "moved": 426,
+      "same_domain": 0,
+      "full_count_lb": 3225783981397824000,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-02",
+      "arm": "4",
+      "index": "15890483739553499579",
+      "k": 0,
+      "moved": 0,
+      "same_domain": 1,
+      "full_count_lb": 1,
+      "slot_count": 1,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-02",
+      "arm": "4",
+      "index": "16582623052815959827",
+      "k": 2,
+      "moved": 76,
+      "same_domain": 0,
+      "full_count_lb": 14490,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-risk-coupled-01",
+      "arm": "4",
+      "index": "2305159874271924643",
+      "k": 5,
+      "moved": 344,
+      "same_domain": 0,
+      "full_count_lb": 117965639540736000,
+      "slot_count": 32,
+      "has_dip": 1,
+      "dip_mask": 24,
+      "dip_edge_options": [
+        6,
+        6
+      ],
+      "tight_mask": 24,
+      "tight_edge_options": [
+        6,
+        6
+      ]
+    },
+    {
+      "case": "dev-risk-coupled-01",
+      "arm": "4",
+      "index": "5274812281693154610",
+      "k": 5,
+      "moved": 362,
+      "same_domain": 0,
+      "full_count_lb": 4664880000000,
+      "slot_count": 32,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        10,
+        10
+      ],
+      "tight_mask": 7,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-risk-coupled-01",
+      "arm": "4",
+      "index": "8681186804281067399",
+      "k": 2,
+      "moved": 348,
+      "same_domain": 0,
+      "full_count_lb": 14415332115824640,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-risk-coupled-01",
+      "arm": "4",
+      "index": "8700330970979643733",
+      "k": 2,
+      "moved": 384,
+      "same_domain": 0,
+      "full_count_lb": 750640300032,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-risk-coupled-01",
+      "arm": "4",
+      "index": "9330259598369933578",
+      "k": 5,
+      "moved": 234,
+      "same_domain": 0,
+      "full_count_lb": 77674016931840,
+      "slot_count": 32,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        12,
+        10
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        12,
+        10
+      ]
+    },
+    {
+      "case": "dev-risk-coupled-01",
+      "arm": "4",
+      "index": "11654215392936181404",
+      "k": 4,
+      "moved": 336,
+      "same_domain": 0,
+      "full_count_lb": 12025952696165990400,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 10,
+      "dip_edge_options": [
+        12,
+        10
+      ],
+      "tight_mask": 10,
+      "tight_edge_options": [
+        12,
+        10
+      ]
+    },
+    {
+      "case": "dev-risk-coupled-01",
+      "arm": "4",
+      "index": "11817949964510859231",
+      "k": 3,
+      "moved": 344,
+      "same_domain": 0,
+      "full_count_lb": 13673552302080000,
+      "slot_count": 8,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-risk-coupled-01",
+      "arm": "4",
+      "index": "13642743282519047216",
+      "k": 6,
+      "moved": 359,
+      "same_domain": 0,
+      "full_count_lb": 6282642709492531200,
+      "slot_count": 64,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        6,
+        8
+      ],
+      "tight_mask": 62,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-risk-coupled-01",
+      "arm": "4",
+      "index": "13770187700417583193",
+      "k": 2,
+      "moved": 336,
+      "same_domain": 0,
+      "full_count_lb": 150991170192285696,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-risk-coupled-01",
+      "arm": "4",
+      "index": "14912714412607550462",
+      "k": 3,
+      "moved": 339,
+      "same_domain": 0,
+      "full_count_lb": 408486547411697664000,
+      "slot_count": 8,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-risk-coupled-01",
+      "arm": "4",
+      "index": "15890483739553499579",
+      "k": 3,
+      "moved": 402,
+      "same_domain": 0,
+      "full_count_lb": 3488240841523200,
+      "slot_count": 8,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-risk-coupled-01",
+      "arm": "4",
+      "index": "16582623052815959827",
+      "k": 0,
+      "moved": 0,
+      "same_domain": 1,
+      "full_count_lb": 1,
+      "slot_count": 1,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-risk-coupled-02",
+      "arm": "4",
+      "index": "2305159874271924643",
+      "k": 6,
+      "moved": 274,
+      "same_domain": 0,
+      "full_count_lb": 92491217280000,
+      "slot_count": 64,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 7,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-risk-coupled-02",
+      "arm": "4",
+      "index": "5274812281693154610",
+      "k": 8,
+      "moved": 273,
+      "same_domain": 0,
+      "full_count_lb": 41287189744120320,
+      "slot_count": 256,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 199,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-risk-coupled-02",
+      "arm": "4",
+      "index": "8681186804281067399",
+      "k": 4,
+      "moved": 161,
+      "same_domain": 0,
+      "full_count_lb": 5567486400,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        22,
+        22
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        22,
+        22
+      ]
+    },
+    {
+      "case": "dev-risk-coupled-02",
+      "arm": "4",
+      "index": "8700330970979643733",
+      "k": 6,
+      "moved": 186,
+      "same_domain": 0,
+      "full_count_lb": 203646931488000,
+      "slot_count": 64,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-risk-coupled-02",
+      "arm": "4",
+      "index": "9330259598369933578",
+      "k": 6,
+      "moved": 145,
+      "same_domain": 0,
+      "full_count_lb": 108108000,
+      "slot_count": 64,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 7,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-risk-coupled-02",
+      "arm": "4",
+      "index": "11654215392936181404",
+      "k": 7,
+      "moved": 193,
+      "same_domain": 0,
+      "full_count_lb": 272432160000,
+      "slot_count": 128,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 7,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-risk-coupled-02",
+      "arm": "4",
+      "index": "11817949964510859231",
+      "k": 5,
+      "moved": 256,
+      "same_domain": 0,
+      "full_count_lb": 931933250519040,
+      "slot_count": 32,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-risk-coupled-02",
+      "arm": "4",
+      "index": "13642743282519047216",
+      "k": 7,
+      "moved": 163,
+      "same_domain": 0,
+      "full_count_lb": 466624198656,
+      "slot_count": 128,
+      "has_dip": 1,
+      "dip_mask": 12,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 12,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-risk-coupled-02",
+      "arm": "4",
+      "index": "13770187700417583193",
+      "k": 4,
+      "moved": 146,
+      "same_domain": 0,
+      "full_count_lb": 218116800000,
+      "slot_count": 16,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-risk-coupled-02",
+      "arm": "4",
+      "index": "14912714412607550462",
+      "k": 3,
+      "moved": 124,
+      "same_domain": 0,
+      "full_count_lb": 15601766400,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-risk-coupled-02",
+      "arm": "4",
+      "index": "15890483739553499579",
+      "k": 5,
+      "moved": 115,
+      "same_domain": 0,
+      "full_count_lb": 1264863600,
+      "slot_count": 32,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-risk-coupled-02",
+      "arm": "4",
+      "index": "16582623052815959827",
+      "k": 7,
+      "moved": 207,
+      "same_domain": 0,
+      "full_count_lb": 1067934067200,
+      "slot_count": 128,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 7,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-wide-mesh-01",
+      "arm": "4",
+      "index": "2305159874271924643",
+      "k": 3,
+      "moved": 284,
+      "same_domain": 0,
+      "full_count_lb": 515801088000,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-wide-mesh-01",
+      "arm": "4",
+      "index": "5274812281693154610",
+      "k": 0,
+      "moved": 0,
+      "same_domain": 1,
+      "full_count_lb": 1,
+      "slot_count": 1,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-wide-mesh-01",
+      "arm": "4",
+      "index": "8681186804281067399",
+      "k": 1,
+      "moved": 435,
+      "same_domain": 0,
+      "full_count_lb": 1081244129280000,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-wide-mesh-01",
+      "arm": "4",
+      "index": "8700330970979643733",
+      "k": 5,
+      "moved": 272,
+      "same_domain": 0,
+      "full_count_lb": 4136832000000,
+      "slot_count": 32,
+      "has_dip": 1,
+      "dip_mask": 12,
+      "dip_edge_options": [
+        4,
+        6
+      ],
+      "tight_mask": 12,
+      "tight_edge_options": [
+        4,
+        6
+      ]
+    },
+    {
+      "case": "dev-wide-mesh-01",
+      "arm": "4",
+      "index": "9330259598369933578",
+      "k": 2,
+      "moved": 369,
+      "same_domain": 0,
+      "full_count_lb": 17255112376320,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        8,
+        8
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        8,
+        8
+      ]
+    },
+    {
+      "case": "dev-wide-mesh-01",
+      "arm": "4",
+      "index": "11654215392936181404",
+      "k": 0,
+      "moved": 0,
+      "same_domain": 1,
+      "full_count_lb": 1,
+      "slot_count": 1,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-wide-mesh-01",
+      "arm": "4",
+      "index": "11817949964510859231",
+      "k": 0,
+      "moved": 0,
+      "same_domain": 1,
+      "full_count_lb": 1,
+      "slot_count": 1,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-wide-mesh-01",
+      "arm": "4",
+      "index": "13642743282519047216",
+      "k": 2,
+      "moved": 218,
+      "same_domain": 0,
+      "full_count_lb": 1207586983680,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4,
+        6
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4,
+        6
+      ]
+    },
+    {
+      "case": "dev-wide-mesh-01",
+      "arm": "4",
+      "index": "13770187700417583193",
+      "k": 1,
+      "moved": 341,
+      "same_domain": 0,
+      "full_count_lb": 315017893048320,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-wide-mesh-01",
+      "arm": "4",
+      "index": "14912714412607550462",
+      "k": 1,
+      "moved": 397,
+      "same_domain": 0,
+      "full_count_lb": 52052155688332800,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-wide-mesh-01",
+      "arm": "4",
+      "index": "15890483739553499579",
+      "k": 0,
+      "moved": 0,
+      "same_domain": 1,
+      "full_count_lb": 1,
+      "slot_count": 1,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-wide-mesh-01",
+      "arm": "4",
+      "index": "16582623052815959827",
+      "k": 1,
+      "moved": 410,
+      "same_domain": 0,
+      "full_count_lb": 6914476820160,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-wide-mesh-02",
+      "arm": "4",
+      "index": "2305159874271924643",
+      "k": 0,
+      "moved": 0,
+      "same_domain": 1,
+      "full_count_lb": 1,
+      "slot_count": 1,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-wide-mesh-02",
+      "arm": "4",
+      "index": "5274812281693154610",
+      "k": 0,
+      "moved": 0,
+      "same_domain": 1,
+      "full_count_lb": 1,
+      "slot_count": 1,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-wide-mesh-02",
+      "arm": "4",
+      "index": "8681186804281067399",
+      "k": 1,
+      "moved": 14,
+      "same_domain": 0,
+      "full_count_lb": 14,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-wide-mesh-02",
+      "arm": "4",
+      "index": "8700330970979643733",
+      "k": 3,
+      "moved": 251,
+      "same_domain": 0,
+      "full_count_lb": 1755198720,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-wide-mesh-02",
+      "arm": "4",
+      "index": "9330259598369933578",
+      "k": 0,
+      "moved": 0,
+      "same_domain": 1,
+      "full_count_lb": 1,
+      "slot_count": 1,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-wide-mesh-02",
+      "arm": "4",
+      "index": "11654215392936181404",
+      "k": 2,
+      "moved": 77,
+      "same_domain": 0,
+      "full_count_lb": 360468,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-wide-mesh-02",
+      "arm": "4",
+      "index": "11817949964510859231",
+      "k": 1,
+      "moved": 298,
+      "same_domain": 0,
+      "full_count_lb": 8098833600,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-wide-mesh-02",
+      "arm": "4",
+      "index": "13642743282519047216",
+      "k": 0,
+      "moved": 0,
+      "same_domain": 1,
+      "full_count_lb": 1,
+      "slot_count": 1,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-wide-mesh-02",
+      "arm": "4",
+      "index": "13770187700417583193",
+      "k": 6,
+      "moved": 287,
+      "same_domain": 0,
+      "full_count_lb": 71386218086400,
+      "slot_count": 64,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        10,
+        10
+      ],
+      "tight_mask": 12,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-wide-mesh-02",
+      "arm": "4",
+      "index": "14912714412607550462",
+      "k": 1,
+      "moved": 20,
+      "same_domain": 0,
+      "full_count_lb": 84,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-wide-mesh-02",
+      "arm": "4",
+      "index": "15890483739553499579",
+      "k": 0,
+      "moved": 0,
+      "same_domain": 1,
+      "full_count_lb": 1,
+      "slot_count": 1,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-wide-mesh-02",
+      "arm": "4",
+      "index": "16582623052815959827",
+      "k": 1,
+      "moved": 260,
+      "same_domain": 0,
+      "full_count_lb": 5665680,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-window-pins-01",
+      "arm": "4",
+      "index": "2305159874271924643",
+      "k": 4,
+      "moved": 252,
+      "same_domain": 0,
+      "full_count_lb": 2954102238259200,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        12,
+        16
+      ],
+      "tight_mask": 15,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-window-pins-01",
+      "arm": "4",
+      "index": "5274812281693154610",
+      "k": 2,
+      "moved": 207,
+      "same_domain": 0,
+      "full_count_lb": 73631577277440,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-window-pins-01",
+      "arm": "4",
+      "index": "8681186804281067399",
+      "k": 3,
+      "moved": 232,
+      "same_domain": 0,
+      "full_count_lb": 244024704,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        14,
+        16
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        14,
+        16
+      ]
+    },
+    {
+      "case": "dev-window-pins-01",
+      "arm": "4",
+      "index": "8700330970979643733",
+      "k": 3,
+      "moved": 228,
+      "same_domain": 0,
+      "full_count_lb": 237245760000,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        14,
+        14
+      ],
+      "tight_mask": 7,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-window-pins-01",
+      "arm": "4",
+      "index": "9330259598369933578",
+      "k": 5,
+      "moved": 157,
+      "same_domain": 0,
+      "full_count_lb": 227161718784,
+      "slot_count": 32,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        14,
+        14
+      ],
+      "tight_mask": 5,
+      "tight_edge_options": [
+        12,
+        16
+      ]
+    },
+    {
+      "case": "dev-window-pins-01",
+      "arm": "4",
+      "index": "11654215392936181404",
+      "k": 3,
+      "moved": 224,
+      "same_domain": 0,
+      "full_count_lb": 1363622451609600,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        18,
+        18
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        18,
+        18
+      ]
+    },
+    {
+      "case": "dev-window-pins-01",
+      "arm": "4",
+      "index": "11817949964510859231",
+      "k": 5,
+      "moved": 47,
+      "same_domain": 0,
+      "full_count_lb": 460800,
+      "slot_count": 32,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        6,
+        8
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        6,
+        8
+      ]
+    },
+    {
+      "case": "dev-window-pins-01",
+      "arm": "4",
+      "index": "13642743282519047216",
+      "k": 4,
+      "moved": 154,
+      "same_domain": 0,
+      "full_count_lb": 138438720,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        8,
+        6
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        8,
+        6
+      ]
+    },
+    {
+      "case": "dev-window-pins-01",
+      "arm": "4",
+      "index": "13770187700417583193",
+      "k": 3,
+      "moved": 189,
+      "same_domain": 0,
+      "full_count_lb": 940234014720,
+      "slot_count": 8,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-window-pins-01",
+      "arm": "4",
+      "index": "14912714412607550462",
+      "k": 2,
+      "moved": 191,
+      "same_domain": 0,
+      "full_count_lb": 301393281024,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-window-pins-01",
+      "arm": "4",
+      "index": "15890483739553499579",
+      "k": 3,
+      "moved": 143,
+      "same_domain": 0,
+      "full_count_lb": 639881088,
+      "slot_count": 8,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-window-pins-01",
+      "arm": "4",
+      "index": "16582623052815959827",
+      "k": 6,
+      "moved": 198,
+      "same_domain": 0,
+      "full_count_lb": 58534882099200,
+      "slot_count": 64,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        6
+      ],
+      "tight_mask": 60,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-window-pins-02",
+      "arm": "4",
+      "index": "2305159874271924643",
+      "k": 1,
+      "moved": 230,
+      "same_domain": 0,
+      "full_count_lb": 4283725824,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-window-pins-02",
+      "arm": "4",
+      "index": "5274812281693154610",
+      "k": 4,
+      "moved": 191,
+      "same_domain": 0,
+      "full_count_lb": 331757244000,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        26,
+        26
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        26,
+        26
+      ]
+    },
+    {
+      "case": "dev-window-pins-02",
+      "arm": "4",
+      "index": "8681186804281067399",
+      "k": 3,
+      "moved": 177,
+      "same_domain": 0,
+      "full_count_lb": 510209280000,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        10,
+        12
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        10,
+        12
+      ]
+    },
+    {
+      "case": "dev-window-pins-02",
+      "arm": "4",
+      "index": "8700330970979643733",
+      "k": 4,
+      "moved": 238,
+      "same_domain": 0,
+      "full_count_lb": 368633548800,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        10,
+        12
+      ],
+      "tight_mask": 12,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-window-pins-02",
+      "arm": "4",
+      "index": "9330259598369933578",
+      "k": 0,
+      "moved": 0,
+      "same_domain": 1,
+      "full_count_lb": 1,
+      "slot_count": 1,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-window-pins-02",
+      "arm": "4",
+      "index": "11654215392936181404",
+      "k": 5,
+      "moved": 214,
+      "same_domain": 0,
+      "full_count_lb": 36624586752000000,
+      "slot_count": 32,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 12,
+      "tight_edge_options": [
+        14,
+        16
+      ]
+    },
+    {
+      "case": "dev-window-pins-02",
+      "arm": "4",
+      "index": "11817949964510859231",
+      "k": 6,
+      "moved": 225,
+      "same_domain": 0,
+      "full_count_lb": 2076570801930240000,
+      "slot_count": 64,
+      "has_dip": 1,
+      "dip_mask": 12,
+      "dip_edge_options": [
+        20,
+        20
+      ],
+      "tight_mask": 44,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-window-pins-02",
+      "arm": "4",
+      "index": "13642743282519047216",
+      "k": 5,
+      "moved": 206,
+      "same_domain": 0,
+      "full_count_lb": 19510419456000,
+      "slot_count": 32,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 12,
+      "tight_edge_options": [
+        10,
+        8
+      ]
+    },
+    {
+      "case": "dev-window-pins-02",
+      "arm": "4",
+      "index": "13770187700417583193",
+      "k": 0,
+      "moved": 0,
+      "same_domain": 1,
+      "full_count_lb": 1,
+      "slot_count": 1,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-window-pins-02",
+      "arm": "4",
+      "index": "14912714412607550462",
+      "k": 6,
+      "moved": 157,
+      "same_domain": 0,
+      "full_count_lb": 393523200,
+      "slot_count": 64,
+      "has_dip": 1,
+      "dip_mask": 5,
+      "dip_edge_options": [
+        6,
+        6
+      ],
+      "tight_mask": 11,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-window-pins-02",
+      "arm": "4",
+      "index": "15890483739553499579",
+      "k": 1,
+      "moved": 208,
+      "same_domain": 0,
+      "full_count_lb": 1426635373363200,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-window-pins-02",
+      "arm": "4",
+      "index": "16582623052815959827",
+      "k": 4,
+      "moved": 175,
+      "same_domain": 0,
+      "full_count_lb": 3859876800,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        30,
+        28
+      ]
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "arm": "6",
+      "index": "2305159874271924643",
+      "k": 7,
+      "moved": 311,
+      "same_domain": 0,
+      "full_count_lb": 11554658267443200000000,
+      "slot_count": 128,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "arm": "6",
+      "index": "5274812281693154610",
+      "k": 4,
+      "moved": 161,
+      "same_domain": 0,
+      "full_count_lb": 279098265600,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "arm": "6",
+      "index": "8681186804281067399",
+      "k": 5,
+      "moved": 170,
+      "same_domain": 0,
+      "full_count_lb": 205258752000,
+      "slot_count": 32,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 28,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "arm": "6",
+      "index": "8700330970979643733",
+      "k": 6,
+      "moved": 241,
+      "same_domain": 0,
+      "full_count_lb": 6751285936128000,
+      "slot_count": 64,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 12,
+      "tight_edge_options": [
+        6,
+        8
+      ]
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "arm": "6",
+      "index": "9330259598369933578",
+      "k": 4,
+      "moved": 201,
+      "same_domain": 0,
+      "full_count_lb": 1287145728000,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 12,
+      "tight_edge_options": [
+        8,
+        12
+      ]
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "arm": "6",
+      "index": "11654215392936181404",
+      "k": 5,
+      "moved": 284,
+      "same_domain": 0,
+      "full_count_lb": 1134275788800000,
+      "slot_count": 32,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        6,
+        8
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        6,
+        8
+      ]
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "arm": "6",
+      "index": "11817949964510859231",
+      "k": 4,
+      "moved": 182,
+      "same_domain": 0,
+      "full_count_lb": 84003194880000,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "arm": "6",
+      "index": "13642743282519047216",
+      "k": 6,
+      "moved": 249,
+      "same_domain": 0,
+      "full_count_lb": 138165918105600,
+      "slot_count": 64,
+      "has_dip": 1,
+      "dip_mask": 48,
+      "dip_edge_options": [
+        10,
+        8
+      ],
+      "tight_mask": 48,
+      "tight_edge_options": [
+        10,
+        8
+      ]
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "arm": "6",
+      "index": "13770187700417583193",
+      "k": 7,
+      "moved": 213,
+      "same_domain": 0,
+      "full_count_lb": 1109655106560000,
+      "slot_count": 128,
+      "has_dip": 1,
+      "dip_mask": 12,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 12,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "arm": "6",
+      "index": "14912714412607550462",
+      "k": 4,
+      "moved": 224,
+      "same_domain": 0,
+      "full_count_lb": 667840352256,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 12,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "arm": "6",
+      "index": "15890483739553499579",
+      "k": 5,
+      "moved": 215,
+      "same_domain": 0,
+      "full_count_lb": 1159768430346240,
+      "slot_count": 32,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 28,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-chain-braid-01",
+      "arm": "6",
+      "index": "16582623052815959827",
+      "k": 5,
+      "moved": 271,
+      "same_domain": 0,
+      "full_count_lb": 6084318687068160000,
+      "slot_count": 32,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        8,
+        6
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        8,
+        6
+      ]
+    },
+    {
+      "case": "dev-chain-braid-02",
+      "arm": "6",
+      "index": "2305159874271924643",
+      "k": 8,
+      "moved": 146,
+      "same_domain": 0,
+      "full_count_lb": 18478817280000,
+      "slot_count": 256,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 48,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-chain-braid-02",
+      "arm": "6",
+      "index": "5274812281693154610",
+      "k": 6,
+      "moved": 256,
+      "same_domain": 0,
+      "full_count_lb": 2059943768064000,
+      "slot_count": 64,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 27,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-chain-braid-02",
+      "arm": "6",
+      "index": "8681186804281067399",
+      "k": 6,
+      "moved": 289,
+      "same_domain": 0,
+      "full_count_lb": 7626442244043571200,
+      "slot_count": 64,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        12,
+        14
+      ],
+      "tight_mask": 15,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-chain-braid-02",
+      "arm": "6",
+      "index": "8700330970979643733",
+      "k": 4,
+      "moved": 304,
+      "same_domain": 0,
+      "full_count_lb": 555088741433081856,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        8,
+        6
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        8,
+        6
+      ]
+    },
+    {
+      "case": "dev-chain-braid-02",
+      "arm": "6",
+      "index": "9330259598369933578",
+      "k": 3,
+      "moved": 265,
+      "same_domain": 0,
+      "full_count_lb": 619494266319667200,
+      "slot_count": 8,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-chain-braid-02",
+      "arm": "6",
+      "index": "11654215392936181404",
+      "k": 6,
+      "moved": 190,
+      "same_domain": 0,
+      "full_count_lb": 16463246671872,
+      "slot_count": 64,
+      "has_dip": 1,
+      "dip_mask": 12,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 28,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-chain-braid-02",
+      "arm": "6",
+      "index": "11817949964510859231",
+      "k": 7,
+      "moved": 294,
+      "same_domain": 0,
+      "full_count_lb": 40210463746252800,
+      "slot_count": 128,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-chain-braid-02",
+      "arm": "6",
+      "index": "13642743282519047216",
+      "k": 8,
+      "moved": 233,
+      "same_domain": 0,
+      "full_count_lb": 3983409638208000,
+      "slot_count": 256,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-chain-braid-02",
+      "arm": "6",
+      "index": "13770187700417583193",
+      "k": 8,
+      "moved": 326,
+      "same_domain": 0,
+      "full_count_lb": 8919866281697280000,
+      "slot_count": 256,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 54,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-chain-braid-02",
+      "arm": "6",
+      "index": "14912714412607550462",
+      "k": 5,
+      "moved": 156,
+      "same_domain": 0,
+      "full_count_lb": 296225280000,
+      "slot_count": 32,
+      "has_dip": 1,
+      "dip_mask": 24,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 24,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-chain-braid-02",
+      "arm": "6",
+      "index": "15890483739553499579",
+      "k": 6,
+      "moved": 289,
+      "same_domain": 0,
+      "full_count_lb": 23503005172204830720000,
+      "slot_count": 64,
+      "has_dip": 1,
+      "dip_mask": 24,
+      "dip_edge_options": [
+        4,
+        6
+      ],
+      "tight_mask": 24,
+      "tight_edge_options": [
+        4,
+        6
+      ]
+    },
+    {
+      "case": "dev-chain-braid-02",
+      "arm": "6",
+      "index": "16582623052815959827",
+      "k": 11,
+      "moved": 227,
+      "same_domain": 0,
+      "full_count_lb": 503873087477760000,
+      "slot_count": 2048,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        8,
+        6
+      ],
+      "tight_mask": 7,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "arm": "6",
+      "index": "2305159874271924643",
+      "k": 10,
+      "moved": 245,
+      "same_domain": 0,
+      "full_count_lb": 275892048432000,
+      "slot_count": 1024,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        6
+      ],
+      "tight_mask": 30,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "arm": "6",
+      "index": "5274812281693154610",
+      "k": 0,
+      "moved": 0,
+      "same_domain": 1,
+      "full_count_lb": 1,
+      "slot_count": 1,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "arm": "6",
+      "index": "8681186804281067399",
+      "k": 1,
+      "moved": 84,
+      "same_domain": 0,
+      "full_count_lb": 1764,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "arm": "6",
+      "index": "8700330970979643733",
+      "k": 4,
+      "moved": 246,
+      "same_domain": 0,
+      "full_count_lb": 282374505000,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        12
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        12
+      ]
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "arm": "6",
+      "index": "9330259598369933578",
+      "k": 4,
+      "moved": 37,
+      "same_domain": 0,
+      "full_count_lb": 22464,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "arm": "6",
+      "index": "11654215392936181404",
+      "k": 2,
+      "moved": 220,
+      "same_domain": 0,
+      "full_count_lb": 189266220,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "arm": "6",
+      "index": "11817949964510859231",
+      "k": 5,
+      "moved": 245,
+      "same_domain": 0,
+      "full_count_lb": 135080946000,
+      "slot_count": 32,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        6
+      ],
+      "tight_mask": 11,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "arm": "6",
+      "index": "13642743282519047216",
+      "k": 0,
+      "moved": 0,
+      "same_domain": 1,
+      "full_count_lb": 1,
+      "slot_count": 1,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "arm": "6",
+      "index": "13770187700417583193",
+      "k": 6,
+      "moved": 199,
+      "same_domain": 0,
+      "full_count_lb": 162891729000,
+      "slot_count": 64,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "arm": "6",
+      "index": "14912714412607550462",
+      "k": 1,
+      "moved": 22,
+      "same_domain": 0,
+      "full_count_lb": 22,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "arm": "6",
+      "index": "15890483739553499579",
+      "k": 0,
+      "moved": 0,
+      "same_domain": 1,
+      "full_count_lb": 1,
+      "slot_count": 1,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-01",
+      "arm": "6",
+      "index": "16582623052815959827",
+      "k": 8,
+      "moved": 200,
+      "same_domain": 0,
+      "full_count_lb": 333162720000,
+      "slot_count": 256,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        6
+      ],
+      "tight_mask": 30,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-02",
+      "arm": "6",
+      "index": "2305159874271924643",
+      "k": 1,
+      "moved": 7,
+      "same_domain": 0,
+      "full_count_lb": 7,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-02",
+      "arm": "6",
+      "index": "5274812281693154610",
+      "k": 4,
+      "moved": 173,
+      "same_domain": 0,
+      "full_count_lb": 1658376720,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 12,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 12,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-directed-affinity-02",
+      "arm": "6",
+      "index": "8681186804281067399",
+      "k": 2,
+      "moved": 308,
+      "same_domain": 0,
+      "full_count_lb": 444487680,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-02",
+      "arm": "6",
+      "index": "8700330970979643733",
+      "k": 0,
+      "moved": 0,
+      "same_domain": 1,
+      "full_count_lb": 1,
+      "slot_count": 1,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-02",
+      "arm": "6",
+      "index": "9330259598369933578",
+      "k": 3,
+      "moved": 276,
+      "same_domain": 0,
+      "full_count_lb": 4291056000,
+      "slot_count": 8,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-02",
+      "arm": "6",
+      "index": "11654215392936181404",
+      "k": 1,
+      "moved": 267,
+      "same_domain": 0,
+      "full_count_lb": 9335040,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-02",
+      "arm": "6",
+      "index": "11817949964510859231",
+      "k": 2,
+      "moved": 207,
+      "same_domain": 0,
+      "full_count_lb": 52920,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        12
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        12
+      ]
+    },
+    {
+      "case": "dev-directed-affinity-02",
+      "arm": "6",
+      "index": "13642743282519047216",
+      "k": 2,
+      "moved": 349,
+      "same_domain": 0,
+      "full_count_lb": 3780096000,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        10,
+        12
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        10,
+        12
+      ]
+    },
+    {
+      "case": "dev-directed-affinity-02",
+      "arm": "6",
+      "index": "13770187700417583193",
+      "k": 2,
+      "moved": 167,
+      "same_domain": 0,
+      "full_count_lb": 1843968,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-02",
+      "arm": "6",
+      "index": "14912714412607550462",
+      "k": 0,
+      "moved": 0,
+      "same_domain": 1,
+      "full_count_lb": 1,
+      "slot_count": 1,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-02",
+      "arm": "6",
+      "index": "15890483739553499579",
+      "k": 1,
+      "moved": 260,
+      "same_domain": 0,
+      "full_count_lb": 33519420000,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-directed-affinity-02",
+      "arm": "6",
+      "index": "16582623052815959827",
+      "k": 1,
+      "moved": 237,
+      "same_domain": 0,
+      "full_count_lb": 24147200,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-01",
+      "arm": "6",
+      "index": "2305159874271924643",
+      "k": 2,
+      "moved": 464,
+      "same_domain": 0,
+      "full_count_lb": 7745505272119296,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-fee-front-01",
+      "arm": "6",
+      "index": "5274812281693154610",
+      "k": 5,
+      "moved": 257,
+      "same_domain": 0,
+      "full_count_lb": 69411408000,
+      "slot_count": 32,
+      "has_dip": 1,
+      "dip_mask": 12,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 12,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-fee-front-01",
+      "arm": "6",
+      "index": "8681186804281067399",
+      "k": 2,
+      "moved": 60,
+      "same_domain": 0,
+      "full_count_lb": 12312,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-01",
+      "arm": "6",
+      "index": "8700330970979643733",
+      "k": 0,
+      "moved": 0,
+      "same_domain": 1,
+      "full_count_lb": 1,
+      "slot_count": 1,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-01",
+      "arm": "6",
+      "index": "9330259598369933578",
+      "k": 6,
+      "moved": 365,
+      "same_domain": 0,
+      "full_count_lb": 49946714181000000,
+      "slot_count": 64,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4,
+        8
+      ],
+      "tight_mask": 15,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-01",
+      "arm": "6",
+      "index": "11654215392936181404",
+      "k": 4,
+      "moved": 143,
+      "same_domain": 0,
+      "full_count_lb": 5642500,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-fee-front-01",
+      "arm": "6",
+      "index": "11817949964510859231",
+      "k": 4,
+      "moved": 101,
+      "same_domain": 0,
+      "full_count_lb": 157250,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 12,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-fee-front-01",
+      "arm": "6",
+      "index": "13642743282519047216",
+      "k": 1,
+      "moved": 89,
+      "same_domain": 0,
+      "full_count_lb": 89,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-01",
+      "arm": "6",
+      "index": "13770187700417583193",
+      "k": 3,
+      "moved": 323,
+      "same_domain": 0,
+      "full_count_lb": 81539640,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 7,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-01",
+      "arm": "6",
+      "index": "14912714412607550462",
+      "k": 3,
+      "moved": 469,
+      "same_domain": 0,
+      "full_count_lb": 12905784871499520000,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 7,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-01",
+      "arm": "6",
+      "index": "15890483739553499579",
+      "k": 1,
+      "moved": 60,
+      "same_domain": 0,
+      "full_count_lb": 60,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-01",
+      "arm": "6",
+      "index": "16582623052815959827",
+      "k": 3,
+      "moved": 255,
+      "same_domain": 0,
+      "full_count_lb": 1364912640,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-fee-front-02",
+      "arm": "6",
+      "index": "2305159874271924643",
+      "k": 2,
+      "moved": 65,
+      "same_domain": 0,
+      "full_count_lb": 750,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-fee-front-02",
+      "arm": "6",
+      "index": "5274812281693154610",
+      "k": 2,
+      "moved": 116,
+      "same_domain": 0,
+      "full_count_lb": 39520,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-fee-front-02",
+      "arm": "6",
+      "index": "8681186804281067399",
+      "k": 2,
+      "moved": 442,
+      "same_domain": 0,
+      "full_count_lb": 527029875851592960,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-fee-front-02",
+      "arm": "6",
+      "index": "8700330970979643733",
+      "k": 3,
+      "moved": 384,
+      "same_domain": 0,
+      "full_count_lb": 343635343301376,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        26,
+        26
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        26,
+        26
+      ]
+    },
+    {
+      "case": "dev-fee-front-02",
+      "arm": "6",
+      "index": "9330259598369933578",
+      "k": 2,
+      "moved": 418,
+      "same_domain": 0,
+      "full_count_lb": 3522705230094336000,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-fee-front-02",
+      "arm": "6",
+      "index": "11654215392936181404",
+      "k": 0,
+      "moved": 0,
+      "same_domain": 1,
+      "full_count_lb": 1,
+      "slot_count": 1,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-02",
+      "arm": "6",
+      "index": "11817949964510859231",
+      "k": 1,
+      "moved": 446,
+      "same_domain": 0,
+      "full_count_lb": 303446322900,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-02",
+      "arm": "6",
+      "index": "13642743282519047216",
+      "k": 3,
+      "moved": 422,
+      "same_domain": 0,
+      "full_count_lb": 15893882726400000,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-fee-front-02",
+      "arm": "6",
+      "index": "13770187700417583193",
+      "k": 0,
+      "moved": 0,
+      "same_domain": 1,
+      "full_count_lb": 1,
+      "slot_count": 1,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-02",
+      "arm": "6",
+      "index": "14912714412607550462",
+      "k": 2,
+      "moved": 429,
+      "same_domain": 0,
+      "full_count_lb": 135030515593881600000,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-02",
+      "arm": "6",
+      "index": "15890483739553499579",
+      "k": 0,
+      "moved": 0,
+      "same_domain": 1,
+      "full_count_lb": 1,
+      "slot_count": 1,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-fee-front-02",
+      "arm": "6",
+      "index": "16582623052815959827",
+      "k": 3,
+      "moved": 164,
+      "same_domain": 0,
+      "full_count_lb": 854193500160,
+      "slot_count": 8,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-risk-coupled-01",
+      "arm": "6",
+      "index": "2305159874271924643",
+      "k": 2,
+      "moved": 312,
+      "same_domain": 0,
+      "full_count_lb": 36496070747136000,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-risk-coupled-01",
+      "arm": "6",
+      "index": "5274812281693154610",
+      "k": 4,
+      "moved": 320,
+      "same_domain": 0,
+      "full_count_lb": 23699739154291200,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        8
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        8
+      ]
+    },
+    {
+      "case": "dev-risk-coupled-01",
+      "arm": "6",
+      "index": "8681186804281067399",
+      "k": 3,
+      "moved": 287,
+      "same_domain": 0,
+      "full_count_lb": 1655255347200,
+      "slot_count": 8,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-risk-coupled-01",
+      "arm": "6",
+      "index": "8700330970979643733",
+      "k": 4,
+      "moved": 291,
+      "same_domain": 0,
+      "full_count_lb": 296458444800000,
+      "slot_count": 16,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-risk-coupled-01",
+      "arm": "6",
+      "index": "9330259598369933578",
+      "k": 3,
+      "moved": 334,
+      "same_domain": 0,
+      "full_count_lb": 2295969250163097600,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        12,
+        10
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        12,
+        10
+      ]
+    },
+    {
+      "case": "dev-risk-coupled-01",
+      "arm": "6",
+      "index": "11654215392936181404",
+      "k": 1,
+      "moved": 397,
+      "same_domain": 0,
+      "full_count_lb": 4217482142536126464000,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-risk-coupled-01",
+      "arm": "6",
+      "index": "11817949964510859231",
+      "k": 8,
+      "moved": 347,
+      "same_domain": 0,
+      "full_count_lb": 4990242309212160000,
+      "slot_count": 256,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        6,
+        8
+      ],
+      "tight_mask": 51,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-risk-coupled-01",
+      "arm": "6",
+      "index": "13642743282519047216",
+      "k": 4,
+      "moved": 223,
+      "same_domain": 0,
+      "full_count_lb": 701271115776000,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        12,
+        10
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        12,
+        10
+      ]
+    },
+    {
+      "case": "dev-risk-coupled-01",
+      "arm": "6",
+      "index": "13770187700417583193",
+      "k": 2,
+      "moved": 376,
+      "same_domain": 0,
+      "full_count_lb": 8620020259200000,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-risk-coupled-01",
+      "arm": "6",
+      "index": "14912714412607550462",
+      "k": 4,
+      "moved": 338,
+      "same_domain": 0,
+      "full_count_lb": 67874821926912000,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 12,
+      "dip_edge_options": [
+        8,
+        8
+      ],
+      "tight_mask": 12,
+      "tight_edge_options": [
+        8,
+        8
+      ]
+    },
+    {
+      "case": "dev-risk-coupled-01",
+      "arm": "6",
+      "index": "15890483739553499579",
+      "k": 1,
+      "moved": 432,
+      "same_domain": 0,
+      "full_count_lb": 14178737664000000,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-risk-coupled-01",
+      "arm": "6",
+      "index": "16582623052815959827",
+      "k": 3,
+      "moved": 348,
+      "same_domain": 0,
+      "full_count_lb": 7103016578972160000,
+      "slot_count": 8,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-risk-coupled-02",
+      "arm": "6",
+      "index": "2305159874271924643",
+      "k": 9,
+      "moved": 216,
+      "same_domain": 0,
+      "full_count_lb": 141228831744000,
+      "slot_count": 512,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 7,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-risk-coupled-02",
+      "arm": "6",
+      "index": "5274812281693154610",
+      "k": 6,
+      "moved": 206,
+      "same_domain": 0,
+      "full_count_lb": 6706022400000,
+      "slot_count": 64,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 7,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-risk-coupled-02",
+      "arm": "6",
+      "index": "8681186804281067399",
+      "k": 1,
+      "moved": 2,
+      "same_domain": 1,
+      "full_count_lb": 2,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-risk-coupled-02",
+      "arm": "6",
+      "index": "8700330970979643733",
+      "k": 5,
+      "moved": 220,
+      "same_domain": 0,
+      "full_count_lb": 8514309427200,
+      "slot_count": 32,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-risk-coupled-02",
+      "arm": "6",
+      "index": "9330259598369933578",
+      "k": 5,
+      "moved": 203,
+      "same_domain": 0,
+      "full_count_lb": 3073593600000,
+      "slot_count": 32,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 7,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-risk-coupled-02",
+      "arm": "6",
+      "index": "11654215392936181404",
+      "k": 8,
+      "moved": 261,
+      "same_domain": 0,
+      "full_count_lb": 1544690347200000,
+      "slot_count": 256,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 7,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-risk-coupled-02",
+      "arm": "6",
+      "index": "11817949964510859231",
+      "k": 4,
+      "moved": 252,
+      "same_domain": 0,
+      "full_count_lb": 10222737186816,
+      "slot_count": 16,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-risk-coupled-02",
+      "arm": "6",
+      "index": "13642743282519047216",
+      "k": 5,
+      "moved": 155,
+      "same_domain": 0,
+      "full_count_lb": 1369146240,
+      "slot_count": 32,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-risk-coupled-02",
+      "arm": "6",
+      "index": "13770187700417583193",
+      "k": 3,
+      "moved": 108,
+      "same_domain": 0,
+      "full_count_lb": 2433024,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-risk-coupled-02",
+      "arm": "6",
+      "index": "14912714412607550462",
+      "k": 5,
+      "moved": 106,
+      "same_domain": 0,
+      "full_count_lb": 1441440,
+      "slot_count": 32,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 7,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-risk-coupled-02",
+      "arm": "6",
+      "index": "15890483739553499579",
+      "k": 6,
+      "moved": 196,
+      "same_domain": 0,
+      "full_count_lb": 12746807377920,
+      "slot_count": 64,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-risk-coupled-02",
+      "arm": "6",
+      "index": "16582623052815959827",
+      "k": 4,
+      "moved": 190,
+      "same_domain": 0,
+      "full_count_lb": 225549684000,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 12,
+      "dip_edge_options": [
+        16,
+        14
+      ],
+      "tight_mask": 12,
+      "tight_edge_options": [
+        16,
+        14
+      ]
+    },
+    {
+      "case": "dev-wide-mesh-01",
+      "arm": "6",
+      "index": "2305159874271924643",
+      "k": 3,
+      "moved": 357,
+      "same_domain": 0,
+      "full_count_lb": 18178979271552,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        16,
+        14
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        16,
+        14
+      ]
+    },
+    {
+      "case": "dev-wide-mesh-01",
+      "arm": "6",
+      "index": "5274812281693154610",
+      "k": 2,
+      "moved": 417,
+      "same_domain": 0,
+      "full_count_lb": 9595861696512,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-wide-mesh-01",
+      "arm": "6",
+      "index": "8681186804281067399",
+      "k": 1,
+      "moved": 63,
+      "same_domain": 0,
+      "full_count_lb": 236,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-wide-mesh-01",
+      "arm": "6",
+      "index": "8700330970979643733",
+      "k": 4,
+      "moved": 269,
+      "same_domain": 0,
+      "full_count_lb": 58311601920000,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 12,
+      "dip_edge_options": [
+        16
+      ],
+      "tight_mask": 12,
+      "tight_edge_options": [
+        16
+      ]
+    },
+    {
+      "case": "dev-wide-mesh-01",
+      "arm": "6",
+      "index": "9330259598369933578",
+      "k": 2,
+      "moved": 369,
+      "same_domain": 0,
+      "full_count_lb": 17255112376320,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        8,
+        8
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        8,
+        8
+      ]
+    },
+    {
+      "case": "dev-wide-mesh-01",
+      "arm": "6",
+      "index": "11654215392936181404",
+      "k": 0,
+      "moved": 0,
+      "same_domain": 1,
+      "full_count_lb": 1,
+      "slot_count": 1,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-wide-mesh-01",
+      "arm": "6",
+      "index": "11817949964510859231",
+      "k": 2,
+      "moved": 395,
+      "same_domain": 0,
+      "full_count_lb": 224084448000,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        26
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        26
+      ]
+    },
+    {
+      "case": "dev-wide-mesh-01",
+      "arm": "6",
+      "index": "13642743282519047216",
+      "k": 1,
+      "moved": 399,
+      "same_domain": 0,
+      "full_count_lb": 2565122560000,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-wide-mesh-01",
+      "arm": "6",
+      "index": "13770187700417583193",
+      "k": 1,
+      "moved": 383,
+      "same_domain": 0,
+      "full_count_lb": 153273345638400,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-wide-mesh-01",
+      "arm": "6",
+      "index": "14912714412607550462",
+      "k": 1,
+      "moved": 417,
+      "same_domain": 0,
+      "full_count_lb": 2174001052608000,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-wide-mesh-01",
+      "arm": "6",
+      "index": "15890483739553499579",
+      "k": 7,
+      "moved": 272,
+      "same_domain": 0,
+      "full_count_lb": 228217651200,
+      "slot_count": 128,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-wide-mesh-01",
+      "arm": "6",
+      "index": "16582623052815959827",
+      "k": 2,
+      "moved": 414,
+      "same_domain": 0,
+      "full_count_lb": 163274711040000,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-wide-mesh-02",
+      "arm": "6",
+      "index": "2305159874271924643",
+      "k": 1,
+      "moved": 277,
+      "same_domain": 0,
+      "full_count_lb": 1879207516800,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-wide-mesh-02",
+      "arm": "6",
+      "index": "5274812281693154610",
+      "k": 2,
+      "moved": 281,
+      "same_domain": 0,
+      "full_count_lb": 205344,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        8,
+        8
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        8,
+        8
+      ]
+    },
+    {
+      "case": "dev-wide-mesh-02",
+      "arm": "6",
+      "index": "8681186804281067399",
+      "k": 1,
+      "moved": 14,
+      "same_domain": 0,
+      "full_count_lb": 14,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-wide-mesh-02",
+      "arm": "6",
+      "index": "8700330970979643733",
+      "k": 6,
+      "moved": 285,
+      "same_domain": 0,
+      "full_count_lb": 263537971200,
+      "slot_count": 64,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        8,
+        8
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        8,
+        8
+      ]
+    },
+    {
+      "case": "dev-wide-mesh-02",
+      "arm": "6",
+      "index": "9330259598369933578",
+      "k": 2,
+      "moved": 310,
+      "same_domain": 0,
+      "full_count_lb": 568512,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        12,
+        12
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        12,
+        12
+      ]
+    },
+    {
+      "case": "dev-wide-mesh-02",
+      "arm": "6",
+      "index": "11654215392936181404",
+      "k": 6,
+      "moved": 234,
+      "same_domain": 0,
+      "full_count_lb": 12758631874560,
+      "slot_count": 64,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        14,
+        14
+      ],
+      "tight_mask": 5,
+      "tight_edge_options": [
+        12,
+        10
+      ]
+    },
+    {
+      "case": "dev-wide-mesh-02",
+      "arm": "6",
+      "index": "11817949964510859231",
+      "k": 1,
+      "moved": 401,
+      "same_domain": 0,
+      "full_count_lb": 264448229760000,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-wide-mesh-02",
+      "arm": "6",
+      "index": "13642743282519047216",
+      "k": 4,
+      "moved": 201,
+      "same_domain": 0,
+      "full_count_lb": 4756843832832,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-wide-mesh-02",
+      "arm": "6",
+      "index": "13770187700417583193",
+      "k": 2,
+      "moved": 226,
+      "same_domain": 0,
+      "full_count_lb": 2968,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-wide-mesh-02",
+      "arm": "6",
+      "index": "14912714412607550462",
+      "k": 2,
+      "moved": 255,
+      "same_domain": 0,
+      "full_count_lb": 6356,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        4
+      ]
+    },
+    {
+      "case": "dev-wide-mesh-02",
+      "arm": "6",
+      "index": "15890483739553499579",
+      "k": 3,
+      "moved": 313,
+      "same_domain": 0,
+      "full_count_lb": 130152960,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        12,
+        16
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        12,
+        16
+      ]
+    },
+    {
+      "case": "dev-wide-mesh-02",
+      "arm": "6",
+      "index": "16582623052815959827",
+      "k": 0,
+      "moved": 0,
+      "same_domain": 1,
+      "full_count_lb": 1,
+      "slot_count": 1,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-window-pins-01",
+      "arm": "6",
+      "index": "2305159874271924643",
+      "k": 6,
+      "moved": 154,
+      "same_domain": 0,
+      "full_count_lb": 40226937569280,
+      "slot_count": 64,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        8,
+        4
+      ],
+      "tight_mask": 46,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-window-pins-01",
+      "arm": "6",
+      "index": "5274812281693154610",
+      "k": 6,
+      "moved": 139,
+      "same_domain": 0,
+      "full_count_lb": 263753957376,
+      "slot_count": 64,
+      "has_dip": 1,
+      "dip_mask": 7,
+      "dip_edge_options": [],
+      "tight_mask": 55,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-window-pins-01",
+      "arm": "6",
+      "index": "8681186804281067399",
+      "k": 4,
+      "moved": 149,
+      "same_domain": 0,
+      "full_count_lb": 8620867584,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        20,
+        18
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        20,
+        18
+      ]
+    },
+    {
+      "case": "dev-window-pins-01",
+      "arm": "6",
+      "index": "8700330970979643733",
+      "k": 2,
+      "moved": 240,
+      "same_domain": 0,
+      "full_count_lb": 32275169280,
+      "slot_count": 4,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-window-pins-01",
+      "arm": "6",
+      "index": "9330259598369933578",
+      "k": 3,
+      "moved": 131,
+      "same_domain": 0,
+      "full_count_lb": 259459200,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        14,
+        14
+      ],
+      "tight_mask": 5,
+      "tight_edge_options": [
+        6,
+        6
+      ]
+    },
+    {
+      "case": "dev-window-pins-01",
+      "arm": "6",
+      "index": "11654215392936181404",
+      "k": 6,
+      "moved": 242,
+      "same_domain": 0,
+      "full_count_lb": 167990982082560000,
+      "slot_count": 64,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        14,
+        16
+      ],
+      "tight_mask": 60,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-window-pins-01",
+      "arm": "6",
+      "index": "11817949964510859231",
+      "k": 3,
+      "moved": 41,
+      "same_domain": 0,
+      "full_count_lb": 57600,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        6,
+        8
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        6,
+        8
+      ]
+    },
+    {
+      "case": "dev-window-pins-01",
+      "arm": "6",
+      "index": "13642743282519047216",
+      "k": 1,
+      "moved": 166,
+      "same_domain": 0,
+      "full_count_lb": 323400000,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-window-pins-01",
+      "arm": "6",
+      "index": "13770187700417583193",
+      "k": 3,
+      "moved": 128,
+      "same_domain": 0,
+      "full_count_lb": 188891136,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        6
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        6
+      ]
+    },
+    {
+      "case": "dev-window-pins-01",
+      "arm": "6",
+      "index": "14912714412607550462",
+      "k": 1,
+      "moved": 21,
+      "same_domain": 0,
+      "full_count_lb": 21,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-window-pins-01",
+      "arm": "6",
+      "index": "15890483739553499579",
+      "k": 3,
+      "moved": 146,
+      "same_domain": 0,
+      "full_count_lb": 4555571328,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        16,
+        14
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        16,
+        14
+      ]
+    },
+    {
+      "case": "dev-window-pins-01",
+      "arm": "6",
+      "index": "16582623052815959827",
+      "k": 7,
+      "moved": 189,
+      "same_domain": 0,
+      "full_count_lb": 413588643840000,
+      "slot_count": 128,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        6
+      ],
+      "tight_mask": 120,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-window-pins-02",
+      "arm": "6",
+      "index": "2305159874271924643",
+      "k": 3,
+      "moved": 195,
+      "same_domain": 0,
+      "full_count_lb": 19962152179200,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        12,
+        14
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        12,
+        14
+      ]
+    },
+    {
+      "case": "dev-window-pins-02",
+      "arm": "6",
+      "index": "5274812281693154610",
+      "k": 3,
+      "moved": 173,
+      "same_domain": 0,
+      "full_count_lb": 13854456000,
+      "slot_count": 8,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-window-pins-02",
+      "arm": "6",
+      "index": "8681186804281067399",
+      "k": 3,
+      "moved": 176,
+      "same_domain": 0,
+      "full_count_lb": 72887040000,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        10,
+        12
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        10,
+        12
+      ]
+    },
+    {
+      "case": "dev-window-pins-02",
+      "arm": "6",
+      "index": "8700330970979643733",
+      "k": 4,
+      "moved": 229,
+      "same_domain": 0,
+      "full_count_lb": 12712788000,
+      "slot_count": 16,
+      "has_dip": 1,
+      "dip_mask": 15,
+      "dip_edge_options": [],
+      "tight_mask": 15,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-window-pins-02",
+      "arm": "6",
+      "index": "9330259598369933578",
+      "k": 1,
+      "moved": 15,
+      "same_domain": 0,
+      "full_count_lb": 15,
+      "slot_count": 2,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-window-pins-02",
+      "arm": "6",
+      "index": "11654215392936181404",
+      "k": 5,
+      "moved": 208,
+      "same_domain": 0,
+      "full_count_lb": 2641196160000000,
+      "slot_count": 32,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 12,
+      "tight_edge_options": [
+        14,
+        16
+      ]
+    },
+    {
+      "case": "dev-window-pins-02",
+      "arm": "6",
+      "index": "11817949964510859231",
+      "k": 3,
+      "moved": 212,
+      "same_domain": 0,
+      "full_count_lb": 115113385820160,
+      "slot_count": 8,
+      "has_dip": 1,
+      "dip_mask": 6,
+      "dip_edge_options": [
+        10,
+        10
+      ],
+      "tight_mask": 6,
+      "tight_edge_options": [
+        10,
+        10
+      ]
+    },
+    {
+      "case": "dev-window-pins-02",
+      "arm": "6",
+      "index": "13642743282519047216",
+      "k": 5,
+      "moved": 206,
+      "same_domain": 0,
+      "full_count_lb": 19510419456000,
+      "slot_count": 32,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        4
+      ],
+      "tight_mask": 12,
+      "tight_edge_options": [
+        10,
+        8
+      ]
+    },
+    {
+      "case": "dev-window-pins-02",
+      "arm": "6",
+      "index": "13770187700417583193",
+      "k": 3,
+      "moved": 173,
+      "same_domain": 0,
+      "full_count_lb": 176863564800,
+      "slot_count": 8,
+      "has_dip": 0,
+      "dip_mask": 0,
+      "dip_edge_options": [],
+      "tight_mask": 0,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-window-pins-02",
+      "arm": "6",
+      "index": "14912714412607550462",
+      "k": 6,
+      "moved": 164,
+      "same_domain": 0,
+      "full_count_lb": 2672524800000,
+      "slot_count": 64,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        14,
+        12
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        14,
+        12
+      ]
+    },
+    {
+      "case": "dev-window-pins-02",
+      "arm": "6",
+      "index": "15890483739553499579",
+      "k": 6,
+      "moved": 191,
+      "same_domain": 0,
+      "full_count_lb": 84483714832957440,
+      "slot_count": 64,
+      "has_dip": 1,
+      "dip_mask": 10,
+      "dip_edge_options": [
+        8
+      ],
+      "tight_mask": 14,
+      "tight_edge_options": []
+    },
+    {
+      "case": "dev-window-pins-02",
+      "arm": "6",
+      "index": "16582623052815959827",
+      "k": 2,
+      "moved": 210,
+      "same_domain": 0,
+      "full_count_lb": 2724691200,
+      "slot_count": 4,
+      "has_dip": 1,
+      "dip_mask": 3,
+      "dip_edge_options": [
+        12
+      ],
+      "tight_mask": 3,
+      "tight_edge_options": [
+        12
+      ]
+    }
+  ]
+}

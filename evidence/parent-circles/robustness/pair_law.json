@@ -1,0 +1,74 @@
+[
+  {
+    "t": 1,
+    "one_ring": 1,
+    "all_changed": 0,
+    "enumerated": true
+  },
+  {
+    "t": 2,
+    "one_ring": 1,
+    "all_changed": 0,
+    "enumerated": true
+  },
+  {
+    "t": 3,
+    "one_ring": 3,
+    "all_changed": 2,
+    "enumerated": true
+  },
+  {
+    "t": 4,
+    "one_ring": 21,
+    "all_changed": 12,
+    "enumerated": true
+  },
+  {
+    "t": 5,
+    "one_ring": 165,
+    "all_changed": 84,
+    "enumerated": true
+  },
+  {
+    "t": 6,
+    "one_ring": 1485,
+    "all_changed": 760,
+    "enumerated": true
+  },
+  {
+    "t": 7,
+    "one_ring": 16695,
+    "all_changed": 9120,
+    "enumerated": true
+  },
+  {
+    "t": 8,
+    "one_ring": 225225,
+    "all_changed": 125328,
+    "enumerated": false
+  },
+  {
+    "t": 9,
+    "one_ring": 3455865,
+    "all_changed": 1923488,
+    "enumerated": false
+  },
+  {
+    "t": 10,
+    "one_ring": 59520825,
+    "all_changed": 33368256,
+    "enumerated": false
+  },
+  {
+    "t": 11,
+    "one_ring": 1144957275,
+    "all_changed": 648031680,
+    "enumerated": false
+  },
+  {
+    "t": 12,
+    "one_ring": 24325703325,
+    "all_changed": 13853815360,
+    "enumerated": false
+  }
+]

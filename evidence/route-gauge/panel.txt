@@ -1,0 +1,15 @@
+probes total=145 different=145 visible=116 realized=116 four_positive=79 rank_sum=72921 pair_sum=84277 rank_fraction=0.5953488372093023 norm_fraction=0.7423528809721273 flipped=21 cost_pairs=116
+  lex window=72 budget=116 legal=72 tight=0 tight_legal=0 fee_gt=0 valid_fee=0 valid_log=0 near=62 near_fee=0 near_log=0
+  max window=66 budget=116 legal=66 tight=5 tight_legal=5 fee_gt=3 valid_fee=2 valid_log=2 near=40 near_fee=1 near_log=1
+dev4 total=144 different=123 visible=117 realized=117 four_positive=112 rank_sum=141446 pair_sum=156446 rank_fraction=0.8812949640287769 norm_fraction=0.910296711338322 flipped=15 cost_pairs=117
+  lex window=109 budget=117 legal=109 tight=2 tight_legal=2 fee_gt=0 valid_fee=0 valid_log=0 near=94 near_fee=0 near_log=0
+  max window=99 budget=117 legal=99 tight=8 tight_legal=8 fee_gt=1 valid_fee=1 valid_log=1 near=45 near_fee=1 near_log=1
+dev6 total=144 different=133 visible=126 realized=126 four_positive=117 rank_sum=146507 pair_sum=163599 rank_fraction=0.88125 norm_fraction=0.9089145532997278 flipped=6 cost_pairs=126
+  lex window=121 budget=126 legal=121 tight=2 tight_legal=2 fee_gt=1 valid_fee=1 valid_log=1 near=108 near_fee=1 near_log=1
+  max window=111 budget=126 legal=111 tight=16 tight_legal=16 fee_gt=4 valid_fee=4 valid_log=4 near=47 near_fee=2 near_log=2
+dev total=288 different=256 visible=243 realized=243 four_positive=229 rank_sum=287953 pair_sum=320045 rank_fraction=0.8812724820143885 norm_fraction=0.9098957791378601 flipped=21 cost_pairs=243
+  lex window=230 budget=243 legal=230 tight=4 tight_legal=4 fee_gt=1 valid_fee=1 valid_log=1 near=202 near_fee=1 near_log=1
+  max window=210 budget=243 legal=210 tight=24 tight_legal=24 fee_gt=5 valid_fee=5 valid_log=5 near=92 near_fee=3 near_log=3
+all total=433 different=401 visible=359 realized=359 four_positive=308 rank_sum=360874 pair_sum=404322 rank_fraction=0.8408091468777484 norm_fraction=0.8855002339610081 flipped=42 cost_pairs=359
+  lex window=302 budget=359 legal=302 tight=4 tight_legal=4 fee_gt=1 valid_fee=1 valid_log=1 near=264 near_fee=1 near_log=1
+  max window=276 budget=359 legal=276 tight=29 tight_legal=29 fee_gt=8 valid_fee=7 valid_log=7 near=132 near_fee=4 near_log=4

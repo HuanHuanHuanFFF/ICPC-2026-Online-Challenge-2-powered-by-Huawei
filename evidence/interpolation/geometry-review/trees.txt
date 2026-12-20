@@ -1,0 +1,25 @@
+h=1 aligned verified=8 bad seam count and endpoint domination OK
+h=2 aligned verified=512 bad seam count and endpoint domination OK
+h=3 aligned verified=21 bad seam count and endpoint domination OK
+h=4 aligned verified=21 bad seam count and endpoint domination OK
+h=4 anchor loss=20/1000 componentwise=30/32
+h=4 anchor loss=20/1000 criterion=31/32
+h=4 anchor loss=20/1000 hard=32/32
+h=4 anchor loss=20/1000 score=32/32
+h=4 majority loss=20/1000 componentwise=32/32
+h=4 majority loss=20/1000 criterion=32/32
+h=4 majority loss=20/1000 hard=32/32
+h=4 majority loss=20/1000 score=32/32
+h=4 majority loss=100/1000 componentwise=32/32
+h=4 majority loss=100/1000 criterion=26/32
+h=4 majority loss=100/1000 hard=32/32
+h=4 majority loss=100/1000 score=32/32
+h=4 majority loss=200/1000 componentwise=32/32
+h=4 majority loss=200/1000 criterion=8/32
+h=4 majority loss=200/1000 hard=32/32
+h=4 majority loss=200/1000 score=32/32
+h=4 majority loss=500/1000 componentwise=0/32
+h=4 majority loss=500/1000 criterion=0/32
+h=4 majority loss=500/1000 hard=32/32
+h=4 majority loss=500/1000 score=0/32
+seed=534981, both endpoint one-step failures at loss=501/1000 verified on 3 panels

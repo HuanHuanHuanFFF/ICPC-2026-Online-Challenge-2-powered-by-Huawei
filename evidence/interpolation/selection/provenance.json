@@ -1,0 +1,55 @@
+{
+  "csv_fields": {
+    "schedule-0.csv": [
+      "name",
+      "three",
+      "p1",
+      "p2",
+      "p3",
+      "joined",
+      "short2",
+      "short1",
+      "two",
+      "one",
+      "cool",
+      "repeat"
+    ],
+    "schedule-1.csv": [
+      "name",
+      "three",
+      "p1",
+      "p2",
+      "p3",
+      "joined",
+      "short2",
+      "short1",
+      "two",
+      "hot2",
+      "one",
+      "cool",
+      "hot1",
+      "repeat"
+    ],
+    "zeroStudy-0-1.csv": [
+      "name",
+      "construct",
+      "beam",
+      "sa_raw",
+      "sa",
+      "climb_raw",
+      "climb",
+      "direct"
+    ]
+  },
+  "local_sha": {
+    "annealStudy.cpp": "9f0fb2207f8ec9affe72e35a5c44957a8c3ccdf97664c8b94ccf947d829ed41d",
+    "annealStudy2.cpp": "abd2522c0de22af6fece525c34570ba01a773c81870bf04b33e73b3da4f7f7a0",
+    "schedule-0.csv": "d41a5b0204035cbd351ee81a48e6720c61343451e7f021fc3f0c9cd9bec091cb",
+    "schedule-1.csv": "59b690ef1ced4ead00e0969ec8608fc535248ec3a82d45c06b867b64d5e641f2",
+    "score_schedule.py": "a78c77d5cfb8eef4881116c483d76bc9658387e8f35fda21309ab24256ea3e83",
+    "test_v4.py": "69ddc656a3fa2cdf5d0b2bcd2772f39808aef0e6a6208ac02537b7c3039b89fa",
+    "zeroStudy-0-1.csv": "d783a1e50b6be82111aaa6040a66d9df73f13b56e87a1373c510d4e764ec57ff",
+    "zeroStudy.cpp": "65e2fdf4ee584c02cc44e1727535681e7753cbf90ff74a6879b5f66221095391",
+    "zero_study.py": "5379386260cddf60f11f96896e6b2fc2e6ebc6fad2ea898e3f66fcb17df529e5"
+  }
+}

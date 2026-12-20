@@ -1,0 +1,27 @@
+n=2 flat=False words=2 ||D+||^2=16875 nontrivial columns per d=[1] normal eq=OK
+n=3 flat=False words=6 ||D+||^2=213912 nontrivial columns per d=[1] normal eq=OK
+n=4 flat=False words=24 ||D+||^2=357399 nontrivial columns per d=[1, 12] normal eq=OK
+n=5 flat=False words=120 ||D+||^2=675919 nontrivial columns per d=[1, 20] normal eq=OK
+n=6 flat=False words=720 ||D+||^2=924599 nontrivial columns per d=[1, 30, 300] normal eq=OK
+n=7 flat=False words=5040 ||D+||^2=1264511 nontrivial columns per d=[1, 42, 630] normal eq=OK
+n=8 flat=False words=40320 ||D+||^2=2534119 nontrivial columns per d=[1, 56, 1176, 11760] normal eq=OK
+n=6 flat=True words=720 ||D+||^2=0 nontrivial columns per d=[1, 30, 300] normal eq=OK
+n=500 d=1 fraction=499/41750 percent=1.19520958
+n=500 d=2 fraction=49601/2083325 percent=2.38085752
+n=500 d=3 fraction=148207/4166650 percent=3.55698223
+n=500 d=5 fraction=245033/4166650 percent=5.88081552
+n=500 d=10 fraction=240133/2083325 percent=11.52643011
+n=500 d=20 fraction=461066/2083325 percent=22.13125653
+n=500 d=50 fraction=203333/416665 percent=48.80011520
+n=500 d=52 fraction=1048346/2083325 percent=50.32080928
+n=500 d=100 fraction=326666/416665 percent=78.40015360
+n=500 d=134 fraction=9376047/10416625 percent=90.01041124
+n=500 d=249 fraction=20833249/20833250 percent=99.99999520
+n=500 d=250 fraction=1 percent=100.00000000
+n=500 target=10% min d= 9
+n=500 target=25% min d= 23
+n=500 target=50% min d= 52
+n=500 target=75% min d= 93
+n=500 target=90% min d= 134
+n=500 target=99% min d= 197
+n=500 target=100% min d= 250

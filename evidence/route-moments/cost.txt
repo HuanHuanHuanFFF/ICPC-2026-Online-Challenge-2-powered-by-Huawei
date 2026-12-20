@@ -1,0 +1,23 @@
+n=2 mode='directed' words=2 rest tests=1 largest error of quadratic term=0
+n=3 mode='directed' words=6 rest tests=3 largest error of quadratic term=2.10290035e-05
+n=5 mode='directed' words=120 rest tests=60 largest error of quadratic term=7.93135794e-05
+n=6 mode='directed' words=720 rest tests=360 largest error of quadratic term=3.62438137e-05
+n=7 mode='directed' words=5040 rest tests=2520 largest error of quadratic term=8.49029711e-06
+n=2 mode='duplicates' words=2 rest tests=1 largest error of quadratic term=0
+n=3 mode='duplicates' words=6 rest tests=3 largest error of quadratic term=0.00130644144
+n=5 mode='duplicates' words=120 rest tests=60 largest error of quadratic term=0.000105354653
+n=6 mode='duplicates' words=720 rest tests=360 largest error of quadratic term=2.98389893e-05
+n=7 mode='duplicates' words=5040 rest tests=2520 largest error of quadratic term=5.83705823e-05
+n=2 mode='extreme' words=2 rest tests=1 largest error of quadratic term=0
+n=3 mode='extreme' words=6 rest tests=3 largest error of quadratic term=2.84489917e-05
+n=5 mode='extreme' words=120 rest tests=60 largest error of quadratic term=5.09944312e-05
+n=6 mode='extreme' words=720 rest tests=360 largest error of quadratic term=4.57844933e-05
+n=7 mode='extreme' words=5040 rest tests=2520 largest error of quadratic term=5.56738599e-05
+balanced m=3 B=21 E_q AB=1.5333908008088044 E_q BA=1.4620834591408612
+  alpha=0.700 risk shift=0.00684922220741 linear=0.0107142857143 quadratic=-0.00385487528345 point interaction=-0.000341085843930
+  alpha=0.800 risk shift=0.00305756812149 linear=0.00714285714286 quadratic=-0.00408163265306 point interaction=-0.000152225523550
+  alpha=0.900 risk shift=-0.000734085964421 linear=0.00357142857143 quadratic=-0.00430839002268 point interaction=0.0000365372641048
+balanced m=250 B=94375 E_q AB=125.0005891562799661 E_q BA=124.9992646537432366
+  alpha=0.700 risk shift=0.0000744139002318 linear=0.000198675496689 quadratic=-0.000124261567475 point interaction=-0.00000249766723896
+  alpha=0.800 risk shift=8.79274555418e-7 linear=0.000132450331126 quadratic=-0.000131571071444 point interaction=-2.87796895194e-8
+  alpha=0.900 risk shift=-0.0000726553511209 linear=0.0000662251655629 quadratic=-0.000138880575413 point interaction=0.00000232005648874

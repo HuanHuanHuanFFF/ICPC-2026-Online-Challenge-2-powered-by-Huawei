@@ -1,0 +1,4 @@
+probes old paths=155 changes=1737 pairs=1741 repeated=4 contexts=8 fee_changes=2 mixed_signs=0 mixed_ties=0
+probes augmented paths=1971 changes=10619 pairs=11796 repeated=943 contexts=2120 fee_changes=36 mixed_signs=0 mixed_ties=0
+dev old paths=317 changes=4286 pairs=4305 repeated=15 contexts=34 fee_changes=0 mixed_signs=0 mixed_ties=0
+dev augmented paths=6185 changes=28772 pairs=36968 repeated=4585 contexts=12781 fee_changes=63 mixed_signs=4 mixed_ties=0

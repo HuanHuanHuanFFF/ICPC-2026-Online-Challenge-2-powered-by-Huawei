@@ -1,0 +1,16 @@
+three-task witness ['123', '213', '231'] [10, 11, 10]
+three-task witness ['123', '132', '312', '321', '231'] [10, 8, 7, 8, 10]
+n=1 word_count=1 no321=1 all targets
+n=2 word_count=2 no321=2 all targets
+n=3 word_count=7 no321=5 all targets
+n=4 word_count=66 no321=14 all targets
+n=5 word_count=3061 no321=42 all targets
+n=6 word_count=928 no321=132 only 321-avoiding targets
+rectangular row/column checks 25488
+m=1 exact distances by slack [6, 4]
+m=2 exact distances by slack [20, 18, 18, 18, 16]
+m=3 exact distances by slack [42, 42, 42, 40, 40, 38, 38, 38, 38, 36]
+m=3 slack, lower, actual, upper 2 40 42 42
+m=3 slack, lower, actual, upper 3 40 40 42
+m=4 rectangle distances [76, 74, 74, 72, 72, 70, 70, 70, 70, 68, 68, 66, 66, 66, 66, 66, 64]
+m=4 slack=1 predicted 76, lower 74, see witness.py for 74

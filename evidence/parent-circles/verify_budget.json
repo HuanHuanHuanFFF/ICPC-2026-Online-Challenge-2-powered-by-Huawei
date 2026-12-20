@@ -1,0 +1,339 @@
+{
+  "summary": {
+    "rectangles": 967,
+    "universal": 239,
+    "crosses": 728,
+    "changed_prices_0": 653,
+    "raw_costs": 5824,
+    "changed_prices_1": 74,
+    "constant_price_additive": 1,
+    "changed_prices_2": 1
+  },
+  "by_tasks": [
+    {
+      "tasks": 1
+    },
+    {
+      "tasks": 2
+    },
+    {
+      "tasks": 3
+    },
+    {
+      "tasks": 4
+    },
+    {
+      "tasks": 5,
+      "rectangles": 9,
+      "universal": 3,
+      "crosses": 6,
+      "changed_prices_0": 6,
+      "raw_costs": 48
+    },
+    {
+      "tasks": 6,
+      "rectangles": 91,
+      "universal": 28,
+      "crosses": 63,
+      "changed_prices_0": 58,
+      "raw_costs": 504,
+      "changed_prices_1": 5
+    },
+    {
+      "tasks": 7,
+      "rectangles": 867,
+      "universal": 208,
+      "crosses": 659,
+      "changed_prices_0": 589,
+      "raw_costs": 5272,
+      "changed_prices_1": 69,
+      "constant_price_additive": 1,
+      "changed_prices_2": 1
+    }
+  ],
+  "examples": {
+    "first_four": {
+      "words": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          2,
+          4,
+          1,
+          5,
+          3
+        ],
+        [
+          2,
+          3,
+          4,
+          1,
+          5
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          3
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "mask": 1,
+      "input_prices": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "over": {
+        "outputs": [
+          9,
+          11,
+          11,
+          6,
+          17
+        ],
+        "B": 156,
+        "costs": [
+          156,
+          156,
+          157,
+          157
+        ]
+      },
+      "under": {
+        "outputs": [
+          11,
+          9,
+          9,
+          14,
+          3
+        ],
+        "B": 154,
+        "costs": [
+          154,
+          154,
+          153,
+          153
+        ]
+      }
+    },
+    "nonunit": {
+      "words": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          6,
+          4,
+          1,
+          5,
+          3
+        ],
+        [
+          2,
+          3,
+          4,
+          1,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          6,
+          4,
+          5,
+          3
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "mask": 1,
+      "input_prices": [
+        1,
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "over": {
+        "outputs": [
+          13,
+          15,
+          28,
+          10,
+          23,
+          13
+        ],
+        "B": 389,
+        "costs": [
+          389,
+          389,
+          390,
+          390
+        ]
+      },
+      "under": {
+        "outputs": [
+          15,
+          13,
+          28,
+          18,
+          5,
+          15
+        ],
+        "B": 381,
+        "costs": [
+          381,
+          381,
+          380,
+          380
+        ]
+      }
+    },
+    "unit_price_obstruction": {
+      "words": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          5,
+          2,
+          7,
+          4,
+          1,
+          6,
+          3
+        ],
+        [
+          5,
+          2,
+          3,
+          4,
+          1,
+          6,
+          7
+        ],
+        [
+          1,
+          2,
+          7,
+          4,
+          5,
+          6,
+          3
+        ]
+      ],
+      "groups": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "mask": 3,
+      "input_prices": [
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "over": {
+        "outputs": [
+          36,
+          18,
+          36,
+          13,
+          19,
+          28,
+          17
+        ],
+        "B": 785,
+        "costs": [
+          785,
+          785,
+          786,
+          786
+        ]
+      },
+      "under": {
+        "outputs": [
+          36,
+          18,
+          36,
+          23,
+          17,
+          8,
+          19
+        ],
+        "B": 781,
+        "costs": [
+          781,
+          781,
+          780,
+          780
+        ]
+      }
+    }
+  },
+  "other_attributes": "L0=1, all output prices and capabilities 1, all S,R 0, full windows, empty DAG"
+}

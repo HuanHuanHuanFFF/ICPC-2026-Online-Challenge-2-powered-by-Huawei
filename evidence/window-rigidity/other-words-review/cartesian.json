@@ -1,0 +1,236 @@
+{
+  "statistics": {
+    "total": 3337668,
+    "held": 3337668,
+    "refined": 1,
+    "min_cost": 8733051343400,
+    "max_cost": 8754031820606,
+    "high": 12,
+    "ledger": "405e1ffd0c5e8cfd2860514d53da74195c7fbbe5d2e1738d877321209bce3537",
+    "left_sha": "e7681d92cb299853c0cddeeb2cfa1be9d491e63b8dfe16fa9a82338139e39356",
+    "right_sha": "63fa266cd9cee84947972d1c079fd1c220b022af20bb19b43dd6b35b47d88596"
+  },
+  "base": {
+    "source": 0,
+    "target": 1,
+    "measurements": {
+      "arbitrary_pairs": {
+        "score_nondecreasing": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "transpositions": [
+          0
+        ],
+        "slots": 150,
+        "slots_below": [
+          0,
+          2,
+          3
+        ],
+        "arcs": 88,
+        "arcs_below": [
+          0,
+          2,
+          3
+        ],
+        "inversions": 728,
+        "inversions_below": [
+          0,
+          2,
+          3
+        ],
+        "with_sentinel": 88,
+        "with_sentinel_below": [
+          0,
+          2,
+          3
+        ]
+      },
+      "one_side": {
+        "score_nondecreasing": [
+          0,
+          2,
+          3
+        ],
+        "transpositions": [
+          0
+        ],
+        "slots": 150,
+        "slots_below": [
+          0,
+          2,
+          3
+        ],
+        "arcs": 88,
+        "arcs_below": [
+          0,
+          2,
+          3
+        ],
+        "inversions": 728,
+        "inversions_below": [
+          0,
+          2,
+          3
+        ],
+        "with_sentinel": 88,
+        "with_sentinel_below": [
+          0,
+          2,
+          3
+        ]
+      }
+    }
+  },
+  "product": {
+    "source": 0,
+    "target": 1,
+    "measurements": {
+      "arbitrary_pairs": {
+        "score_nondecreasing": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "transpositions": [
+          0
+        ],
+        "slots": 125,
+        "slots_below": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "arcs": 75,
+        "arcs_below": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "inversions": 587,
+        "inversions_below": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "with_sentinel": 75,
+        "with_sentinel_below": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "one_side": {
+        "score_nondecreasing": [
+          0,
+          2,
+          3
+        ],
+        "transpositions": [
+          0
+        ],
+        "slots": 125,
+        "slots_below": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "arcs": 75,
+        "arcs_below": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "inversions": 587,
+        "inversions_below": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "with_sentinel": 75,
+        "with_sentinel_below": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      }
+    }
+  }
+}

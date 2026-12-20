@@ -1,0 +1,256 @@
+{
+  "small": [
+    {
+      "mode": "equal",
+      "m": 3,
+      "orders": 20,
+      "minimum_true_gap": 4
+    },
+    {
+      "mode": "missing",
+      "m": 3,
+      "orders": 35,
+      "minimum_true_gap": 5
+    },
+    {
+      "mode": "equal",
+      "m": 4,
+      "orders": 70,
+      "minimum_true_gap": 6
+    },
+    {
+      "mode": "missing",
+      "m": 4,
+      "orders": 126,
+      "minimum_true_gap": 7
+    },
+    {
+      "mode": "equal",
+      "m": 5,
+      "orders": 252,
+      "minimum_true_gap": 8
+    },
+    {
+      "mode": "missing",
+      "m": 5,
+      "orders": 462,
+      "minimum_true_gap": 9
+    },
+    {
+      "mode": "equal",
+      "m": 6,
+      "orders": 924,
+      "minimum_true_gap": 10
+    },
+    {
+      "mode": "missing",
+      "m": 6,
+      "orders": 1716,
+      "minimum_true_gap": 11
+    },
+    {
+      "mode": "equal",
+      "m": 7,
+      "orders": 3432,
+      "minimum_true_gap": 12
+    },
+    {
+      "mode": "missing",
+      "m": 7,
+      "orders": 6435,
+      "minimum_true_gap": 13
+    },
+    {
+      "mode": "equal",
+      "m": 8,
+      "orders": 12870,
+      "minimum_true_gap": 14
+    },
+    {
+      "mode": "missing",
+      "m": 8,
+      "orders": 24310,
+      "minimum_true_gap": 15
+    }
+  ],
+  "all_small_orders": 50652,
+  "large": [
+    {
+      "mode": "original",
+      "raw_sha": "e5557436afb04707319be337cc79d7ddfe550f3abbdd808d2c4ba6db200a422b",
+      "dag_edges": 248,
+      "geometric_count": 91208366928185711600087718663295946582847985411225264672245111235434562752,
+      "relative_lengths": {
+        "2": 250,
+        "1": 1
+      },
+      "local_differences": 1156,
+      "records": {
+        "old": {
+          "rank_from_old": 0,
+          "rank_to_new": 250,
+          "cost_delta": 0,
+          "judge": {
+            "valid": true,
+            "score": 0.3649597630669071,
+            "cost": 44784821838,
+            "budget": 44784821838,
+            "quality_milli": 500000,
+            "risk_milli": 0
+          }
+        },
+        "new": {
+          "rank_from_old": 250,
+          "rank_to_new": 0,
+          "cost_delta": -107750,
+          "judge": {
+            "valid": true,
+            "score": 0.3649606411425622,
+            "cost": 44784714088,
+            "budget": 44784821838,
+            "quality_milli": 500000,
+            "risk_milli": 0
+          }
+        },
+        "last_A_after_1": {
+          "rank_from_old": 2,
+          "rank_to_new": 252,
+          "cost_delta": 1364972,
+          "judge": {
+            "valid": false,
+            "score": 0.0,
+            "reason": "budget",
+            "cost": 44786186810,
+            "budget": 44784821838
+          }
+        },
+        "last_A_after_33": {
+          "rank_from_old": 66,
+          "rank_to_new": 316,
+          "cost_delta": 6076,
+          "judge": {
+            "valid": false,
+            "score": 0.0,
+            "reason": "budget",
+            "cost": 44784827914,
+            "budget": 44784821838
+          }
+        },
+        "last_A_after_34": {
+          "rank_from_old": 68,
+          "rank_to_new": 318,
+          "cost_delta": -34327,
+          "judge": {
+            "valid": true,
+            "score": 0.36496004280406075,
+            "cost": 44784787511,
+            "budget": 44784821838,
+            "quality_milli": 500000,
+            "risk_milli": 0
+          }
+        }
+      }
+    },
+    {
+      "mode": "equal",
+      "raw_sha": "954f2ea6295dd831cfc7f2e3fee0fcd668630bbc2127babaff5a46faaf73aa9e",
+      "dag_edges": 248,
+      "geometric_count": 91208366928185711600087718663295946582847985411225264672245111235434562752,
+      "relative_lengths": {
+        "2": 250,
+        "1": 1
+      },
+      "local_differences": 15625,
+      "records": {
+        "old": {
+          "rank_from_old": 0,
+          "rank_to_new": 250,
+          "cost_delta": 0,
+          "judge": {
+            "valid": true,
+            "score": 0.3649597630669071,
+            "cost": 9208998,
+            "budget": 9208998,
+            "quality_milli": 500000,
+            "risk_milli": 0
+          }
+        },
+        "new": {
+          "rank_from_old": 250,
+          "rank_to_new": 0,
+          "cost_delta": -250,
+          "judge": {
+            "valid": true,
+            "score": 0.36496967089610194,
+            "cost": 9208748,
+            "budget": 9208998,
+            "quality_milli": 500000,
+            "risk_milli": 0
+          }
+        },
+        "near_new": {
+          "rank_from_old": 252,
+          "rank_to_new": 2,
+          "cost_delta": 248,
+          "judge": {
+            "valid": false,
+            "score": 0.0,
+            "reason": "budget",
+            "cost": 9209246,
+            "budget": 9208998
+          }
+        }
+      }
+    },
+    {
+      "mode": "missing",
+      "raw_sha": "7ef7e3633f2a5f9c14f16c100c90d1bfc7bacb6b9637640ea3bcf19dd2d11c34",
+      "dag_edges": 249,
+      "geometric_count": 181692857928369949298587439559422877716625748716012233593123197778524406752,
+      "relative_lengths": {
+        "501": 1
+      },
+      "local_differences": 15750,
+      "records": {
+        "old": {
+          "rank_from_old": 0,
+          "rank_to_new": 500,
+          "cost_delta": 0,
+          "judge": {
+            "valid": true,
+            "score": 0.3649597630669071,
+            "cost": 9256125,
+            "budget": 9256125,
+            "quality_milli": 500000,
+            "risk_milli": 0
+          }
+        },
+        "new": {
+          "rank_from_old": 500,
+          "rank_to_new": 0,
+          "cost_delta": -251,
+          "judge": {
+            "valid": true,
+            "score": 0.3649696598803765,
+            "cost": 9255874,
+            "budget": 9256125,
+            "quality_milli": 500000,
+            "risk_milli": 0
+          }
+        },
+        "near_new": {
+          "rank_from_old": 498,
+          "rank_to_new": 2,
+          "cost_delta": 249,
+          "judge": {
+            "valid": false,
+            "score": 0.0,
+            "reason": "budget",
+            "cost": 9256374,
+            "budget": 9256125
+          }
+        }
+      }
+    }
+  ]
+}

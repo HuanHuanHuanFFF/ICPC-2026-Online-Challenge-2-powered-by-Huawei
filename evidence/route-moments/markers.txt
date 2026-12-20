@@ -1,0 +1,20 @@
+k=3 n=27 seed=421007
+  lex F=1 C,G cross=-25920000000 C,E cross=-105300000
+  rows (bill,1000G,1000E)=[(26027, 0, 700), (23027, 16000, 300), (20027, 32000, 500), (17027, 48000, 800), (14027, 64000, 400), (11027, 80000, 600), (8027, 96000, 1200), (5027, 112000, 800), (2027, 128000, 1000)]
+  B=14027, include invalid as zero, E[points]=1.2934445496
+  reverse F=1 C,G cross=25920000000 C,E cross=105300000
+  rows (bill,1000G,1000E)=[(26027, 128000, 1000), (23027, 112000, 800), (20027, 96000, 1200), (17027, 80000, 600), (14027, 64000, 400), (11027, 48000, 800), (8027, 32000, 500), (5027, 16000, 300), (2027, 0, 700)]
+  B=14027, include invalid as zero, E[points]=0.3186830175
+  magic F=0 C,G cross=0 C,E cross=0
+  rows (bill,1000G,1000E)=[(26027, 16000, 300), (23027, 128000, 1000), (20027, 48000, 800), (17027, 96000, 1200), (14027, 64000, 400), (11027, 32000, 500), (8027, 80000, 600), (5027, 0, 700), (2027, 112000, 800)]
+  B=14027, include invalid as zero, E[points]=0.7690241189
+  words=362880 exact E[F]=1/2
+k=12 n=432 seed=421016
+  lex F=1 C,G cross=-80617680000000 C,E cross=0
+  physical samples=2048 sample corr=-1.00000000
+  reverse F=1 C,G cross=80617680000000 C,E cross=0
+  physical samples=2048 sample corr=1.00000000
+  magic F=0 C,G cross=0 C,E cross=0
+  physical samples=2048 sample corr=-0.06615562
+  exact |C-E[C]|=4|1000G-E[1000G]|, known-moments SE=0.02964540
+  word samples=4096 E[F]=2/13 sample mean=0.15307525 standard error=0.00066036

@@ -1,0 +1,5 @@
+parity=0 covering shapes=80 sign constraints={'open': 60, 'affine': 20}
+parity=1 covering shapes=80 sign constraints={'open': 60, 'affine': 20}
+family=0 physical instances=160 distinct=40 smallest rounded peak gap=0.0000146135
+family=1 physical instances=160 distinct=40 smallest rounded peak gap=0.0000145317
+family=2 physical instances=160 distinct=40 smallest rounded peak gap=0.0000145901

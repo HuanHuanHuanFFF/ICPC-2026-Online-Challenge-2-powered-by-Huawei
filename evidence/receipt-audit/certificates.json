@@ -1,0 +1,2998 @@
+{
+  "designed": {
+    "blocks": [
+      [
+        224,
+        225,
+        47
+      ],
+      [
+        416,
+        418,
+        49
+      ],
+      [
+        52,
+        223,
+        52
+      ],
+      [
+        410,
+        415,
+        225
+      ],
+      [
+        231,
+        409,
+        231
+      ]
+    ],
+    "cheapest_at_minimum_blocks": 362,
+    "equal_lengths": [
+      1
+    ],
+    "equal_paid_subset": null,
+    "fee_floor": 2414576553,
+    "five_block_normal_forms": [
+      [
+        5,
+        362,
+        179,
+        [
+          [
+            224,
+            225,
+            47
+          ],
+          [
+            416,
+            418,
+            49
+          ],
+          [
+            52,
+            223,
+            52
+          ],
+          [
+            410,
+            415,
+            225
+          ],
+          [
+            231,
+            409,
+            231
+          ]
+        ]
+      ]
+    ],
+    "input_sha256": "5c25311df15ea746f65fe350793475d3484034720e02e1a846bdd05f5319b582",
+    "minimum_blocks": 5,
+    "minimum_moving_blocks": 6,
+    "minimum_paid_subset": [
+      [
+        47,
+        47,
+        224
+      ],
+      [
+        48,
+        51,
+        410
+      ],
+      [
+        224,
+        225,
+        47
+      ],
+      [
+        226,
+        230,
+        414
+      ],
+      [
+        410,
+        415,
+        225
+      ],
+      [
+        416,
+        418,
+        49
+      ]
+    ],
+    "minimum_singletons": 21,
+    "root": {
+      "B": 2414727073,
+      "C": 2414725348,
+      "G_milli": 49810000,
+      "Q_milli": 0,
+      "R_milli": 0,
+      "budget_slack": 1725,
+      "legal": true,
+      "order_sha256": "98e237ae95f57f6a82c237fb789921bb97a5fa51f42a408bc95632626a876e26",
+      "reason": "ok",
+      "score": "36.721619348413923179367033"
+    },
+    "runs": [
+      [
+        1,
+        46,
+        1
+      ],
+      [
+        224,
+        225,
+        47
+      ],
+      [
+        416,
+        418,
+        49
+      ],
+      [
+        52,
+        223,
+        52
+      ],
+      [
+        47,
+        47,
+        224
+      ],
+      [
+        410,
+        415,
+        225
+      ],
+      [
+        231,
+        409,
+        231
+      ],
+      [
+        48,
+        51,
+        410
+      ],
+      [
+        226,
+        230,
+        414
+      ],
+      [
+        419,
+        500,
+        419
+      ]
+    ],
+    "singletons": [
+      [
+        224,
+        224,
+        47
+      ],
+      [
+        225,
+        225,
+        48
+      ],
+      [
+        416,
+        416,
+        49
+      ],
+      [
+        417,
+        417,
+        50
+      ],
+      [
+        418,
+        418,
+        51
+      ],
+      [
+        47,
+        47,
+        224
+      ],
+      [
+        410,
+        410,
+        225
+      ],
+      [
+        411,
+        411,
+        226
+      ],
+      [
+        412,
+        412,
+        227
+      ],
+      [
+        413,
+        413,
+        228
+      ],
+      [
+        414,
+        414,
+        229
+      ],
+      [
+        415,
+        415,
+        230
+      ],
+      [
+        48,
+        48,
+        410
+      ],
+      [
+        49,
+        49,
+        411
+      ],
+      [
+        50,
+        50,
+        412
+      ],
+      [
+        51,
+        51,
+        413
+      ],
+      [
+        226,
+        226,
+        414
+      ],
+      [
+        227,
+        227,
+        415
+      ],
+      [
+        228,
+        228,
+        416
+      ],
+      [
+        229,
+        229,
+        417
+      ],
+      [
+        230,
+        230,
+        418
+      ]
+    ],
+    "subsets_reproducing": 1,
+    "target": {
+      "B": 2414727073,
+      "C": 2414727073,
+      "G_milli": 49882000,
+      "Q_milli": 0,
+      "R_milli": 0,
+      "budget_slack": 0,
+      "legal": true,
+      "order_sha256": "8a0b908e17ab2c2d95d276cd4c8098f15e1e3eef19e327421d9b55456399da3d",
+      "reason": "ok",
+      "score": "36.774673916861494761178190"
+    }
+  },
+  "observed": [
+    {
+      "added": 5,
+      "blocks": [
+        [
+          320,
+          320,
+          316
+        ],
+        [
+          322,
+          324,
+          317
+        ]
+      ],
+      "case": "dev-window-pins-01",
+      "cheapest_at_minimum_blocks": 4,
+      "chosen": 1,
+      "equal_paid_subset": null,
+      "gain": "0.01346871873860625931025167713",
+      "minimum_blocks": 2,
+      "minimum_moving_blocks": 2,
+      "minimum_paid_subset": [
+        [
+          316,
+          319,
+          320
+        ],
+        [
+          321,
+          321,
+          324
+        ]
+      ],
+      "minimum_singletons": 4,
+      "outside_sources": 0,
+      "paid_cards": [
+        [
+          316,
+          319,
+          320
+        ],
+        [
+          324,
+          324,
+          319
+        ],
+        [
+          325,
+          325,
+          325
+        ],
+        [
+          315,
+          315,
+          315
+        ],
+        [
+          321,
+          321,
+          324
+        ]
+      ],
+      "retained": 1,
+      "retained_outside_sources": 0,
+      "role": "discard",
+      "root_sha256": "bd8715e7e1ad1021b7b7045412064b0af4cba924ddd9285dbf09d1c2ba981934",
+      "runs": [
+        [
+          1,
+          315,
+          1
+        ],
+        [
+          320,
+          320,
+          316
+        ],
+        [
+          322,
+          324,
+          317
+        ],
+        [
+          316,
+          319,
+          320
+        ],
+        [
+          321,
+          321,
+          324
+        ],
+        [
+          325,
+          384,
+          325
+        ]
+      ],
+      "selected_sha256": "6309e67f12b194dc599d99e1e9a79dbffb0c9e1f625395e0fca49c6a5923eacb",
+      "singletons": [
+        [
+          320,
+          320,
+          316
+        ],
+        [
+          322,
+          322,
+          317
+        ],
+        [
+          323,
+          323,
+          318
+        ],
+        [
+          324,
+          324,
+          319
+        ]
+      ],
+      "stage": 1,
+      "subsets_reproducing": 8,
+      "used_held": 1,
+      "used_parent": 1,
+      "written": 0
+    },
+    {
+      "added": 3,
+      "blocks": [
+        [
+          263,
+          264,
+          259
+        ]
+      ],
+      "case": "dev-window-pins-01",
+      "cheapest_at_minimum_blocks": 2,
+      "chosen": 2,
+      "equal_paid_subset": [
+        [
+          263,
+          264,
+          259
+        ]
+      ],
+      "gain": "0.01366252076299098632928275952",
+      "minimum_blocks": 1,
+      "minimum_moving_blocks": 1,
+      "minimum_paid_subset": [
+        [
+          263,
+          264,
+          259
+        ]
+      ],
+      "minimum_singletons": 2,
+      "outside_sources": 1,
+      "paid_cards": [
+        [
+          263,
+          264,
+          259
+        ],
+        [
+          258,
+          258,
+          258
+        ],
+        [
+          259,
+          259,
+          261
+        ],
+        [
+          294,
+          294,
+          294
+        ],
+        [
+          293,
+          293,
+          293
+        ]
+      ],
+      "retained": 2,
+      "retained_outside_sources": 0,
+      "role": "discard",
+      "root_sha256": "9618e48dcf09aeb42db3190710b0ffb1e4927a1baf9cfe27c6e27b9427771e0c",
+      "runs": [
+        [
+          1,
+          258,
+          1
+        ],
+        [
+          263,
+          264,
+          259
+        ],
+        [
+          259,
+          262,
+          261
+        ],
+        [
+          265,
+          384,
+          265
+        ]
+      ],
+      "selected_sha256": "664df532a0d248dcf0680d2dbee1ab076c4b116860fff6c37d2d2908f8580e12",
+      "singletons": [
+        [
+          263,
+          263,
+          259
+        ],
+        [
+          264,
+          264,
+          260
+        ]
+      ],
+      "stage": 2,
+      "subsets_reproducing": 16,
+      "used_held": 1,
+      "used_parent": 1,
+      "written": 0
+    },
+    {
+      "added": 3,
+      "blocks": [
+        [
+          8,
+          10,
+          13
+        ]
+      ],
+      "case": "dev-window-pins-01",
+      "cheapest_at_minimum_blocks": 3,
+      "chosen": 1,
+      "equal_paid_subset": [
+        [
+          8,
+          10,
+          13
+        ]
+      ],
+      "gain": "0.007804216989455616901683674459",
+      "minimum_blocks": 1,
+      "minimum_moving_blocks": 1,
+      "minimum_paid_subset": [
+        [
+          8,
+          10,
+          13
+        ]
+      ],
+      "minimum_singletons": 3,
+      "outside_sources": 0,
+      "paid_cards": [
+        [
+          8,
+          10,
+          13
+        ],
+        [
+          15,
+          15,
+          12
+        ],
+        [
+          16,
+          16,
+          16
+        ],
+        [
+          11,
+          13,
+          8
+        ],
+        [
+          7,
+          7,
+          7
+        ]
+      ],
+      "retained": 1,
+      "retained_outside_sources": 0,
+      "role": "discard",
+      "root_sha256": "fccf979be6e7379b0eb1c7e6e023aa02427845074c948ec6cabb28e7f2259954",
+      "runs": [
+        [
+          1,
+          7,
+          1
+        ],
+        [
+          11,
+          15,
+          8
+        ],
+        [
+          8,
+          10,
+          13
+        ],
+        [
+          16,
+          384,
+          16
+        ]
+      ],
+      "selected_sha256": "b81fb68d000ce939eb3b1edb586b7d55c8cf50065eb447f1dd53fbbfa48e4106",
+      "singletons": [
+        [
+          8,
+          8,
+          13
+        ],
+        [
+          9,
+          9,
+          14
+        ],
+        [
+          10,
+          10,
+          15
+        ]
+      ],
+      "stage": 3,
+      "subsets_reproducing": 16,
+      "used_held": 1,
+      "used_parent": 1,
+      "written": 0
+    },
+    {
+      "added": 3,
+      "blocks": [
+        [
+          60,
+          62,
+          56
+        ]
+      ],
+      "case": "dev-window-pins-01",
+      "cheapest_at_minimum_blocks": 3,
+      "chosen": 1,
+      "equal_paid_subset": [
+        [
+          56,
+          59,
+          59
+        ]
+      ],
+      "gain": "0.01871467640638936340135571112",
+      "minimum_blocks": 1,
+      "minimum_moving_blocks": 1,
+      "minimum_paid_subset": [
+        [
+          56,
+          59,
+          59
+        ]
+      ],
+      "minimum_singletons": 3,
+      "outside_sources": 2,
+      "paid_cards": [
+        [
+          56,
+          59,
+          59
+        ],
+        [
+          62,
+          62,
+          58
+        ],
+        [
+          63,
+          63,
+          63
+        ],
+        [
+          46,
+          46,
+          46
+        ],
+        [
+          66,
+          70,
+          66
+        ]
+      ],
+      "retained": 0,
+      "retained_outside_sources": 0,
+      "role": "active",
+      "root_sha256": "f477879d176923ce090669e5b60db95b81b0bf41a76264d02f30a6c06b91c2f7",
+      "runs": [
+        [
+          1,
+          55,
+          1
+        ],
+        [
+          60,
+          62,
+          56
+        ],
+        [
+          56,
+          59,
+          59
+        ],
+        [
+          63,
+          384,
+          63
+        ]
+      ],
+      "selected_sha256": "f5f523b4d084117991664ffc4fd30d35deb61082c9fef28bda5c5c3b3b37e5a6",
+      "singletons": [
+        [
+          60,
+          60,
+          56
+        ],
+        [
+          61,
+          61,
+          57
+        ],
+        [
+          62,
+          62,
+          58
+        ]
+      ],
+      "stage": 1,
+      "subsets_reproducing": 16,
+      "used_held": 1,
+      "used_parent": 1,
+      "written": 1
+    },
+    {
+      "added": 5,
+      "blocks": [
+        [
+          9,
+          9,
+          5
+        ],
+        [
+          17,
+          18,
+          10
+        ]
+      ],
+      "case": "dev-window-pins-01",
+      "cheapest_at_minimum_blocks": 3,
+      "chosen": 1,
+      "equal_paid_subset": null,
+      "gain": "0.01112125565188006510967604327",
+      "minimum_blocks": 2,
+      "minimum_moving_blocks": 2,
+      "minimum_paid_subset": [
+        [
+          17,
+          18,
+          10
+        ],
+        [
+          9,
+          9,
+          5
+        ]
+      ],
+      "minimum_singletons": 3,
+      "outside_sources": 2,
+      "paid_cards": [
+        [
+          17,
+          18,
+          10
+        ],
+        [
+          8,
+          8,
+          9
+        ],
+        [
+          9,
+          9,
+          5
+        ],
+        [
+          33,
+          36,
+          33
+        ],
+        [
+          20,
+          22,
+          20
+        ]
+      ],
+      "retained": 2,
+      "retained_outside_sources": 1,
+      "role": "active",
+      "root_sha256": "617ea93fdb67dc6c54ed7461a0d36e358acf9a3bf0e0a3e79cef3ab5f8731eef",
+      "runs": [
+        [
+          1,
+          4,
+          1
+        ],
+        [
+          9,
+          9,
+          5
+        ],
+        [
+          5,
+          8,
+          6
+        ],
+        [
+          17,
+          18,
+          10
+        ],
+        [
+          10,
+          16,
+          12
+        ],
+        [
+          19,
+          384,
+          19
+        ]
+      ],
+      "selected_sha256": "3957ac4c3b28af0403161d5c2130fe8022e24aa83cfd4bfa6b06e2a1ba6fa34b",
+      "singletons": [
+        [
+          9,
+          9,
+          5
+        ],
+        [
+          17,
+          17,
+          10
+        ],
+        [
+          18,
+          18,
+          11
+        ]
+      ],
+      "stage": 2,
+      "subsets_reproducing": 8,
+      "used_held": 1,
+      "used_parent": 1,
+      "written": 1
+    },
+    {
+      "added": 6,
+      "blocks": [
+        [
+          384,
+          384,
+          371
+        ],
+        [
+          376,
+          377,
+          372
+        ],
+        [
+          372,
+          372,
+          377
+        ],
+        [
+          371,
+          371,
+          378
+        ]
+      ],
+      "case": "dev-window-pins-01",
+      "cheapest_at_minimum_blocks": 5,
+      "chosen": 1,
+      "equal_paid_subset": null,
+      "gain": "0.002706927249960817586575651379",
+      "minimum_blocks": 4,
+      "minimum_moving_blocks": 4,
+      "minimum_paid_subset": [
+        [
+          371,
+          371,
+          378
+        ],
+        [
+          372,
+          372,
+          377
+        ],
+        [
+          384,
+          384,
+          371
+        ],
+        [
+          376,
+          377,
+          372
+        ]
+      ],
+      "minimum_singletons": 5,
+      "outside_sources": 0,
+      "paid_cards": [
+        [
+          378,
+          382,
+          379
+        ],
+        [
+          371,
+          371,
+          378
+        ],
+        [
+          372,
+          372,
+          377
+        ],
+        [
+          384,
+          384,
+          371
+        ],
+        [
+          376,
+          377,
+          372
+        ]
+      ],
+      "retained": 2,
+      "retained_outside_sources": 0,
+      "role": "active",
+      "root_sha256": "7ecf7500a1d9d8792ffd0c239b5d8bf5c4d9bd5e7fa16d5944de65d353ca5f5b",
+      "runs": [
+        [
+          1,
+          370,
+          1
+        ],
+        [
+          384,
+          384,
+          371
+        ],
+        [
+          376,
+          377,
+          372
+        ],
+        [
+          373,
+          375,
+          374
+        ],
+        [
+          372,
+          372,
+          377
+        ],
+        [
+          371,
+          371,
+          378
+        ],
+        [
+          378,
+          383,
+          379
+        ]
+      ],
+      "selected_sha256": "a50b8337b61e9c8947ee3566ecacff162322c1dccaec075747a25d3a89bb1d78",
+      "singletons": [
+        [
+          384,
+          384,
+          371
+        ],
+        [
+          376,
+          376,
+          372
+        ],
+        [
+          377,
+          377,
+          373
+        ],
+        [
+          372,
+          372,
+          377
+        ],
+        [
+          371,
+          371,
+          378
+        ]
+      ],
+      "stage": 3,
+      "subsets_reproducing": 2,
+      "used_held": 1,
+      "used_parent": 1,
+      "written": 1
+    },
+    {
+      "added": 3,
+      "blocks": [
+        [
+          479,
+          479,
+          406
+        ]
+      ],
+      "case": "dev-fee-front-01",
+      "cheapest_at_minimum_blocks": 1,
+      "chosen": 1,
+      "equal_paid_subset": [
+        [
+          479,
+          479,
+          406
+        ]
+      ],
+      "gain": "0.001793443760847591086461190591",
+      "minimum_blocks": 1,
+      "minimum_moving_blocks": 1,
+      "minimum_paid_subset": [
+        [
+          479,
+          479,
+          406
+        ]
+      ],
+      "minimum_singletons": 1,
+      "outside_sources": 3,
+      "paid_cards": [
+        [
+          445,
+          446,
+          446
+        ],
+        [
+          455,
+          455,
+          456
+        ],
+        [
+          479,
+          479,
+          406
+        ],
+        [
+          480,
+          480,
+          480
+        ],
+        [
+          440,
+          443,
+          441
+        ]
+      ],
+      "retained": 0,
+      "retained_outside_sources": 0,
+      "role": "active",
+      "root_sha256": "552748dc1ee89a99ae4c91536f6fe4e553146c3596c99d24cf16f55b11dab768",
+      "runs": [
+        [
+          1,
+          405,
+          1
+        ],
+        [
+          479,
+          479,
+          406
+        ],
+        [
+          406,
+          478,
+          407
+        ],
+        [
+          480,
+          500,
+          480
+        ]
+      ],
+      "selected_sha256": "a4267e44af8857937b083733ce0cbefa2d2c2b2f28664b2f90fca3018ef76f35",
+      "singletons": [
+        [
+          479,
+          479,
+          406
+        ]
+      ],
+      "stage": 2,
+      "subsets_reproducing": 16,
+      "used_held": 1,
+      "used_parent": 1,
+      "written": 1
+    },
+    {
+      "added": 3,
+      "blocks": [
+        [
+          377,
+          378,
+          379
+        ]
+      ],
+      "case": "dev-fee-front-01",
+      "cheapest_at_minimum_blocks": 2,
+      "chosen": 1,
+      "equal_paid_subset": [
+        [
+          379,
+          380,
+          377
+        ]
+      ],
+      "gain": "0.02088048922720278347254362100",
+      "minimum_blocks": 1,
+      "minimum_moving_blocks": 1,
+      "minimum_paid_subset": [
+        [
+          379,
+          380,
+          377
+        ]
+      ],
+      "minimum_singletons": 2,
+      "outside_sources": 0,
+      "paid_cards": [
+        [
+          379,
+          380,
+          377
+        ],
+        [
+          376,
+          376,
+          376
+        ],
+        [
+          377,
+          377,
+          379
+        ],
+        [
+          381,
+          384,
+          381
+        ],
+        [
+          402,
+          402,
+          402
+        ]
+      ],
+      "retained": 2,
+      "retained_outside_sources": 0,
+      "role": "active",
+      "root_sha256": "81c03e11b19bc6eff1495b58afdf7aca3753eab25d3050f73f6720b4b1ed7d1c",
+      "runs": [
+        [
+          1,
+          376,
+          1
+        ],
+        [
+          379,
+          380,
+          377
+        ],
+        [
+          377,
+          378,
+          379
+        ],
+        [
+          381,
+          500,
+          381
+        ]
+      ],
+      "selected_sha256": "0595c63ecb8957fc98dd82723f42dd4e739345ef4ff825ac186ca64adb0d2246",
+      "singletons": [
+        [
+          377,
+          377,
+          379
+        ],
+        [
+          378,
+          378,
+          380
+        ]
+      ],
+      "stage": 3,
+      "subsets_reproducing": 16,
+      "used_held": 1,
+      "used_parent": 1,
+      "written": 1
+    },
+    {
+      "added": 5,
+      "blocks": [
+        [
+          198,
+          199,
+          157
+        ],
+        [
+          188,
+          188,
+          159
+        ]
+      ],
+      "case": "dev-fee-front-01",
+      "cheapest_at_minimum_blocks": 3,
+      "chosen": 1,
+      "equal_paid_subset": null,
+      "gain": "0.01026827641377679259751561904",
+      "minimum_blocks": 2,
+      "minimum_moving_blocks": 2,
+      "minimum_paid_subset": [
+        [
+          198,
+          199,
+          157
+        ],
+        [
+          188,
+          188,
+          159
+        ]
+      ],
+      "minimum_singletons": 3,
+      "outside_sources": 4,
+      "paid_cards": [
+        [
+          198,
+          199,
+          157
+        ],
+        [
+          188,
+          188,
+          159
+        ],
+        [
+          189,
+          189,
+          191
+        ],
+        [
+          208,
+          209,
+          208
+        ],
+        [
+          193,
+          197,
+          195
+        ]
+      ],
+      "retained": 0,
+      "retained_outside_sources": 0,
+      "role": "discard",
+      "root_sha256": "8ad3abf27d2c97897ec2a2d0a770aff2441c53e5a816d9b6d3e6d312fdd62152",
+      "runs": [
+        [
+          1,
+          156,
+          1
+        ],
+        [
+          198,
+          199,
+          157
+        ],
+        [
+          188,
+          188,
+          159
+        ],
+        [
+          157,
+          187,
+          160
+        ],
+        [
+          189,
+          197,
+          191
+        ],
+        [
+          200,
+          500,
+          200
+        ]
+      ],
+      "selected_sha256": "17ec1def8687685598266a45595743239544cfbb92332ac33b87fa1ecdfb0ddd",
+      "singletons": [
+        [
+          198,
+          198,
+          157
+        ],
+        [
+          199,
+          199,
+          158
+        ],
+        [
+          188,
+          188,
+          159
+        ]
+      ],
+      "stage": 1,
+      "subsets_reproducing": 8,
+      "used_held": 1,
+      "used_parent": 1,
+      "written": 0
+    },
+    {
+      "added": 3,
+      "blocks": [
+        [
+          141,
+          143,
+          103
+        ]
+      ],
+      "case": "dev-fee-front-01",
+      "cheapest_at_minimum_blocks": 3,
+      "chosen": 1,
+      "equal_paid_subset": [
+        [
+          141,
+          143,
+          103
+        ]
+      ],
+      "gain": "0.001760452649105378844583657972",
+      "minimum_blocks": 1,
+      "minimum_moving_blocks": 1,
+      "minimum_paid_subset": [
+        [
+          141,
+          143,
+          103
+        ]
+      ],
+      "minimum_singletons": 3,
+      "outside_sources": 1,
+      "paid_cards": [
+        [
+          141,
+          143,
+          103
+        ],
+        [
+          102,
+          102,
+          102
+        ],
+        [
+          103,
+          103,
+          106
+        ],
+        [
+          147,
+          150,
+          147
+        ],
+        [
+          130,
+          130,
+          133
+        ]
+      ],
+      "retained": 2,
+      "retained_outside_sources": 0,
+      "role": "discard",
+      "root_sha256": "082dbb96dc2d2283d79ddabb9c44e659b8f6a95f3c3e169c5632567eb323e387",
+      "runs": [
+        [
+          1,
+          102,
+          1
+        ],
+        [
+          141,
+          143,
+          103
+        ],
+        [
+          103,
+          140,
+          106
+        ],
+        [
+          144,
+          500,
+          144
+        ]
+      ],
+      "selected_sha256": "e18f803a6416c92de2ccb2be2fe9ef287f0285a573aacefd368a79ba9daf26fb",
+      "singletons": [
+        [
+          141,
+          141,
+          103
+        ],
+        [
+          142,
+          142,
+          104
+        ],
+        [
+          143,
+          143,
+          105
+        ]
+      ],
+      "stage": 2,
+      "subsets_reproducing": 16,
+      "used_held": 1,
+      "used_parent": 1,
+      "written": 0
+    },
+    {
+      "added": 3,
+      "blocks": [
+        [
+          15,
+          15,
+          3
+        ]
+      ],
+      "case": "dev-wide-mesh-01",
+      "cheapest_at_minimum_blocks": 1,
+      "chosen": 1,
+      "equal_paid_subset": [
+        [
+          15,
+          15,
+          3
+        ]
+      ],
+      "gain": "0.01437905658611789990015936907",
+      "minimum_blocks": 1,
+      "minimum_moving_blocks": 1,
+      "minimum_paid_subset": [
+        [
+          15,
+          15,
+          3
+        ]
+      ],
+      "minimum_singletons": 1,
+      "outside_sources": 0,
+      "paid_cards": [
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          5
+        ],
+        [
+          14,
+          14,
+          15
+        ],
+        [
+          15,
+          15,
+          3
+        ]
+      ],
+      "retained": 1,
+      "retained_outside_sources": 0,
+      "role": "active",
+      "root_sha256": "3c99bbe1031955787b9da54d3eada22c91685c5bedd240cb4b5a8521e81f59c8",
+      "runs": [
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          15,
+          15,
+          3
+        ],
+        [
+          3,
+          14,
+          4
+        ],
+        [
+          16,
+          448,
+          16
+        ]
+      ],
+      "selected_sha256": "e117950a181cc0a3405cb7fae88815cda3fd95466ef455827ae5cf7b7af651f6",
+      "singletons": [
+        [
+          15,
+          15,
+          3
+        ]
+      ],
+      "stage": 1,
+      "subsets_reproducing": 8,
+      "used_held": 1,
+      "used_parent": 1,
+      "written": 1
+    },
+    {
+      "added": 5,
+      "blocks": [
+        [
+          438,
+          438,
+          347
+        ],
+        [
+          347,
+          347,
+          368
+        ]
+      ],
+      "case": "dev-wide-mesh-01",
+      "cheapest_at_minimum_blocks": 2,
+      "chosen": 2,
+      "equal_paid_subset": [
+        [
+          438,
+          438,
+          347
+        ],
+        [
+          347,
+          347,
+          368
+        ]
+      ],
+      "gain": "0.008217593498059537082927283247",
+      "minimum_blocks": 2,
+      "minimum_moving_blocks": 2,
+      "minimum_paid_subset": [
+        [
+          438,
+          438,
+          347
+        ],
+        [
+          347,
+          347,
+          368
+        ]
+      ],
+      "minimum_singletons": 2,
+      "outside_sources": 0,
+      "paid_cards": [
+        [
+          438,
+          438,
+          347
+        ],
+        [
+          347,
+          347,
+          368
+        ],
+        [
+          348,
+          348,
+          348
+        ],
+        [
+          439,
+          443,
+          439
+        ],
+        [
+          433,
+          437,
+          434
+        ]
+      ],
+      "retained": 2,
+      "retained_outside_sources": 0,
+      "role": "active",
+      "root_sha256": "d641d04957fdf7a2ab0c548a41736dc68fa101a6471deb208dc2d303b24f8f54",
+      "runs": [
+        [
+          1,
+          346,
+          1
+        ],
+        [
+          438,
+          438,
+          347
+        ],
+        [
+          348,
+          367,
+          348
+        ],
+        [
+          347,
+          347,
+          368
+        ],
+        [
+          368,
+          437,
+          369
+        ],
+        [
+          439,
+          448,
+          439
+        ]
+      ],
+      "selected_sha256": "cffd3b98478ce7bd91086e7894076c203582566beb1c059b20577f530cf3b733",
+      "singletons": [
+        [
+          438,
+          438,
+          347
+        ],
+        [
+          347,
+          347,
+          368
+        ]
+      ],
+      "stage": 3,
+      "subsets_reproducing": 8,
+      "used_held": 1,
+      "used_parent": 1,
+      "written": 1
+    },
+    {
+      "added": 5,
+      "blocks": [
+        [
+          158,
+          160,
+          155
+        ],
+        [
+          230,
+          230,
+          158
+        ]
+      ],
+      "case": "dev-wide-mesh-01",
+      "cheapest_at_minimum_blocks": 4,
+      "chosen": 2,
+      "equal_paid_subset": null,
+      "gain": "0.001842409388215664472866352699",
+      "minimum_blocks": 2,
+      "minimum_moving_blocks": 2,
+      "minimum_paid_subset": [
+        [
+          230,
+          230,
+          158
+        ],
+        [
+          155,
+          157,
+          159
+        ]
+      ],
+      "minimum_singletons": 4,
+      "outside_sources": 0,
+      "paid_cards": [
+        [
+          230,
+          230,
+          158
+        ],
+        [
+          160,
+          160,
+          157
+        ],
+        [
+          161,
+          161,
+          162
+        ],
+        [
+          231,
+          232,
+          231
+        ],
+        [
+          155,
+          157,
+          159
+        ]
+      ],
+      "retained": 3,
+      "retained_outside_sources": 0,
+      "role": "discard",
+      "root_sha256": "d6164cd0d1696bb1b86f84f6bdb9a244c274bdd40b1013716315d583783f02e7",
+      "runs": [
+        [
+          1,
+          154,
+          1
+        ],
+        [
+          158,
+          160,
+          155
+        ],
+        [
+          230,
+          230,
+          158
+        ],
+        [
+          155,
+          157,
+          159
+        ],
+        [
+          161,
+          229,
+          162
+        ],
+        [
+          231,
+          448,
+          231
+        ]
+      ],
+      "selected_sha256": "03705c79b25014cc5be5920004d851cae107f2ff0157c558dfad2757cce17b34",
+      "singletons": [
+        [
+          158,
+          158,
+          155
+        ],
+        [
+          159,
+          159,
+          156
+        ],
+        [
+          160,
+          160,
+          157
+        ],
+        [
+          230,
+          230,
+          158
+        ]
+      ],
+      "stage": 3,
+      "subsets_reproducing": 8,
+      "used_held": 1,
+      "used_parent": 1,
+      "written": 0
+    },
+    {
+      "added": 3,
+      "blocks": [
+        [
+          486,
+          486,
+          484
+        ]
+      ],
+      "case": "dev-chain-braid-01",
+      "cheapest_at_minimum_blocks": 1,
+      "chosen": 1,
+      "equal_paid_subset": [
+        [
+          486,
+          486,
+          484
+        ]
+      ],
+      "gain": "0.004287593281131841697362861502",
+      "minimum_blocks": 1,
+      "minimum_moving_blocks": 1,
+      "minimum_paid_subset": [
+        [
+          486,
+          486,
+          484
+        ]
+      ],
+      "minimum_singletons": 1,
+      "outside_sources": 2,
+      "paid_cards": [
+        [
+          486,
+          486,
+          484
+        ],
+        [
+          474,
+          474,
+          474
+        ],
+        [
+          476,
+          477,
+          476
+        ],
+        [
+          467,
+          467,
+          467
+        ],
+        [
+          468,
+          468,
+          468
+        ]
+      ],
+      "retained": 0,
+      "retained_outside_sources": 0,
+      "role": "discard",
+      "root_sha256": "1956b2e9c20656f294f14840a93d865908200828fce83975e91e927da565d2ce",
+      "runs": [
+        [
+          1,
+          483,
+          1
+        ],
+        [
+          486,
+          486,
+          484
+        ],
+        [
+          484,
+          485,
+          485
+        ],
+        [
+          487,
+          500,
+          487
+        ]
+      ],
+      "selected_sha256": "513a3d37a0a306e6bfc5138555c79881fccad01348c90e950765c4fe83b3155a",
+      "singletons": [
+        [
+          486,
+          486,
+          484
+        ]
+      ],
+      "stage": 1,
+      "subsets_reproducing": 16,
+      "used_held": 1,
+      "used_parent": 1,
+      "written": 0
+    },
+    {
+      "added": 3,
+      "blocks": [
+        [
+          265,
+          265,
+          250
+        ]
+      ],
+      "case": "dev-chain-braid-01",
+      "cheapest_at_minimum_blocks": 1,
+      "chosen": 1,
+      "equal_paid_subset": [
+        [
+          265,
+          265,
+          250
+        ]
+      ],
+      "gain": "0.005525989591834158110584533717",
+      "minimum_blocks": 1,
+      "minimum_moving_blocks": 1,
+      "minimum_paid_subset": [
+        [
+          265,
+          265,
+          250
+        ]
+      ],
+      "minimum_singletons": 1,
+      "outside_sources": 0,
+      "paid_cards": [
+        [
+          265,
+          265,
+          250
+        ],
+        [
+          249,
+          249,
+          249
+        ],
+        [
+          250,
+          250,
+          251
+        ],
+        [
+          262,
+          264,
+          263
+        ],
+        [
+          266,
+          269,
+          266
+        ]
+      ],
+      "retained": 0,
+      "retained_outside_sources": 0,
+      "role": "discard",
+      "root_sha256": "7c81ceac34d70e47aecbbd815f015fec5b34732ab105dac044d4cd6db6f30f43",
+      "runs": [
+        [
+          1,
+          249,
+          1
+        ],
+        [
+          265,
+          265,
+          250
+        ],
+        [
+          250,
+          264,
+          251
+        ],
+        [
+          266,
+          500,
+          266
+        ]
+      ],
+      "selected_sha256": "081802f4f6652f514dfc4f1932a5133530c50ea38dc3d8667880c3ec9d9eeeb0",
+      "singletons": [
+        [
+          265,
+          265,
+          250
+        ]
+      ],
+      "stage": 2,
+      "subsets_reproducing": 16,
+      "used_held": 1,
+      "used_parent": 1,
+      "written": 0
+    },
+    {
+      "added": 3,
+      "blocks": [
+        [
+          316,
+          316,
+          309
+        ]
+      ],
+      "case": "dev-chain-braid-01",
+      "cheapest_at_minimum_blocks": 1,
+      "chosen": 1,
+      "equal_paid_subset": [
+        [
+          316,
+          316,
+          309
+        ]
+      ],
+      "gain": "0.001541082330063282315426367401",
+      "minimum_blocks": 1,
+      "minimum_moving_blocks": 1,
+      "minimum_paid_subset": [
+        [
+          316,
+          316,
+          309
+        ]
+      ],
+      "minimum_singletons": 1,
+      "outside_sources": 2,
+      "paid_cards": [
+        [
+          322,
+          324,
+          322
+        ],
+        [
+          317,
+          320,
+          317
+        ],
+        [
+          316,
+          316,
+          309
+        ],
+        [
+          329,
+          333,
+          329
+        ],
+        [
+          339,
+          340,
+          339
+        ]
+      ],
+      "retained": 0,
+      "retained_outside_sources": 0,
+      "role": "discard",
+      "root_sha256": "fcea5ba7de540bf3caa1cc3fba4507f0359735b356dfb4530b2c1ac2c6cd9937",
+      "runs": [
+        [
+          1,
+          308,
+          1
+        ],
+        [
+          316,
+          316,
+          309
+        ],
+        [
+          309,
+          315,
+          310
+        ],
+        [
+          317,
+          500,
+          317
+        ]
+      ],
+      "selected_sha256": "89c9b1b269b72bb276739afb870494dbe4bd6a1da147fbdcf918d014adb48f68",
+      "singletons": [
+        [
+          316,
+          316,
+          309
+        ]
+      ],
+      "stage": 3,
+      "subsets_reproducing": 16,
+      "used_held": 1,
+      "used_parent": 1,
+      "written": 0
+    },
+    {
+      "added": 3,
+      "blocks": [
+        [
+          145,
+          145,
+          148
+        ]
+      ],
+      "case": "dev-chain-braid-01",
+      "cheapest_at_minimum_blocks": 1,
+      "chosen": 1,
+      "equal_paid_subset": [
+        [
+          145,
+          145,
+          148
+        ]
+      ],
+      "gain": "0.001585638554550254366641064337",
+      "minimum_blocks": 1,
+      "minimum_moving_blocks": 1,
+      "minimum_paid_subset": [
+        [
+          145,
+          145,
+          148
+        ]
+      ],
+      "minimum_singletons": 1,
+      "outside_sources": 0,
+      "paid_cards": [
+        [
+          145,
+          145,
+          148
+        ],
+        [
+          148,
+          148,
+          147
+        ],
+        [
+          149,
+          149,
+          149
+        ],
+        [
+          144,
+          144,
+          144
+        ],
+        [
+          146,
+          147,
+          145
+        ]
+      ],
+      "retained": 1,
+      "retained_outside_sources": 0,
+      "role": "discard",
+      "root_sha256": "5b4fa121012ea0dded09f1357f724fbabb91295d85cffbdb63ba4c3a98d85d07",
+      "runs": [
+        [
+          1,
+          144,
+          1
+        ],
+        [
+          146,
+          148,
+          145
+        ],
+        [
+          145,
+          145,
+          148
+        ],
+        [
+          149,
+          500,
+          149
+        ]
+      ],
+      "selected_sha256": "70e43f7f47c691e5cc221a8078aaff9a305fa0adac47f4b1563fc3162e887529",
+      "singletons": [
+        [
+          145,
+          145,
+          148
+        ]
+      ],
+      "stage": 4,
+      "subsets_reproducing": 20,
+      "used_held": 1,
+      "used_parent": 1,
+      "written": 0
+    },
+    {
+      "added": 3,
+      "blocks": [
+        [
+          71,
+          71,
+          75
+        ]
+      ],
+      "case": "dev-chain-braid-01",
+      "cheapest_at_minimum_blocks": 1,
+      "chosen": 1,
+      "equal_paid_subset": [
+        [
+          72,
+          75,
+          71
+        ]
+      ],
+      "gain": "0.01271775019914842528801927408",
+      "minimum_blocks": 1,
+      "minimum_moving_blocks": 1,
+      "minimum_paid_subset": [
+        [
+          72,
+          75,
+          71
+        ]
+      ],
+      "minimum_singletons": 1,
+      "outside_sources": 2,
+      "paid_cards": [
+        [
+          72,
+          75,
+          71
+        ],
+        [
+          70,
+          70,
+          70
+        ],
+        [
+          71,
+          71,
+          75
+        ],
+        [
+          101,
+          104,
+          101
+        ],
+        [
+          79,
+          81,
+          79
+        ]
+      ],
+      "retained": 1,
+      "retained_outside_sources": 0,
+      "role": "active",
+      "root_sha256": "847e6946b9a684508825a83c6195702cd7d0d4a82355427b64c7634436754c85",
+      "runs": [
+        [
+          1,
+          70,
+          1
+        ],
+        [
+          72,
+          75,
+          71
+        ],
+        [
+          71,
+          71,
+          75
+        ],
+        [
+          76,
+          500,
+          76
+        ]
+      ],
+      "selected_sha256": "e47b53818e6212128b369622d9ec005a633aca6ad70e7f55fac09bf1985517ef",
+      "singletons": [
+        [
+          71,
+          71,
+          75
+        ]
+      ],
+      "stage": 1,
+      "subsets_reproducing": 24,
+      "used_held": 1,
+      "used_parent": 1,
+      "written": 1
+    },
+    {
+      "added": 3,
+      "blocks": [
+        [
+          299,
+          299,
+          296
+        ]
+      ],
+      "case": "dev-chain-braid-01",
+      "cheapest_at_minimum_blocks": 1,
+      "chosen": 1,
+      "equal_paid_subset": [
+        [
+          296,
+          298,
+          297
+        ]
+      ],
+      "gain": "0.003481253861123814429495438009",
+      "minimum_blocks": 1,
+      "minimum_moving_blocks": 1,
+      "minimum_paid_subset": [
+        [
+          296,
+          298,
+          297
+        ]
+      ],
+      "minimum_singletons": 1,
+      "outside_sources": 0,
+      "paid_cards": [
+        [
+          296,
+          298,
+          297
+        ],
+        [
+          299,
+          299,
+          296
+        ],
+        [
+          300,
+          300,
+          300
+        ],
+        [
+          291,
+          295,
+          291
+        ],
+        [
+          288,
+          290,
+          288
+        ]
+      ],
+      "retained": 1,
+      "retained_outside_sources": 0,
+      "role": "active",
+      "root_sha256": "ce0ab783ce6cda61ef8842a868d9ce6797e1814fd5ab395ddc197073f5e25eeb",
+      "runs": [
+        [
+          1,
+          295,
+          1
+        ],
+        [
+          299,
+          299,
+          296
+        ],
+        [
+          296,
+          298,
+          297
+        ],
+        [
+          300,
+          500,
+          300
+        ]
+      ],
+      "selected_sha256": "18f0b889ff13401b1a80d50075b8abd14799bd8832a4e6b2f6fee74c2df4f193",
+      "singletons": [
+        [
+          299,
+          299,
+          296
+        ]
+      ],
+      "stage": 2,
+      "subsets_reproducing": 24,
+      "used_held": 1,
+      "used_parent": 1,
+      "written": 1
+    },
+    {
+      "added": 3,
+      "blocks": [
+        [
+          164,
+          164,
+          169
+        ]
+      ],
+      "case": "dev-chain-braid-01",
+      "cheapest_at_minimum_blocks": 1,
+      "chosen": 1,
+      "equal_paid_subset": [
+        [
+          164,
+          164,
+          169
+        ]
+      ],
+      "gain": "0.0009344021356161210677122764349",
+      "minimum_blocks": 1,
+      "minimum_moving_blocks": 1,
+      "minimum_paid_subset": [
+        [
+          164,
+          164,
+          169
+        ]
+      ],
+      "minimum_singletons": 1,
+      "outside_sources": 0,
+      "paid_cards": [
+        [
+          170,
+          172,
+          170
+        ],
+        [
+          165,
+          165,
+          164
+        ],
+        [
+          167,
+          167,
+          166
+        ],
+        [
+          169,
+          169,
+          168
+        ],
+        [
+          164,
+          164,
+          169
+        ]
+      ],
+      "retained": 0,
+      "retained_outside_sources": 0,
+      "role": "active",
+      "root_sha256": "8570148c9861abf45c7a7b40af485c9b944eea3f19735cb2c315c2040693d032",
+      "runs": [
+        [
+          1,
+          163,
+          1
+        ],
+        [
+          165,
+          169,
+          164
+        ],
+        [
+          164,
+          164,
+          169
+        ],
+        [
+          170,
+          500,
+          170
+        ]
+      ],
+      "selected_sha256": "ad734fb52afa734f8f9c3d58efe7d9f9c650230f503903baff997dd0233a61e3",
+      "singletons": [
+        [
+          164,
+          164,
+          169
+        ]
+      ],
+      "stage": 3,
+      "subsets_reproducing": 16,
+      "used_held": 1,
+      "used_parent": 1,
+      "written": 1
+    },
+    {
+      "added": 3,
+      "blocks": [
+        [
+          319,
+          320,
+          369
+        ]
+      ],
+      "case": "dev-directed-affinity-01",
+      "cheapest_at_minimum_blocks": 2,
+      "chosen": 2,
+      "equal_paid_subset": [
+        [
+          319,
+          320,
+          369
+        ]
+      ],
+      "gain": "0.01040374392348822069883540158",
+      "minimum_blocks": 1,
+      "minimum_moving_blocks": 1,
+      "minimum_paid_subset": [
+        [
+          319,
+          320,
+          369
+        ]
+      ],
+      "minimum_singletons": 2,
+      "outside_sources": 3,
+      "paid_cards": [
+        [
+          319,
+          320,
+          369
+        ],
+        [
+          309,
+          309,
+          309
+        ],
+        [
+          308,
+          308,
+          308
+        ],
+        [
+          303,
+          304,
+          303
+        ],
+        [
+          302,
+          302,
+          302
+        ]
+      ],
+      "retained": 1,
+      "retained_outside_sources": 1,
+      "role": "active",
+      "root_sha256": "02b525544d401a340776e24fcbe44d6e3f043e320b0f64446710124733f0596f",
+      "runs": [
+        [
+          1,
+          318,
+          1
+        ],
+        [
+          321,
+          370,
+          319
+        ],
+        [
+          319,
+          320,
+          369
+        ],
+        [
+          371,
+          426,
+          371
+        ]
+      ],
+      "selected_sha256": "1bc9f2e7facb6ba0d82213423c82f3bc048d8d8b1235745cb0bb8b2524efc7ea",
+      "singletons": [
+        [
+          319,
+          319,
+          369
+        ],
+        [
+          320,
+          320,
+          370
+        ]
+      ],
+      "stage": 1,
+      "subsets_reproducing": 16,
+      "used_held": 1,
+      "used_parent": 1,
+      "written": 1
+    },
+    {
+      "added": 3,
+      "blocks": [
+        [
+          428,
+          430,
+          423
+        ]
+      ],
+      "case": "dev-risk-coupled-01",
+      "cheapest_at_minimum_blocks": 3,
+      "chosen": 1,
+      "equal_paid_subset": [
+        [
+          423,
+          427,
+          426
+        ]
+      ],
+      "gain": "0.0006789323427166820216951147896",
+      "minimum_blocks": 1,
+      "minimum_moving_blocks": 1,
+      "minimum_paid_subset": [
+        [
+          423,
+          427,
+          426
+        ]
+      ],
+      "minimum_singletons": 3,
+      "outside_sources": 0,
+      "paid_cards": [
+        [
+          423,
+          427,
+          426
+        ],
+        [
+          430,
+          430,
+          425
+        ],
+        [
+          431,
+          431,
+          431
+        ],
+        [
+          428,
+          429,
+          423
+        ],
+        [
+          421,
+          422,
+          421
+        ]
+      ],
+      "retained": 2,
+      "retained_outside_sources": 0,
+      "role": "active",
+      "root_sha256": "8d4d8fcecc3e2b78e21cefbf3ad1fabc6ab07789d4b5f90cb3cf579389397b55",
+      "runs": [
+        [
+          1,
+          422,
+          1
+        ],
+        [
+          428,
+          430,
+          423
+        ],
+        [
+          423,
+          427,
+          426
+        ],
+        [
+          431,
+          478,
+          431
+        ]
+      ],
+      "selected_sha256": "2af35311b3da2ccfcf140a7e366091b32fd213c0831102d1dee73f0b01354ab1",
+      "singletons": [
+        [
+          428,
+          428,
+          423
+        ],
+        [
+          429,
+          429,
+          424
+        ],
+        [
+          430,
+          430,
+          425
+        ]
+      ],
+      "stage": 1,
+      "subsets_reproducing": 20,
+      "used_held": 1,
+      "used_parent": 1,
+      "written": 1
+    },
+    {
+      "added": 3,
+      "blocks": [
+        [
+          431,
+          433,
+          436
+        ]
+      ],
+      "case": "dev-risk-coupled-01",
+      "cheapest_at_minimum_blocks": 3,
+      "chosen": 1,
+      "equal_paid_subset": [
+        [
+          431,
+          433,
+          436
+        ]
+      ],
+      "gain": "0.0003561441657049414913642928793",
+      "minimum_blocks": 1,
+      "minimum_moving_blocks": 1,
+      "minimum_paid_subset": [
+        [
+          431,
+          433,
+          436
+        ]
+      ],
+      "minimum_singletons": 3,
+      "outside_sources": 0,
+      "paid_cards": [
+        [
+          431,
+          433,
+          436
+        ],
+        [
+          438,
+          438,
+          435
+        ],
+        [
+          439,
+          439,
+          439
+        ],
+        [
+          434,
+          435,
+          431
+        ],
+        [
+          428,
+          430,
+          428
+        ]
+      ],
+      "retained": 1,
+      "retained_outside_sources": 0,
+      "role": "active",
+      "root_sha256": "9ac77c878e5dc1a7f5ac62c9191dd01ce6d816e565e33037e0a0be27a4df91b2",
+      "runs": [
+        [
+          1,
+          430,
+          1
+        ],
+        [
+          434,
+          438,
+          431
+        ],
+        [
+          431,
+          433,
+          436
+        ],
+        [
+          439,
+          478,
+          439
+        ]
+      ],
+      "selected_sha256": "c4e31c57d9396ec019fd6400f79528d9c4ab2794377642abd5ca5124961e1e03",
+      "singletons": [
+        [
+          431,
+          431,
+          436
+        ],
+        [
+          432,
+          432,
+          437
+        ],
+        [
+          433,
+          433,
+          438
+        ]
+      ],
+      "stage": 3,
+      "subsets_reproducing": 16,
+      "used_held": 1,
+      "used_parent": 1,
+      "written": 1
+    },
+    {
+      "added": 3,
+      "blocks": [
+        [
+          91,
+          91,
+          93
+        ]
+      ],
+      "case": "dev-risk-coupled-01",
+      "cheapest_at_minimum_blocks": 1,
+      "chosen": 1,
+      "equal_paid_subset": [
+        [
+          91,
+          91,
+          93
+        ]
+      ],
+      "gain": "0.002244261303445599926138098741",
+      "minimum_blocks": 1,
+      "minimum_moving_blocks": 1,
+      "minimum_paid_subset": [
+        [
+          91,
+          91,
+          93
+        ]
+      ],
+      "minimum_singletons": 1,
+      "outside_sources": 0,
+      "paid_cards": [
+        [
+          91,
+          91,
+          93
+        ],
+        [
+          93,
+          93,
+          92
+        ],
+        [
+          94,
+          94,
+          94
+        ],
+        [
+          90,
+          90,
+          90
+        ],
+        [
+          92,
+          92,
+          91
+        ]
+      ],
+      "retained": 3,
+      "retained_outside_sources": 0,
+      "role": "discard",
+      "root_sha256": "390244f7b2f3a429c6e420bd48225f6b3ad5dcc718d91f047a9b72331ad83f0e",
+      "runs": [
+        [
+          1,
+          90,
+          1
+        ],
+        [
+          92,
+          93,
+          91
+        ],
+        [
+          91,
+          91,
+          93
+        ],
+        [
+          94,
+          478,
+          94
+        ]
+      ],
+      "selected_sha256": "41925790261694edb63f1cd42b8d6a95395099e6c2890f48cde479450d4dc2d7",
+      "singletons": [
+        [
+          91,
+          91,
+          93
+        ]
+      ],
+      "stage": 1,
+      "subsets_reproducing": 20,
+      "used_held": 1,
+      "used_parent": 1,
+      "written": 0
+    },
+    {
+      "added": 3,
+      "blocks": [
+        [
+          354,
+          354,
+          339
+        ]
+      ],
+      "case": "dev-risk-coupled-01",
+      "cheapest_at_minimum_blocks": 1,
+      "chosen": 1,
+      "equal_paid_subset": [
+        [
+          354,
+          354,
+          339
+        ]
+      ],
+      "gain": "0.001186673217945591762378662531",
+      "minimum_blocks": 1,
+      "minimum_moving_blocks": 1,
+      "minimum_paid_subset": [
+        [
+          354,
+          354,
+          339
+        ]
+      ],
+      "minimum_singletons": 1,
+      "outside_sources": 0,
+      "paid_cards": [
+        [
+          339,
+          340,
+          340
+        ],
+        [
+          345,
+          345,
+          346
+        ],
+        [
+          349,
+          350,
+          350
+        ],
+        [
+          354,
+          354,
+          339
+        ],
+        [
+          355,
+          355,
+          355
+        ]
+      ],
+      "retained": 1,
+      "retained_outside_sources": 0,
+      "role": "discard",
+      "root_sha256": "17189f8e7720ee19c2c5e57dcbb956995fb500b9868bbb1b715ef688922141a6",
+      "runs": [
+        [
+          1,
+          338,
+          1
+        ],
+        [
+          354,
+          354,
+          339
+        ],
+        [
+          339,
+          353,
+          340
+        ],
+        [
+          355,
+          478,
+          355
+        ]
+      ],
+      "selected_sha256": "2bf97899bd0a37d7ece0cf1d96b971c3e2d75626b1ddd5cd069a589a6e3e702e",
+      "singletons": [
+        [
+          354,
+          354,
+          339
+        ]
+      ],
+      "stage": 2,
+      "subsets_reproducing": 16,
+      "used_held": 1,
+      "used_parent": 1,
+      "written": 0
+    }
+  ]
+}

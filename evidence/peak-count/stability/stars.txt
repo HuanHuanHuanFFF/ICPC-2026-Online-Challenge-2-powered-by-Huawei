@@ -1,0 +1,6 @@
+leaves=1 abstract orientations={'long': 12, 'short': 2, 'cycle': 2}
+  maps=100, number of bad contexts at unclean centers={2: 82, 1: 16}
+leaves=2 abstract orientations={'long': 152, 'cycle': 96, 'short': 8}
+  maps=10000, number of bad contexts at unclean centers={4: 9424, 2: 176, 3: 384}
+three-cube oriented paths with complement matching 96
+exact checks of binomial losses 31255

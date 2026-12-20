@@ -1,0 +1,550 @@
+{
+  "sizes": [
+    {
+      "tasks": 1,
+      "endpoints": 1,
+      "raw_row_patterns": 1,
+      "masks": 1
+    },
+    {
+      "tasks": 2,
+      "endpoints": 2,
+      "raw_row_patterns": 9,
+      "masks": 3
+    },
+    {
+      "tasks": 3,
+      "endpoints": 6,
+      "raw_row_patterns": 49,
+      "masks": 13
+    },
+    {
+      "tasks": 4,
+      "endpoints": 24,
+      "raw_row_patterns": 417,
+      "masks": 57
+    },
+    {
+      "tasks": 5,
+      "endpoints": 120,
+      "raw_row_patterns": 4241,
+      "masks": 341
+    },
+    {
+      "tasks": 6,
+      "endpoints": 720,
+      "raw_row_patterns": 51657,
+      "masks": 2307
+    },
+    {
+      "tasks": 7,
+      "endpoints": 5040,
+      "raw_row_patterns": 730913,
+      "masks": 18089
+    }
+  ],
+  "patterns": [
+    {
+      "lengths": [],
+      "low": 1,
+      "high": 1,
+      "total_joint_frequency": [
+        [
+          1,
+          1,
+          7
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        2,
+        2
+      ],
+      "low": 2,
+      "high": 2,
+      "total_joint_frequency": [
+        [
+          2,
+          2,
+          126
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "low": 4,
+      "high": 8,
+      "total_joint_frequency": [
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          5,
+          4,
+          8
+        ],
+        [
+          6,
+          4,
+          8
+        ],
+        [
+          8,
+          8,
+          1
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        2,
+        2,
+        3
+      ],
+      "low": 2,
+      "high": 4,
+      "total_joint_frequency": [
+        [
+          2,
+          2,
+          63
+        ],
+        [
+          3,
+          2,
+          126
+        ],
+        [
+          4,
+          4,
+          252
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        2,
+        4
+      ],
+      "low": 2,
+      "high": 2,
+      "total_joint_frequency": [
+        [
+          2,
+          2,
+          864
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        2,
+        6
+      ],
+      "low": 2,
+      "high": 2,
+      "total_joint_frequency": [
+        [
+          2,
+          2,
+          720
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        3
+      ],
+      "low": 2,
+      "high": 2,
+      "total_joint_frequency": [
+        [
+          2,
+          2,
+          126
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        3,
+        3
+      ],
+      "low": 2,
+      "high": 4,
+      "total_joint_frequency": [
+        [
+          2,
+          2,
+          36
+        ],
+        [
+          3,
+          2,
+          72
+        ],
+        [
+          4,
+          4,
+          324
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        3,
+        5
+      ],
+      "low": 2,
+      "high": 4,
+      "total_joint_frequency": [
+        [
+          2,
+          2,
+          80
+        ],
+        [
+          3,
+          2,
+          160
+        ],
+        [
+          4,
+          4,
+          368
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        4,
+        4
+      ],
+      "low": 2,
+      "high": 2,
+      "total_joint_frequency": [
+        [
+          2,
+          2,
+          276
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        5
+      ],
+      "low": 2,
+      "high": 2,
+      "total_joint_frequency": [
+        [
+          2,
+          2,
+          672
+        ]
+      ]
+    },
+    {
+      "lengths": [
+        7
+      ],
+      "low": 2,
+      "high": 2,
+      "total_joint_frequency": [
+        [
+          2,
+          2,
+          1620
+        ]
+      ]
+    }
+  ],
+  "witnesses": {
+    "single_middle_outside_support": {
+      "n": 4,
+      "p": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "q": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          3,
+          4,
+          2
+        ]
+      ],
+      "mask_rings_in_binary_order": [
+        1,
+        1
+      ],
+      "axis": [
+        2
+      ],
+      "middle_successor": [
+        4,
+        2,
+        0,
+        1,
+        3
+      ]
+    },
+    "middle_can_change": {
+      "n": 4,
+      "p": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "q": [
+        2,
+        1,
+        4,
+        3
+      ],
+      "groups": [
+        [
+          0,
+          1,
+          3,
+          4,
+          2
+        ]
+      ],
+      "mask_rings_in_binary_order": [
+        1,
+        1
+      ],
+      "middle_variants": [
+        [
+          [
+            0
+          ],
+          3,
+          [
+            1,
+            3,
+            2,
+            0,
+            4
+          ]
+        ],
+        [
+          [
+            1
+          ],
+          3,
+          [
+            2,
+            1,
+            4,
+            3,
+            0
+          ]
+        ],
+        [
+          [
+            2
+          ],
+          1,
+          [
+            4,
+            2,
+            0,
+            1,
+            3
+          ]
+        ],
+        [
+          [
+            3
+          ],
+          3,
+          [
+            0,
+            4,
+            3,
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            4
+          ],
+          1,
+          [
+            3,
+            0,
+            1,
+            4,
+            2
+          ]
+        ]
+      ]
+    },
+    "unequal_complement_ring_count": {
+      "n": 5,
+      "p": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q": [
+        3,
+        2,
+        5,
+        4,
+        1
+      ],
+      "groups": [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          5,
+          3
+        ]
+      ],
+      "mask_rings_in_binary_order": [
+        1,
+        1,
+        3,
+        1
+      ]
+    },
+    "complement_not_route": {
+      "n": 5,
+      "p": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q": [
+        3,
+        2,
+        5,
+        4,
+        1
+      ],
+      "groups": [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          5,
+          3
+        ]
+      ],
+      "mask_rings_in_binary_order": [
+        1,
+        1,
+        3,
+        1
+      ]
+    },
+    "lower_simultaneous_not_total": {
+      "n": 5,
+      "p": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q": [
+        3,
+        2,
+        5,
+        4,
+        1
+      ],
+      "groups": [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          5,
+          3
+        ]
+      ],
+      "mask_rings_in_binary_order": [
+        1,
+        1,
+        3,
+        1
+      ]
+    },
+    "odd_groups_only_two_routes": {
+      "n": 5,
+      "p": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "q": [
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "groups": [
+        [
+          0,
+          4,
+          2
+        ],
+        [
+          1,
+          5,
+          3
+        ]
+      ],
+      "mask_rings_in_binary_order": [
+        1,
+        3,
+        3,
+        1
+      ]
+    }
+  },
+  "historical_checks": {
+    "pairs": 145,
+    "all_masks": 10376,
+    "sentinel_axis_exhausted": 117
+  }
+}

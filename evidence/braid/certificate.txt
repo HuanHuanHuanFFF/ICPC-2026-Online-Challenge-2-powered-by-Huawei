@@ -1,0 +1,16 @@
+lambda=2 q=0 p=0 base=0 A<=370 -> 156 -> 78 -> 54 -> 45
+lambda=7 q=0 p=0 base=0 A<=45 -> 29 -> 13 -> -1
+lambda=2 q=0 p=1 base=65 A<=370 -> 184 -> 106 -> 76 -> 62
+lambda=2 q=0 p=2 base=130 A<=370 -> 221 -> 169 -> 147 -> 129
+lambda=2 q=0 p=3 base=195 A<=370 -> 260 -> 205 -> 183
+lambda=2 q=0 p=4 base=260 A<=370 -> 292 -> 255
+lambda=2 q=0 p=5 base=325 A<=370 -> 320
+lambda=2 q=1 p=0 base=124 A<=370 -> 158 -> 75
+lambda=2 q=1 p=1 base=188 A<=370 -> 197 -> 145
+lambda=2 q=1 p=2 base=252 A<=370 -> 239
+lambda=2 q=1 p=3 base=316 A<=370 -> 265
+lambda=2 q=2 p=0 base=244 A<=370 -> 177
+lambda=2 q=2 p=1 base=307 A<=370 -> 213
+lambda=2 q=2 p=2 base=370 A<=370 -> 235
+lambda=2 q=3 p=0 base=360 A<=370 -> 183
+No feasible K=4240. Distance >= 70982

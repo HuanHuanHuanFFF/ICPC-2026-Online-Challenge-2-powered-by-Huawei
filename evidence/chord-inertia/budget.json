@@ -1,0 +1,70 @@
+{
+  "counts": {
+    "balanced_gaps": 98,
+    "budget_failures_unbalanced": 4,
+    "budget_implications": 25702,
+    "cases": 146,
+    "independent_prefix_dimensions": 7,
+    "interpolations": 12120,
+    "nonzero_residual_tables": 96,
+    "raw_orders": 6060,
+    "weighted_cut_tests": 61672
+  },
+  "gap": [
+    {
+      "cost": 88,
+      "legal": true,
+      "order": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "cost": 90,
+      "legal": false,
+      "order": [
+        4,
+        2,
+        3,
+        1,
+        5
+      ]
+    },
+    {
+      "cost": 90,
+      "legal": false,
+      "order": [
+        1,
+        2,
+        5,
+        4,
+        3
+      ]
+    },
+    {
+      "cost": 88,
+      "legal": true,
+      "order": [
+        4,
+        2,
+        5,
+        1,
+        3
+      ]
+    }
+  ],
+  "interior": [
+    54,
+    59,
+    55,
+    59,
+    50,
+    55,
+    50,
+    54
+  ],
+  "seed": 314159
+}

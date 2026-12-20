@@ -1,0 +1,264 @@
+{
+  "small": [
+    {
+      "m": 1,
+      "endpoint_cost": 1500170002,
+      "budget": 2000170002,
+      "endpoint_points": "47.2356515793",
+      "bottom_points": "36.7879441171",
+      "phases": [
+        1,
+        4,
+        1
+      ],
+      "t_to_min_step": [
+        [
+          4,
+          4
+        ]
+      ]
+    },
+    {
+      "m": 2,
+      "endpoint_cost": 6000540004,
+      "budget": 8000540004,
+      "endpoint_points": "47.2358582102",
+      "bottom_points": "36.7879441171",
+      "phases": [
+        17,
+        36,
+        17
+      ],
+      "t_to_min_step": [
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          8,
+          16
+        ]
+      ]
+    },
+    {
+      "m": 3,
+      "endpoint_cost": 13501110006,
+      "budget": 18001110006,
+      "endpoint_points": "47.2359270889",
+      "bottom_points": "36.7879441171",
+      "phases": [
+        262,
+        400,
+        262
+      ],
+      "t_to_min_step": [
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          8,
+          16
+        ],
+        [
+          10,
+          22
+        ],
+        [
+          10,
+          24
+        ],
+        [
+          12,
+          32
+        ],
+        [
+          12,
+          34
+        ],
+        [
+          12,
+          36
+        ]
+      ]
+    }
+  ],
+  "large": {
+    "m": 125,
+    "endpoint_cost": 23439071250250,
+    "budget": 31251571250250,
+    "endpoint_points": "47.2360615428",
+    "bottom_points": "36.7879441171",
+    "witnesses": [
+      {
+        "t": 1,
+        "support": {
+          "r": 1,
+          "s": 1,
+          "changed": 4,
+          "pairs": 4
+        },
+        "order": {
+          "r": 1,
+          "s": 1,
+          "changed": 4,
+          "pairs": 4
+        }
+      },
+      {
+        "t": 2,
+        "support": {
+          "r": 1,
+          "s": 2,
+          "changed": 6,
+          "pairs": 8
+        },
+        "order": {
+          "r": 1,
+          "s": 2,
+          "changed": 6,
+          "pairs": 8
+        }
+      },
+      {
+        "t": 3,
+        "support": {
+          "r": 1,
+          "s": 3,
+          "changed": 8,
+          "pairs": 12
+        },
+        "order": {
+          "r": 1,
+          "s": 3,
+          "changed": 8,
+          "pairs": 12
+        }
+      },
+      {
+        "t": 5,
+        "support": {
+          "r": 2,
+          "s": 3,
+          "changed": 10,
+          "pairs": 22
+        },
+        "order": {
+          "r": 1,
+          "s": 5,
+          "changed": 12,
+          "pairs": 20
+        }
+      },
+      {
+        "t": 37,
+        "support": {
+          "r": 5,
+          "s": 8,
+          "changed": 26,
+          "pairs": 154
+        },
+        "order": {
+          "r": 1,
+          "s": 37,
+          "changed": 76,
+          "pairs": 148
+        }
+      },
+      {
+        "t": 126,
+        "support": {
+          "r": 9,
+          "s": 14,
+          "changed": 46,
+          "pairs": 504
+        },
+        "order": {
+          "r": 2,
+          "s": 63,
+          "changed": 130,
+          "pairs": 504
+        }
+      },
+      {
+        "t": 7777,
+        "support": {
+          "r": 82,
+          "s": 95,
+          "changed": 354,
+          "pairs": 31134
+        },
+        "order": {
+          "r": 77,
+          "s": 101,
+          "changed": 356,
+          "pairs": 31108
+        }
+      },
+      {
+        "t": 15624,
+        "support": {
+          "r": 125,
+          "s": 125,
+          "changed": 500,
+          "pairs": 62498
+        },
+        "order": {
+          "r": 125,
+          "s": 125,
+          "changed": 500,
+          "pairs": 62498
+        }
+      },
+      {
+        "t": 15625,
+        "support": {
+          "r": 125,
+          "s": 125,
+          "changed": 500,
+          "pairs": 62500
+        },
+        "order": {
+          "r": 125,
+          "s": 125,
+          "changed": 500,
+          "pairs": 62500
+        }
+      }
+    ]
+  },
+  "ratio": {
+    "all_shuffles": 34720,
+    "selected_path": 28320,
+    "naive_counterexample": [
+      1500280002,
+      2500280002,
+      1500330002
+    ],
+    "pivot_costs": [
+      7621154,
+      15021154,
+      7621154
+    ],
+    "rho": "110577/3700000",
+    "lower_bound": "-59049/109520",
+    "pivot_drop": "23.4202686402",
+    "coarse_bound": "23.8651218541"
+  }
+}

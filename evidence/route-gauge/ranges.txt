@@ -1,0 +1,7 @@
+dev-risk-coupled-01 change ((4, 392, 107), (5, 34, 392), (6, 107, 34)) flipped [(34, 107), (392, 107)] d 2 delta (-75850, 79873921, -613) H 61776421 62261705 threshold 62238111.647296
+dev-risk-coupled-01 change ((14, 445, 342), (15, 342, 445)) flipped [(445, 342)] d 4 delta (-21715, -22156400, -176) H 61306668 61656548 threshold 61384400.801429
+dev-risk-coupled-02 change ((49, 424, 156), (50, 156, 424)) flipped [(424, 156)] d 38 delta (-89375, -253406884, -738) H 59405058 59804188 threshold 59603731.946141
+dev-risk-coupled-02 change ((53, 331, 351), (54, 351, 212), (55, 212, 331)) flipped [(331, 212), (331, 351)] d 20 delta (30371, 323793981, 239) H 59648430 59317144 threshold 59600285.367630
+n=4 parity sign counts [Counter({-1: 6, 1: 6}), Counter({3: 3, -1: 3, -3: 3, 1: 3})]
+n=4..500 direct permutations 11928 n>=5 min even-odd log gap 4.996649234668332e-07
+all n! uniform upper bound on log spread 1.167918517145651e-06

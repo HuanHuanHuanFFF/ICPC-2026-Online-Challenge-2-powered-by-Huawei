@@ -1,0 +1,221 @@
+[
+  {
+    "k": 2,
+    "words": 6,
+    "adjacent_pairs": 6,
+    "ones": {
+      "weights": [
+        1
+      ],
+      "loss": 1,
+      "sign_loss": 1
+    },
+    "varied": {
+      "weights": [
+        15
+      ],
+      "loss": 15,
+      "sign_loss": 15
+    }
+  },
+  {
+    "k": 3,
+    "words": 18,
+    "adjacent_pairs": 28,
+    "ones": {
+      "weights": [
+        1,
+        1
+      ],
+      "loss": 2,
+      "sign_loss": 1,
+      "exact_witness_counts_by_cardinality": {
+        "mixed": [
+          0,
+          0,
+          2
+        ],
+        "edges": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "varied": {
+      "weights": [
+        22,
+        6
+      ],
+      "loss": 28,
+      "sign_loss": 22,
+      "exact_witness_counts_by_cardinality": {
+        "mixed": [
+          0,
+          0,
+          2
+        ],
+        "edges": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    }
+  },
+  {
+    "k": 4,
+    "words": 54,
+    "adjacent_pairs": 114,
+    "ones": {
+      "weights": [
+        1,
+        1,
+        1
+      ],
+      "loss": 2,
+      "sign_loss": 1,
+      "exact_witness_counts_by_cardinality": {
+        "mixed": [
+          0,
+          0,
+          4
+        ],
+        "edges": [
+          0,
+          0,
+          0,
+          2
+        ]
+      }
+    },
+    "varied": {
+      "weights": [
+        29,
+        13,
+        26
+      ],
+      "loss": 42,
+      "sign_loss": 29,
+      "exact_witness_counts_by_cardinality": {
+        "mixed": [
+          0,
+          0,
+          2
+        ],
+        "edges": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    }
+  },
+  {
+    "k": 5,
+    "words": 162,
+    "adjacent_pairs": 432,
+    "ones": {
+      "weights": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "loss": 2,
+      "sign_loss": 1,
+      "exact_witness_counts_by_cardinality": {
+        "mixed": [
+          0,
+          0,
+          6
+        ],
+        "edges": [
+          0,
+          0,
+          0,
+          3
+        ]
+      }
+    },
+    "varied": {
+      "weights": [
+        7,
+        20,
+        4,
+        17
+      ],
+      "loss": 27,
+      "sign_loss": 20,
+      "exact_witness_counts_by_cardinality": {
+        "mixed": [
+          0,
+          0,
+          2
+        ],
+        "edges": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    }
+  },
+  {
+    "k": 6,
+    "words": 486,
+    "adjacent_pairs": 1566,
+    "ones": {
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "loss": 2,
+      "sign_loss": 1,
+      "exact_witness_counts_by_cardinality": {
+        "mixed": [
+          0,
+          0,
+          8
+        ],
+        "edges": [
+          0,
+          0,
+          0,
+          4
+        ]
+      }
+    },
+    "varied": {
+      "weights": [
+        14,
+        27,
+        11,
+        24,
+        8
+      ],
+      "loss": 41,
+      "sign_loss": 27,
+      "exact_witness_counts_by_cardinality": {
+        "mixed": [
+          0,
+          0,
+          2
+        ],
+        "edges": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    }
+  }
+]

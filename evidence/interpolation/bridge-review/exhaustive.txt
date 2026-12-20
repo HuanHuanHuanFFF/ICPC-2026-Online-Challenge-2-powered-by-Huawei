@@ -1,0 +1,33 @@
+n=1 parents=1 masks=1 single=1 closed=1 intersection=1 outside=0 one_common=0 sum_positions=0 both_windows=0 unsynced=0
+unit outside_checks=0 sums_preserved=0 coplanar=0 positive_parallel=0 parallel_not_equal=0 two_common=0
+binary_except_unit outside_checks=0 sums_preserved=0 coplanar=0 positive_parallel=0 parallel_not_equal=0 two_common=0
+n=2 parents=2 masks=3 single=3 closed=3 intersection=3 outside=0 one_common=0 sum_positions=0 both_windows=0 unsynced=0
+unit outside_checks=0 sums_preserved=0 coplanar=0 positive_parallel=0 parallel_not_equal=0 two_common=0
+binary_except_unit outside_checks=0 sums_preserved=0 coplanar=0 positive_parallel=0 parallel_not_equal=0 two_common=0
+n=3 parents=6 masks=13 single=11 closed=11 intersection=11 outside=0 one_common=0 sum_positions=0 both_windows=0 unsynced=0
+unit outside_checks=0 sums_preserved=0 coplanar=0 positive_parallel=0 parallel_not_equal=0 two_common=0
+binary_except_unit outside_checks=0 sums_preserved=0 coplanar=0 positive_parallel=0 parallel_not_equal=0 two_common=0
+n=4 parents=24 masks=57 single=47 closed=47 intersection=47 outside=0 one_common=0 sum_positions=0 both_windows=0 unsynced=0
+unit outside_checks=0 sums_preserved=0 coplanar=0 positive_parallel=0 parallel_not_equal=0 two_common=0
+binary_except_unit outside_checks=0 sums_preserved=0 coplanar=0 positive_parallel=0 parallel_not_equal=0 two_common=0
+n=5 parents=120 masks=341 single=259 closed=245 intersection=241 outside=6 one_common=4 sum_positions=0 both_windows=0 unsynced=4
+unit outside_checks=6 sums_preserved=0 coplanar=0 positive_parallel=0 parallel_not_equal=0 two_common=2
+binary_except_unit outside_checks=186 sums_preserved=0 coplanar=0 positive_parallel=0 parallel_not_equal=0 two_common=62
+n=6 parents=720 masks=2307 single=1649 closed=1495 intersection=1459 outside=63 one_common=40 sum_positions=0 both_windows=0 unsynced=36
+unit outside_checks=63 sums_preserved=0 coplanar=5 positive_parallel=4 parallel_not_equal=4 two_common=18
+binary_except_unit outside_checks=3969 sums_preserved=0 coplanar=155 positive_parallel=124 parallel_not_equal=124 two_common=1134
+positions 5274163 5234167 1274563
+tight_positions 5274163 5234167 1274563
+n=7 parents=5040 masks=18089 single=12165 closed=10495 intersection=10223 outside=659 one_common=388 sum_positions=1 both_windows=1 unsynced=272
+unit outside_checks=659 sums_preserved=1 coplanar=38 positive_parallel=29 parallel_not_equal=28 two_common=158
+binary_except_unit outside_checks=83693 sums_preserved=31 coplanar=2586 positive_parallel=1987 parallel_not_equal=1956 two_common=20066
+positions 16385274 16345278 12385674
+tight_positions 16385274 16345278 12385674
+n=8 parents=40320 masks=159905 single=101597 closed=83681 intersection=81623 outside=6810 one_common=3686 sum_positions=15 both_windows=13 unsynced=2058
+unit outside_checks=6810 sums_preserved=15 coplanar=280 positive_parallel=207 parallel_not_equal=192 two_common=1362
+binary_except_unit outside_checks=1736550 sums_preserved=1073 coplanar=38152 positive_parallel=28337 parallel_not_equal=27264 two_common=347310
+positions 127496385 127456389 123496785
+tight_positions 127496385 127456389 123496785
+n=9 parents=362880 masks=1575545 single=948677 closed=748929 intersection=732699 outside=73076 one_common=35856 sum_positions=173 both_windows=133 unsynced=16230
+unit outside_checks=73076 sums_preserved=173 coplanar=2192 positive_parallel=1581 parallel_not_equal=1408 two_common=12000
+binary_except_unit outside_checks=0 sums_preserved=0 coplanar=0 positive_parallel=0 parallel_not_equal=0 two_common=0

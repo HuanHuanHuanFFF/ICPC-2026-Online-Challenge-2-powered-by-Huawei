@@ -1,0 +1,1115 @@
+[
+  {
+    "case": "quality",
+    "sha256": "43b9277e00603d96514adc0643587425a5a4ddd0697443e5ea6e92221b5bd73f",
+    "budget": 19999449989,
+    "active": [],
+    "valid": 31,
+    "peaks": 10,
+    "peak_mask": "0x68161601",
+    "without_filter": 10,
+    "gap": "0.0000261740",
+    "angles": [
+      {
+        "word": "00000",
+        "cost": 19999449985,
+        "gain": "2",
+        "risk": "2",
+        "points": "13.1048234119",
+        "peak": true
+      },
+      {
+        "word": "10000",
+        "cost": 19999449986,
+        "gain": "3",
+        "risk": "3",
+        "points": "13.1047972365",
+        "peak": false
+      },
+      {
+        "word": "01000",
+        "cost": 19999449986,
+        "gain": "3",
+        "risk": "3",
+        "points": "13.1047972365",
+        "peak": false
+      },
+      {
+        "word": "11000",
+        "cost": 19999449987,
+        "gain": "4",
+        "risk": "4",
+        "points": "13.1047188511",
+        "peak": false
+      },
+      {
+        "word": "00100",
+        "cost": 19999449986,
+        "gain": "3",
+        "risk": "3",
+        "points": "13.1047972365",
+        "peak": false
+      },
+      {
+        "word": "10100",
+        "cost": 19999449987,
+        "gain": "4",
+        "risk": "4",
+        "points": "13.1047188511",
+        "peak": false
+      },
+      {
+        "word": "01100",
+        "cost": 19999449987,
+        "gain": "4",
+        "risk": "4",
+        "points": "13.1047188511",
+        "peak": false
+      },
+      {
+        "word": "11100",
+        "cost": 19999449988,
+        "gain": "5",
+        "risk": "5",
+        "points": "13.1045884645",
+        "peak": false
+      },
+      {
+        "word": "00010",
+        "cost": 19999449986,
+        "gain": "1",
+        "risk": "1",
+        "points": "13.1047971666",
+        "peak": false
+      },
+      {
+        "word": "10010",
+        "cost": 19999449987,
+        "gain": "2",
+        "risk": "2",
+        "points": "13.1048234105",
+        "peak": true
+      },
+      {
+        "word": "01010",
+        "cost": 19999449987,
+        "gain": "2",
+        "risk": "2",
+        "points": "13.1048234105",
+        "peak": true
+      },
+      {
+        "word": "11010",
+        "cost": 19999449988,
+        "gain": "3",
+        "risk": "3",
+        "points": "13.1047972352",
+        "peak": false
+      },
+      {
+        "word": "00110",
+        "cost": 19999449987,
+        "gain": "2",
+        "risk": "2",
+        "points": "13.1048234105",
+        "peak": true
+      },
+      {
+        "word": "10110",
+        "cost": 19999449988,
+        "gain": "3",
+        "risk": "3",
+        "points": "13.1047972352",
+        "peak": false
+      },
+      {
+        "word": "01110",
+        "cost": 19999449988,
+        "gain": "3",
+        "risk": "3",
+        "points": "13.1047972352",
+        "peak": false
+      },
+      {
+        "word": "11110",
+        "cost": 19999449989,
+        "gain": "4",
+        "risk": "4",
+        "points": "13.1047188498",
+        "peak": false
+      },
+      {
+        "word": "00001",
+        "cost": 19999449986,
+        "gain": "1",
+        "risk": "1",
+        "points": "13.1047971666",
+        "peak": false
+      },
+      {
+        "word": "10001",
+        "cost": 19999449987,
+        "gain": "2",
+        "risk": "2",
+        "points": "13.1048234105",
+        "peak": true
+      },
+      {
+        "word": "01001",
+        "cost": 19999449987,
+        "gain": "2",
+        "risk": "2",
+        "points": "13.1048234105",
+        "peak": true
+      },
+      {
+        "word": "11001",
+        "cost": 19999449988,
+        "gain": "3",
+        "risk": "3",
+        "points": "13.1047972352",
+        "peak": false
+      },
+      {
+        "word": "00101",
+        "cost": 19999449987,
+        "gain": "2",
+        "risk": "2",
+        "points": "13.1048234105",
+        "peak": true
+      },
+      {
+        "word": "10101",
+        "cost": 19999449988,
+        "gain": "3",
+        "risk": "3",
+        "points": "13.1047972352",
+        "peak": false
+      },
+      {
+        "word": "01101",
+        "cost": 19999449988,
+        "gain": "3",
+        "risk": "3",
+        "points": "13.1047972352",
+        "peak": false
+      },
+      {
+        "word": "11101",
+        "cost": 19999449989,
+        "gain": "4",
+        "risk": "4",
+        "points": "13.1047188498",
+        "peak": false
+      },
+      {
+        "word": "00011",
+        "cost": 19999449987,
+        "gain": "0",
+        "risk": "0",
+        "points": "13.1047182920",
+        "peak": false
+      },
+      {
+        "word": "10011",
+        "cost": 19999449988,
+        "gain": "1",
+        "risk": "1",
+        "points": "13.1047971653",
+        "peak": false
+      },
+      {
+        "word": "01011",
+        "cost": 19999449988,
+        "gain": "1",
+        "risk": "1",
+        "points": "13.1047971653",
+        "peak": false
+      },
+      {
+        "word": "11011",
+        "cost": 19999449989,
+        "gain": "2",
+        "risk": "2",
+        "points": "13.1048234092",
+        "peak": true
+      },
+      {
+        "word": "00111",
+        "cost": 19999449988,
+        "gain": "1",
+        "risk": "1",
+        "points": "13.1047971653",
+        "peak": false
+      },
+      {
+        "word": "10111",
+        "cost": 19999449989,
+        "gain": "2",
+        "risk": "2",
+        "points": "13.1048234092",
+        "peak": true
+      },
+      {
+        "word": "01111",
+        "cost": 19999449989,
+        "gain": "2",
+        "risk": "2",
+        "points": "13.1048234092",
+        "peak": true
+      },
+      {
+        "word": "11111",
+        "cost": 19999449990,
+        "gain": "3",
+        "risk": "3",
+        "points": "invalid",
+        "peak": false
+      }
+    ]
+  },
+  {
+    "case": "fee",
+    "sha256": "25eb50650f7058b66318d084a78f92e303967cf44777b5157d2da74c93ff3346",
+    "budget": 19999449987,
+    "active": [],
+    "valid": 16,
+    "peaks": 10,
+    "peak_mask": "0x1161668",
+    "without_filter": 1,
+    "gap": "0.0192462374",
+    "angles": [
+      {
+        "word": "00000",
+        "cost": 19999449985,
+        "gain": "2",
+        "risk": "5",
+        "points": "19.2077588193",
+        "peak": false
+      },
+      {
+        "word": "10000",
+        "cost": 19999449986,
+        "gain": "3",
+        "risk": "4",
+        "points": "19.2654205743",
+        "peak": false
+      },
+      {
+        "word": "01000",
+        "cost": 19999449986,
+        "gain": "3",
+        "risk": "4",
+        "points": "19.2654205743",
+        "peak": false
+      },
+      {
+        "word": "11000",
+        "cost": 19999449987,
+        "gain": "4",
+        "risk": "3",
+        "points": "19.3232362223",
+        "peak": true
+      },
+      {
+        "word": "00100",
+        "cost": 19999449986,
+        "gain": "3",
+        "risk": "4",
+        "points": "19.2654205743",
+        "peak": false
+      },
+      {
+        "word": "10100",
+        "cost": 19999449987,
+        "gain": "4",
+        "risk": "3",
+        "points": "19.3232362223",
+        "peak": true
+      },
+      {
+        "word": "01100",
+        "cost": 19999449987,
+        "gain": "4",
+        "risk": "3",
+        "points": "19.3232362223",
+        "peak": true
+      },
+      {
+        "word": "11100",
+        "cost": 19999449988,
+        "gain": "5",
+        "risk": "2",
+        "points": "invalid",
+        "peak": false
+      },
+      {
+        "word": "00010",
+        "cost": 19999449986,
+        "gain": "1",
+        "risk": "4",
+        "points": "19.2270049800",
+        "peak": false
+      },
+      {
+        "word": "10010",
+        "cost": 19999449987,
+        "gain": "2",
+        "risk": "3",
+        "points": "19.2847437198",
+        "peak": true
+      },
+      {
+        "word": "01010",
+        "cost": 19999449987,
+        "gain": "2",
+        "risk": "3",
+        "points": "19.2847437198",
+        "peak": true
+      },
+      {
+        "word": "11010",
+        "cost": 19999449988,
+        "gain": "3",
+        "risk": "2",
+        "points": "invalid",
+        "peak": false
+      },
+      {
+        "word": "00110",
+        "cost": 19999449987,
+        "gain": "2",
+        "risk": "3",
+        "points": "19.2847437198",
+        "peak": true
+      },
+      {
+        "word": "10110",
+        "cost": 19999449988,
+        "gain": "3",
+        "risk": "2",
+        "points": "invalid",
+        "peak": false
+      },
+      {
+        "word": "01110",
+        "cost": 19999449988,
+        "gain": "3",
+        "risk": "2",
+        "points": "invalid",
+        "peak": false
+      },
+      {
+        "word": "11110",
+        "cost": 19999449989,
+        "gain": "4",
+        "risk": "1",
+        "points": "invalid",
+        "peak": false
+      },
+      {
+        "word": "00001",
+        "cost": 19999449986,
+        "gain": "1",
+        "risk": "4",
+        "points": "19.2270049800",
+        "peak": false
+      },
+      {
+        "word": "10001",
+        "cost": 19999449987,
+        "gain": "2",
+        "risk": "3",
+        "points": "19.2847437198",
+        "peak": true
+      },
+      {
+        "word": "01001",
+        "cost": 19999449987,
+        "gain": "2",
+        "risk": "3",
+        "points": "19.2847437198",
+        "peak": true
+      },
+      {
+        "word": "11001",
+        "cost": 19999449988,
+        "gain": "3",
+        "risk": "2",
+        "points": "invalid",
+        "peak": false
+      },
+      {
+        "word": "00101",
+        "cost": 19999449987,
+        "gain": "2",
+        "risk": "3",
+        "points": "19.2847437198",
+        "peak": true
+      },
+      {
+        "word": "10101",
+        "cost": 19999449988,
+        "gain": "3",
+        "risk": "2",
+        "points": "invalid",
+        "peak": false
+      },
+      {
+        "word": "01101",
+        "cost": 19999449988,
+        "gain": "3",
+        "risk": "2",
+        "points": "invalid",
+        "peak": false
+      },
+      {
+        "word": "11101",
+        "cost": 19999449989,
+        "gain": "4",
+        "risk": "1",
+        "points": "invalid",
+        "peak": false
+      },
+      {
+        "word": "00011",
+        "cost": 19999449987,
+        "gain": "0",
+        "risk": "3",
+        "points": "19.2462512174",
+        "peak": true
+      },
+      {
+        "word": "10011",
+        "cost": 19999449988,
+        "gain": "1",
+        "risk": "2",
+        "points": "invalid",
+        "peak": false
+      },
+      {
+        "word": "01011",
+        "cost": 19999449988,
+        "gain": "1",
+        "risk": "2",
+        "points": "invalid",
+        "peak": false
+      },
+      {
+        "word": "11011",
+        "cost": 19999449989,
+        "gain": "2",
+        "risk": "1",
+        "points": "invalid",
+        "peak": false
+      },
+      {
+        "word": "00111",
+        "cost": 19999449988,
+        "gain": "1",
+        "risk": "2",
+        "points": "invalid",
+        "peak": false
+      },
+      {
+        "word": "10111",
+        "cost": 19999449989,
+        "gain": "2",
+        "risk": "1",
+        "points": "invalid",
+        "peak": false
+      },
+      {
+        "word": "01111",
+        "cost": 19999449989,
+        "gain": "2",
+        "risk": "1",
+        "points": "invalid",
+        "peak": false
+      },
+      {
+        "word": "11111",
+        "cost": 19999449990,
+        "gain": "3",
+        "risk": "0",
+        "points": "invalid",
+        "peak": false
+      }
+    ]
+  },
+  {
+    "case": "extra-split",
+    "sha256": "d7f13b3ca8e0051a4829a7169b0290fb242cb7f2fd9469ff4794d7788fac6778",
+    "budget": 19999449988,
+    "active": [
+      [
+        1,
+        "0",
+        "-0.004"
+      ],
+      [
+        2,
+        "0",
+        "-0.004"
+      ],
+      [
+        4,
+        "0",
+        "-0.005"
+      ]
+    ],
+    "valid": 26,
+    "peaks": 12,
+    "peak_mask": "0x16686892",
+    "without_filter": 3,
+    "gap": "0.0000261400",
+    "angles": [
+      {
+        "word": "00000",
+        "cost": 19999449985,
+        "gain": "2",
+        "risk": "2.009",
+        "points": "13.0877401112",
+        "peak": false
+      },
+      {
+        "word": "10000",
+        "cost": 19999449986,
+        "gain": "3",
+        "risk": "3.009",
+        "points": "13.0877663210",
+        "peak": true
+      },
+      {
+        "word": "01000",
+        "cost": 19999449986,
+        "gain": "3",
+        "risk": "3.013",
+        "points": "13.0876616193",
+        "peak": false
+      },
+      {
+        "word": "11000",
+        "cost": 19999449987,
+        "gain": "4",
+        "risk": "4.009",
+        "points": "13.0877401797",
+        "peak": false
+      },
+      {
+        "word": "00100",
+        "cost": 19999449986,
+        "gain": "3",
+        "risk": "3.009",
+        "points": "13.0877663210",
+        "peak": true
+      },
+      {
+        "word": "10100",
+        "cost": 19999449987,
+        "gain": "4",
+        "risk": "4.009",
+        "points": "13.0877401797",
+        "peak": false
+      },
+      {
+        "word": "01100",
+        "cost": 19999449987,
+        "gain": "4",
+        "risk": "4.009",
+        "points": "13.0877401797",
+        "peak": false
+      },
+      {
+        "word": "11100",
+        "cost": 19999449988,
+        "gain": "5",
+        "risk": "5.005",
+        "points": "13.0877665981",
+        "peak": true
+      },
+      {
+        "word": "00010",
+        "cost": 19999449986,
+        "gain": "1",
+        "risk": "1.009",
+        "points": "13.0876613392",
+        "peak": false
+      },
+      {
+        "word": "10010",
+        "cost": 19999449987,
+        "gain": "2",
+        "risk": "2.009",
+        "points": "13.0877401099",
+        "peak": false
+      },
+      {
+        "word": "01010",
+        "cost": 19999449987,
+        "gain": "2",
+        "risk": "2.013",
+        "points": "13.0876354084",
+        "peak": false
+      },
+      {
+        "word": "11010",
+        "cost": 19999449988,
+        "gain": "3",
+        "risk": "3.009",
+        "points": "13.0877663197",
+        "peak": true
+      },
+      {
+        "word": "00110",
+        "cost": 19999449987,
+        "gain": "2",
+        "risk": "2.009",
+        "points": "13.0877401099",
+        "peak": false
+      },
+      {
+        "word": "10110",
+        "cost": 19999449988,
+        "gain": "3",
+        "risk": "3.009",
+        "points": "13.0877663197",
+        "peak": true
+      },
+      {
+        "word": "01110",
+        "cost": 19999449988,
+        "gain": "3",
+        "risk": "3.009",
+        "points": "13.0877663197",
+        "peak": true
+      },
+      {
+        "word": "11110",
+        "cost": 19999449989,
+        "gain": "4",
+        "risk": "4.005",
+        "points": "invalid",
+        "peak": false
+      },
+      {
+        "word": "00001",
+        "cost": 19999449986,
+        "gain": "1",
+        "risk": "1.009",
+        "points": "13.0876613392",
+        "peak": false
+      },
+      {
+        "word": "10001",
+        "cost": 19999449987,
+        "gain": "2",
+        "risk": "2.009",
+        "points": "13.0877401099",
+        "peak": false
+      },
+      {
+        "word": "01001",
+        "cost": 19999449987,
+        "gain": "2",
+        "risk": "2.013",
+        "points": "13.0876354084",
+        "peak": false
+      },
+      {
+        "word": "11001",
+        "cost": 19999449988,
+        "gain": "3",
+        "risk": "3.009",
+        "points": "13.0877663197",
+        "peak": true
+      },
+      {
+        "word": "00101",
+        "cost": 19999449987,
+        "gain": "2",
+        "risk": "2.009",
+        "points": "13.0877401099",
+        "peak": false
+      },
+      {
+        "word": "10101",
+        "cost": 19999449988,
+        "gain": "3",
+        "risk": "3.009",
+        "points": "13.0877663197",
+        "peak": true
+      },
+      {
+        "word": "01101",
+        "cost": 19999449988,
+        "gain": "3",
+        "risk": "3.009",
+        "points": "13.0877663197",
+        "peak": true
+      },
+      {
+        "word": "11101",
+        "cost": 19999449989,
+        "gain": "4",
+        "risk": "4.005",
+        "points": "invalid",
+        "peak": false
+      },
+      {
+        "word": "00011",
+        "cost": 19999449987,
+        "gain": "0",
+        "risk": "0.004",
+        "points": "13.0876606721",
+        "peak": false
+      },
+      {
+        "word": "10011",
+        "cost": 19999449988,
+        "gain": "1",
+        "risk": "1.004",
+        "points": "13.0877922152",
+        "peak": true
+      },
+      {
+        "word": "01011",
+        "cost": 19999449988,
+        "gain": "1",
+        "risk": "1.008",
+        "points": "13.0876875133",
+        "peak": true
+      },
+      {
+        "word": "11011",
+        "cost": 19999449989,
+        "gain": "2",
+        "risk": "2.004",
+        "points": "invalid",
+        "peak": false
+      },
+      {
+        "word": "00111",
+        "cost": 19999449988,
+        "gain": "1",
+        "risk": "1.004",
+        "points": "13.0877922152",
+        "peak": true
+      },
+      {
+        "word": "10111",
+        "cost": 19999449989,
+        "gain": "2",
+        "risk": "2.004",
+        "points": "invalid",
+        "peak": false
+      },
+      {
+        "word": "01111",
+        "cost": 19999449989,
+        "gain": "2",
+        "risk": "2.004",
+        "points": "invalid",
+        "peak": false
+      },
+      {
+        "word": "11111",
+        "cost": 19999449990,
+        "gain": "3",
+        "risk": "3",
+        "points": "invalid",
+        "peak": false
+      }
+    ]
+  },
+  {
+    "case": "extra-path",
+    "sha256": "d8861b8def2096fb1266562fbe8e4d622b72ae71f654d9d46eab07c4419ecfb0",
+    "budget": 19999449988,
+    "active": [
+      [
+        1,
+        "0",
+        "-0.004"
+      ],
+      [
+        2,
+        "0",
+        "-0.004"
+      ],
+      [
+        3,
+        "0.001",
+        "0.001"
+      ],
+      [
+        4,
+        "0",
+        "-0.005"
+      ]
+    ],
+    "valid": 26,
+    "peaks": 12,
+    "peak_mask": "0x16686892",
+    "without_filter": 3,
+    "gap": "0.0000261400",
+    "angles": [
+      {
+        "word": "00000",
+        "cost": 19999449985,
+        "gain": "2",
+        "risk": "2.009",
+        "points": "13.0877401112",
+        "peak": false
+      },
+      {
+        "word": "10000",
+        "cost": 19999449986,
+        "gain": "3",
+        "risk": "3.009",
+        "points": "13.0877663210",
+        "peak": true
+      },
+      {
+        "word": "01000",
+        "cost": 19999449986,
+        "gain": "3",
+        "risk": "3.013",
+        "points": "13.0876616193",
+        "peak": false
+      },
+      {
+        "word": "11000",
+        "cost": 19999449987,
+        "gain": "4",
+        "risk": "4.009",
+        "points": "13.0877401797",
+        "peak": false
+      },
+      {
+        "word": "00100",
+        "cost": 19999449986,
+        "gain": "3",
+        "risk": "3.009",
+        "points": "13.0877663210",
+        "peak": true
+      },
+      {
+        "word": "10100",
+        "cost": 19999449987,
+        "gain": "4",
+        "risk": "4.009",
+        "points": "13.0877401797",
+        "peak": false
+      },
+      {
+        "word": "01100",
+        "cost": 19999449987,
+        "gain": "4",
+        "risk": "4.009",
+        "points": "13.0877401797",
+        "peak": false
+      },
+      {
+        "word": "11100",
+        "cost": 19999449988,
+        "gain": "5",
+        "risk": "5.005",
+        "points": "13.0877665981",
+        "peak": true
+      },
+      {
+        "word": "00010",
+        "cost": 19999449986,
+        "gain": "1",
+        "risk": "1.009",
+        "points": "13.0876613392",
+        "peak": false
+      },
+      {
+        "word": "10010",
+        "cost": 19999449987,
+        "gain": "2",
+        "risk": "2.009",
+        "points": "13.0877401099",
+        "peak": false
+      },
+      {
+        "word": "01010",
+        "cost": 19999449987,
+        "gain": "2",
+        "risk": "2.013",
+        "points": "13.0876354084",
+        "peak": false
+      },
+      {
+        "word": "11010",
+        "cost": 19999449988,
+        "gain": "3",
+        "risk": "3.009",
+        "points": "13.0877663197",
+        "peak": true
+      },
+      {
+        "word": "00110",
+        "cost": 19999449987,
+        "gain": "2.001",
+        "risk": "2.010",
+        "points": "13.0877401623",
+        "peak": false
+      },
+      {
+        "word": "10110",
+        "cost": 19999449988,
+        "gain": "3.001",
+        "risk": "3.010",
+        "points": "13.0877663197",
+        "peak": true
+      },
+      {
+        "word": "01110",
+        "cost": 19999449988,
+        "gain": "3.001",
+        "risk": "3.010",
+        "points": "13.0877663197",
+        "peak": true
+      },
+      {
+        "word": "11110",
+        "cost": 19999449989,
+        "gain": "4.001",
+        "risk": "4.006",
+        "points": "invalid",
+        "peak": false
+      },
+      {
+        "word": "00001",
+        "cost": 19999449986,
+        "gain": "1",
+        "risk": "1.009",
+        "points": "13.0876613392",
+        "peak": false
+      },
+      {
+        "word": "10001",
+        "cost": 19999449987,
+        "gain": "2",
+        "risk": "2.009",
+        "points": "13.0877401099",
+        "peak": false
+      },
+      {
+        "word": "01001",
+        "cost": 19999449987,
+        "gain": "2",
+        "risk": "2.013",
+        "points": "13.0876354084",
+        "peak": false
+      },
+      {
+        "word": "11001",
+        "cost": 19999449988,
+        "gain": "3",
+        "risk": "3.009",
+        "points": "13.0877663197",
+        "peak": true
+      },
+      {
+        "word": "00101",
+        "cost": 19999449987,
+        "gain": "2",
+        "risk": "2.009",
+        "points": "13.0877401099",
+        "peak": false
+      },
+      {
+        "word": "10101",
+        "cost": 19999449988,
+        "gain": "3",
+        "risk": "3.009",
+        "points": "13.0877663197",
+        "peak": true
+      },
+      {
+        "word": "01101",
+        "cost": 19999449988,
+        "gain": "3",
+        "risk": "3.009",
+        "points": "13.0877663197",
+        "peak": true
+      },
+      {
+        "word": "11101",
+        "cost": 19999449989,
+        "gain": "4",
+        "risk": "4.005",
+        "points": "invalid",
+        "peak": false
+      },
+      {
+        "word": "00011",
+        "cost": 19999449987,
+        "gain": "0",
+        "risk": "0.004",
+        "points": "13.0876606721",
+        "peak": false
+      },
+      {
+        "word": "10011",
+        "cost": 19999449988,
+        "gain": "1",
+        "risk": "1.004",
+        "points": "13.0877922152",
+        "peak": true
+      },
+      {
+        "word": "01011",
+        "cost": 19999449988,
+        "gain": "1",
+        "risk": "1.008",
+        "points": "13.0876875133",
+        "peak": true
+      },
+      {
+        "word": "11011",
+        "cost": 19999449989,
+        "gain": "2",
+        "risk": "2.004",
+        "points": "invalid",
+        "peak": false
+      },
+      {
+        "word": "00111",
+        "cost": 19999449988,
+        "gain": "1.001",
+        "risk": "1.005",
+        "points": "13.0877923203",
+        "peak": true
+      },
+      {
+        "word": "10111",
+        "cost": 19999449989,
+        "gain": "2.001",
+        "risk": "2.005",
+        "points": "invalid",
+        "peak": false
+      },
+      {
+        "word": "01111",
+        "cost": 19999449989,
+        "gain": "2.001",
+        "risk": "2.005",
+        "points": "invalid",
+        "peak": false
+      },
+      {
+        "word": "11111",
+        "cost": 19999449990,
+        "gain": "3.001",
+        "risk": "3.001",
+        "points": "invalid",
+        "peak": false
+      }
+    ]
+  }
+]

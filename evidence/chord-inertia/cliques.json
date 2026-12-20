@@ -1,0 +1,89 @@
+{
+  "counts": {
+    "nonsingular_ordered_3plus": 246,
+    "nonsingular_with_zero_entries": 240,
+    "ordered_slope_arrays": 3276,
+    "passing_3": 64,
+    "passing_4": 864,
+    "passing_5": 49,
+    "passing_6": 49,
+    "passing_7": 42,
+    "sparse_accepted": 521,
+    "sparse_accepted_reduced": 401,
+    "sparse_inputs": 1753,
+    "tested_3": 64,
+    "tested_4": 4096,
+    "tested_5": 2112,
+    "tested_6": 64,
+    "tested_7": 64
+  },
+  "no_realization": [
+    [
+      0,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      0
+    ]
+  ],
+  "single_task_obstruction": [
+    [
+      0,
+      999899999,
+      1
+    ],
+    [
+      999899999,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0
+    ]
+  ],
+  "zero_entry_counterexample": [
+    [
+      0,
+      1,
+      0,
+      2
+    ],
+    [
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      2,
+      0,
+      1,
+      0
+    ]
+  ]
+}

@@ -1,0 +1,11 @@
+panel	case	arm	strict	any_corner	--	-+	+-	++
+probes	wide-dag-0	rec	7	2	1	1	1	1
+probes	wide-dag-1	rec	1	0	0	0	0	0
+probes	pinned-cross-0	rec	23	6	3	2	3	2
+probes	pinned-cross-1	rec	41	14	6	6	7	4
+probes	fee-twist-0	rec	4	1	0	1	0	0
+probes	fee-twist-1	rec	8	2	1	1	1	1
+probes	risk-balance-0	rec	14	2	1	2	0	0
+probes	risk-balance-1	rec	22	9	2	4	4	2
+probes	mixed-tilt-0	rec	14	4	0	3	1	2
+probes	mixed-tilt-1	rec	11	1	1	0	1	0

@@ -1,0 +1,798 @@
+{
+  "probes-4": {
+    "total": 145,
+    "unique_unordered": 145,
+    "unique_with_loss": 50,
+    "cases": 10,
+    "counts": {
+      "active_without_loss": 2,
+      "add_without_budget": 0,
+      "altered": 52,
+      "any_baseline_changed": 0,
+      "changed_gain": 98,
+      "changed_risk": 98,
+      "chord_decreased": 31,
+      "chord_depth_changed": 49,
+      "chord_increased": 18,
+      "clip_flag_changed": 0,
+      "clip_gain": 51,
+      "clip_risk": 62,
+      "clipped": 47,
+      "corners": 1022,
+      "different_equal_score": 0,
+      "direction_m": 66,
+      "direction_r": 66,
+      "display_different": 0,
+      "equal_endpoints": 0,
+      "full_improvement": 54,
+      "half_gain": 0,
+      "half_risk": 15,
+      "illegal": 0,
+      "loss_without_active": 0,
+      "mixed_gain": 5973000,
+      "mixed_risk": 79853,
+      "naive_alias": 0,
+      "natural_fixed": 13,
+      "natural_invalid": 0,
+      "natural_invalid_valley": 0,
+      "natural_positive": 63,
+      "no_cut_difference": 0,
+      "off_grid": 14,
+      "off_grid_corner": 182,
+      "outside_add": 386,
+      "outside_legal_add": 386,
+      "outside_legal_real": 507,
+      "outside_real": 507,
+      "primary_return": 0,
+      "real_below_tick": 0,
+      "real_drop_without_budget": 0,
+      "real_over_cent": 46,
+      "same_H": 4,
+      "seams": 98,
+      "strict_mixed_interaction": 52,
+      "tangent_add": 8,
+      "tangent_real": 8,
+      "threshold_tie_real": 0,
+      "two_plus": 80
+    },
+    "min_margin": {
+      "real_log_step": "1.724719448713072785842674583855923539772404477179822649405846010743998E-7",
+      "real_log_floor": "0.0000028009330214683629498031485897137827904287806491515234543984875524345435",
+      "positive_gap": "0.0015367221706606766933694203545207695099459092080157426243332352755161009833",
+      "round_24": "8.0789758131073628467886808246720229327226910983177E-27",
+      "add_log_step": "1.713719437381510080800771200156903310521351083936205375729004461626164E-7",
+      "add_log_floor": "0.0000023731021736564333937869565977151039294665230269564274296565125844381258",
+      "chord_log_step": "2.732515076315994077145485236437466864147843906343268482782038738754992E-7",
+      "chord_log_floor": "0.0000028285821713166201702196284327704208821982333605513890601537933661658085",
+      "add_chord_log_step": "5.6794119995061632379623642525348874534007304271454433281810550176531E-9",
+      "add_chord_log_floor": "0.0000023075905015477284649702097427117608972521835184776092174023568193861153"
+    },
+    "modes": {
+      "real": {
+        "monotone": 50,
+        "returns": 50,
+        "removed": 0,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.156397684119170460494059"
+      },
+      "free": {
+        "monotone": 50,
+        "returns": 50,
+        "removed": 0,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.156397684119170460494059"
+      },
+      "add": {
+        "monotone": 0,
+        "returns": 0,
+        "removed": 50,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0E-24"
+      },
+      "free_add": {
+        "monotone": 0,
+        "returns": 0,
+        "removed": 50,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0E-24"
+      },
+      "chord": {
+        "monotone": 50,
+        "returns": 50,
+        "removed": 0,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.156342378483103770898359"
+      },
+      "free_chord": {
+        "monotone": 50,
+        "returns": 50,
+        "removed": 0,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.156342378483103770898359"
+      },
+      "add_chord": {
+        "monotone": 0,
+        "returns": 0,
+        "removed": 50,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0E-24"
+      },
+      "free_add_chord": {
+        "monotone": 0,
+        "returns": 0,
+        "removed": 50,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0E-24"
+      },
+      "unclipped": {
+        "monotone": 0,
+        "returns": 0,
+        "removed": 50,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0E-24"
+      },
+      "symmetric": {
+        "monotone": 0,
+        "returns": 0,
+        "removed": 50,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0E-24"
+      },
+      "low": {
+        "monotone": 0,
+        "returns": 0,
+        "removed": 50,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0E-24"
+      },
+      "high": {
+        "monotone": 0,
+        "returns": 0,
+        "removed": 50,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0E-24"
+      },
+      "floor": {
+        "monotone": 0,
+        "returns": 0,
+        "removed": 50,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0E-24"
+      },
+      "ceil": {
+        "monotone": 0,
+        "returns": 0,
+        "removed": 50,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0E-24"
+      },
+      "keep_ab": {
+        "monotone": 0,
+        "returns": 0,
+        "removed": 50,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0E-24"
+      },
+      "keep_ba": {
+        "monotone": 0,
+        "returns": 0,
+        "removed": 50,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0E-24"
+      }
+    }
+  },
+  "dev-4": {
+    "total": 144,
+    "unique_unordered": 132,
+    "unique_with_loss": 73,
+    "cases": 12,
+    "counts": {
+      "active_without_loss": 9,
+      "add_without_budget": 1,
+      "altered": 82,
+      "any_baseline_changed": 1,
+      "changed_gain": 267,
+      "changed_risk": 267,
+      "chord_decreased": 41,
+      "chord_depth_changed": 73,
+      "chord_increased": 32,
+      "clip_flag_changed": 0,
+      "clip_gain": 111,
+      "clip_risk": 119,
+      "clipped": 70,
+      "corners": 9263,
+      "different_equal_score": 0,
+      "direction_m": 58,
+      "direction_r": 58,
+      "display_different": 0,
+      "equal_endpoints": 21,
+      "full_improvement": 75,
+      "half_gain": 93,
+      "half_risk": 72,
+      "illegal": 24,
+      "loss_without_active": 0,
+      "mixed_gain": 19199247,
+      "mixed_risk": 196491,
+      "naive_alias": 0,
+      "natural_fixed": 9,
+      "natural_invalid": 2,
+      "natural_invalid_valley": 1,
+      "natural_positive": 81,
+      "no_cut_difference": 1,
+      "off_grid": 71,
+      "off_grid_corner": 6032,
+      "outside_add": 4022,
+      "outside_legal_add": 4004,
+      "outside_legal_real": 4597,
+      "outside_real": 4619,
+      "primary_return": 0,
+      "real_below_tick": 0,
+      "real_drop_without_budget": 2,
+      "real_over_cent": 61,
+      "same_H": 21,
+      "seams": 267,
+      "strict_mixed_interaction": 82,
+      "tangent_add": 0,
+      "tangent_real": 0,
+      "threshold_tie_real": 0,
+      "two_plus": 96
+    },
+    "min_margin": {
+      "real_log_step": "2.6572811642305735545901253993510575953028174753403323805456536887994E-9",
+      "real_log_floor": "4.6204812303370673645485864568283787611741183270596533359233321296182E-9",
+      "positive_gap": "0.0013908964639035297687665965141821480583493614558024210313636781077553210188",
+      "round_24": "7.9311258288025523481885181493661937603294324912432E-27",
+      "add_log_step": "5.426627081270626462476180702451704082112515551774793166545653859748E-10",
+      "add_log_floor": "4.6204812303370673645485864568283787611741183270596533359233321296182E-9",
+      "chord_log_step": "1.8331812047795941350259851010218434501177030686589568984982797011194E-9",
+      "chord_log_floor": "6.8868805965058526108115684250090303181749392697313164470138142693162E-9",
+      "add_chord_log_step": "7.262893276966239967995196214820302589638396769111248069448208512465E-10",
+      "add_chord_log_floor": "6.8868805965058526108115684250090303181749392697313164470138142693162E-9"
+    },
+    "modes": {
+      "real": {
+        "monotone": 73,
+        "returns": 73,
+        "removed": 0,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.122999861587185996206089"
+      },
+      "free": {
+        "monotone": 73,
+        "returns": 73,
+        "removed": 0,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.122999861587185996206089"
+      },
+      "add": {
+        "monotone": 1,
+        "returns": 1,
+        "removed": 72,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.002927436984014674398804"
+      },
+      "free_add": {
+        "monotone": 0,
+        "returns": 0,
+        "removed": 73,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0E-24"
+      },
+      "chord": {
+        "monotone": 73,
+        "returns": 73,
+        "removed": 0,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.122822060928848309975663"
+      },
+      "free_chord": {
+        "monotone": 73,
+        "returns": 73,
+        "removed": 0,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.122822060928848309975663"
+      },
+      "add_chord": {
+        "monotone": 1,
+        "returns": 1,
+        "removed": 72,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.002925283794787652259251"
+      },
+      "free_add_chord": {
+        "monotone": 0,
+        "returns": 0,
+        "removed": 73,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0E-24"
+      },
+      "unclipped": {
+        "monotone": 1,
+        "returns": 1,
+        "removed": 72,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.015592497252807575359357"
+      },
+      "symmetric": {
+        "monotone": 0,
+        "returns": 0,
+        "removed": 73,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0E-24"
+      },
+      "low": {
+        "monotone": 0,
+        "returns": 0,
+        "removed": 73,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0E-24"
+      },
+      "high": {
+        "monotone": 0,
+        "returns": 0,
+        "removed": 73,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0E-24"
+      },
+      "floor": {
+        "monotone": 1,
+        "returns": 1,
+        "removed": 72,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.002895388375715206353341"
+      },
+      "ceil": {
+        "monotone": 1,
+        "returns": 1,
+        "removed": 72,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.002959485560265550169097"
+      },
+      "keep_ab": {
+        "monotone": 0,
+        "returns": 0,
+        "removed": 73,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0E-24"
+      },
+      "keep_ba": {
+        "monotone": 1,
+        "returns": 1,
+        "removed": 72,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.004656094784081569563542"
+      }
+    }
+  },
+  "dev-6": {
+    "total": 144,
+    "unique_unordered": 141,
+    "unique_with_loss": 89,
+    "cases": 12,
+    "counts": {
+      "active_without_loss": 9,
+      "add_without_budget": 1,
+      "altered": 98,
+      "any_baseline_changed": 4,
+      "changed_gain": 283,
+      "changed_risk": 283,
+      "chord_decreased": 54,
+      "chord_depth_changed": 89,
+      "chord_increased": 35,
+      "clip_flag_changed": 1,
+      "clip_gain": 123,
+      "clip_risk": 138,
+      "clipped": 83,
+      "corners": 7919,
+      "different_equal_score": 0,
+      "direction_m": 39,
+      "direction_r": 39,
+      "display_different": 0,
+      "equal_endpoints": 11,
+      "full_improvement": 93,
+      "half_gain": 94,
+      "half_risk": 79,
+      "illegal": 39,
+      "loss_without_active": 0,
+      "mixed_gain": 18925605,
+      "mixed_risk": 207028,
+      "naive_alias": 0,
+      "natural_fixed": 11,
+      "natural_invalid": 5,
+      "natural_invalid_valley": 3,
+      "natural_positive": 97,
+      "no_cut_difference": 2,
+      "off_grid": 79,
+      "off_grid_corner": 5070,
+      "outside_add": 4236,
+      "outside_legal_add": 4222,
+      "outside_legal_real": 4762,
+      "outside_real": 4786,
+      "primary_return": 0,
+      "real_below_tick": 0,
+      "real_drop_without_budget": 5,
+      "real_over_cent": 78,
+      "same_H": 11,
+      "seams": 283,
+      "strict_mixed_interaction": 98,
+      "tangent_add": 0,
+      "tangent_real": 0,
+      "threshold_tie_real": 0,
+      "two_plus": 111
+    },
+    "min_margin": {
+      "real_log_step": "1.4740758028076982239433776377007646467114705685202746732546656112925E-9",
+      "real_log_floor": "2.33922281236107044912600418023525879079044315924087086824749518629312E-8",
+      "round_24": "3.253195248269652291154695412447222699668265494726E-28",
+      "add_log_step": "2.6286474663961186169980576215742140447584267791081126096574677958536E-9",
+      "add_log_floor": "2.33922281236107044912600418023525879079044315924087086824749518629312E-8",
+      "chord_log_step": "2.981185560376329088631615106165242228520583181707461280851188807705E-10",
+      "chord_log_floor": "5.931745202436514717469085931971450516486706008532189608070884622117783E-7",
+      "add_chord_log_step": "1.30064139476420589501571344919515190194503378496679459887869150209432E-8",
+      "add_chord_log_floor": "9.77563347827919933362985433106422659170915533689880548016105672842042E-8",
+      "positive_gap": "0.0003274607950953632046502867941331248055347883809939080069088021283310787831"
+    },
+    "modes": {
+      "real": {
+        "monotone": 89,
+        "returns": 89,
+        "removed": 0,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.201810530215084593029571"
+      },
+      "free": {
+        "monotone": 88,
+        "returns": 88,
+        "removed": 1,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.201810530215084593029571"
+      },
+      "add": {
+        "monotone": 1,
+        "returns": 1,
+        "removed": 88,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.011938997935304044794728"
+      },
+      "free_add": {
+        "monotone": 0,
+        "returns": 0,
+        "removed": 89,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0E-24"
+      },
+      "chord": {
+        "monotone": 89,
+        "returns": 89,
+        "removed": 0,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.201799915330737851667017"
+      },
+      "free_chord": {
+        "monotone": 88,
+        "returns": 88,
+        "removed": 1,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.201799915330737851667017"
+      },
+      "add_chord": {
+        "monotone": 1,
+        "returns": 1,
+        "removed": 88,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.011938550210287433905878"
+      },
+      "free_add_chord": {
+        "monotone": 0,
+        "returns": 0,
+        "removed": 89,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0E-24"
+      },
+      "unclipped": {
+        "monotone": 2,
+        "returns": 2,
+        "removed": 87,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.023908916215319706992541"
+      },
+      "symmetric": {
+        "monotone": 0,
+        "returns": 0,
+        "removed": 89,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0E-24"
+      },
+      "low": {
+        "monotone": 1,
+        "returns": 1,
+        "removed": 88,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.004149311803002857915543"
+      },
+      "high": {
+        "monotone": 1,
+        "returns": 1,
+        "removed": 88,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.008162044159376454015703"
+      },
+      "floor": {
+        "monotone": 1,
+        "returns": 1,
+        "removed": 88,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.011938997935304044794728"
+      },
+      "ceil": {
+        "monotone": 1,
+        "returns": 1,
+        "removed": 88,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.011938997935304044794728"
+      },
+      "keep_ab": {
+        "monotone": 3,
+        "returns": 3,
+        "removed": 86,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.011938997935304044794728"
+      },
+      "keep_ba": {
+        "monotone": 1,
+        "returns": 1,
+        "removed": 88,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.005741395182489766165508"
+      }
+    }
+  },
+  "all": {
+    "total": 433,
+    "unique_unordered": 405,
+    "unique_with_loss": 209,
+    "cases": 22,
+    "counts": {
+      "active_without_loss": 20,
+      "add_without_budget": 2,
+      "altered": 232,
+      "any_baseline_changed": 5,
+      "changed_gain": 648,
+      "changed_risk": 648,
+      "chord_decreased": 126,
+      "chord_depth_changed": 211,
+      "chord_increased": 85,
+      "clip_flag_changed": 1,
+      "clip_gain": 285,
+      "clip_risk": 319,
+      "clipped": 200,
+      "corners": 18204,
+      "different_equal_score": 0,
+      "direction_m": 163,
+      "direction_r": 163,
+      "display_different": 0,
+      "equal_endpoints": 32,
+      "full_improvement": 222,
+      "half_gain": 187,
+      "half_risk": 166,
+      "illegal": 63,
+      "loss_without_active": 0,
+      "mixed_gain": 44097852,
+      "mixed_risk": 483372,
+      "naive_alias": 0,
+      "natural_fixed": 33,
+      "natural_invalid": 7,
+      "natural_invalid_valley": 4,
+      "natural_positive": 241,
+      "no_cut_difference": 3,
+      "off_grid": 164,
+      "off_grid_corner": 11284,
+      "outside_add": 8644,
+      "outside_legal_add": 8612,
+      "outside_legal_real": 9866,
+      "outside_real": 9912,
+      "primary_return": 0,
+      "real_below_tick": 0,
+      "real_drop_without_budget": 7,
+      "real_over_cent": 185,
+      "same_H": 36,
+      "seams": 648,
+      "strict_mixed_interaction": 232,
+      "tangent_add": 8,
+      "tangent_real": 8,
+      "threshold_tie_real": 0,
+      "two_plus": 287
+    },
+    "min_margin": {
+      "real_log_step": "1.4740758028076982239433776377007646467114705685202746732546656112925E-9",
+      "real_log_floor": "4.6204812303370673645485864568283787611741183270596533359233321296182E-9",
+      "positive_gap": "0.0003274607950953632046502867941331248055347883809939080069088021283310787831",
+      "round_24": "3.253195248269652291154695412447222699668265494726E-28",
+      "add_log_step": "5.426627081270626462476180702451704082112515551774793166545653859748E-10",
+      "add_log_floor": "4.6204812303370673645485864568283787611741183270596533359233321296182E-9",
+      "chord_log_step": "2.981185560376329088631615106165242228520583181707461280851188807705E-10",
+      "chord_log_floor": "6.8868805965058526108115684250090303181749392697313164470138142693162E-9",
+      "add_chord_log_step": "7.262893276966239967995196214820302589638396769111248069448208512465E-10",
+      "add_chord_log_floor": "6.8868805965058526108115684250090303181749392697313164470138142693162E-9"
+    },
+    "modes": {
+      "real": {
+        "monotone": 212,
+        "returns": 212,
+        "removed": 0,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.201810530215084593029571"
+      },
+      "free": {
+        "monotone": 211,
+        "returns": 211,
+        "removed": 1,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.201810530215084593029571"
+      },
+      "add": {
+        "monotone": 2,
+        "returns": 2,
+        "removed": 210,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.011938997935304044794728"
+      },
+      "free_add": {
+        "monotone": 0,
+        "returns": 0,
+        "removed": 212,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0E-24"
+      },
+      "chord": {
+        "monotone": 212,
+        "returns": 212,
+        "removed": 0,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.201799915330737851667017"
+      },
+      "free_chord": {
+        "monotone": 211,
+        "returns": 211,
+        "removed": 1,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.201799915330737851667017"
+      },
+      "add_chord": {
+        "monotone": 2,
+        "returns": 2,
+        "removed": 210,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.011938550210287433905878"
+      },
+      "free_add_chord": {
+        "monotone": 0,
+        "returns": 0,
+        "removed": 212,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0E-24"
+      },
+      "unclipped": {
+        "monotone": 3,
+        "returns": 3,
+        "removed": 209,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.023908916215319706992541"
+      },
+      "symmetric": {
+        "monotone": 0,
+        "returns": 0,
+        "removed": 212,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0E-24"
+      },
+      "low": {
+        "monotone": 1,
+        "returns": 1,
+        "removed": 211,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.004149311803002857915543"
+      },
+      "high": {
+        "monotone": 1,
+        "returns": 1,
+        "removed": 211,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.008162044159376454015703"
+      },
+      "floor": {
+        "monotone": 2,
+        "returns": 2,
+        "removed": 210,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.011938997935304044794728"
+      },
+      "ceil": {
+        "monotone": 2,
+        "returns": 2,
+        "removed": 210,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.011938997935304044794728"
+      },
+      "keep_ab": {
+        "monotone": 3,
+        "returns": 3,
+        "removed": 209,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.011938997935304044794728"
+      },
+      "keep_ba": {
+        "monotone": 2,
+        "returns": 2,
+        "removed": 210,
+        "created": 0,
+        "return_better": 0,
+        "largest": "0.005741395182489766165508"
+      }
+    }
+  }
+}

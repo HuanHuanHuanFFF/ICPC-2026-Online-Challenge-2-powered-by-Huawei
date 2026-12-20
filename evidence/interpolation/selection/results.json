@@ -1,0 +1,3577 @@
+{
+  "aggregate": {
+    "by_cut": [
+      [
+        {
+          "expected": "9962/35",
+          "observed": 271,
+          "rows": 293
+        },
+        {
+          "expected": "855/14",
+          "observed": 67,
+          "rows": 75
+        },
+        {
+          "expected": "13/10",
+          "observed": 9,
+          "rows": 13
+        }
+      ],
+      [
+        {
+          "expected": "306/35",
+          "observed": 9,
+          "rows": 9
+        },
+        {
+          "expected": "627/70",
+          "observed": 9,
+          "rows": 11
+        },
+        {
+          "expected": "23/10",
+          "observed": 2,
+          "rows": 23
+        }
+      ],
+      [
+        {
+          "expected": "34/35",
+          "observed": 0,
+          "rows": 1
+        },
+        {
+          "expected": "57/35",
+          "observed": 2,
+          "rows": 2
+        },
+        {
+          "expected": "22/5",
+          "observed": 5,
+          "rows": 44
+        }
+      ]
+    ],
+    "cumulative": [
+      [
+        293,
+        9,
+        1
+      ],
+      [
+        368,
+        20,
+        3
+      ]
+    ],
+    "cuts": [
+      "0.016",
+      "0.05"
+    ],
+    "min_abs_determinant": 639,
+    "nontrivial": 467,
+    "observed": [
+      347,
+      20,
+      7
+    ],
+    "sizes": [
+      381,
+      43,
+      47
+    ]
+  },
+  "by_arm": {
+    "4": {
+      "all_dips": 73,
+      "bins": [
+        [
+          41,
+          45
+        ],
+        [
+          32,
+          37
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "cases": 12,
+      "dips": 73,
+      "median_gap": "0.008874279900516363139229",
+      "reverse": 55,
+      "same": 21,
+      "seams": 82,
+      "total": 144
+    },
+    "6": {
+      "all_dips": 89,
+      "bins": [
+        [
+          52,
+          57
+        ],
+        [
+          37,
+          40
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "cases": 12,
+      "dips": 89,
+      "median_gap": "0.008955602768525189661053",
+      "reverse": 63,
+      "same": 11,
+      "seams": 98,
+      "total": 144
+    },
+    "H": {
+      "all_dips": 88,
+      "bins": [
+        [
+          75,
+          79
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "cases": 12,
+      "dips": 88,
+      "median_gap": "0.002760796513431623336839",
+      "reverse": 0,
+      "same": 0,
+      "seams": 93,
+      "total": 147
+    },
+    "P": {
+      "all_dips": 47,
+      "bins": [
+        [
+          21,
+          25
+        ],
+        [
+          26,
+          31
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "cases": 12,
+      "dips": 47,
+      "median_gap": "0.0131610651196481697155095",
+      "reverse": 0,
+      "same": 0,
+      "seams": 56,
+      "total": 147
+    },
+    "S": {
+      "all_dips": 20,
+      "bins": [
+        [
+          6,
+          6
+        ],
+        [
+          14,
+          29
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "cases": 22,
+      "dips": 20,
+      "median_gap": "0.0524890712081018621830941530124804070057234158059818341724",
+      "reverse": 28,
+      "same": 24,
+      "seams": 43,
+      "total": 120
+    },
+    "Z": {
+      "all_dips": 7,
+      "bins": [
+        [
+          0,
+          1
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          1,
+          26
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "cases": 23,
+      "dips": 7,
+      "median_gap": "0.2345915543414422281234558147919259443050873824020361992749",
+      "reverse": 0,
+      "same": 3,
+      "seams": 47,
+      "total": 96
+    },
+    "record": {
+      "all_dips": 50,
+      "bins": [
+        [
+          44,
+          46
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "cases": 9,
+      "dips": 50,
+      "median_gap": "0.003121430316935160378166",
+      "reverse": 0,
+      "same": 0,
+      "seams": 52,
+      "total": 145
+    }
+  },
+  "by_bench": {
+    "bench0-S": {
+      "all_dips": 12,
+      "bins": [
+        [
+          4,
+          4
+        ],
+        [
+          8,
+          17
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "cases": 12,
+      "dips": 12,
+      "median_gap": "0.04508274820435357912975531523127394136850418662886245719285",
+      "reverse": 16,
+      "same": 12,
+      "seams": 22,
+      "total": 60
+    },
+    "bench0-Z": {
+      "all_dips": 4,
+      "bins": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "cases": 12,
+      "dips": 4,
+      "median_gap": "0.2248154034934112687434376708872934795550913259443919457313",
+      "reverse": 0,
+      "same": 2,
+      "seams": 24,
+      "total": 48
+    },
+    "bench1-S": {
+      "all_dips": 8,
+      "bins": [
+        [
+          2,
+          2
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "cases": 10,
+      "dips": 8,
+      "median_gap": "0.0596357574949788838832415575879492950966138511178481752317",
+      "reverse": 12,
+      "same": 12,
+      "seams": 21,
+      "total": 60
+    },
+    "bench1-Z": {
+      "all_dips": 3,
+      "bins": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "cases": 11,
+      "dips": 3,
+      "median_gap": "0.4560397985176834529096078134384177445264095767783800942431",
+      "reverse": 0,
+      "same": 1,
+      "seams": 23,
+      "total": 48
+    }
+  },
+  "by_input_interval": {
+    "dual_complement": {
+      "intercepts": {
+        "bench0-chains": "1",
+        "bench0-cluster": "0",
+        "bench0-corr": "2",
+        "bench0-cost": "0",
+        "bench0-dense": "0",
+        "bench0-fixed": "0",
+        "bench0-mix": "0",
+        "bench0-risk": "0",
+        "bench0-small": "0",
+        "bench0-sparse": "0",
+        "bench0-tight": "0",
+        "bench0-wide": "0",
+        "bench1-chains": "0",
+        "bench1-cluster": "1",
+        "bench1-corr": "0",
+        "bench1-cost": "0",
+        "bench1-dense": "1",
+        "bench1-fixed": "0",
+        "bench1-mix": "2",
+        "bench1-risk": "0",
+        "bench1-small": "0",
+        "bench1-sparse": "1",
+        "bench1-tight": "0"
+      },
+      "slope": "1"
+    },
+    "dual_lower": {
+      "intercepts": {
+        "bench0-chains": "0",
+        "bench0-cluster": "0",
+        "bench0-corr": "0",
+        "bench0-cost": "0",
+        "bench0-dense": "0",
+        "bench0-fixed": "0",
+        "bench0-mix": "0",
+        "bench0-risk": "0",
+        "bench0-small": "0",
+        "bench0-sparse": "0",
+        "bench0-tight": "0",
+        "bench0-wide": "0",
+        "bench1-chains": "0",
+        "bench1-cluster": "0",
+        "bench1-corr": "0",
+        "bench1-cost": "0",
+        "bench1-dense": "0",
+        "bench1-fixed": "0",
+        "bench1-mix": "0",
+        "bench1-risk": "0",
+        "bench1-small": "0",
+        "bench1-sparse": "0",
+        "bench1-tight": "0"
+      },
+      "slope": "0"
+    },
+    "feasible": true,
+    "lower": "0",
+    "observed": 7,
+    "upper": "32"
+  },
+  "by_series": {
+    "4": {
+      "all_dips": 73,
+      "bins": [
+        [
+          41,
+          45
+        ],
+        [
+          32,
+          37
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "cases": 12,
+      "dips": 73,
+      "median_gap": "0.008874279900516363139229",
+      "reverse": 55,
+      "same": 21,
+      "seams": 82,
+      "total": 144
+    },
+    "6": {
+      "all_dips": 89,
+      "bins": [
+        [
+          52,
+          57
+        ],
+        [
+          37,
+          40
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "cases": 12,
+      "dips": 89,
+      "median_gap": "0.008955602768525189661053",
+      "reverse": 63,
+      "same": 11,
+      "seams": 98,
+      "total": 144
+    },
+    "H": {
+      "all_dips": 88,
+      "bins": [
+        [
+          75,
+          79
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "cases": 12,
+      "dips": 88,
+      "median_gap": "0.002760796513431623336839",
+      "reverse": 0,
+      "same": 0,
+      "seams": 93,
+      "total": 147
+    },
+    "P": {
+      "all_dips": 47,
+      "bins": [
+        [
+          21,
+          25
+        ],
+        [
+          26,
+          31
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "cases": 12,
+      "dips": 47,
+      "median_gap": "0.0131610651196481697155095",
+      "reverse": 0,
+      "same": 0,
+      "seams": 56,
+      "total": 147
+    },
+    "S1": {
+      "all_dips": 3,
+      "bins": [
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "cases": 9,
+      "dips": 3,
+      "median_gap": "0.0491224702856427917983049921866029144041397290255942778106",
+      "reverse": 0,
+      "same": 7,
+      "seams": 9,
+      "total": 24
+    },
+    "S2": {
+      "all_dips": 4,
+      "bins": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "cases": 4,
+      "dips": 4,
+      "median_gap": "0.0170720884422698900819258980615366808307501008243852405486",
+      "reverse": 0,
+      "same": 14,
+      "seams": 4,
+      "total": 24
+    },
+    "S3": {
+      "all_dips": 4,
+      "bins": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "cases": 14,
+      "dips": 4,
+      "median_gap": "0.07007748283040186735587813700595296988864160449527268011605",
+      "reverse": 0,
+      "same": 3,
+      "seams": 14,
+      "total": 24
+    },
+    "S4": {
+      "all_dips": 4,
+      "bins": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "cases": 9,
+      "dips": 4,
+      "median_gap": "0.0552955969899205884369568836392969878758430237464913598449",
+      "reverse": 13,
+      "same": 0,
+      "seams": 9,
+      "total": 24
+    },
+    "S5": {
+      "all_dips": 5,
+      "bins": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "cases": 7,
+      "dips": 5,
+      "median_gap": "0.0596357574949788838832415575879492950966138511178481752317",
+      "reverse": 15,
+      "same": 0,
+      "seams": 7,
+      "total": 24
+    },
+    "Z1": {
+      "all_dips": 0,
+      "bins": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "cases": 7,
+      "dips": 0,
+      "median_gap": "2.9891003138079970370544575925951582123352021614353092046795",
+      "reverse": 0,
+      "same": 1,
+      "seams": 7,
+      "total": 24
+    },
+    "Z2": {
+      "all_dips": 1,
+      "bins": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "cases": 6,
+      "dips": 1,
+      "median_gap": "0.21094497818412082180914759481011136959696191539075911650575",
+      "reverse": 0,
+      "same": 1,
+      "seams": 6,
+      "total": 24
+    },
+    "Z3": {
+      "all_dips": 4,
+      "bins": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "cases": 16,
+      "dips": 4,
+      "median_gap": "0.0810237006086067417506094015776877021303150225000455346100",
+      "reverse": 0,
+      "same": 1,
+      "seams": 16,
+      "total": 24
+    },
+    "Z4": {
+      "all_dips": 2,
+      "bins": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          16
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "cases": 18,
+      "dips": 2,
+      "median_gap": "0.50232449568713438634374168805527824525539346858710104206215",
+      "reverse": 0,
+      "same": 0,
+      "seams": 18,
+      "total": 24
+    },
+    "record": {
+      "all_dips": 50,
+      "bins": [
+        [
+          44,
+          46
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "cases": 9,
+      "dips": 50,
+      "median_gap": "0.003121430316935160378166",
+      "reverse": 0,
+      "same": 0,
+      "seams": 52,
+      "total": 145
+    }
+  },
+  "by_tag": {
+    "new": {
+      "all_dips": 27,
+      "bins": [
+        [
+          6,
+          7
+        ],
+        [
+          20,
+          41
+        ],
+        [
+          1,
+          34
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "cases": 23,
+      "dips": 27,
+      "median_gap": "0.0943605534995674491232793855072788966880233496255652508828",
+      "reverse": 28,
+      "same": 27,
+      "seams": 90,
+      "total": 216
+    },
+    "old": {
+      "all_dips": 347,
+      "bins": [
+        [
+          233,
+          252
+        ],
+        [
+          114,
+          128
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "cases": 21,
+      "dips": 347,
+      "median_gap": "0.005728414073820215851072",
+      "reverse": 118,
+      "same": 32,
+      "seams": 381,
+      "total": 727
+    }
+  },
+  "comparisons": {
+    "S_Z": {
+      "bins": {
+        "cells": [
+          {
+            "A": [
+              6,
+              6
+            ],
+            "B": [
+              0,
+              1
+            ],
+            "level": 0
+          },
+          {
+            "A": [
+              14,
+              29
+            ],
+            "B": [
+              6,
+              12
+            ],
+            "level": 1
+          },
+          {
+            "A": [
+              0,
+              8
+            ],
+            "B": [
+              1,
+              26
+            ],
+            "level": 2
+          }
+        ],
+        "equal_group_difference": 0.3147656940760389,
+        "groups": 3,
+        "included": [
+          43,
+          39
+        ],
+        "negative": 2,
+        "positive": 1,
+        "target_rate_if_extrapolated": [
+          0.144534115920763,
+          0.3147468818782098
+        ],
+        "target_weighted_difference": -0.005305039787798408
+      },
+      "gap": {
+        "dual_complement": {
+          "intercepts": {
+            "all": "0"
+          },
+          "slope": "47/43"
+        },
+        "dual_lower": {
+          "intercepts": {
+            "all": "1"
+          },
+          "slope": "1/5"
+        },
+        "feasible": true,
+        "lower": "3",
+        "observed": 7,
+        "upper": "940/43"
+      },
+      "gap_strata": {
+        "dual_complement": {
+          "intercepts": {
+            "(False, False)": "0",
+            "(False, True)": "3/2",
+            "(True, False)": "0",
+            "(True, True)": "0"
+          },
+          "slope": "13/14"
+        },
+        "dual_lower": {
+          "intercepts": {
+            "(False, False)": "2/7",
+            "(False, True)": "1",
+            "(True, False)": "2/7",
+            "(True, True)": "1"
+          },
+          "slope": "1/7"
+        },
+        "feasible": true,
+        "lower": "2/7",
+        "observed": 7,
+        "upper": "190/7"
+      },
+      "log_gap": {
+        "dual_complement": {
+          "intercepts": {
+            "all": "0"
+          },
+          "slope": "47/43"
+        },
+        "dual_lower": {
+          "intercepts": {
+            "all": "6/5"
+          },
+          "slope": "1/5"
+        },
+        "feasible": true,
+        "lower": "14/5",
+        "observed": 7,
+        "upper": "940/43"
+      },
+      "log_strata": {
+        "dual_complement": {
+          "intercepts": {
+            "(False, False)": "0",
+            "(False, True)": "3/2",
+            "(True, False)": "0",
+            "(True, True)": "0"
+          },
+          "slope": "13/14"
+        },
+        "dual_lower": {
+          "intercepts": {
+            "(False, False)": "2/9",
+            "(False, True)": "7/9",
+            "(True, False)": "1/3",
+            "(True, True)": "2/3"
+          },
+          "slope": "1/9"
+        },
+        "feasible": true,
+        "lower": "2/9",
+        "observed": 7,
+        "upper": "190/7"
+      },
+      "structured": {
+        "cells": [
+          {
+            "A": [
+              2,
+              2
+            ],
+            "B": [
+              0,
+              1
+            ],
+            "level": [
+              0,
+              true,
+              false
+            ]
+          },
+          {
+            "A": [
+              2,
+              4
+            ],
+            "B": [
+              3,
+              6
+            ],
+            "level": [
+              1,
+              true,
+              false
+            ]
+          },
+          {
+            "A": [
+              11,
+              21
+            ],
+            "B": [
+              3,
+              6
+            ],
+            "level": [
+              1,
+              true,
+              true
+            ]
+          },
+          {
+            "A": [
+              0,
+              4
+            ],
+            "B": [
+              0,
+              1
+            ],
+            "level": [
+              2,
+              false,
+              true
+            ]
+          },
+          {
+            "A": [
+              0,
+              4
+            ],
+            "B": [
+              1,
+              17
+            ],
+            "level": [
+              2,
+              true,
+              true
+            ]
+          }
+        ],
+        "equal_group_difference": 0.19299719887955183,
+        "groups": 5,
+        "included": [
+          35,
+          31
+        ],
+        "negative": 1,
+        "positive": 2,
+        "target_rate_if_extrapolated": [
+          0.1519756838905775,
+          0.49240121580547114
+        ],
+        "target_weighted_difference": 0.004608294930875576
+      }
+    },
+    "deduplicated_new": {
+      "bins": {
+        "cells": [
+          {
+            "A": [
+              231,
+              250
+            ],
+            "B": [
+              6,
+              7
+            ],
+            "level": 0
+          },
+          {
+            "A": [
+              113,
+              127
+            ],
+            "B": [
+              20,
+              41
+            ],
+            "level": 1
+          },
+          {
+            "A": [
+              0,
+              1
+            ],
+            "B": [
+              1,
+              34
+            ],
+            "level": 2
+          }
+        ],
+        "equal_group_difference": 0.14646809321001303,
+        "groups": 3,
+        "included": [
+          378,
+          82
+        ],
+        "negative": 1,
+        "positive": 2,
+        "target_rate_if_extrapolated": [
+          0.4772034995625547,
+          0.5660923884514436
+        ],
+        "target_weighted_difference": 0.1944916458613405
+      },
+      "gap": {
+        "dual_complement": {
+          "intercepts": {
+            "all": "0"
+          },
+          "slope": "5/21"
+        },
+        "dual_lower": {
+          "intercepts": {
+            "all": "307/17"
+          },
+          "slope": "3/34"
+        },
+        "feasible": true,
+        "lower": "209/17",
+        "observed": 27,
+        "upper": "1720/21"
+      },
+      "gap_strata": {
+        "dual_complement": {
+          "intercepts": {
+            "(False, False)": "0",
+            "(False, True)": "0",
+            "(True, False)": "0",
+            "(True, True)": "0"
+          },
+          "slope": "2/37"
+        },
+        "dual_lower": {
+          "intercepts": {
+            "(False, False)": "415/29",
+            "(False, True)": "127/29",
+            "(True, False)": "156/29",
+            "(True, True)": "37"
+          },
+          "slope": "6/29"
+        },
+        "feasible": true,
+        "lower": "293/29",
+        "observed": 27,
+        "upper": "3262/37"
+      },
+      "log_gap": {
+        "dual_complement": {
+          "intercepts": {
+            "all": "0"
+          },
+          "slope": "5/21"
+        },
+        "dual_lower": {
+          "intercepts": {
+            "all": "87/2"
+          },
+          "slope": "1/6"
+        },
+        "feasible": true,
+        "lower": "83/6",
+        "observed": 27,
+        "upper": "1720/21"
+      },
+      "log_strata": {
+        "dual_complement": {
+          "intercepts": {
+            "(False, False)": "0",
+            "(False, True)": "0",
+            "(True, False)": "0",
+            "(True, True)": "0"
+          },
+          "slope": "2/37"
+        },
+        "dual_lower": {
+          "intercepts": {
+            "(False, False)": "413/31",
+            "(False, True)": "131/31",
+            "(True, False)": "144/31",
+            "(True, True)": "1015/31"
+          },
+          "slope": "6/31"
+        },
+        "feasible": true,
+        "lower": "361/31",
+        "observed": 27,
+        "upper": "3262/37"
+      },
+      "structured": {
+        "cells": [
+          {
+            "A": [
+              45,
+              50
+            ],
+            "B": [
+              1,
+              1
+            ],
+            "level": [
+              0,
+              false,
+              false
+            ]
+          },
+          {
+            "A": [
+              26,
+              37
+            ],
+            "B": [
+              2,
+              3
+            ],
+            "level": [
+              0,
+              true,
+              false
+            ]
+          },
+          {
+            "A": [
+              145,
+              148
+            ],
+            "B": [
+              3,
+              3
+            ],
+            "level": [
+              0,
+              true,
+              true
+            ]
+          },
+          {
+            "A": [
+              19,
+              24
+            ],
+            "B": [
+              0,
+              1
+            ],
+            "level": [
+              1,
+              false,
+              false
+            ]
+          },
+          {
+            "A": [
+              12,
+              12
+            ],
+            "B": [
+              1,
+              3
+            ],
+            "level": [
+              1,
+              false,
+              true
+            ]
+          },
+          {
+            "A": [
+              13,
+              18
+            ],
+            "B": [
+              5,
+              10
+            ],
+            "level": [
+              1,
+              true,
+              false
+            ]
+          },
+          {
+            "A": [
+              69,
+              73
+            ],
+            "B": [
+              14,
+              27
+            ],
+            "level": [
+              1,
+              true,
+              true
+            ]
+          },
+          {
+            "A": [
+              0,
+              1
+            ],
+            "B": [
+              1,
+              21
+            ],
+            "level": [
+              2,
+              true,
+              true
+            ]
+          }
+        ],
+        "equal_group_difference": 0.24692365432947624,
+        "groups": 8,
+        "included": [
+          363,
+          69
+        ],
+        "negative": 3,
+        "positive": 5,
+        "target_rate_if_extrapolated": [
+          0.4720192681265741,
+          0.7053526014599074
+        ],
+        "target_weighted_difference": 0.22437295842596616
+      }
+    },
+    "old_S": {
+      "bins": {
+        "cells": [
+          {
+            "A": [
+              233,
+              252
+            ],
+            "B": [
+              6,
+              6
+            ],
+            "level": 0
+          },
+          {
+            "A": [
+              114,
+              128
+            ],
+            "B": [
+              14,
+              29
+            ],
+            "level": 1
+          },
+          {
+            "A": [
+              0,
+              1
+            ],
+            "B": [
+              0,
+              8
+            ],
+            "level": 2
+          }
+        ],
+        "equal_group_difference": 0.11082318463783981,
+        "groups": 3,
+        "included": [
+          381,
+          43
+        ],
+        "negative": 1,
+        "positive": 1,
+        "target_rate_if_extrapolated": [
+          0.7296684662236987,
+          0.7296684662236987
+        ],
+        "target_weighted_difference": 0.26455218715393136
+      },
+      "gap": {
+        "dual_complement": {
+          "intercepts": {
+            "all": "0"
+          },
+          "slope": "43/381"
+        },
+        "dual_lower": {
+          "intercepts": {
+            "all": "65/7"
+          },
+          "slope": "2/35"
+        },
+        "feasible": true,
+        "lower": "369/35",
+        "observed": 20,
+        "upper": "14921/381"
+      },
+      "gap_strata": {
+        "dual_complement": {
+          "intercepts": {
+            "(False, False)": "0",
+            "(False, True)": "0",
+            "(True, False)": "0",
+            "(True, True)": "0"
+          },
+          "slope": "1/38"
+        },
+        "dual_lower": {
+          "intercepts": {
+            "(False, False)": "267/29",
+            "(False, True)": "79/29",
+            "(True, False)": "104/29",
+            "(True, True)": "675/29"
+          },
+          "slope": "4/29"
+        },
+        "feasible": true,
+        "lower": "263/29",
+        "observed": 20,
+        "upper": "800/19"
+      },
+      "log_gap": {
+        "dual_complement": {
+          "intercepts": {
+            "all": "0"
+          },
+          "slope": "43/381"
+        },
+        "dual_lower": {
+          "intercepts": {
+            "all": "35/2"
+          },
+          "slope": "1/12"
+        },
+        "feasible": true,
+        "lower": "137/12",
+        "observed": 20,
+        "upper": "14921/381"
+      },
+      "log_strata": {
+        "dual_complement": {
+          "intercepts": {
+            "(False, False)": "0",
+            "(False, True)": "0",
+            "(True, False)": "0",
+            "(True, True)": "1/44"
+          },
+          "slope": "1/44"
+        },
+        "dual_lower": {
+          "intercepts": {
+            "(False, False)": "265/31",
+            "(False, True)": "81/31",
+            "(True, False)": "96/31",
+            "(True, True)": "633/31"
+          },
+          "slope": "4/31"
+        },
+        "feasible": true,
+        "lower": "313/31",
+        "observed": 20,
+        "upper": "169/4"
+      },
+      "structured": {
+        "cells": [
+          {
+            "A": [
+              45,
+              50
+            ],
+            "B": [
+              1,
+              1
+            ],
+            "level": [
+              0,
+              false,
+              false
+            ]
+          },
+          {
+            "A": [
+              26,
+              37
+            ],
+            "B": [
+              2,
+              2
+            ],
+            "level": [
+              0,
+              true,
+              false
+            ]
+          },
+          {
+            "A": [
+              147,
+              150
+            ],
+            "B": [
+              3,
+              3
+            ],
+            "level": [
+              0,
+              true,
+              true
+            ]
+          },
+          {
+            "A": [
+              19,
+              24
+            ],
+            "B": [
+              0,
+              1
+            ],
+            "level": [
+              1,
+              false,
+              false
+            ]
+          },
+          {
+            "A": [
+              13,
+              13
+            ],
+            "B": [
+              1,
+              3
+            ],
+            "level": [
+              1,
+              false,
+              true
+            ]
+          },
+          {
+            "A": [
+              13,
+              18
+            ],
+            "B": [
+              2,
+              4
+            ],
+            "level": [
+              1,
+              true,
+              false
+            ]
+          },
+          {
+            "A": [
+              69,
+              73
+            ],
+            "B": [
+              11,
+              21
+            ],
+            "level": [
+              1,
+              true,
+              true
+            ]
+          },
+          {
+            "A": [
+              0,
+              1
+            ],
+            "B": [
+              0,
+              4
+            ],
+            "level": [
+              2,
+              true,
+              true
+            ]
+          }
+        ],
+        "equal_group_difference": 0.21058177673759865,
+        "groups": 8,
+        "included": [
+          366,
+          39
+        ],
+        "negative": 3,
+        "positive": 4,
+        "target_rate_if_extrapolated": [
+          0.7389599076617235,
+          0.831983163475677
+        ],
+        "target_weighted_difference": 0.3019301546013875
+      }
+    },
+    "old_Z": {
+      "bins": {
+        "cells": [
+          {
+            "A": [
+              233,
+              252
+            ],
+            "B": [
+              0,
+              1
+            ],
+            "level": 0
+          },
+          {
+            "A": [
+              114,
+              128
+            ],
+            "B": [
+              6,
+              12
+            ],
+            "level": 1
+          },
+          {
+            "A": [
+              0,
+              1
+            ],
+            "B": [
+              1,
+              26
+            ],
+            "level": 2
+          }
+        ],
+        "equal_group_difference": 0.42558887871387874,
+        "groups": 3,
+        "included": [
+          381,
+          39
+        ],
+        "negative": 1,
+        "positive": 2,
+        "target_rate_if_extrapolated": [
+          0.24706602499155692,
+          0.4172787909490037
+        ],
+        "target_weighted_difference": 0.11825905575905576
+      },
+      "gap": {
+        "dual_complement": {
+          "intercepts": {
+            "all": "0"
+          },
+          "slope": "47/381"
+        },
+        "dual_lower": {
+          "intercepts": {
+            "all": "297/31"
+          },
+          "slope": "1/31"
+        },
+        "feasible": true,
+        "lower": "50/31",
+        "observed": 7,
+        "upper": "16309/381"
+      },
+      "gap_strata": {
+        "dual_complement": {
+          "intercepts": {
+            "(False, False)": "0",
+            "(False, True)": "0",
+            "(True, False)": "0",
+            "(True, True)": "0"
+          },
+          "slope": "1/37"
+        },
+        "dual_lower": {
+          "intercepts": {
+            "(False, False)": "74/15",
+            "(False, True)": "28/15",
+            "(True, False)": "7/3",
+            "(True, True)": "69/5"
+          },
+          "slope": "1/15"
+        },
+        "feasible": true,
+        "lower": "1/5",
+        "observed": 7,
+        "upper": "1705/37"
+      },
+      "log_gap": {
+        "dual_complement": {
+          "intercepts": {
+            "all": "0"
+          },
+          "slope": "47/381"
+        },
+        "dual_lower": {
+          "intercepts": {
+            "all": "67/5"
+          },
+          "slope": "2/45"
+        },
+        "feasible": true,
+        "lower": "91/45",
+        "observed": 7,
+        "upper": "16309/381"
+      },
+      "log_strata": {
+        "dual_complement": {
+          "intercepts": {
+            "(False, False)": "0",
+            "(False, True)": "0",
+            "(True, False)": "0",
+            "(True, True)": "0"
+          },
+          "slope": "1/37"
+        },
+        "dual_lower": {
+          "intercepts": {
+            "(False, False)": "74/15",
+            "(False, True)": "28/15",
+            "(True, False)": "34/15",
+            "(True, True)": "66/5"
+          },
+          "slope": "1/15"
+        },
+        "feasible": true,
+        "lower": "13/15",
+        "observed": 7,
+        "upper": "1705/37"
+      },
+      "structured": {
+        "cells": [
+          {
+            "A": [
+              26,
+              37
+            ],
+            "B": [
+              0,
+              1
+            ],
+            "level": [
+              0,
+              true,
+              false
+            ]
+          },
+          {
+            "A": [
+              13,
+              18
+            ],
+            "B": [
+              3,
+              6
+            ],
+            "level": [
+              1,
+              true,
+              false
+            ]
+          },
+          {
+            "A": [
+              69,
+              73
+            ],
+            "B": [
+              3,
+              6
+            ],
+            "level": [
+              1,
+              true,
+              true
+            ]
+          },
+          {
+            "A": [
+              0,
+              1
+            ],
+            "B": [
+              1,
+              17
+            ],
+            "level": [
+              2,
+              true,
+              true
+            ]
+          }
+        ],
+        "equal_group_difference": 0.32782671874130376,
+        "groups": 4,
+        "included": [
+          129,
+          30
+        ],
+        "negative": 1,
+        "positive": 3,
+        "target_rate_if_extrapolated": [
+          0.22781423218613542,
+          0.5895163598457099
+        ],
+        "target_weighted_difference": 0.12357563042494549
+      }
+    },
+    "old_new": {
+      "bins": {
+        "cells": [
+          {
+            "A": [
+              233,
+              252
+            ],
+            "B": [
+              6,
+              7
+            ],
+            "level": 0
+          },
+          {
+            "A": [
+              114,
+              128
+            ],
+            "B": [
+              20,
+              41
+            ],
+            "level": 1
+          },
+          {
+            "A": [
+              0,
+              1
+            ],
+            "B": [
+              1,
+              34
+            ],
+            "level": 2
+          }
+        ],
+        "equal_group_difference": 0.14695622490188487,
+        "groups": 3,
+        "included": [
+          381,
+          82
+        ],
+        "negative": 1,
+        "positive": 2,
+        "target_rate_if_extrapolated": [
+          0.4776427469135803,
+          0.5665316358024691
+        ],
+        "target_weighted_difference": 0.19497374661246614
+      },
+      "gap": {
+        "dual_complement": {
+          "intercepts": {
+            "all": "0"
+          },
+          "slope": "30/127"
+        },
+        "dual_lower": {
+          "intercepts": {
+            "all": "122/7"
+          },
+          "slope": "3/35"
+        },
+        "feasible": true,
+        "lower": "431/35",
+        "observed": 27,
+        "upper": "10410/127"
+      },
+      "gap_strata": {
+        "dual_complement": {
+          "intercepts": {
+            "(False, False)": "0",
+            "(False, True)": "0",
+            "(True, False)": "0",
+            "(True, True)": "0"
+          },
+          "slope": "2/37"
+        },
+        "dual_lower": {
+          "intercepts": {
+            "(False, False)": "415/29",
+            "(False, True)": "133/29",
+            "(True, False)": "156/29",
+            "(True, True)": "1085/29"
+          },
+          "slope": "6/29"
+        },
+        "feasible": true,
+        "lower": "293/29",
+        "observed": 27,
+        "upper": "3262/37"
+      },
+      "log_gap": {
+        "dual_complement": {
+          "intercepts": {
+            "all": "0"
+          },
+          "slope": "30/127"
+        },
+        "dual_lower": {
+          "intercepts": {
+            "all": "44"
+          },
+          "slope": "1/6"
+        },
+        "feasible": true,
+        "lower": "83/6",
+        "observed": 27,
+        "upper": "10410/127"
+      },
+      "log_strata": {
+        "dual_complement": {
+          "intercepts": {
+            "(False, False)": "0",
+            "(False, True)": "0",
+            "(True, False)": "0",
+            "(True, True)": "0"
+          },
+          "slope": "2/37"
+        },
+        "dual_lower": {
+          "intercepts": {
+            "(False, False)": "413/31",
+            "(False, True)": "137/31",
+            "(True, False)": "144/31",
+            "(True, True)": "1027/31"
+          },
+          "slope": "6/31"
+        },
+        "feasible": true,
+        "lower": "361/31",
+        "observed": 27,
+        "upper": "3262/37"
+      },
+      "structured": {
+        "cells": [
+          {
+            "A": [
+              45,
+              50
+            ],
+            "B": [
+              1,
+              1
+            ],
+            "level": [
+              0,
+              false,
+              false
+            ]
+          },
+          {
+            "A": [
+              26,
+              37
+            ],
+            "B": [
+              2,
+              3
+            ],
+            "level": [
+              0,
+              true,
+              false
+            ]
+          },
+          {
+            "A": [
+              147,
+              150
+            ],
+            "B": [
+              3,
+              3
+            ],
+            "level": [
+              0,
+              true,
+              true
+            ]
+          },
+          {
+            "A": [
+              19,
+              24
+            ],
+            "B": [
+              0,
+              1
+            ],
+            "level": [
+              1,
+              false,
+              false
+            ]
+          },
+          {
+            "A": [
+              13,
+              13
+            ],
+            "B": [
+              1,
+              3
+            ],
+            "level": [
+              1,
+              false,
+              true
+            ]
+          },
+          {
+            "A": [
+              13,
+              18
+            ],
+            "B": [
+              5,
+              10
+            ],
+            "level": [
+              1,
+              true,
+              false
+            ]
+          },
+          {
+            "A": [
+              69,
+              73
+            ],
+            "B": [
+              14,
+              27
+            ],
+            "level": [
+              1,
+              true,
+              true
+            ]
+          },
+          {
+            "A": [
+              0,
+              1
+            ],
+            "B": [
+              1,
+              21
+            ],
+            "level": [
+              2,
+              true,
+              true
+            ]
+          }
+        ],
+        "equal_group_difference": 0.24695743811326004,
+        "groups": 8,
+        "included": [
+          366,
+          69
+        ],
+        "negative": 3,
+        "positive": 5,
+        "target_rate_if_extrapolated": [
+          0.4720282771355831,
+          0.7053616104689164
+        ],
+        "target_weighted_difference": 0.22438470930728227
+      }
+    }
+  },
+  "components": [
+    {
+      "arms": [
+        "S",
+        "Z"
+      ],
+      "cases": [
+        "bench0-chains",
+        "bench0-cluster",
+        "bench0-corr",
+        "bench0-cost",
+        "bench0-dense",
+        "bench0-fixed",
+        "bench0-mix",
+        "bench0-risk",
+        "bench0-small",
+        "bench0-sparse",
+        "bench0-tight",
+        "bench0-wide",
+        "bench1-chains",
+        "bench1-cluster",
+        "bench1-corr",
+        "bench1-cost",
+        "bench1-dense",
+        "bench1-fixed",
+        "bench1-mix",
+        "bench1-risk",
+        "bench1-small",
+        "bench1-sparse",
+        "bench1-tight"
+      ]
+    },
+    {
+      "arms": [
+        "4",
+        "6",
+        "H",
+        "P"
+      ],
+      "cases": [
+        "dev-chain-braid-01",
+        "dev-chain-braid-02",
+        "dev-directed-affinity-01",
+        "dev-directed-affinity-02",
+        "dev-fee-front-01",
+        "dev-fee-front-02",
+        "dev-risk-coupled-01",
+        "dev-risk-coupled-02",
+        "dev-wide-mesh-01",
+        "dev-wide-mesh-02",
+        "dev-window-pins-01",
+        "dev-window-pins-02"
+      ]
+    },
+    {
+      "arms": [
+        "record"
+      ],
+      "cases": [
+        "fee-twist-0",
+        "fee-twist-1",
+        "mixed-tilt-0",
+        "mixed-tilt-1",
+        "pinned-cross-0",
+        "pinned-cross-1",
+        "risk-balance-0",
+        "risk-balance-1",
+        "wide-dag-0"
+      ]
+    }
+  ],
+  "first_two_bins": {
+    "old_S": {
+      "cap": "233/252",
+      "delta_limit": "12349/126",
+      "delta_observed": 100,
+      "dual": {
+        "intercepts": {
+          "all": "1502/19"
+        },
+        "slope": "15/19"
+      },
+      "prefix_max": 106,
+      "sharp_minimum": "40477/2394"
+    },
+    "old_new": {
+      "cap": "233/252",
+      "delta_limit": "23533/252",
+      "delta_observed": 94,
+      "dual": {
+        "intercepts": {
+          "all": "949/7"
+        },
+        "slope": "9/7"
+      },
+      "prefix_max": 101,
+      "sharp_minimum": "37435/1764"
+    },
+    "unique_S": {
+      "cap": "231/250",
+      "delta_limit": "4851/50",
+      "delta_observed": 99,
+      "dual": {
+        "intercepts": {
+          "all": "1487/19"
+        },
+        "slope": "15/19"
+      },
+      "prefix_max": 105,
+      "sharp_minimum": "80253/4750"
+    },
+    "unique_new": {
+      "cap": "231/250",
+      "delta_limit": "462/5",
+      "delta_observed": 93,
+      "dual": {
+        "intercepts": {
+          "all": "940/7"
+        },
+        "slope": "9/7"
+      },
+      "prefix_max": 100,
+      "sharp_minimum": "3711/175"
+    }
+  },
+  "inversions": {
+    "new": {
+      "counts": {
+        "all_contradictions": 1,
+        "all_contrasts": 26,
+        "common_contradictions": 0,
+        "common_contrasts": 9,
+        "structure_contradictions": 0,
+        "structure_contrasts": 3
+      },
+      "examples": [
+        [
+          {
+            "a": "50e20ce3ca389f62a56d16a36c3dbd31b4eb4fb0fc059a4f2ead98476dbbde48",
+            "arm": "S",
+            "b": "06f8f4edd08695dfffe81706b3696182d4fc25c4bcc945b99517fb3033aa131e",
+            "bin": 1,
+            "depth": "0E-58",
+            "dip": 0,
+            "family": "chains",
+            "gap": "0.0629786320351639445523868142856038186561615840174334910054",
+            "k": 6,
+            "key": "S3",
+            "name": "bench0-chains",
+            "relative": "0.0016731788555690502026998983867642927278015904675258062629665598321548721562846",
+            "reverse": 0,
+            "same": 0,
+            "seams": 4,
+            "series": "S3",
+            "tag": "new",
+            "x": "37.6086269919777222309219781175987172653038341773214301302722",
+            "y": "37.6716056240128861754743649318843210839599957613388636212776"
+          },
+          {
+            "a": "626efcfecac80e02c886d624a2683664ec9b4a44629f723be94bab5e8b09384b",
+            "arm": "S",
+            "b": "5261b1c1ef601a8335c54dbc81eba70983fc70e74075e22c81f49ce3aa3f69bc",
+            "bin": 1,
+            "depth": "0.0192799088702067794568982258409295289538571275634813676109",
+            "dip": 1,
+            "family": "chains",
+            "gap": "0.0927273259047897828748616739415322344879549420416347516123",
+            "k": 4,
+            "key": "S5",
+            "name": "bench0-chains",
+            "relative": "0.0024568171283562774223607170322271381464588836609462965758329607156188356137317",
+            "reverse": 1,
+            "same": 0,
+            "seams": 4,
+            "series": "S5",
+            "tag": "new",
+            "x": "37.7892511884417670689357189014758596692464192750899092074202",
+            "y": "37.6965238625369772860608572275343274347584643330482744558079"
+          }
+        ]
+      ]
+    },
+    "old": {
+      "counts": {
+        "all_contradictions": 54,
+        "all_contrasts": 210,
+        "both_contradictions": 3,
+        "both_contrasts": 4,
+        "common_contradictions": 9,
+        "common_contrasts": 18,
+        "structure_contradictions": 10,
+        "structure_contrasts": 22
+      },
+      "examples": [
+        [
+          {
+            "a": "58a536ada6e0f785d1a1e0a86b410982cf1d1086484cee205a09c80b092c1892",
+            "arm": "6",
+            "b": "47b9a821454a498bbd09837912201d5b2b61897315c75f9dac16e7a43a5103e0",
+            "bin": 0,
+            "depth": "0E-24",
+            "dip": 0,
+            "family": "dev-fee-front",
+            "gap": "0.003680431750320248566873",
+            "k": 2,
+            "key": "8681186804281067399",
+            "name": "dev-fee-front-01",
+            "relative": "0.0001146599937586439619834819824540878238980726573252602713583178624409248564505",
+            "reverse": 0,
+            "same": 0,
+            "seams": 1,
+            "series": "6",
+            "tag": "old",
+            "x": "32.096816287627242690884572",
+            "y": "32.100496719377562939451445"
+          },
+          {
+            "a": "58a536ada6e0f785d1a1e0a86b410982cf1d1086484cee205a09c80b092c1892",
+            "arm": "6",
+            "b": "3a1f44db3e79b985f0bcb81daf5378a085ea8c994ce6e219bc26979cae08e1e7",
+            "bin": 0,
+            "depth": "0.049610080188574307626874",
+            "dip": 1,
+            "family": "dev-fee-front",
+            "gap": "0.009858189171714158150317",
+            "k": 2,
+            "key": "2305159874271924643",
+            "name": "dev-fee-front-01",
+            "relative": "0.0003070920017529584455509908901744120161220206084433660846724400438101216536993",
+            "reverse": 0,
+            "same": 0,
+            "seams": 1,
+            "series": "6",
+            "tag": "old",
+            "x": "32.096816287627242690884572",
+            "y": "32.106674476798956849034889"
+          }
+        ],
+        [
+          {
+            "a": "6bf3391cd2868e5dfc6f79d69c5f2d2b8029c5764f9759fc7f7378199b126838",
+            "arm": "4",
+            "b": "102abb28d73da2df882e6b1a9e373ec951aa175bed419c3a9c90dadab91849a9",
+            "bin": 0,
+            "depth": "0E-24",
+            "dip": 0,
+            "family": "dev-fee-front",
+            "gap": "0.001196980623850658418619",
+            "k": 2,
+            "key": "14912714412607550462",
+            "name": "dev-fee-front-02",
+            "relative": "0.0000373448212198908342945224437873776462473808234197617877770700762099072382045",
+            "reverse": 1,
+            "same": 0,
+            "seams": 1,
+            "series": "4",
+            "tag": "old",
+            "x": "32.052716692774431778420120",
+            "y": "32.051519712150581120001501"
+          },
+          {
+            "a": "1d8f3c1d07365e855b2553fca373a03c6f0d618c3598e4dc0ec98307a4689453",
+            "arm": "4",
+            "b": "102abb28d73da2df882e6b1a9e373ec951aa175bed419c3a9c90dadab91849a9",
+            "bin": 0,
+            "depth": "0.032220367709626817918458",
+            "dip": 1,
+            "family": "dev-fee-front",
+            "gap": "0.001403013748247468285008",
+            "k": 2,
+            "key": "16582623052815959827",
+            "name": "dev-fee-front-02",
+            "relative": "0.0000437727463218282503355987152620717621742215374838175275961263179751862283213",
+            "reverse": 1,
+            "same": 0,
+            "seams": 1,
+            "series": "4",
+            "tag": "old",
+            "x": "32.052922725898828588286509",
+            "y": "32.051519712150581120001501"
+          }
+        ],
+        [
+          {
+            "a": "ede293fd382e61f107a1686533e936b963e5aa971d35fc63b0e8deafb420c1db",
+            "arm": "6",
+            "b": "82178fa47eb516be529530e1a73d1f3cbccdf838bc4bed1addad6ea4ad93521c",
+            "bin": 1,
+            "depth": "0E-24",
+            "dip": 0,
+            "family": "dev-wide-mesh",
+            "gap": "0.036249591988395254358965",
+            "k": 2,
+            "key": "5274812281693154610",
+            "name": "dev-wide-mesh-01",
+            "relative": "0.0008770207208994360278235955485558007630505390022692461162283867145241246765955",
+            "reverse": 0,
+            "same": 0,
+            "seams": 1,
+            "series": "6",
+            "tag": "old",
+            "x": "41.314529550773466473015409",
+            "y": "41.350779142761861727374374"
+          },
+          {
+            "a": "ede293fd382e61f107a1686533e936b963e5aa971d35fc63b0e8deafb420c1db",
+            "arm": "6",
+            "b": "38a472d534a96bdd63f56ed9eb8f6bfc5605e0f48ca730cbb417c3ce3818abc3",
+            "bin": 1,
+            "depth": "0.040727337015919874162797",
+            "dip": 1,
+            "family": "dev-wide-mesh",
+            "gap": "0.053752240350819277053585",
+            "k": 2,
+            "key": "11817949964510859231",
+            "name": "dev-wide-mesh-01",
+            "relative": "0.0013002036832306108637694248379896876549888882238112074757673384386234159662256",
+            "reverse": 0,
+            "same": 0,
+            "seams": 1,
+            "series": "6",
+            "tag": "old",
+            "x": "41.314529550773466473015409",
+            "y": "41.368281791124285750068994"
+          }
+        ]
+      ]
+    }
+  },
+  "old_unique": {
+    "all_dips": 344,
+    "bins": [
+      [
+        231,
+        250
+      ],
+      [
+        113,
+        127
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "cases": 21,
+    "dips": 344,
+    "median_gap": "0.005778804298805293670995",
+    "reverse": 82,
+    "same": 0,
+    "seams": 378,
+    "total": 378
+  },
+  "paired": {
+    "same_family_and_gap": {
+      "cells": [
+        {
+          "A": [
+            1,
+            3
+          ],
+          "B": [
+            2,
+            2
+          ],
+          "level": [
+            "chains",
+            1
+          ]
+        },
+        {
+          "A": [
+            0,
+            1
+          ],
+          "B": [
+            0,
+            2
+          ],
+          "level": [
+            "chains",
+            2
+          ]
+        },
+        {
+          "A": [
+            1,
+            3
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "level": [
+            "cluster",
+            1
+          ]
+        },
+        {
+          "A": [
+            0,
+            2
+          ],
+          "B": [
+            0,
+            2
+          ],
+          "level": [
+            "cluster",
+            2
+          ]
+        },
+        {
+          "A": [
+            1,
+            1
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "level": [
+            "corr",
+            0
+          ]
+        },
+        {
+          "A": [
+            1,
+            1
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "level": [
+            "cost",
+            1
+          ]
+        },
+        {
+          "A": [
+            3,
+            3
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "level": [
+            "dense",
+            1
+          ]
+        },
+        {
+          "A": [
+            0,
+            1
+          ],
+          "B": [
+            0,
+            2
+          ],
+          "level": [
+            "dense",
+            2
+          ]
+        },
+        {
+          "A": [
+            0,
+            1
+          ],
+          "B": [
+            0,
+            4
+          ],
+          "level": [
+            "fixed",
+            2
+          ]
+        },
+        {
+          "A": [
+            2,
+            3
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "level": [
+            "mix",
+            1
+          ]
+        },
+        {
+          "A": [
+            0,
+            1
+          ],
+          "B": [
+            0,
+            2
+          ],
+          "level": [
+            "mix",
+            2
+          ]
+        },
+        {
+          "A": [
+            2,
+            4
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "level": [
+            "risk",
+            1
+          ]
+        },
+        {
+          "A": [
+            1,
+            1
+          ],
+          "B": [
+            3,
+            4
+          ],
+          "level": [
+            "small",
+            1
+          ]
+        },
+        {
+          "A": [
+            0,
+            1
+          ],
+          "B": [
+            0,
+            2
+          ],
+          "level": [
+            "sparse",
+            2
+          ]
+        },
+        {
+          "A": [
+            1,
+            4
+          ],
+          "B": [
+            1,
+            1
+          ],
+          "level": [
+            "tight",
+            1
+          ]
+        },
+        {
+          "A": [
+            0,
+            1
+          ],
+          "B": [
+            1,
+            3
+          ],
+          "level": [
+            "tight",
+            2
+          ]
+        }
+      ],
+      "equal_group_difference": 0.1875,
+      "equal_unit_after_matching": 0.26136363636363635,
+      "groups": 16,
+      "included": [
+        31,
+        30
+      ],
+      "negative": 3,
+      "pair_counts": [
+        11,
+        8,
+        6,
+        23
+      ],
+      "positive": 7,
+      "same_units_before_matching": 0.3958874458874459,
+      "target_rate_if_extrapolated": [
+        0.20035460992907803,
+        0.5620567375886525
+      ],
+      "target_weighted_difference": 0.08055555555555556,
+      "unit": "family",
+      "units": 11
+    },
+    "same_input": {
+      "cells": [
+        {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            1,
+            2
+          ],
+          "level": "bench0-chains"
+        },
+        {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            0,
+            2
+          ],
+          "level": "bench0-cluster"
+        },
+        {
+          "A": [
+            1,
+            3
+          ],
+          "B": [
+            0,
+            2
+          ],
+          "level": "bench0-corr"
+        },
+        {
+          "A": [
+            2,
+            2
+          ],
+          "B": [
+            0,
+            2
+          ],
+          "level": "bench0-cost"
+        },
+        {
+          "A": [
+            2,
+            2
+          ],
+          "B": [
+            0,
+            2
+          ],
+          "level": "bench0-dense"
+        },
+        {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            0,
+            2
+          ],
+          "level": "bench0-fixed"
+        },
+        {
+          "A": [
+            0,
+            1
+          ],
+          "B": [
+            0,
+            2
+          ],
+          "level": "bench0-mix"
+        },
+        {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            0,
+            2
+          ],
+          "level": "bench0-risk"
+        },
+        {
+          "A": [
+            1,
+            1
+          ],
+          "B": [
+            2,
+            3
+          ],
+          "level": "bench0-small"
+        },
+        {
+          "A": [
+            0,
+            1
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "level": "bench0-sparse"
+        },
+        {
+          "A": [
+            1,
+            3
+          ],
+          "B": [
+            1,
+            3
+          ],
+          "level": "bench0-tight"
+        },
+        {
+          "A": [
+            1,
+            1
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "level": "bench0-wide"
+        },
+        {
+          "A": [
+            0,
+            2
+          ],
+          "B": [
+            1,
+            2
+          ],
+          "level": "bench1-chains"
+        },
+        {
+          "A": [
+            0,
+            3
+          ],
+          "B": [
+            0,
+            2
+          ],
+          "level": "bench1-cluster"
+        },
+        {
+          "A": [
+            1,
+            1
+          ],
+          "B": [
+            0,
+            3
+          ],
+          "level": "bench1-corr"
+        },
+        {
+          "A": [
+            1,
+            1
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "level": "bench1-cost"
+        },
+        {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "level": "bench1-dense"
+        },
+        {
+          "A": [
+            0,
+            2
+          ],
+          "B": [
+            0,
+            2
+          ],
+          "level": "bench1-fixed"
+        },
+        {
+          "A": [
+            2,
+            3
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "level": "bench1-mix"
+        },
+        {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            0,
+            3
+          ],
+          "level": "bench1-risk"
+        },
+        {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "level": "bench1-sparse"
+        },
+        {
+          "A": [
+            1,
+            3
+          ],
+          "B": [
+            1,
+            3
+          ],
+          "level": "bench1-tight"
+        }
+      ],
+      "equal_group_difference": 0.4015151515151515,
+      "equal_unit_after_matching": 0.4015151515151515,
+      "groups": 22,
+      "included": [
+        43,
+        43
+      ],
+      "negative": 1,
+      "pair_counts": [
+        34,
+        7,
+        5,
+        40
+      ],
+      "positive": 14,
+      "same_units_before_matching": 0.4015151515151515,
+      "target_rate_if_extrapolated": [
+        0.4645390070921986,
+        0.549645390070922
+      ],
+      "target_weighted_difference": 0.3682170542635659,
+      "unit": "name",
+      "units": 22
+    },
+    "same_input_and_gap": {
+      "cells": [
+        {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            1,
+            1
+          ],
+          "level": [
+            "bench0-chains",
+            1
+          ]
+        },
+        {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "level": [
+            "bench0-cluster",
+            1
+          ]
+        },
+        {
+          "A": [
+            0,
+            1
+          ],
+          "B": [
+            0,
+            2
+          ],
+          "level": [
+            "bench0-fixed",
+            2
+          ]
+        },
+        {
+          "A": [
+            1,
+            1
+          ],
+          "B": [
+            2,
+            2
+          ],
+          "level": [
+            "bench0-small",
+            1
+          ]
+        },
+        {
+          "A": [
+            0,
+            2
+          ],
+          "B": [
+            1,
+            1
+          ],
+          "level": [
+            "bench0-tight",
+            1
+          ]
+        },
+        {
+          "A": [
+            0,
+            1
+          ],
+          "B": [
+            1,
+            1
+          ],
+          "level": [
+            "bench1-chains",
+            1
+          ]
+        },
+        {
+          "A": [
+            0,
+            1
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "level": [
+            "bench1-chains",
+            2
+          ]
+        },
+        {
+          "A": [
+            0,
+            2
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "level": [
+            "bench1-cluster",
+            2
+          ]
+        },
+        {
+          "A": [
+            1,
+            1
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "level": [
+            "bench1-dense",
+            1
+          ]
+        },
+        {
+          "A": [
+            2,
+            2
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "level": [
+            "bench1-mix",
+            1
+          ]
+        },
+        {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "level": [
+            "bench1-risk",
+            1
+          ]
+        },
+        {
+          "A": [
+            0,
+            1
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "level": [
+            "bench1-sparse",
+            2
+          ]
+        },
+        {
+          "A": [
+            0,
+            1
+          ],
+          "B": [
+            1,
+            2
+          ],
+          "level": [
+            "bench1-tight",
+            2
+          ]
+        }
+      ],
+      "equal_group_difference": 0.0,
+      "equal_unit_after_matching": 0.041666666666666664,
+      "groups": 13,
+      "included": [
+        19,
+        16
+      ],
+      "negative": 4,
+      "pair_counts": [
+        5,
+        5,
+        3,
+        9
+      ],
+      "positive": 4,
+      "same_units_before_matching": 0.25,
+      "target_rate_if_extrapolated": [
+        0.11702127659574468,
+        0.776595744680851
+      ],
+      "target_weighted_difference": -0.03125,
+      "unit": "name",
+      "units": 12
+    },
+    "same_input_gap_structure": {
+      "cells": [
+        {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            1,
+            1
+          ],
+          "level": [
+            "bench0-chains",
+            1,
+            true,
+            true
+          ]
+        },
+        {
+          "A": [
+            1,
+            2
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "level": [
+            "bench0-cluster",
+            1,
+            true,
+            true
+          ]
+        },
+        {
+          "A": [
+            0,
+            1
+          ],
+          "B": [
+            0,
+            2
+          ],
+          "level": [
+            "bench0-fixed",
+            2,
+            true,
+            true
+          ]
+        },
+        {
+          "A": [
+            1,
+            1
+          ],
+          "B": [
+            2,
+            2
+          ],
+          "level": [
+            "bench0-small",
+            1,
+            true,
+            false
+          ]
+        },
+        {
+          "A": [
+            0,
+            1
+          ],
+          "B": [
+            1,
+            1
+          ],
+          "level": [
+            "bench0-tight",
+            1,
+            true,
+            true
+          ]
+        },
+        {
+          "A": [
+            0,
+            1
+          ],
+          "B": [
+            1,
+            1
+          ],
+          "level": [
+            "bench1-chains",
+            1,
+            true,
+            true
+          ]
+        },
+        {
+          "A": [
+            0,
+            1
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "level": [
+            "bench1-cluster",
+            2,
+            true,
+            true
+          ]
+        },
+        {
+          "A": [
+            2,
+            2
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "level": [
+            "bench1-mix",
+            1,
+            true,
+            true
+          ]
+        },
+        {
+          "A": [
+            0,
+            1
+          ],
+          "B": [
+            0,
+            1
+          ],
+          "level": [
+            "bench1-risk",
+            1,
+            true,
+            true
+          ]
+        }
+      ],
+      "equal_group_difference": -0.1111111111111111,
+      "equal_unit_after_matching": -0.1111111111111111,
+      "groups": 9,
+      "included": [
+        12,
+        11
+      ],
+      "negative": 3,
+      "pair_counts": [
+        3,
+        3,
+        3,
+        5
+      ],
+      "positive": 2,
+      "same_units_before_matching": 0.2222222222222222,
+      "target_rate_if_extrapolated": [
+        0.0851063829787234,
+        0.851063829787234
+      ],
+      "target_weighted_difference": -0.09090909090909091,
+      "unit": "name",
+      "units": 9
+    }
+  },
+  "source_split": {
+    "observed": [
+      5,
+      4
+    ],
+    "sizes": [
+      7,
+      14
+    ],
+    "steps": [
+      [
+        "None",
+        0,
+        0,
+        0
+      ],
+      [
+        "0.0053385414417950570220648761483768398843319141890206447521",
+        1,
+        0,
+        2
+      ],
+      [
+        "0.0060393988122045452190368841410927291751782360121527536794",
+        1,
+        1,
+        1
+      ],
+      [
+        "0.0136781647972078180454894920809218006749022210345341985794",
+        2,
+        1,
+        3
+      ],
+      [
+        "0.0226662507624456945681893468836342321064768307853361536895",
+        2,
+        2,
+        2
+      ],
+      [
+        "0.0356098788975816310375680039558357820617679251720349956307",
+        2,
+        3,
+        1
+      ],
+      [
+        "0.0378566358006306789490024249099808232508259133174880161837",
+        3,
+        3,
+        3
+      ],
+      [
+        "0.0410430261230643664612056382759449683328686442321306365751",
+        3,
+        4,
+        2
+      ],
+      [
+        "0.0508025821724259397632988909400171212448886791085656726898",
+        3,
+        5,
+        1
+      ],
+      [
+        "0.0524890712081018621830941530124804070057234158059818341724",
+        3,
+        6,
+        0
+      ],
+      [
+        "0.0596357574949788838832415575879492950966138511178481752317",
+        4,
+        6,
+        2
+      ],
+      [
+        "0.0629786320351639445523868142856038186561615840174334910054",
+        4,
+        7,
+        1
+      ],
+      [
+        "0.0637486970914922456476895058565219868529579763057082197702",
+        5,
+        7,
+        3
+      ],
+      [
+        "0.0771763336256397901593694597263021211211216249731118692267",
+        5,
+        8,
+        2
+      ],
+      [
+        "0.0860348417342180501701715587399835703036812639703510791115",
+        5,
+        9,
+        1
+      ],
+      [
+        "0.0927273259047897828748616739415322344879549420416347516123",
+        6,
+        9,
+        3
+      ],
+      [
+        "0.0935157851607750990602294057839007075353796113108953876739",
+        6,
+        10,
+        2
+      ],
+      [
+        "0.0990172684191678994149216797350018263978762746318124438304",
+        6,
+        11,
+        1
+      ],
+      [
+        "0.1075931050400969894062625703468635068362236500185301272129",
+        6,
+        12,
+        0
+      ],
+      [
+        "0.1248940002298272975137877744736823961454889198541846400321",
+        6,
+        13,
+        -1
+      ],
+      [
+        "0.1514306747915622876634216849685178849781641379438561029288",
+        6,
+        14,
+        -2
+      ],
+      [
+        "0.1839669123186724224455689552705790510626837566007787250184",
+        7,
+        14,
+        0
+      ]
+    ],
+    "threshold_limit": 3
+  }
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "label": [
+      6,
+      [
+        101,
+        125,
+        165
+      ]
+    ],
+    "summary": {
+      "old_support": 16,
+      "changed_support": 40,
+      "boxes": 708,
+      "positive": 654,
+      "nonpositive_singletons": 1,
+      "new": 1
+    },
+    "examples": []
+  },
+  {
+    "label": [
+      5,
+      [
+        106,
+        125,
+        152
+      ]
+    ],
+    "summary": {
+      "old_support": 16,
+      "changed_support": 40,
+      "boxes": 920,
+      "positive": 849,
+      "nonpositive_singletons": 1,
+      "new": 1
+    },
+    "examples": []
+  },
+  {
+    "label": [
+      5,
+      [
+        108,
+        125,
+        148
+      ]
+    ],
+    "summary": {
+      "old_support": 16,
+      "changed_support": 40,
+      "boxes": 1020,
+      "positive": 934,
+      "nonpositive_singletons": 1,
+      "new": 1
+    },
+    "examples": []
+  },
+  {
+    "label": [
+      5,
+      [
+        114,
+        125,
+        138
+      ]
+    ],
+    "summary": {
+      "old_support": 16,
+      "changed_support": 40,
+      "boxes": 876,
+      "positive": 785,
+      "nonpositive_singletons": 5,
+      "other": 4,
+      "new": 1
+    },
+    "examples": [
+      [
+        [
+          -55,
+          -1,
+          6,
+          -56
+        ],
+        -149909,
+        "0x3ffffffffffffffffffffffffffffffc03ffffffffffffffffffffffffffffc"
+      ],
+      [
+        [
+          -55,
+          0,
+          6,
+          -56
+        ],
+        -295804,
+        "0x3ffffffffffffffffffffffffffffffc00ffffffffffffffffffffffffffffc"
+      ],
+      [
+        [
+          -55,
+          1,
+          6,
+          -56
+        ],
+        -191430,
+        "0x3ffffffffffffffffffffffffffffffd80ffffffffffffffffffffffffffffc"
+      ]
+    ]
+  }
+]

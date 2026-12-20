@@ -1,0 +1,4 @@
+carriers=1 activation=1/4 largest observed site outflow=6
+carriers=2 activation=1/16 largest observed site outflow=12
+carriers=3 activation=5/32 largest observed site outflow=12
+carriers=4 activation=67/256 largest observed site outflow=12

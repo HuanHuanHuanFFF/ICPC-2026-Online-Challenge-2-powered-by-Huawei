@@ -1,0 +1,29 @@
+[
+  {
+    "n": 2,
+    "posets": 2,
+    "orders": 3,
+    "nontriangle_identity_checks": 2
+  },
+  {
+    "n": 3,
+    "posets": 7,
+    "orders": 20,
+    "degree_two_identity_checks": 18,
+    "nontriangle_identity_checks": 22
+  },
+  {
+    "n": 4,
+    "posets": 40,
+    "orders": 260,
+    "degree_two_identity_checks": 308,
+    "nontriangle_identity_checks": 309
+  },
+  {
+    "n": 5,
+    "posets": 357,
+    "orders": 6105,
+    "degree_two_identity_checks": 6013,
+    "nontriangle_identity_checks": 6470
+  }
+]

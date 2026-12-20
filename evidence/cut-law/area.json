@@ -1,0 +1,256 @@
+{
+  "small": [
+    {
+      "n": 1,
+      "jobs": 6,
+      "arcs": 6,
+      "all_equal": 6,
+      "unweighted_fails": 0,
+      "sha256": "b8c885dddace39d2c2e6da5dbc1ea2aff3854c7aeee74dbc3326ce5d67f8510a"
+    },
+    {
+      "n": 2,
+      "jobs": 36,
+      "arcs": 144,
+      "all_equal": 10,
+      "unweighted_fails": 0,
+      "sha256": "1d19c0024e120c25507e42f24ce3f48da634c6a75164d8d5bb678c88914388af"
+    },
+    {
+      "n": 3,
+      "jobs": 216,
+      "arcs": 1944,
+      "all_equal": 18,
+      "unweighted_fails": 108,
+      "sha256": "880f1c010ed3778935c43d72134ff2e52e82d4d2fdcbbcadc1946d1a7b27fe12"
+    },
+    {
+      "n": 4,
+      "jobs": 1296,
+      "arcs": 20736,
+      "all_equal": 34,
+      "unweighted_fails": 680,
+      "sha256": "3d086cf4000432f40065b894db65b6e6f8d6098abbaafd9abac4fcc5266f0c4c"
+    },
+    {
+      "n": 5,
+      "jobs": 7776,
+      "arcs": 194400,
+      "all_equal": 66,
+      "unweighted_fails": 6360,
+      "sha256": "92bb9f9a8553ffbc09a36d8d77cb7f80d0940d6030cfacf010c32aa444f8a73d"
+    }
+  ],
+  "endpoints": {
+    "n": 500,
+    "asymmetry": 4980001,
+    "span": 31250000000000,
+    "n3_nonuniform": {
+      "c": [
+        16,
+        12,
+        12,
+        10,
+        14,
+        14
+      ],
+      "k": 26
+    }
+  },
+  "panel": {
+    "seed": 229120,
+    "instances": 88,
+    "readings": 1056,
+    "valid": 701,
+    "paired_legal": 333,
+    "sha256": "8c297cf11ed53b8235fad969d3467870be10de2244fa50987f7190ebff8b5445"
+  },
+  "unsupported": {
+    "words": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        0
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2
+      ]
+    ],
+    "rows": [
+      {
+        "cost": 24,
+        "gain": 10000,
+        "risk": 900,
+        "precedence": true,
+        "window": true,
+        "valid": true,
+        "score": "3.6099177674270785203957543489026287999447755294417203298920612371935604464774900"
+      },
+      {
+        "cost": 39,
+        "gain": 10998,
+        "risk": 602,
+        "precedence": true,
+        "window": true,
+        "valid": true,
+        "score": "2.7212824023223933822130051101497755253049425052934764299666646342792588529708573"
+      },
+      {
+        "cost": 36,
+        "gain": 12000,
+        "risk": 300,
+        "precedence": true,
+        "window": true,
+        "valid": true,
+        "score": "3.1338790517836025289635681603557336600917093217779964244827096963465021277802042"
+      },
+      {
+        "cost": 42,
+        "gain": 10000,
+        "risk": 900,
+        "precedence": true,
+        "window": true,
+        "valid": true,
+        "score": "2.3516414281773083574348189327359948878775913189224539909017085784982038694467202"
+      },
+      {
+        "cost": 27,
+        "gain": 10998,
+        "risk": 602,
+        "precedence": true,
+        "window": true,
+        "valid": true,
+        "score": "3.6212436854692356208574090992902913640434446027246449150902267486947105248841574"
+      },
+      {
+        "cost": 30,
+        "gain": 12000,
+        "risk": 300,
+        "precedence": true,
+        "window": true,
+        "valid": true,
+        "score": "3.6151331723726365782838170179551333947188978060158762831954383159972508899414203"
+      }
+    ],
+    "win_over_cheapest": "0.01132591804215710046165475039",
+    "win_over_best_linear_choice": "0.006110513096599042573592081335"
+  },
+  "collision": {
+    "common": [
+      {
+        "cost": 19,
+        "gain": 0,
+        "risk": 0,
+        "precedence": true,
+        "window": true,
+        "valid": true,
+        "score": "0.71286274535688715741351354784674036953885822256310429395961382545137751999602359"
+      },
+      {
+        "cost": 25,
+        "gain": 0,
+        "risk": 0,
+        "precedence": true,
+        "window": true,
+        "valid": true,
+        "score": "0.58742026154712651551294163979714711911252988876231788856908323930266780923269558"
+      },
+      {
+        "cost": 31,
+        "gain": 0,
+        "risk": 0,
+        "precedence": true,
+        "window": true,
+        "valid": true,
+        "score": "0.48405189627821358104674180284402745716554096188390504540504842328613354703276290"
+      },
+      {
+        "cost": 25,
+        "gain": 0,
+        "risk": 0,
+        "precedence": true,
+        "window": true,
+        "valid": true,
+        "score": "0.58742026154712651551294163979714711911252988876231788856908323930266780923269558"
+      },
+      {
+        "cost": 31,
+        "gain": 0,
+        "risk": 0,
+        "precedence": true,
+        "window": true,
+        "valid": true,
+        "score": "0.48405189627821358104674180284402745716554096188390504540504842328613354703276290"
+      },
+      {
+        "cost": 25,
+        "gain": 0,
+        "risk": 0,
+        "precedence": true,
+        "window": true,
+        "valid": true,
+        "score": "0.58742026154712651551294163979714711911252988876231788856908323930266780923269558"
+      },
+      {
+        "cost": 19,
+        "gain": 0,
+        "risk": 0,
+        "precedence": true,
+        "window": true,
+        "valid": true,
+        "score": "0.71286274535688715741351354784674036953885822256310429395961382545137751999602359"
+      },
+      {
+        "cost": 25,
+        "gain": 0,
+        "risk": 0,
+        "precedence": true,
+        "window": true,
+        "valid": true,
+        "score": "0.58742026154712651551294163979714711911252988876231788856908323930266780923269558"
+      }
+    ],
+    "after": [
+      {
+        "cost": 20,
+        "gain": 0,
+        "risk": 0,
+        "precedence": true,
+        "window": true,
+        "valid": true,
+        "score": "0.69023411307894520866490794668282284082451476657784463638682041968712076640807961"
+      },
+      {
+        "cost": 18,
+        "gain": 0,
+        "risk": 0,
+        "precedence": true,
+        "window": true,
+        "valid": true,
+        "score": "0.73623323462083951821760347208516844108278837486847229636355473588689186649135384"
+      }
+    ]
+  }
+}

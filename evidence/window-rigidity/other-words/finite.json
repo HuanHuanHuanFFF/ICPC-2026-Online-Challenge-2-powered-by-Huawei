@@ -1,0 +1,47 @@
+[
+  {
+    "n": 1,
+    "pairs": 1,
+    "valid_singles": 0
+  },
+  {
+    "n": 2,
+    "pairs": 2,
+    "valid_singles": 2,
+    "script_states": 4
+  },
+  {
+    "n": 3,
+    "pairs": 6,
+    "valid_singles": 10,
+    "script_states": 28,
+    "mixed_checks": 2
+  },
+  {
+    "n": 4,
+    "pairs": 24,
+    "valid_singles": 56,
+    "script_states": 192,
+    "mixed_checks": 30
+  },
+  {
+    "n": 5,
+    "pairs": 120,
+    "valid_singles": 364,
+    "script_states": 1440,
+    "mixed_checks": 388
+  },
+  {
+    "n": 6,
+    "pairs": 720,
+    "valid_singles": 2712,
+    "script_states": 12000,
+    "mixed_checks": 4856
+  },
+  {
+    "n": 7,
+    "pairs": 5040,
+    "valid_singles": 22824,
+    "script_states": 110880
+  }
+]

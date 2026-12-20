@@ -1,0 +1,173 @@
+{
+  "probes-4": {
+    "real": [
+      50,
+      50
+    ],
+    "free": [
+      50,
+      50
+    ],
+    "add": [
+      0,
+      0
+    ],
+    "free_add": [
+      0,
+      0
+    ],
+    "chord": [
+      50,
+      50
+    ],
+    "free_chord": [
+      50,
+      50
+    ],
+    "add_chord": [
+      0,
+      0
+    ],
+    "free_add_chord": [
+      0,
+      0
+    ],
+    "display": [
+      50,
+      50
+    ],
+    "all_steps_in_direction": [
+      66,
+      66
+    ],
+    "max_loss": [
+      "0.156397684119170460494059",
+      "0.156397684119170460494059"
+    ],
+    "allow_returns_helps": 0,
+    "removed_losses": {
+      "free": 0,
+      "add": 50,
+      "free_add": 50,
+      "chord": 0,
+      "free_chord": 0,
+      "add_chord": 50,
+      "free_add_chord": 50
+    },
+    "more_than_one_cent": 46
+  },
+  "dev-4": {
+    "real": [
+      73,
+      73
+    ],
+    "free": [
+      73,
+      73
+    ],
+    "add": [
+      1,
+      1
+    ],
+    "free_add": [
+      0,
+      0
+    ],
+    "chord": [
+      73,
+      73
+    ],
+    "free_chord": [
+      73,
+      73
+    ],
+    "add_chord": [
+      1,
+      1
+    ],
+    "free_add_chord": [
+      0,
+      0
+    ],
+    "display": [
+      73,
+      73
+    ],
+    "all_steps_in_direction": [
+      58,
+      58
+    ],
+    "max_loss": [
+      "0.122999861587185996206089",
+      "0.122999861587185996206089"
+    ],
+    "allow_returns_helps": 0,
+    "removed_losses": {
+      "free": 0,
+      "add": 72,
+      "free_add": 73,
+      "chord": 0,
+      "free_chord": 0,
+      "add_chord": 72,
+      "free_add_chord": 73
+    },
+    "more_than_one_cent": 61
+  },
+  "dev-6": {
+    "real": [
+      89,
+      89
+    ],
+    "free": [
+      88,
+      88
+    ],
+    "add": [
+      1,
+      1
+    ],
+    "free_add": [
+      0,
+      0
+    ],
+    "chord": [
+      89,
+      89
+    ],
+    "free_chord": [
+      88,
+      88
+    ],
+    "add_chord": [
+      1,
+      1
+    ],
+    "free_add_chord": [
+      0,
+      0
+    ],
+    "display": [
+      89,
+      89
+    ],
+    "all_steps_in_direction": [
+      39,
+      39
+    ],
+    "max_loss": [
+      "0.201810530215084593029571",
+      "0.201810530215084593029571"
+    ],
+    "allow_returns_helps": 0,
+    "removed_losses": {
+      "free": 1,
+      "add": 88,
+      "free_add": 89,
+      "chord": 0,
+      "free_chord": 1,
+      "add_chord": 88,
+      "free_add_chord": 89
+    },
+    "more_than_one_cent": 78
+  }
+}

@@ -1,0 +1,3109 @@
+{
+  "four": {
+    "active_activity_up": {
+      "both_overlap": 84,
+      "cells": {
+        "PP": {
+          "axis_rate": 1.70610989065227,
+          "excess": 110.69755281093367,
+          "graph_axis": 1.9824360404671055,
+          "graph_per_pair": 3.4363818057006776,
+          "graph_rate": 1.8869479396765652,
+          "n": 6261,
+          "per_pair": 3.3544712973010204,
+          "positive": 12,
+          "rate": 1.7680490785966085,
+          "short": 157
+        },
+        "PU": {
+          "axis_rate": 1.578901383858211,
+          "excess": 102.50776160073528,
+          "graph_axis": 1.8468587009979927,
+          "graph_per_pair": 3.1659263043422468,
+          "graph_rate": 1.81645421074298,
+          "n": 6230,
+          "per_pair": 3.1062958060828874,
+          "positive": 12,
+          "rate": 1.6453894317935038,
+          "short": 149
+        },
+        "UP": {
+          "axis_rate": 1.7057801786893372,
+          "excess": 110.67831017481312,
+          "graph_axis": 1.9379008388638674,
+          "graph_per_pair": 3.5458118017288647,
+          "graph_rate": 1.923450929564583,
+          "n": 6255,
+          "per_pair": 3.3538881871155493,
+          "positive": 12,
+          "rate": 1.7694374128667165,
+          "short": 157
+        },
+        "UU": {
+          "axis_rate": 1.6307571898627922,
+          "excess": 101.56133381565252,
+          "graph_axis": 1.8561419343104868,
+          "graph_per_pair": 3.126941304815722,
+          "graph_rate": 1.7352893438189156,
+          "n": 6227,
+          "per_pair": 3.0776161762318943,
+          "positive": 12,
+          "rate": 1.630983359814558,
+          "short": 148
+        }
+      },
+      "common": 83,
+      "delta": -0.1516585958576495,
+      "delta_axis": -0.12629410615661874,
+      "delta_per_pair": -0.30944050088495567,
+      "graph_deltas": {
+        "dev-chain-braid-01": -1.1725679569981056,
+        "dev-chain-braid-02": -0.6267822469136388,
+        "dev-directed-affinity-01": -0.1782926711582395,
+        "dev-directed-affinity-02": -0.2530204622410783,
+        "dev-fee-front-01": -0.4234233819339911,
+        "dev-fee-front-02": 0.5140244588588685,
+        "dev-risk-coupled-01": 0.288515462612405,
+        "dev-risk-coupled-02": -3.3141147809198586,
+        "dev-wide-mesh-01": 0.00319965077644635,
+        "dev-wide-mesh-02": 0.7165709586678073,
+        "dev-window-pins-01": 0.19476098811003473,
+        "dev-window-pins-02": 2.431226830847556
+      },
+      "graphs": 12,
+      "joint": {
+        "accepted": 4157,
+        "attempts": 13913387,
+        "capped": 3,
+        "cells": {
+          "PP": {
+            "excess": 110.99645585160587,
+            "expected": 46.00354414839413,
+            "observed": 157,
+            "positive_graphs": 12,
+            "se": 0.6140956648278718
+          },
+          "PU": {
+            "excess": 101.52947677278797,
+            "expected": 47.470523227212034,
+            "observed": 149,
+            "positive_graphs": 12,
+            "se": 0.6235558061939578
+          },
+          "UP": {
+            "excess": 110.10155657020873,
+            "expected": 46.89844342979127,
+            "observed": 157,
+            "positive_graphs": 12,
+            "se": 0.6111753864191083
+          },
+          "UU": {
+            "excess": 100.4895573081383,
+            "expected": 47.51044269186169,
+            "observed": 148,
+            "positive_graphs": 12,
+            "se": 0.6094018831002316
+          },
+          "common": {
+            "excess": 65.69518105629348,
+            "expected": 17.304818943706515,
+            "observed": 83,
+            "positive_graphs": 12,
+            "se": 0.37176278502177545
+          },
+          "physical": {
+            "excess": 65.69518105629348,
+            "expected": 17.304818943706515,
+            "observed": 83,
+            "positive_graphs": 12,
+            "se": 0.37176278502177545
+          },
+          "protected": {
+            "excess": 55.199008736559136,
+            "expected": 11.80099126344086,
+            "observed": 67,
+            "positive_graphs": 12,
+            "se": 0.30350098267062997
+          }
+        },
+        "minimum_accepted": 85
+      },
+      "leave_graph_out": [
+        -0.3864663619217591,
+        0.1358374209661877
+      ],
+      "negative": 6,
+      "pairs": 33,
+      "physical": 83,
+      "positive": 6,
+      "protected": 67,
+      "source_overlap": 100,
+      "target_overlap": 121
+    },
+    "active_all": {
+      "both_overlap": 111,
+      "cells": {
+        "PP": {
+          "axis_rate": 1.9009180795354625,
+          "excess": 137.2448099141553,
+          "graph_axis": 2.2807909007090106,
+          "graph_per_pair": 3.462793948267752,
+          "graph_rate": 2.0888829418332158,
+          "n": 7372,
+          "per_pair": 3.191739765445472,
+          "positive": 12,
+          "rate": 1.8617038783797517,
+          "short": 197
+        },
+        "PU": {
+          "axis_rate": 1.7578394350191653,
+          "excess": 132.80093137317286,
+          "graph_axis": 2.119868339728833,
+          "graph_per_pair": 3.2671012382198454,
+          "graph_rate": 2.0641476149740248,
+          "n": 7285,
+          "per_pair": 3.088393752864485,
+          "positive": 12,
+          "rate": 1.8229366008671635,
+          "short": 193
+        },
+        "UP": {
+          "axis_rate": 1.8714709903539515,
+          "excess": 135.20748931700237,
+          "graph_axis": 2.1803704609187804,
+          "graph_per_pair": 3.3201102945932326,
+          "graph_rate": 2.027361679165129,
+          "n": 7317,
+          "per_pair": 3.1443602166744737,
+          "positive": 12,
+          "rate": 1.8478541658740244,
+          "short": 195
+        },
+        "UU": {
+          "axis_rate": 1.7484847079755683,
+          "excess": 125.85897635101479,
+          "graph_axis": 2.042027148688002,
+          "graph_per_pair": 2.965575807491209,
+          "graph_rate": 1.8752468371176942,
+          "n": 7229,
+          "per_pair": 2.9269529383956927,
+          "positive": 12,
+          "rate": 1.7410288608523279,
+          "short": 186
+        }
+      },
+      "common": 110,
+      "delta": -0.21363610471552164,
+      "delta_axis": -0.23876375202100864,
+      "delta_per_pair": -0.497218140776543,
+      "graph_deltas": {
+        "dev-chain-braid-01": -1.1725679569981056,
+        "dev-chain-braid-02": -1.1413154331580646,
+        "dev-directed-affinity-01": -0.1782926711582395,
+        "dev-directed-affinity-02": -0.2530204622410783,
+        "dev-fee-front-01": -0.4675099080330867,
+        "dev-fee-front-02": 0.5140244588588685,
+        "dev-risk-coupled-01": 0.288515462612405,
+        "dev-risk-coupled-02": -3.3141147809198586,
+        "dev-wide-mesh-01": 0.2793120522309509,
+        "dev-wide-mesh-02": 0.6342861488684888,
+        "dev-window-pins-01": 0.29174623375972386,
+        "dev-window-pins-02": 1.9553035995917367
+      },
+      "graphs": 12,
+      "leave_graph_out": [
+        -0.41081244147072693,
+        0.06822559312123629
+      ],
+      "negative": 6,
+      "pairs": 43,
+      "physical": 110,
+      "positive": 6,
+      "protected": 91,
+      "source_overlap": 132,
+      "target_overlap": 153
+    },
+    "active_matched": {
+      "both_overlap": 85,
+      "cells": {
+        "PP": {
+          "axis_rate": 1.6763953694166005,
+          "excess": 111.57646720227203,
+          "graph_axis": 1.9925377494286827,
+          "graph_per_pair": 3.2937639796601577,
+          "graph_rate": 1.820913978054998,
+          "n": 6795,
+          "per_pair": 3.099346311174223,
+          "positive": 12,
+          "rate": 1.6420377807545554,
+          "short": 162
+        },
+        "PU": {
+          "axis_rate": 1.5614559314014556,
+          "excess": 106.38677825060887,
+          "graph_axis": 1.8698333314557054,
+          "graph_per_pair": 3.0928404810742984,
+          "graph_rate": 1.7879302977215161,
+          "n": 6762,
+          "per_pair": 2.955188284739135,
+          "positive": 12,
+          "rate": 1.5733034346437278,
+          "short": 157
+        },
+        "UP": {
+          "axis_rate": 1.6651722884795865,
+          "excess": 110.52788668588137,
+          "graph_axis": 1.939536398415026,
+          "graph_per_pair": 3.3813824766823055,
+          "graph_rate": 1.8489239446985366,
+          "n": 6783,
+          "per_pair": 3.0702190746078157,
+          "positive": 12,
+          "rate": 1.6294838078413882,
+          "short": 161
+        },
+        "UU": {
+          "axis_rate": 1.5875260946118206,
+          "excess": 103.39207671693609,
+          "graph_axis": 1.859570769785174,
+          "graph_per_pair": 2.9899884651543593,
+          "graph_rate": 1.6797118883266682,
+          "n": 6753,
+          "per_pair": 2.8720021310260027,
+          "positive": 12,
+          "rate": 1.5310540014354521,
+          "short": 154
+        }
+      },
+      "common": 84,
+      "delta": -0.14120208972832993,
+      "delta_axis": -0.13296697964350868,
+      "delta_per_pair": -0.3037755145057983,
+      "graph_deltas": {
+        "dev-chain-braid-01": -1.1725679569981056,
+        "dev-chain-braid-02": -0.6267822469136388,
+        "dev-directed-affinity-01": -0.1782926711582395,
+        "dev-directed-affinity-02": -0.2530204622410783,
+        "dev-fee-front-01": -0.5413890703786466,
+        "dev-fee-front-02": 0.5140244588588685,
+        "dev-risk-coupled-01": 0.288515462612405,
+        "dev-risk-coupled-02": -3.3141147809198586,
+        "dev-wide-mesh-01": 0.00319965077644635,
+        "dev-wide-mesh-02": 0.553359274054304,
+        "dev-window-pins-01": 0.6014164347200284,
+        "dev-window-pins-02": 2.431226830847556
+      },
+      "graphs": 12,
+      "joint": {
+        "accepted": 4541,
+        "attempts": 15199795,
+        "capped": 3,
+        "cells": {
+          "PP": {
+            "excess": 111.65270585160587,
+            "expected": 50.34729414839413,
+            "observed": 162,
+            "positive_graphs": 12,
+            "se": 0.6421115337068339
+          },
+          "PU": {
+            "excess": 105.39666427278797,
+            "expected": 51.603335727212034,
+            "observed": 157,
+            "positive_graphs": 12,
+            "se": 0.6477842329739307
+          },
+          "UP": {
+            "excess": 109.82811907020873,
+            "expected": 51.17188092979127,
+            "observed": 161,
+            "positive_graphs": 12,
+            "se": 0.6381142167726489
+          },
+          "UU": {
+            "excess": 102.1926823081383,
+            "expected": 51.80731769186169,
+            "observed": 154,
+            "positive_graphs": 12,
+            "se": 0.6353845456392769
+          },
+          "common": {
+            "excess": 65.36705605629348,
+            "expected": 18.632943943706515,
+            "observed": 84,
+            "positive_graphs": 12,
+            "se": 0.3851909714749147
+          },
+          "physical": {
+            "excess": 65.36705605629348,
+            "expected": 18.632943943706515,
+            "observed": 84,
+            "positive_graphs": 12,
+            "se": 0.3851909714749147
+          },
+          "protected": {
+            "excess": 55.652133736559136,
+            "expected": 12.34786626344086,
+            "observed": 68,
+            "positive_graphs": 12,
+            "se": 0.31078164939494163
+          }
+        },
+        "minimum_accepted": 85
+      },
+      "leave_graph_out": [
+        -0.37505926432613773,
+        0.14724451856180906
+      ],
+      "negative": 6,
+      "pairs": 36,
+      "physical": 84,
+      "positive": 6,
+      "protected": 68,
+      "source_overlap": 104,
+      "target_overlap": 124
+    },
+    "active_strict": {
+      "both_overlap": 83,
+      "cells": {
+        "PP": {
+          "axis_rate": 1.642230172600463,
+          "excess": 106.1225114517279,
+          "graph_axis": 1.8746435566957371,
+          "graph_per_pair": 3.3120070149139234,
+          "graph_rate": 1.8085986601672075,
+          "n": 6110,
+          "per_pair": 3.316328482866497,
+          "positive": 12,
+          "rate": 1.7368659812066758,
+          "short": 151
+        },
+        "PU": {
+          "axis_rate": 1.5119643368634648,
+          "excess": 97.93061567786492,
+          "graph_axis": 1.734514772983749,
+          "graph_per_pair": 2.999414087226382,
+          "graph_rate": 1.720895534681172,
+          "n": 6083,
+          "per_pair": 3.060331739933279,
+          "positive": 12,
+          "rate": 1.6099065539678599,
+          "short": 143
+        },
+        "UP": {
+          "axis_rate": 1.6876628474921758,
+          "excess": 107.1175084062391,
+          "graph_axis": 1.8877786409048969,
+          "graph_per_pair": 3.462928949652331,
+          "graph_rate": 1.8678965438444164,
+          "n": 6103,
+          "per_pair": 3.3474221376949718,
+          "positive": 12,
+          "rate": 1.7551615337741948,
+          "short": 152
+        },
+        "UU": {
+          "axis_rate": 1.61104936446501,
+          "excess": 97.99884362616795,
+          "graph_axis": 1.8065926025480872,
+          "graph_per_pair": 3.0444054082418313,
+          "graph_rate": 1.6785406795523419,
+          "n": 6079,
+          "per_pair": 3.0624638633177486,
+          "positive": 12,
+          "rate": 1.612088232047507,
+          "short": 143
+        }
+      },
+      "common": 82,
+      "delta": -0.13005798061486554,
+      "delta_axis": -0.06805095414764994,
+      "delta_per_pair": -0.2676016066720921,
+      "graph_deltas": {
+        "dev-chain-braid-01": -1.1725679569981056,
+        "dev-chain-braid-02": -0.6267822469136388,
+        "dev-directed-affinity-01": -0.1782926711582395,
+        "dev-directed-affinity-02": 0.006186920672328955,
+        "dev-fee-front-01": -0.4234233819339911,
+        "dev-fee-front-02": 0.5140244588588685,
+        "dev-risk-coupled-01": 0.288515462612405,
+        "dev-risk-coupled-02": -3.3141147809198586,
+        "dev-wide-mesh-01": 0.00319965077644635,
+        "dev-wide-mesh-02": 0.7165709586678073,
+        "dev-window-pins-01": 0.19476098811003473,
+        "dev-window-pins-02": 2.431226830847556
+      },
+      "graphs": 12,
+      "joint": {
+        "accepted": 4029,
+        "attempts": 13793120,
+        "capped": 3,
+        "cells": {
+          "PP": {
+            "excess": 106.48083085160587,
+            "expected": 44.51916914839413,
+            "observed": 151,
+            "positive_graphs": 12,
+            "se": 0.6049128381723928
+          },
+          "PU": {
+            "excess": 97.06072677278797,
+            "expected": 45.939273227212034,
+            "observed": 143,
+            "positive_graphs": 12,
+            "se": 0.6136174568087199
+          },
+          "UP": {
+            "excess": 106.53124407020873,
+            "expected": 45.46875592979127,
+            "observed": 152,
+            "positive_graphs": 12,
+            "se": 0.6016721036153548
+          },
+          "UU": {
+            "excess": 96.9895573081383,
+            "expected": 46.01044269186169,
+            "observed": 143,
+            "positive_graphs": 12,
+            "se": 0.59706268021246
+          },
+          "common": {
+            "excess": 65.15611855629348,
+            "expected": 16.843881443706515,
+            "observed": 82,
+            "positive_graphs": 12,
+            "se": 0.36694913780503347
+          },
+          "physical": {
+            "excess": 65.15611855629348,
+            "expected": 16.843881443706515,
+            "observed": 82,
+            "positive_graphs": 12,
+            "se": 0.36694913780503347
+          },
+          "protected": {
+            "excess": 54.495883736559136,
+            "expected": 11.50411626344086,
+            "observed": 66,
+            "positive_graphs": 12,
+            "se": 0.29955138726593067
+          }
+        },
+        "minimum_accepted": 85
+      },
+      "leave_graph_out": [
+        -0.3629020543841766,
+        0.15940172850377018
+      ],
+      "negative": 5,
+      "pairs": 32,
+      "physical": 82,
+      "positive": 7,
+      "protected": 66,
+      "source_overlap": 99,
+      "target_overlap": 116
+    },
+    "active_uncapped": {
+      "both_overlap": 78,
+      "cells": {
+        "PP": {
+          "axis_rate": 1.7763607210157863,
+          "excess": 104.89036524660695,
+          "graph_axis": 2.1800935296200508,
+          "graph_per_pair": 3.618589199249401,
+          "graph_rate": 2.136891116900169,
+          "n": 6027,
+          "per_pair": 3.178495916563847,
+          "positive": 12,
+          "rate": 1.7403412186262974,
+          "short": 151
+        },
+        "PU": {
+          "axis_rate": 1.6272416153042726,
+          "excess": 99.71942403787246,
+          "graph_axis": 2.0283181784559723,
+          "graph_per_pair": 3.238127802633659,
+          "graph_rate": 1.990088189543007,
+          "n": 5986,
+          "per_pair": 3.0218007284203776,
+          "positive": 12,
+          "rate": 1.6658774480098972,
+          "short": 146
+        },
+        "UP": {
+          "axis_rate": 1.7627105806626475,
+          "excess": 103.82581628421124,
+          "graph_axis": 2.106837478553073,
+          "graph_per_pair": 3.7339210610259634,
+          "graph_rate": 2.1952548801935143,
+          "n": 6011,
+          "per_pair": 3.1462368570973105,
+          "positive": 12,
+          "rate": 1.7272636214308976,
+          "short": 150
+        },
+        "UU": {
+          "axis_rate": 1.6426233689887428,
+          "excess": 96.67668739065411,
+          "graph_axis": 1.985313184680729,
+          "graph_per_pair": 3.1896572891324677,
+          "graph_rate": 1.9271077980250542,
+          "n": 5973,
+          "per_pair": 2.929596587595579,
+          "positive": 12,
+          "rate": 1.6185616506052924,
+          "short": 143
+        }
+      },
+      "common": 77,
+      "delta": -0.20978331887511498,
+      "delta_axis": -0.19478034493932173,
+      "delta_per_pair": -0.4289319101169333,
+      "graph_deltas": {
+        "dev-chain-braid-01": -1.1725679569981056,
+        "dev-chain-braid-02": -1.4981205355635963,
+        "dev-directed-affinity-01": -0.1782926711582395,
+        "dev-directed-affinity-02": -0.2530204622410783,
+        "dev-fee-front-01": -0.5413890703786466,
+        "dev-fee-front-02": 0.5140244588588685,
+        "dev-risk-coupled-01": 0.288515462612405,
+        "dev-risk-coupled-02": -3.3141147809198586,
+        "dev-wide-mesh-01": 0.051563189664982856,
+        "dev-wide-mesh-02": 0.553359274054304,
+        "dev-window-pins-01": 0.6014164347200284,
+        "dev-window-pins-02": 2.431226830847556
+      },
+      "graphs": 12,
+      "joint": {
+        "accepted": 4224,
+        "attempts": 12054067,
+        "capped": 0,
+        "cells": {
+          "PP": {
+            "excess": 104.9453125,
+            "expected": 46.0546875,
+            "observed": 151,
+            "positive_graphs": 12,
+            "se": 0.6002292465439701
+          },
+          "PU": {
+            "excess": 98.7421875,
+            "expected": 47.2578125,
+            "observed": 146,
+            "positive_graphs": 12,
+            "se": 0.6080126383448432
+          },
+          "UP": {
+            "excess": 103.28125,
+            "expected": 46.71875,
+            "observed": 150,
+            "positive_graphs": 12,
+            "se": 0.59637158244292
+          },
+          "UU": {
+            "excess": 95.5703125,
+            "expected": 47.4296875,
+            "observed": 143,
+            "positive_graphs": 12,
+            "se": 0.6042257489467051
+          },
+          "common": {
+            "excess": 59.328125,
+            "expected": 17.671875,
+            "observed": 77,
+            "positive_graphs": 12,
+            "se": 0.37342290581142135
+          },
+          "physical": {
+            "excess": 59.328125,
+            "expected": 17.671875,
+            "observed": 77,
+            "positive_graphs": 12,
+            "se": 0.37342290581142135
+          },
+          "protected": {
+            "excess": 51.1171875,
+            "expected": 11.8828125,
+            "observed": 63,
+            "positive_graphs": 12,
+            "se": 0.30422815162213257
+          }
+        },
+        "minimum_accepted": 128
+      },
+      "leave_graph_out": [
+        -0.4498751506680851,
+        0.07242863221986169
+      ],
+      "negative": 6,
+      "pairs": 33,
+      "physical": 77,
+      "positive": 6,
+      "protected": 63,
+      "source_overlap": 97,
+      "target_overlap": 115
+    },
+    "both_activity_up": {
+      "both_overlap": 179,
+      "cells": {
+        "PP": {
+          "axis_rate": 1.6606314166749565,
+          "excess": 231.49340687370048,
+          "graph_axis": 1.9432328039093205,
+          "graph_per_pair": 3.4043867520117184,
+          "graph_rate": 1.9648780670572281,
+          "n": 13571,
+          "per_pair": 3.1282892820770334,
+          "positive": 12,
+          "rate": 1.7057947599565284,
+          "short": 335
+        },
+        "PU": {
+          "axis_rate": 1.6081231384344143,
+          "excess": 222.15768208552942,
+          "graph_axis": 1.8824785860992534,
+          "graph_per_pair": 3.216737928512714,
+          "graph_rate": 1.8819606642657685,
+          "n": 13527,
+          "per_pair": 3.002130838993641,
+          "positive": 12,
+          "rate": 1.642327804284242,
+          "short": 326
+        },
+        "UP": {
+          "axis_rate": 1.6131839929958265,
+          "excess": 218.26919554602907,
+          "graph_axis": 1.8814297786005791,
+          "graph_per_pair": 3.202760950840567,
+          "graph_rate": 1.8035850518413659,
+          "n": 13491,
+          "per_pair": 2.9495837235949875,
+          "positive": 12,
+          "rate": 1.6178874475281972,
+          "short": 322
+        },
+        "UU": {
+          "axis_rate": 1.5856501958856621,
+          "excess": 209.05290090523567,
+          "graph_axis": 1.8482318989789637,
+          "graph_per_pair": 2.997720846086653,
+          "graph_rate": 1.7305436836024592,
+          "n": 13447,
+          "per_pair": 2.8250392014221037,
+          "positive": 12,
+          "rate": 1.5546434216199574,
+          "short": 313
+        }
+      },
+      "common": 176,
+      "delta": -0.23433438345476895,
+      "delta_axis": -0.09500090493035684,
+      "delta_per_pair": -0.40666590592506546,
+      "graph_deltas": {
+        "dev-chain-braid-01": -0.6490054107138841,
+        "dev-chain-braid-02": -0.7603726347737276,
+        "dev-directed-affinity-01": -0.09028180760743276,
+        "dev-directed-affinity-02": -0.4454891067337654,
+        "dev-fee-front-01": 0.06918800769454203,
+        "dev-fee-front-02": 0.0793970866692224,
+        "dev-risk-coupled-01": -0.3184661056998337,
+        "dev-risk-coupled-02": -1.937747531465814,
+        "dev-wide-mesh-01": 0.1986916545530727,
+        "dev-wide-mesh-02": 0.3759543798989462,
+        "dev-window-pins-01": 0.6551615464708014,
+        "dev-window-pins-02": 0.010957320250645441
+      },
+      "graphs": 12,
+      "joint": {
+        "accepted": 9199,
+        "attempts": 30059115,
+        "capped": 7,
+        "cells": {
+          "PP": {
+            "excess": 230.8235946656995,
+            "expected": 104.17640533430051,
+            "observed": 335,
+            "positive_graphs": 12,
+            "se": 0.9381834761984358
+          },
+          "PU": {
+            "excess": 220.8077882250841,
+            "expected": 105.1922117749159,
+            "observed": 326,
+            "positive_graphs": 12,
+            "se": 0.9282047645004211
+          },
+          "UP": {
+            "excess": 216.84273700205563,
+            "expected": 105.15726299794436,
+            "observed": 322,
+            "positive_graphs": 12,
+            "se": 0.9218227179350238
+          },
+          "UU": {
+            "excess": 207.84481124549362,
+            "expected": 105.15518875450638,
+            "observed": 313,
+            "positive_graphs": 12,
+            "se": 0.9325022115335349
+          },
+          "common": {
+            "excess": 139.88116724733064,
+            "expected": 36.11883275266936,
+            "observed": 176,
+            "positive_graphs": 12,
+            "se": 0.5329232616090961
+          },
+          "physical": {
+            "excess": 139.89679224733064,
+            "expected": 36.10320775266936,
+            "observed": 176,
+            "positive_graphs": 12,
+            "se": 0.5328520144116946
+          },
+          "protected": {
+            "excess": 121.17307819388753,
+            "expected": 24.826921806112473,
+            "observed": 146,
+            "positive_graphs": 12,
+            "se": 0.4363686337132204
+          }
+        },
+        "minimum_accepted": 40
+      },
+      "leave_graph_out": [
+        -0.31519764981163895,
+        -0.07947864272649213
+      ],
+      "negative": 6,
+      "pairs": 74,
+      "physical": 176,
+      "positive": 6,
+      "protected": 146,
+      "source_overlap": 223,
+      "target_overlap": 235
+    },
+    "both_all": {
+      "both_overlap": 233,
+      "cells": {
+        "PP": {
+          "axis_rate": 1.918566570383624,
+          "excess": 285.1879819589569,
+          "graph_axis": 2.2427054811898812,
+          "graph_per_pair": 3.2978992303936785,
+          "graph_rate": 2.1725887218712,
+          "n": 15148,
+          "per_pair": 3.1339338676808453,
+          "positive": 12,
+          "rate": 1.8826774621003228,
+          "short": 411
+        },
+        "PU": {
+          "axis_rate": 1.8403242181422073,
+          "excess": 281.2989482291346,
+          "graph_axis": 2.144650489284637,
+          "graph_per_pair": 3.183525319448953,
+          "graph_rate": 2.135032157033855,
+          "n": 15002,
+          "per_pair": 3.0911972332871938,
+          "positive": 12,
+          "rate": 1.8750763113527171,
+          "short": 408
+        },
+        "UP": {
+          "axis_rate": 1.8436653859750016,
+          "excess": 266.89581111511114,
+          "graph_axis": 2.142400184136852,
+          "graph_per_pair": 3.0826070739475644,
+          "graph_rate": 2.003987455702087,
+          "n": 14996,
+          "per_pair": 2.932921001264958,
+          "positive": 12,
+          "rate": 1.779780015438191,
+          "short": 393
+        },
+        "UU": {
+          "axis_rate": 1.7752711085434123,
+          "excess": 257.049333928901,
+          "graph_axis": 2.0620989168005646,
+          "graph_per_pair": 2.8919315523209064,
+          "graph_rate": 1.936960597506176,
+          "n": 14847,
+          "per_pair": 2.8247179552626482,
+          "positive": 12,
+          "rate": 1.731321707610298,
+          "short": 384
+        }
+      },
+      "common": 230,
+      "delta": -0.2356281243650238,
+      "delta_axis": -0.18060656438931666,
+      "delta_per_pair": -0.4059676780727721,
+      "graph_deltas": {
+        "dev-chain-braid-01": -0.41687542674502254,
+        "dev-chain-braid-02": -1.1525102944224495,
+        "dev-directed-affinity-01": -0.09028180760743276,
+        "dev-directed-affinity-02": -0.4454891067337654,
+        "dev-fee-front-01": 0.011864639611201877,
+        "dev-fee-front-02": 0.0793970866692224,
+        "dev-risk-coupled-01": -0.3632162322890933,
+        "dev-risk-coupled-02": -1.9203548661577448,
+        "dev-wide-mesh-01": 0.31650461992920087,
+        "dev-wide-mesh-02": 0.38679059476975075,
+        "dev-window-pins-01": 0.6331248250086348,
+        "dev-window-pins-02": 0.1335084755872118
+      },
+      "graphs": 12,
+      "leave_graph_out": [
+        -0.3146056652171746,
+        -0.08247114783841282
+      ],
+      "negative": 6,
+      "pairs": 91,
+      "physical": 230,
+      "positive": 6,
+      "protected": 197,
+      "source_overlap": 284,
+      "target_overlap": 294
+    },
+    "both_matched": {
+      "both_overlap": 187,
+      "cells": {
+        "PP": {
+          "axis_rate": 1.6915383609796613,
+          "excess": 238.78334572411111,
+          "graph_axis": 1.9904820090020239,
+          "graph_per_pair": 3.34135100269077,
+          "graph_rate": 1.9643882083570945,
+          "n": 14277,
+          "per_pair": 3.022573996507736,
+          "positive": 12,
+          "rate": 1.672503647293627,
+          "short": 349
+        },
+        "PU": {
+          "axis_rate": 1.6370290362324238,
+          "excess": 231.46776421986158,
+          "graph_axis": 1.9270220942864602,
+          "graph_per_pair": 3.165838172098686,
+          "graph_rate": 1.8883668704395886,
+          "n": 14225,
+          "per_pair": 2.9299716989855895,
+          "positive": 12,
+          "rate": 1.6271899066422606,
+          "short": 342
+        },
+        "UP": {
+          "axis_rate": 1.637114537880498,
+          "excess": 224.51282698713786,
+          "graph_axis": 1.9224743122338028,
+          "graph_per_pair": 3.162337276777891,
+          "graph_rate": 1.81208014048156,
+          "n": 14190,
+          "per_pair": 2.8419345188245297,
+          "positive": 12,
+          "rate": 1.5821904650256366,
+          "short": 335
+        },
+        "UU": {
+          "axis_rate": 1.6053032206400453,
+          "excess": 216.27397724179346,
+          "graph_axis": 1.8888630553754466,
+          "graph_per_pair": 2.958818625323689,
+          "graph_rate": 1.739295527218638,
+          "n": 14139,
+          "per_pair": 2.737645281541689,
+          "positive": 12,
+          "rate": 1.5296271111237958,
+          "short": 327
+        }
+      },
+      "common": 184,
+      "delta": -0.2250926811384565,
+      "delta_axis": -0.10161895362657725,
+      "delta_per_pair": -0.38253237736708057,
+      "graph_deltas": {
+        "dev-chain-braid-01": -0.6490054107138841,
+        "dev-chain-braid-02": -0.7603726347737276,
+        "dev-directed-affinity-01": -0.09028180760743276,
+        "dev-directed-affinity-02": -0.4454891067337654,
+        "dev-fee-front-01": -0.04096792582975495,
+        "dev-fee-front-02": 0.0793970866692224,
+        "dev-risk-coupled-01": -0.26449836593663134,
+        "dev-risk-coupled-02": -1.9203548661577448,
+        "dev-wide-mesh-01": 0.1986916545530727,
+        "dev-wide-mesh-02": 0.3358193629893411,
+        "dev-window-pins-01": 0.844992519629181,
+        "dev-window-pins-02": 0.010957320250645441
+      },
+      "graphs": 12,
+      "joint": {
+        "accepted": 9839,
+        "attempts": 31467328,
+        "capped": 7,
+        "cells": {
+          "PP": {
+            "excess": 238.1517196656995,
+            "expected": 110.84828033430051,
+            "observed": 349,
+            "positive_graphs": 12,
+            "se": 0.9660010869479982
+          },
+          "PU": {
+            "excess": 230.1827882250841,
+            "expected": 111.8172117749159,
+            "observed": 342,
+            "positive_graphs": 12,
+            "se": 0.9544177132327459
+          },
+          "UP": {
+            "excess": 223.20211200205563,
+            "expected": 111.79788799794436,
+            "observed": 335,
+            "positive_graphs": 12,
+            "se": 0.9489442133449046
+          },
+          "UU": {
+            "excess": 214.99324874549362,
+            "expected": 112.00675125450638,
+            "observed": 327,
+            "positive_graphs": 12,
+            "se": 0.9600787468796824
+          },
+          "common": {
+            "excess": 145.04522974733064,
+            "expected": 38.95477025266936,
+            "observed": 184,
+            "positive_graphs": 12,
+            "se": 0.5528750659042014
+          },
+          "physical": {
+            "excess": 145.06085474733064,
+            "expected": 38.93914525266936,
+            "observed": 184,
+            "positive_graphs": 12,
+            "se": 0.552806390155811
+          },
+          "protected": {
+            "excess": 127.22776569388753,
+            "expected": 26.772234306112473,
+            "observed": 154,
+            "positive_graphs": 12,
+            "se": 0.45361888072327244
+          }
+        },
+        "minimum_accepted": 40
+      },
+      "leave_graph_out": [
+        -0.32237315393551447,
+        -0.07097793704579396
+      ],
+      "negative": 7,
+      "pairs": 79,
+      "physical": 184,
+      "positive": 5,
+      "protected": 154,
+      "source_overlap": 234,
+      "target_overlap": 245
+    },
+    "both_strict": {
+      "both_overlap": 173,
+      "cells": {
+        "PP": {
+          "axis_rate": 1.6110922129597736,
+          "excess": 217.2886171058956,
+          "graph_axis": 1.9075960495324835,
+          "graph_per_pair": 3.3127461105741487,
+          "graph_rate": 1.8950681301129957,
+          "n": 13297,
+          "per_pair": 3.0178974598041055,
+          "positive": 12,
+          "rate": 1.634117598750813,
+          "short": 318
+        },
+        "PU": {
+          "axis_rate": 1.5585778020248653,
+          "excess": 207.93696912063146,
+          "graph_axis": 1.8442154282001297,
+          "graph_per_pair": 3.1107510680663353,
+          "graph_rate": 1.8053072903968483,
+          "n": 13254,
+          "per_pair": 2.88801346000877,
+          "positive": 12,
+          "rate": 1.5688619972886033,
+          "short": 309
+        },
+        "UP": {
+          "axis_rate": 1.586186927031016,
+          "excess": 209.0786440842446,
+          "graph_axis": 1.8636576070086759,
+          "graph_per_pair": 3.1584178477763456,
+          "graph_rate": 1.7668658256952299,
+          "n": 13216,
+          "per_pair": 2.9038700567256193,
+          "positive": 12,
+          "rate": 1.5820115321144415,
+          "short": 310
+        },
+        "UU": {
+          "axis_rate": 1.5592427905814408,
+          "excess": 199.8468424835045,
+          "graph_axis": 1.8271590705698186,
+          "graph_per_pair": 2.9308624554175777,
+          "graph_rate": 1.683275843435249,
+          "n": 13173,
+          "per_pair": 2.7756505900486736,
+          "positive": 12,
+          "rate": 1.5170943785280842,
+          "short": 301
+        }
+      },
+      "common": 170,
+      "delta": -0.21179228667774674,
+      "delta_axis": -0.08043697896266488,
+      "delta_per_pair": -0.38188365515657097,
+      "graph_deltas": {
+        "dev-chain-braid-01": -0.6490054107138841,
+        "dev-chain-braid-02": -0.7603726347737276,
+        "dev-directed-affinity-01": -0.09028180760743276,
+        "dev-directed-affinity-02": -0.41267448720425404,
+        "dev-fee-front-01": 0.06918800769454203,
+        "dev-fee-front-02": 0.0793970866692224,
+        "dev-risk-coupled-01": -0.3184661056998337,
+        "dev-risk-coupled-02": -1.700056989671059,
+        "dev-wide-mesh-01": 0.1986916545530727,
+        "dev-wide-mesh-02": 0.3759543798989462,
+        "dev-window-pins-01": 0.6551615464708014,
+        "dev-window-pins-02": 0.010957320250645441
+      },
+      "graphs": 12,
+      "joint": {
+        "accepted": 8943,
+        "attempts": 29685602,
+        "capped": 7,
+        "cells": {
+          "PP": {
+            "excess": 216.6048446656995,
+            "expected": 101.39515533430051,
+            "observed": 318,
+            "positive_graphs": 12,
+            "se": 0.9263494508767918
+          },
+          "PU": {
+            "excess": 206.5812257250841,
+            "expected": 102.4187742749159,
+            "observed": 309,
+            "positive_graphs": 12,
+            "se": 0.915883281867253
+          },
+          "UP": {
+            "excess": 207.53023700205563,
+            "expected": 102.46976299794436,
+            "observed": 310,
+            "positive_graphs": 12,
+            "se": 0.91014190851659
+          },
+          "UU": {
+            "excess": 198.62606124549362,
+            "expected": 102.37393875450638,
+            "observed": 301,
+            "positive_graphs": 12,
+            "se": 0.91834762226622
+          },
+          "common": {
+            "excess": 134.80304224733064,
+            "expected": 35.19695775266936,
+            "observed": 170,
+            "positive_graphs": 12,
+            "se": 0.5255066285073104
+          },
+          "physical": {
+            "excess": 134.81866724733064,
+            "expected": 35.18133275266936,
+            "observed": 170,
+            "positive_graphs": 12,
+            "se": 0.5254343756394741
+          },
+          "protected": {
+            "excess": 116.64182819388753,
+            "expected": 24.358171806112473,
+            "observed": 141,
+            "positive_graphs": 12,
+            "se": 0.4317671891204188
+          }
+        },
+        "minimum_accepted": 40
+      },
+      "leave_graph_out": [
+        -0.2906062715094329,
+        -0.07649549549653654
+      ],
+      "negative": 6,
+      "pairs": 72,
+      "physical": 170,
+      "positive": 6,
+      "protected": 141,
+      "source_overlap": 215,
+      "target_overlap": 225
+    },
+    "both_uncapped": {
+      "both_overlap": 179,
+      "cells": {
+        "PP": {
+          "axis_rate": 1.8419529963289047,
+          "excess": 229.906213856555,
+          "graph_axis": 2.0753683222317436,
+          "graph_per_pair": 3.475316813830345,
+          "graph_rate": 2.0879219847981267,
+          "n": 12565,
+          "per_pair": 3.1931418591188194,
+          "positive": 12,
+          "rate": 1.8297350883927974,
+          "short": 330
+        },
+        "PU": {
+          "axis_rate": 1.7600435644639103,
+          "excess": 218.60723465531234,
+          "graph_axis": 1.9972610341691575,
+          "graph_per_pair": 3.2165306924123285,
+          "graph_rate": 1.9706319557526348,
+          "n": 12509,
+          "per_pair": 3.036211592434894,
+          "positive": 12,
+          "rate": 1.7475996055265197,
+          "short": 319
+        },
+        "UP": {
+          "axis_rate": 1.7795565274973548,
+          "excess": 217.6244896790037,
+          "graph_axis": 2.0062433747420942,
+          "graph_per_pair": 3.303784153293541,
+          "graph_rate": 1.9341383098225993,
+          "n": 12502,
+          "per_pair": 3.022562356652829,
+          "positive": 12,
+          "rate": 1.7407174026476058,
+          "short": 318
+        },
+        "UU": {
+          "axis_rate": 1.7037133452554276,
+          "excess": 201.38681026828795,
+          "graph_axis": 1.942139232755733,
+          "graph_per_pair": 2.9652196961119404,
+          "graph_rate": 1.7946738883797773,
+          "n": 12449,
+          "per_pair": 2.7970390315039992,
+          "positive": 12,
+          "rate": 1.6176946764261222,
+          "short": 302
+        }
+      },
+      "common": 176,
+      "delta": -0.29324809641834926,
+      "delta_axis": -0.13322908947601064,
+      "delta_per_pair": -0.5100971177184048,
+      "graph_deltas": {
+        "dev-chain-braid-01": -0.6490054107138841,
+        "dev-chain-braid-02": -1.0993402824140333,
+        "dev-directed-affinity-01": -0.5312602129031756,
+        "dev-directed-affinity-02": -0.4454891067337654,
+        "dev-fee-front-01": -0.12541786060974291,
+        "dev-fee-front-02": 0.021974026822904946,
+        "dev-risk-coupled-01": -0.26449836593663134,
+        "dev-risk-coupled-02": -1.9203548661577448,
+        "dev-wide-mesh-01": 0.3026457187567135,
+        "dev-wide-mesh-02": 0.3358193629893411,
+        "dev-window-pins-01": 0.844992519629181,
+        "dev-window-pins-02": 0.010957320250645441
+      },
+      "graphs": 12,
+      "joint": {
+        "accepted": 9216,
+        "attempts": 24127296,
+        "capped": 0,
+        "cells": {
+          "PP": {
+            "excess": 229.2734375,
+            "expected": 100.7265625,
+            "observed": 330,
+            "positive_graphs": 12,
+            "se": 0.8830269624875952
+          },
+          "PU": {
+            "excess": 217.421875,
+            "expected": 101.578125,
+            "observed": 319,
+            "positive_graphs": 12,
+            "se": 0.8823068917434634
+          },
+          "UP": {
+            "excess": 216.59375,
+            "expected": 101.40625,
+            "observed": 318,
+            "positive_graphs": 12,
+            "se": 0.874262598798819
+          },
+          "UU": {
+            "excess": 200.0703125,
+            "expected": 101.9296875,
+            "observed": 302,
+            "positive_graphs": 12,
+            "se": 0.8909581479930175
+          },
+          "common": {
+            "excess": 138.453125,
+            "expected": 37.546875,
+            "observed": 176,
+            "positive_graphs": 12,
+            "se": 0.5379804307185551
+          },
+          "physical": {
+            "excess": 138.46875,
+            "expected": 37.53125,
+            "observed": 176,
+            "positive_graphs": 12,
+            "se": 0.5379098533533715
+          },
+          "protected": {
+            "excess": 122.9140625,
+            "expected": 26.0859375,
+            "observed": 149,
+            "positive_graphs": 12,
+            "se": 0.4442546836535105
+          }
+        },
+        "minimum_accepted": 128
+      },
+      "leave_graph_out": [
+        -0.39672451605903386,
+        -0.14532929916931334
+      ],
+      "negative": 7,
+      "pairs": 72,
+      "physical": 176,
+      "positive": 5,
+      "protected": 149,
+      "source_overlap": 222,
+      "target_overlap": 231
+    },
+    "discard_activity_up": {
+      "both_overlap": 95,
+      "cells": {
+        "PP": {
+          "axis_rate": 1.6216791970344695,
+          "excess": 120.79585406276682,
+          "graph_axis": 2.0037483779253655,
+          "graph_per_pair": 3.377105503700033,
+          "graph_rate": 2.0595205000859873,
+          "n": 7310,
+          "per_pair": 2.946240342994313,
+          "positive": 12,
+          "rate": 1.65247406378614,
+          "short": 178
+        },
+        "PU": {
+          "axis_rate": 1.6330719572654062,
+          "excess": 119.64992048479414,
+          "graph_axis": 1.9975393099826153,
+          "graph_per_pair": 3.2794515549107572,
+          "graph_rate": 1.9883361996348712,
+          "n": 7297,
+          "per_pair": 2.918290743531564,
+          "positive": 12,
+          "rate": 1.6397138616526536,
+          "short": 177
+        },
+        "UP": {
+          "axis_rate": 1.5331412702881275,
+          "excess": 107.59088537121595,
+          "graph_axis": 1.904032638006441,
+          "graph_per_pair": 2.918342190610413,
+          "graph_rate": 1.7000404275131873,
+          "n": 7236,
+          "per_pair": 2.6241679358833156,
+          "positive": 12,
+          "rate": 1.4868834352019895,
+          "short": 165
+        },
+        "UU": {
+          "axis_rate": 1.5467469754569105,
+          "excess": 107.49156708958317,
+          "graph_axis": 1.9159388758864013,
+          "graph_per_pair": 2.903639617103708,
+          "graph_rate": 1.7420908480273654,
+          "n": 7220,
+          "per_pair": 2.6217455387703215,
+          "positive": 12,
+          "rate": 1.488802868276775,
+          "short": 165
+        }
+      },
+      "common": 93,
+      "delta": -0.3174296520586223,
+      "delta_axis": -0.0878095020389642,
+      "delta_per_pair": -0.4734658865963248,
+      "graph_deltas": {
+        "dev-chain-braid-01": -0.10769056386306008,
+        "dev-chain-braid-02": -0.91512260347884,
+        "dev-directed-affinity-01": 0.03078571979019684,
+        "dev-directed-affinity-02": -0.5320089754036256,
+        "dev-fee-front-01": 0.38066059613268804,
+        "dev-fee-front-02": -0.5096039974262947,
+        "dev-risk-coupled-01": -1.0542727553802798,
+        "dev-risk-coupled-02": -1.3234635678278486,
+        "dev-wide-mesh-01": 0.35864145078999,
+        "dev-wide-mesh-02": 0.12774367404089193,
+        "dev-window-pins-01": 1.166027231431969,
+        "dev-window-pins-02": -1.4308520335092545
+      },
+      "graphs": 12,
+      "joint": {
+        "accepted": 5042,
+        "attempts": 16145728,
+        "capped": 4,
+        "cells": {
+          "PP": {
+            "excess": 119.82713881409362,
+            "expected": 58.172861185906385,
+            "observed": 178,
+            "positive_graphs": 12,
+            "se": 0.7092776250886498
+          },
+          "PU": {
+            "excess": 119.27831145229612,
+            "expected": 57.72168854770388,
+            "observed": 177,
+            "positive_graphs": 12,
+            "se": 0.6875625363580288
+          },
+          "UP": {
+            "excess": 106.74118043184691,
+            "expected": 58.258819568153086,
+            "observed": 165,
+            "positive_graphs": 12,
+            "se": 0.6900882337328816
+          },
+          "UU": {
+            "excess": 107.35525393735531,
+            "expected": 57.644746062644685,
+            "observed": 165,
+            "positive_graphs": 12,
+            "se": 0.7058255587528869
+          },
+          "common": {
+            "excess": 74.18598619103716,
+            "expected": 18.814013808962844,
+            "observed": 93,
+            "positive_graphs": 11,
+            "se": 0.3818371831513142
+          },
+          "physical": {
+            "excess": 74.20161119103716,
+            "expected": 18.798388808962844,
+            "observed": 93,
+            "positive_graphs": 11,
+            "se": 0.3817377384218829
+          },
+          "protected": {
+            "excess": 65.97406945732838,
+            "expected": 13.025930542671615,
+            "observed": 79,
+            "positive_graphs": 11,
+            "se": 0.31353586398800487
+          }
+        },
+        "minimum_accepted": 40
+      },
+      "leave_graph_out": [
+        -0.45228936873958514,
+        -0.21620943556311026
+      ],
+      "negative": 7,
+      "pairs": 41,
+      "physical": 93,
+      "positive": 5,
+      "protected": 79,
+      "source_overlap": 123,
+      "target_overlap": 114
+    },
+    "discard_all": {
+      "both_overlap": 122,
+      "cells": {
+        "PP": {
+          "axis_rate": 1.935298138610559,
+          "excess": 147.94317204480163,
+          "graph_axis": 2.272237505379627,
+          "graph_per_pair": 3.1766458472657844,
+          "graph_rate": 2.2701433604991963,
+          "n": 7776,
+          "per_pair": 3.082149417600034,
+          "positive": 12,
+          "rate": 1.9025613688889098,
+          "short": 214
+        },
+        "PU": {
+          "axis_rate": 1.9181914780944378,
+          "excess": 148.4980168559618,
+          "graph_axis": 2.2489593665622998,
+          "graph_per_pair": 3.1475979790778013,
+          "graph_rate": 2.243492624022569,
+          "n": 7717,
+          "per_pair": 3.093708684499204,
+          "positive": 12,
+          "rate": 1.9242972250351404,
+          "short": 215
+        },
+        "UP": {
+          "axis_rate": 1.8171705810211305,
+          "excess": 131.6883217981088,
+          "graph_axis": 2.137246273404574,
+          "graph_per_pair": 2.7701613516385075,
+          "graph_rate": 1.9228959524515183,
+          "n": 7679,
+          "per_pair": 2.7435067041272667,
+          "positive": 12,
+          "rate": 1.7149149863017166,
+          "short": 198
+        },
+        "UU": {
+          "axis_rate": 1.8006897078745943,
+          "excess": 131.19035757788618,
+          "graph_axis": 2.1354878036557277,
+          "graph_per_pair": 2.8071056381841517,
+          "graph_rate": 1.989380182901214,
+          "n": 7618,
+          "per_pair": 2.7331324495392955,
+          "positive": 12,
+          "rate": 1.7221102333668439,
+          "short": 198
+        }
+      },
+      "common": 120,
+      "delta": -0.2807631775979822,
+      "delta_axis": -0.13674970172389944,
+      "delta_per_pair": -0.36954020908163265,
+      "graph_deltas": {
+        "dev-chain-braid-01": 0.2849806509474977,
+        "dev-chain-braid-02": -1.1167842913699735,
+        "dev-directed-affinity-01": 0.03078571979019684,
+        "dev-directed-affinity-02": -0.5320089754036256,
+        "dev-fee-front-01": 0.45019040392943804,
+        "dev-fee-front-02": -0.5096039974262947,
+        "dev-risk-coupled-01": -0.8435408335190937,
+        "dev-risk-coupled-02": -1.354737130877528,
+        "dev-wide-mesh-01": 0.35864145078999,
+        "dev-wide-mesh-02": 0.12774367404089193,
+        "dev-window-pins-01": 1.166027231431969,
+        "dev-window-pins-02": -1.4308520335092545
+      },
+      "graphs": 12,
+      "leave_graph_out": [
+        -0.41228957841888686,
+        -0.17620964524241198
+      ],
+      "negative": 6,
+      "pairs": 48,
+      "physical": 120,
+      "positive": 6,
+      "protected": 106,
+      "source_overlap": 152,
+      "target_overlap": 141
+    },
+    "discard_matched": {
+      "both_overlap": 102,
+      "cells": {
+        "PP": {
+          "axis_rate": 1.7052909174713742,
+          "excess": 127.20687852183909,
+          "graph_axis": 2.0638189285801865,
+          "graph_per_pair": 3.33983666981051,
+          "graph_rate": 2.0931092342205706,
+          "n": 7482,
+          "per_pair": 2.9582995005078856,
+          "positive": 12,
+          "rate": 1.7001721267286698,
+          "short": 187
+        },
+        "PU": {
+          "axis_rate": 1.7055035551748072,
+          "excess": 125.08098596925271,
+          "graph_axis": 2.054627379884803,
+          "graph_per_pair": 3.239119265306424,
+          "graph_rate": 2.0163116456967516,
+          "n": 7463,
+          "per_pair": 2.9088601388198305,
+          "positive": 12,
+          "rate": 1.6760148193655728,
+          "short": 185
+        },
+        "UP": {
+          "axis_rate": 1.6114205021961974,
+          "excess": 113.9849403012565,
+          "graph_axis": 1.9558756750796675,
+          "graph_per_pair": 2.9295072631984387,
+          "graph_rate": 1.7563206470617305,
+          "n": 7407,
+          "per_pair": 2.6508125651455,
+          "positive": 12,
+          "rate": 1.5388813325402524,
+          "short": 174
+        },
+        "UU": {
+          "axis_rate": 1.621556799311667,
+          "excess": 112.88190052485736,
+          "graph_axis": 1.9773715005440065,
+          "graph_per_pair": 2.9249723244915726,
+          "graph_rate": 1.79894209416843,
+          "n": 7386,
+          "per_pair": 2.625160477322264,
+          "positive": 12,
+          "rate": 1.52832250913698,
+          "short": 173
+        }
+      },
+      "common": 100,
+      "delta": -0.2941671400521408,
+      "delta_axis": -0.08644742803618,
+      "delta_per_pair": -0.41486434531893757,
+      "graph_deltas": {
+        "dev-chain-braid-01": -0.10769056386306008,
+        "dev-chain-braid-02": -0.91512260347884,
+        "dev-directed-affinity-01": 0.03078571979019684,
+        "dev-directed-affinity-02": -0.5320089754036256,
+        "dev-fee-front-01": 0.38066059613268804,
+        "dev-fee-front-02": -0.5096039974262947,
+        "dev-risk-coupled-01": -0.7438490482528226,
+        "dev-risk-coupled-02": -1.354737130877528,
+        "dev-wide-mesh-01": 0.35864145078999,
+        "dev-wide-mesh-02": 0.12774367404089193,
+        "dev-window-pins-01": 1.166027231431969,
+        "dev-window-pins-02": -1.4308520335092545
+      },
+      "graphs": 12,
+      "joint": {
+        "accepted": 5298,
+        "attempts": 16267533,
+        "capped": 4,
+        "cells": {
+          "PP": {
+            "excess": 126.49901381409362,
+            "expected": 60.500986185906385,
+            "observed": 187,
+            "positive_graphs": 12,
+            "se": 0.7216999918701479
+          },
+          "PU": {
+            "excess": 124.78612395229612,
+            "expected": 60.21387604770388,
+            "observed": 185,
+            "positive_graphs": 12,
+            "se": 0.7009199375412289
+          },
+          "UP": {
+            "excess": 113.37399293184691,
+            "expected": 60.626007068153086,
+            "observed": 174,
+            "positive_graphs": 12,
+            "se": 0.7023570077912007
+          },
+          "UU": {
+            "excess": 112.80056643735531,
+            "expected": 60.199433562644685,
+            "observed": 173,
+            "positive_graphs": 12,
+            "se": 0.7197483444738382
+          },
+          "common": {
+            "excess": 79.67817369103716,
+            "expected": 20.321826308962844,
+            "observed": 100,
+            "positive_graphs": 11,
+            "se": 0.39660906947873314
+          },
+          "physical": {
+            "excess": 79.69379869103716,
+            "expected": 20.306201308962844,
+            "observed": 100,
+            "positive_graphs": 11,
+            "se": 0.3965133295253896
+          },
+          "protected": {
+            "excess": 71.57563195732838,
+            "expected": 14.424368042671615,
+            "observed": 86,
+            "positive_graphs": 11,
+            "se": 0.33043131714169294
+          }
+        },
+        "minimum_accepted": 40
+      },
+      "leave_graph_out": [
+        -0.4269120829143326,
+        -0.19083214973785773
+      ],
+      "negative": 7,
+      "pairs": 43,
+      "physical": 100,
+      "positive": 5,
+      "protected": 86,
+      "source_overlap": 130,
+      "target_overlap": 121
+    },
+    "discard_strict": {
+      "both_overlap": 90,
+      "cells": {
+        "PP": {
+          "axis_rate": 1.5846203980989673,
+          "excess": 111.1661056541677,
+          "graph_axis": 2.0066779198506244,
+          "graph_per_pair": 3.287292917173292,
+          "graph_rate": 1.9828937787831284,
+          "n": 7187,
+          "per_pair": 2.7791526413541923,
+          "positive": 12,
+          "rate": 1.5467664624205886,
+          "short": 167
+        },
+        "PU": {
+          "axis_rate": 1.598118969027626,
+          "excess": 110.00635344276654,
+          "graph_axis": 1.996678314222454,
+          "graph_per_pair": 3.1683256312347967,
+          "graph_rate": 1.9010201777076237,
+          "n": 7171,
+          "per_pair": 2.7501588360691636,
+          "positive": 12,
+          "rate": 1.5340448116408665,
+          "short": 166
+        },
+        "UP": {
+          "axis_rate": 1.4991199310272965,
+          "excess": 101.96113567800548,
+          "graph_axis": 1.906233855441968,
+          "graph_per_pair": 2.9049901346252303,
+          "graph_rate": 1.6785362169048856,
+          "n": 7113,
+          "per_pair": 2.549028391950137,
+          "positive": 12,
+          "rate": 1.433447710923738,
+          "short": 158
+        },
+        "UU": {
+          "axis_rate": 1.5148486317657912,
+          "excess": 101.84799885733655,
+          "graph_axis": 1.9138821521696305,
+          "graph_per_pair": 2.8689702017482204,
+          "graph_rate": 1.709625379909813,
+          "n": 7094,
+          "per_pair": 2.546199971433414,
+          "positive": 12,
+          "rate": 1.4356921180904505,
+          "short": 158
+        }
+      },
+      "common": 88,
+      "delta": -0.2732683988733156,
+      "delta_axis": -0.09279576768099385,
+      "delta_per_pair": -0.4183227154250715,
+      "graph_deltas": {
+        "dev-chain-braid-01": -0.10769056386306008,
+        "dev-chain-braid-02": -0.91512260347884,
+        "dev-directed-affinity-01": 0.03078571979019684,
+        "dev-directed-affinity-02": -0.5320089754036256,
+        "dev-fee-front-01": 0.38066059613268804,
+        "dev-fee-front-02": -0.5096039974262947,
+        "dev-risk-coupled-01": -1.0542727553802798,
+        "dev-risk-coupled-02": -0.7935285296041688,
+        "dev-wide-mesh-01": 0.35864145078999,
+        "dev-wide-mesh-02": 0.12774367404089193,
+        "dev-window-pins-01": 1.166027231431969,
+        "dev-window-pins-02": -1.4308520335092545
+      },
+      "graphs": 12,
+      "joint": {
+        "accepted": 4914,
+        "attempts": 15892482,
+        "capped": 4,
+        "cells": {
+          "PP": {
+            "excess": 110.12401381409362,
+            "expected": 56.875986185906385,
+            "observed": 167,
+            "positive_graphs": 12,
+            "se": 0.7015723507621678
+          },
+          "PU": {
+            "excess": 109.52049895229612,
+            "expected": 56.47950104770388,
+            "observed": 166,
+            "positive_graphs": 12,
+            "se": 0.6799380874046758
+          },
+          "UP": {
+            "excess": 100.99899293184691,
+            "expected": 57.001007068153086,
+            "observed": 158,
+            "positive_graphs": 12,
+            "se": 0.68289748379189
+          },
+          "UU": {
+            "excess": 101.63650393735531,
+            "expected": 56.363496062644685,
+            "observed": 158,
+            "positive_graphs": 12,
+            "se": 0.6977668028930107
+          },
+          "common": {
+            "excess": 69.64692369103716,
+            "expected": 18.353076308962844,
+            "observed": 88,
+            "positive_graphs": 11,
+            "se": 0.37617223032709757
+          },
+          "physical": {
+            "excess": 69.66254869103716,
+            "expected": 18.337451308962844,
+            "observed": 88,
+            "positive_graphs": 11,
+            "se": 0.3760712876141791
+          },
+          "protected": {
+            "excess": 62.14594445732838,
+            "expected": 12.854055542671615,
+            "observed": 75,
+            "positive_graphs": 11,
+            "se": 0.31095316687244706
+          }
+        },
+        "minimum_accepted": 40
+      },
+      "leave_graph_out": [
+        -0.40411345617379607,
+        -0.1680335229973212
+      ],
+      "negative": 7,
+      "pairs": 40,
+      "physical": 88,
+      "positive": 5,
+      "protected": 75,
+      "source_overlap": 116,
+      "target_overlap": 109
+    },
+    "discard_uncapped": {
+      "both_overlap": 101,
+      "cells": {
+        "PP": {
+          "axis_rate": 1.9024186805308265,
+          "excess": 125.01584860994808,
+          "graph_axis": 2.094830670246394,
+          "graph_per_pair": 3.441095588432426,
+          "graph_rate": 2.1582190108857966,
+          "n": 6538,
+          "per_pair": 3.2055345797422583,
+          "positive": 12,
+          "rate": 1.9121420711218733,
+          "short": 179
+        },
+        "PU": {
+          "axis_rate": 1.8819127148041819,
+          "excess": 118.8878106174399,
+          "graph_axis": 2.08618865571606,
+          "graph_per_pair": 3.201471799207792,
+          "graph_rate": 2.0075015069574693,
+          "n": 6523,
+          "per_pair": 3.048405400447177,
+          "positive": 12,
+          "rate": 1.8225940612822307,
+          "short": 173
+        },
+        "UP": {
+          "axis_rate": 1.7951567410890088,
+          "excess": 113.79867339479244,
+          "graph_axis": 1.989486104127158,
+          "graph_per_pair": 3.0892280911413863,
+          "graph_rate": 1.8519450165188434,
+          "n": 6491,
+          "per_pair": 2.9179147024305756,
+          "positive": 12,
+          "rate": 1.7531762963301871,
+          "short": 168
+        },
+        "UU": {
+          "axis_rate": 1.7600583774112197,
+          "excess": 104.71012287763384,
+          "graph_axis": 1.976312591730582,
+          "graph_per_pair": 2.8203047234535803,
+          "graph_rate": 1.7506557854139164,
+          "n": 6476,
+          "per_pair": 2.6848749455803547,
+          "positive": 12,
+          "rate": 1.6168950413470327,
+          "short": 159
+        }
+      },
+      "common": 99,
+      "delta": -0.40756322547187995,
+      "delta_axis": -0.11851807851581198,
+      "delta_per_pair": -0.6207908649788458,
+      "graph_deltas": {
+        "dev-chain-braid-01": -0.10769056386306008,
+        "dev-chain-braid-02": -0.91512260347884,
+        "dev-directed-affinity-01": -1.1070052178759036,
+        "dev-directed-affinity-02": -0.5320089754036256,
+        "dev-fee-front-01": 0.5520080219865243,
+        "dev-fee-front-02": -0.9039135106509006,
+        "dev-risk-coupled-01": -0.7438490482528226,
+        "dev-risk-coupled-02": -1.354737130877528,
+        "dev-wide-mesh-01": 0.35864145078999,
+        "dev-wide-mesh-02": 0.12774367404089193,
+        "dev-window-pins-01": 1.166027231431969,
+        "dev-window-pins-02": -1.4308520335092545
+      },
+      "graphs": 12,
+      "joint": {
+        "accepted": 4992,
+        "attempts": 12073229,
+        "capped": 0,
+        "cells": {
+          "PP": {
+            "excess": 124.328125,
+            "expected": 54.671875,
+            "observed": 179,
+            "positive_graphs": 12,
+            "se": 0.6476584501674681
+          },
+          "PU": {
+            "excess": 118.6796875,
+            "expected": 54.3203125,
+            "observed": 173,
+            "positive_graphs": 12,
+            "se": 0.639363811011348
+          },
+          "UP": {
+            "excess": 113.3125,
+            "expected": 54.6875,
+            "observed": 168,
+            "positive_graphs": 12,
+            "se": 0.6392777387904197
+          },
+          "UU": {
+            "excess": 104.5,
+            "expected": 54.5,
+            "observed": 159,
+            "positive_graphs": 12,
+            "se": 0.6547653516985615
+          },
+          "common": {
+            "excess": 79.125,
+            "expected": 19.875,
+            "observed": 99,
+            "positive_graphs": 11,
+            "se": 0.3872702896575935
+          },
+          "physical": {
+            "excess": 79.140625,
+            "expected": 19.859375,
+            "observed": 99,
+            "positive_graphs": 11,
+            "se": 0.3871722404176208
+          },
+          "protected": {
+            "excess": 71.796875,
+            "expected": 14.203125,
+            "observed": 86,
+            "positive_graphs": 11,
+            "se": 0.323739796300457
+          }
+        },
+        "minimum_accepted": 128
+      },
+      "leave_graph_out": [
+        -0.5506169033722299,
+        -0.314536970195755
+      ],
+      "negative": 8,
+      "pairs": 39,
+      "physical": 99,
+      "positive": 4,
+      "protected": 86,
+      "source_overlap": 125,
+      "target_overlap": 116
+    }
+  },
+  "metadata": {
+    "archive": "7dd2ec4c835e5c070c5fb05f654ebcb18672a2f6509fdf2e5f5347698bd87f6b",
+    "checker_sha": "3767080c1196654108cad71689539f3623aaa332aa0f1d5492f7cab1dbadf3d5",
+    "excluded": [
+      {
+        "arm": "active",
+        "case": "dev-directed-affinity-02",
+        "endpoint": 2,
+        "identical": true,
+        "panel": "ledger-ferry",
+        "previous": 1,
+        "reason": "equal_score"
+      },
+      {
+        "arm": "active",
+        "case": "dev-directed-affinity-02",
+        "endpoint": 4,
+        "identical": true,
+        "panel": "ledger-ferry",
+        "previous": 3,
+        "reason": "equal_score"
+      },
+      {
+        "arm": "discard",
+        "case": "dev-fee-front-02",
+        "endpoint": 4,
+        "identical": true,
+        "panel": "quorum-head",
+        "previous": 3,
+        "reason": "equal_score"
+      }
+    ],
+    "excluded_four": [
+      {
+        "arm": "active",
+        "case": "dev-chain-braid-01",
+        "endpoint": 3,
+        "panel": "folio-quay",
+        "reason": "equal_score"
+      },
+      {
+        "arm": "active",
+        "case": "dev-directed-affinity-01",
+        "endpoint": 3,
+        "panel": "folio-quay",
+        "reason": "equal_score"
+      },
+      {
+        "arm": "discard",
+        "case": "dev-window-pins-01",
+        "endpoint": 3,
+        "panel": "folio-quay",
+        "reason": "equal_score"
+      },
+      {
+        "arm": "active",
+        "case": "dev-directed-affinity-02",
+        "endpoint": 3,
+        "panel": "ledger-ferry",
+        "reason": "equal_score"
+      },
+      {
+        "arm": "discard",
+        "case": "dev-fee-front-02",
+        "endpoint": 3,
+        "panel": "quorum-head",
+        "reason": "equal_score"
+      }
+    ],
+    "observed_relations_sha": "796949eaf7064458670a496634c4355e7eab29cdac4b2ac3c86c795cde5ec7d4",
+    "panels": {
+      "color-ferry": "f244dda03c878b5c81480da6164b07c14975bdf5b861c973b8d23173a668c999",
+      "folio-quay": "756d34d8d22198f0a458c8a9a405e403d39e83663d1042428ff773fc773b7c67",
+      "ledger-ferry": "e6871a206a669ef99d2f528ac16e6a8ae2105f35267572bae9c3c7d1c2e58379",
+      "quorum-head": "c3df7612fcd926bcabb418d0a940e1602d9f44a6868f91756503e5785dd3b55a"
+    },
+    "previous_pairs": "fd8eb035178e448dd98af20d7c80cf47dbc5bbd99d22241c425ea97dd386c920",
+    "probes_ledger": "67097320fa6d38111f381bb58340f8eef8ad7a6ffc77e14967bcad5351569ef2",
+    "profiles": 770,
+    "same_type_from_previous": 108,
+    "simulation_sha": "aba0364b410b0d18377772cead9c9bf4b057c8d4b6a9e044781805b916f351f9",
+    "types": 670,
+    "values_sha": "f75d6b2c7411c060901a4178b889fffd324ec038f701cfb468fdc175e50ee5c1",
+    "verification": {
+      "divergences": [
+        {
+          "accepted_index": 110,
+          "index": 22,
+          "labels": 1,
+          "physical": 0
+        },
+        {
+          "accepted_index": 105,
+          "index": 38,
+          "labels": 2,
+          "physical": 1
+        }
+      ],
+      "lifts": 79
+    },
+    "witnesses_sha": "0bd77e3d5bb2bb1ec70f7fdc4ea552567fc12584f3cba4103863dec47f67cf89"
+  },
+  "two": {
+    "active_all": {
+      "cells": {
+        "control": {
+          "axis_rate": 1.764958829260115,
+          "excess": 136.7937443049161,
+          "graph_axis": 2.1131803991029994,
+          "graph_per_pair": 3.1038925801793376,
+          "graph_rate": 2.055089082740053,
+          "n": 7593,
+          "per_pair": 2.9737770501068717,
+          "positive": 12,
+          "rate": 1.8015770354921123,
+          "short": 201
+        },
+        "recent": {
+          "axis_rate": 1.7392107311491594,
+          "excess": 130.91753757269638,
+          "graph_axis": 2.0394135850349473,
+          "graph_per_pair": 2.831660314921291,
+          "graph_rate": 1.886059083923049,
+          "n": 7526,
+          "per_pair": 2.8460334254933994,
+          "positive": 12,
+          "rate": 1.7395367734878606,
+          "short": 195
+        }
+      },
+      "delta": -0.1690299988170041,
+      "delta_axis": -0.07376681406805208,
+      "delta_per_pair": -0.27223226525804645,
+      "equal_shape": 4,
+      "graph_deltas": {
+        "dev-chain-braid-01": -0.25304904666670947,
+        "dev-chain-braid-02": -0.6779886433131024,
+        "dev-directed-affinity-01": 0.27703616255174784,
+        "dev-directed-affinity-02": 0.18939742502483603,
+        "dev-fee-front-01": -0.1858657163827414,
+        "dev-fee-front-02": 0.11325563438997355,
+        "dev-risk-coupled-01": 0.005670289183296928,
+        "dev-risk-coupled-02": -3.4078865168842265,
+        "dev-wide-mesh-01": 0.4063488237493694,
+        "dev-wide-mesh-02": 0.13633389009440844,
+        "dev-window-pins-01": 0.005653877049083267,
+        "dev-window-pins-02": 1.3627338354000151
+      },
+      "graphs": 12,
+      "identical_short": 137,
+      "leave_graph_out": [
+        -0.30828125647309673,
+        0.12541150282547067
+      ],
+      "negative": 4,
+      "pairs": 46,
+      "positive": 8
+    },
+    "active_matched": {
+      "cells": {
+        "control": {
+          "axis_rate": 1.591804488061384,
+          "excess": 114.81339469831299,
+          "graph_axis": 1.8787240448857925,
+          "graph_per_pair": 3.0611697098595223,
+          "graph_rate": 1.8131306187462124,
+          "n": 7177,
+          "per_pair": 2.870334867457825,
+          "positive": 12,
+          "rate": 1.599740764920064,
+          "short": 171
+        },
+        "recent": {
+          "axis_rate": 1.6035506016921781,
+          "excess": 114.81933478231858,
+          "graph_axis": 1.8745804872564131,
+          "graph_per_pair": 3.026693705524988,
+          "graph_rate": 1.7443690051507885,
+          "n": 7166,
+          "per_pair": 2.8704833695579643,
+          "positive": 12,
+          "rate": 1.602279302013935,
+          "short": 171
+        }
+      },
+      "delta": -0.06876161359542375,
+      "delta_axis": -0.004143557629379346,
+      "delta_per_pair": -0.03447600433453424,
+      "equal_shape": 4,
+      "graph_deltas": {
+        "dev-chain-braid-01": 0.14585118645923467,
+        "dev-chain-braid-02": 0.02154062804180512,
+        "dev-directed-affinity-01": 0.27703616255174784,
+        "dev-directed-affinity-02": 0.18939742502483603,
+        "dev-fee-front-01": -0.21642037430280847,
+        "dev-fee-front-02": 0.11325563438997355,
+        "dev-risk-coupled-01": 0.005670289183296928,
+        "dev-risk-coupled-02": -3.4078865168842265,
+        "dev-wide-mesh-01": 0.15797271118568085,
+        "dev-wide-mesh-02": 0.13633389009440844,
+        "dev-window-pins-01": 0.14982281289451782,
+        "dev-window-pins-02": 1.6022867882164487
+      },
+      "graphs": 12,
+      "identical_short": 116,
+      "leave_graph_out": [
+        -0.22067510466923035,
+        0.2347951957944674
+      ],
+      "negative": 2,
+      "pairs": 40,
+      "positive": 10
+    },
+    "active_same_n": {
+      "cells": {
+        "control": {
+          "axis_rate": 1.869904045972985,
+          "excess": 20.7176990690431,
+          "graph_axis": 1.722553130583186,
+          "graph_per_pair": 2.706912471630374,
+          "graph_rate": 1.3425689930811702,
+          "n": 1224,
+          "per_pair": 3.4529498448405165,
+          "positive": 5,
+          "rate": 1.6926224729610377,
+          "short": 29
+        },
+        "recent": {
+          "axis_rate": 1.843437726094306,
+          "excess": 20.699525352777158,
+          "graph_axis": 1.687563174967596,
+          "graph_per_pair": 2.6032248654331465,
+          "graph_rate": 1.2951143552280544,
+          "n": 1224,
+          "per_pair": 3.4499208921295264,
+          "positive": 4,
+          "rate": 1.691137692220356,
+          "short": 29
+        }
+      },
+      "delta": -0.047454637853115544,
+      "delta_axis": -0.03498995561559015,
+      "delta_per_pair": -0.10368760619722739,
+      "equal_shape": 4,
+      "graph_deltas": {
+        "dev-chain-braid-01": 0.20757855382580637,
+        "dev-fee-front-01": -0.8892961875358285,
+        "dev-risk-coupled-01": 0.0,
+        "dev-wide-mesh-02": 0.4444444444444444,
+        "dev-window-pins-01": 0.0
+      },
+      "graphs": 5,
+      "identical_short": 20,
+      "leave_graph_out": [
+        -0.17042940842750554,
+        0.1630057495675627
+      ],
+      "negative": 1,
+      "pairs": 6,
+      "positive": 2
+    },
+    "both_all": {
+      "cells": {
+        "control": {
+          "axis_rate": 1.8491523551027966,
+          "excess": 286.7170542932062,
+          "graph_axis": 2.1659277233487826,
+          "graph_per_pair": 3.0790163700189552,
+          "graph_rate": 2.1418761506694386,
+          "n": 15329,
+          "per_pair": 2.986635982220898,
+          "positive": 12,
+          "rate": 1.870422429990255,
+          "short": 420
+        },
+        "recent": {
+          "axis_rate": 1.7694359179681338,
+          "excess": 262.1078951505826,
+          "graph_axis": 2.0721390754815037,
+          "graph_per_pair": 2.795051703568756,
+          "graph_rate": 1.9493214910039536,
+          "n": 15150,
+          "per_pair": 2.730290574485235,
+          "positive": 12,
+          "rate": 1.7300851165054956,
+          "short": 397
+        }
+      },
+      "delta": -0.19255465966548474,
+      "delta_axis": -0.09378864786727892,
+      "delta_per_pair": -0.28396466645019913,
+      "equal_shape": 6,
+      "graph_deltas": {
+        "dev-chain-braid-01": -0.281711283947935,
+        "dev-chain-braid-02": -0.7768844938816191,
+        "dev-directed-affinity-01": 0.48616995562862536,
+        "dev-directed-affinity-02": -0.15238175274968546,
+        "dev-fee-front-01": -0.1287568263862563,
+        "dev-fee-front-02": -0.18518357851963585,
+        "dev-risk-coupled-01": -0.35499784186371497,
+        "dev-risk-coupled-02": -1.5152018973875383,
+        "dev-wide-mesh-01": 0.19236678664588547,
+        "dev-wide-mesh-02": 0.19211661323386098,
+        "dev-window-pins-01": 0.11627535759798624,
+        "dev-window-pins-02": 0.09753304564421006
+      },
+      "graphs": 12,
+      "identical_short": 291,
+      "leave_graph_out": [
+        -0.25425689741949475,
+        -0.0723140016907526
+      ],
+      "negative": 7,
+      "pairs": 96,
+      "positive": 5
+    },
+    "both_matched": {
+      "cells": {
+        "control": {
+          "axis_rate": 1.7185766516545447,
+          "excess": 257.03675725969543,
+          "graph_axis": 2.0200901258977164,
+          "graph_per_pair": 3.1723380092712703,
+          "graph_rate": 2.0109353929766134,
+          "n": 14820,
+          "per_pair": 2.9887995030197145,
+          "positive": 12,
+          "rate": 1.7343910746268247,
+          "short": 377
+        },
+        "recent": {
+          "axis_rate": 1.6736555850926742,
+          "excess": 240.7971172914567,
+          "graph_axis": 1.9667210746950683,
+          "graph_per_pair": 2.9576912690039654,
+          "graph_rate": 1.856657833787158,
+          "n": 14724,
+          "per_pair": 2.799966480133217,
+          "positive": 12,
+          "rate": 1.6354055779099204,
+          "short": 361
+        }
+      },
+      "delta": -0.15427755918945552,
+      "delta_axis": -0.05336905120264812,
+      "delta_per_pair": -0.2146467402673049,
+      "equal_shape": 6,
+      "graph_deltas": {
+        "dev-chain-braid-01": -0.0910244262545783,
+        "dev-chain-braid-02": -0.43310048835453063,
+        "dev-directed-affinity-01": 0.48616995562862536,
+        "dev-directed-affinity-02": -0.15238175274968546,
+        "dev-fee-front-01": -0.14099411591340794,
+        "dev-fee-front-02": -0.15082249052647212,
+        "dev-risk-coupled-01": -0.35499784186371497,
+        "dev-risk-coupled-02": -1.5152018973875383,
+        "dev-wide-mesh-01": 0.06628171012128847,
+        "dev-wide-mesh-02": 0.19211661323386098,
+        "dev-window-pins-01": 0.2475798818473951,
+        "dev-window-pins-02": -0.00495585805470844
+      },
+      "graphs": 12,
+      "identical_short": 262,
+      "leave_graph_out": [
+        -0.2125000605365538,
+        -0.03055716480781163
+      ],
+      "negative": 8,
+      "pairs": 86,
+      "positive": 4
+    },
+    "both_same_n": {
+      "cells": {
+        "control": {
+          "axis_rate": 2.2308970920347257,
+          "excess": 47.30007106217732,
+          "graph_axis": 2.202106638514113,
+          "graph_per_pair": 2.9239435346573237,
+          "graph_rate": 2.0281942560778248,
+          "n": 2247,
+          "per_pair": 3.6384670047828704,
+          "positive": 8,
+          "rate": 2.10503208999454,
+          "short": 65
+        },
+        "recent": {
+          "axis_rate": 2.134379604505809,
+          "excess": 43.20530983245842,
+          "graph_axis": 2.014647022263606,
+          "graph_per_pair": 2.4354333403070805,
+          "graph_rate": 1.540888107475647,
+          "n": 2247,
+          "per_pair": 3.3234853717275707,
+          "positive": 6,
+          "rate": 1.9227997255210687,
+          "short": 61
+        }
+      },
+      "delta": -0.4873061486021775,
+      "delta_axis": -0.18745961625050667,
+      "delta_per_pair": -0.48851019435024323,
+      "equal_shape": 6,
+      "graph_deltas": {
+        "dev-chain-braid-01": 0.29162224954061067,
+        "dev-directed-affinity-02": 0.41666666666666674,
+        "dev-fee-front-01": -0.8892961875358285,
+        "dev-fee-front-02": -1.6825261627237995,
+        "dev-risk-coupled-01": -0.017943634001928555,
+        "dev-risk-coupled-02": -2.2727265964664656,
+        "dev-wide-mesh-02": 0.25575447570332455,
+        "dev-window-pins-01": 0.0
+      },
+      "graphs": 8,
+      "identical_short": 47,
+      "leave_graph_out": [
+        -0.6164451222120124,
+        -0.23224608462156496
+      ],
+      "negative": 4,
+      "pairs": 13,
+      "positive": 3
+    },
+    "discard_all": {
+      "cells": {
+        "control": {
+          "axis_rate": 1.9317895631849427,
+          "excess": 149.9233099882901,
+          "graph_axis": 2.261019146249456,
+          "graph_per_pair": 3.0654940009946166,
+          "graph_rate": 2.2573847771652455,
+          "n": 7736,
+          "per_pair": 2.998466199765802,
+          "positive": 12,
+          "rate": 1.9379952170151253,
+          "short": 219
+        },
+        "recent": {
+          "axis_rate": 1.799272585858953,
+          "excess": 131.19035757788618,
+          "graph_axis": 2.1338568758482785,
+          "graph_per_pair": 2.701194409395698,
+          "graph_rate": 1.987900984729057,
+          "n": 7624,
+          "per_pair": 2.6238071515577235,
+          "positive": 12,
+          "rate": 1.7207549524906371,
+          "short": 202
+        }
+      },
+      "delta": -0.26948379243618836,
+      "delta_axis": -0.12716227040117767,
+      "delta_per_pair": -0.36429959159891867,
+      "equal_shape": 2,
+      "graph_deltas": {
+        "dev-chain-braid-01": -0.3125068652627112,
+        "dev-chain-braid-02": -0.8758615833501491,
+        "dev-directed-affinity-01": 0.767315400301535,
+        "dev-directed-affinity-02": -0.3902957268385169,
+        "dev-fee-front-01": -0.07503397665190603,
+        "dev-fee-front-02": -0.5943540466067883,
+        "dev-risk-coupled-01": -0.6180448275950163,
+        "dev-risk-coupled-02": -0.7580486972347376,
+        "dev-wide-mesh-01": -0.009544631618625843,
+        "dev-wide-mesh-02": 0.25568299475933176,
+        "dev-window-pins-01": 0.2865264858378911,
+        "dev-window-pins-02": -0.909640034974567
+      },
+      "graphs": 12,
+      "identical_short": 154,
+      "leave_graph_out": [
+        -0.36373826450325414,
+        -0.21128777038724486
+      ],
+      "negative": 9,
+      "pairs": 50,
+      "positive": 3
+    },
+    "discard_matched": {
+      "cells": {
+        "control": {
+          "axis_rate": 1.837619412103075,
+          "excess": 142.22336256138243,
+          "graph_axis": 2.174812528088029,
+          "graph_per_pair": 3.22309431965288,
+          "graph_rate": 2.2033182913592184,
+          "n": 7643,
+          "per_pair": 3.0918122295952704,
+          "positive": 12,
+          "rate": 1.860831644136889,
+          "short": 206
+        },
+        "recent": {
+          "axis_rate": 1.7401245333657562,
+          "excess": 125.97778250913811,
+          "graph_axis": 2.0756748213763356,
+          "graph_per_pair": 2.873470404527716,
+          "graph_rate": 1.9470430800436023,
+          "n": 7558,
+          "per_pair": 2.7386474458508285,
+          "positive": 12,
+          "rate": 1.6668137405284216,
+          "short": 190
+        }
+      },
+      "delta": -0.2562752113156159,
+      "delta_axis": -0.09913770671169342,
+      "delta_per_pair": -0.3496239151251639,
+      "equal_shape": 2,
+      "graph_deltas": {
+        "dev-chain-braid-01": -0.3125068652627112,
+        "dev-chain-braid-02": -0.9013450714438536,
+        "dev-directed-affinity-01": 0.767315400301535,
+        "dev-directed-affinity-02": -0.3902957268385169,
+        "dev-fee-front-01": -0.07550373088933482,
+        "dev-fee-front-02": -0.5140731660434738,
+        "dev-risk-coupled-01": -0.6180448275950163,
+        "dev-risk-coupled-02": -0.7580486972347376,
+        "dev-wide-mesh-01": -0.009544631618625843,
+        "dev-wide-mesh-02": 0.25568299475933176,
+        "dev-window-pins-01": 0.3907018210525788,
+        "dev-window-pins-02": -0.909640034974567
+      },
+      "graphs": 12,
+      "identical_short": 146,
+      "leave_graph_out": [
+        -0.3493289032808115,
+        -0.19687840916480223
+      ],
+      "negative": 9,
+      "pairs": 46,
+      "positive": 3
+    },
+    "discard_same_n": {
+      "cells": {
+        "control": {
+          "axis_rate": 2.6628183905484795,
+          "excess": 26.582371993134217,
+          "graph_axis": 2.933316293080349,
+          "graph_per_pair": 3.652121916573764,
+          "graph_rate": 2.840879731505402,
+          "n": 1023,
+          "per_pair": 3.797481713304888,
+          "positive": 6,
+          "rate": 2.5984723355947423,
+          "short": 36
+        },
+        "recent": {
+          "axis_rate": 2.48248601621224,
+          "excess": 22.50578447968126,
+          "graph_axis": 2.705198956002007,
+          "graph_per_pair": 3.3060238984800194,
+          "graph_rate": 2.32696242343615,
+          "n": 1023,
+          "per_pair": 3.2151120685258943,
+          "positive": 5,
+          "rate": 2.199978932520162,
+          "short": 32
+        }
+      },
+      "delta": -0.513917308069252,
+      "delta_axis": -0.2281173370783418,
+      "delta_per_pair": -0.34609801809374474,
+      "equal_shape": 2,
+      "graph_deltas": {
+        "dev-chain-braid-01": 0.4901960796118614,
+        "dev-directed-affinity-02": 0.41666666666666674,
+        "dev-fee-front-02": -1.6825261627237995,
+        "dev-risk-coupled-01": -0.03511383550377456,
+        "dev-risk-coupled-02": -2.2727265964664656,
+        "dev-wide-mesh-02": 0.0
+      },
+      "graphs": 6,
+      "identical_short": 27,
+      "leave_graph_out": [
+        -0.7147399856054746,
+        -0.1621554503898092
+      ],
+      "negative": 3,
+      "pairs": 7,
+      "positive": 2
+    },
+    "lag2_all": {
+      "cells": {
+        "control": {
+          "axis_rate": 3.4119646373994543,
+          "excess": 205.55502601239002,
+          "graph_axis": 4.3303723633537246,
+          "graph_per_pair": 1.7275134805050083,
+          "graph_rate": 4.2264577321513945,
+          "n": 6414,
+          "per_pair": 1.522629822314,
+          "positive": 9,
+          "rate": 3.204786810296071,
+          "short": 382
+        },
+        "recent": {
+          "axis_rate": 3.15334983486324,
+          "excess": 110.09683319248124,
+          "graph_axis": 3.960812982914138,
+          "graph_per_pair": 0.8351276691920068,
+          "graph_rate": 3.4643805317525764,
+          "n": 3622,
+          "per_pair": 0.8155320977220832,
+          "positive": 9,
+          "rate": 3.0396696077438223,
+          "short": 308
+        }
+      },
+      "delta": -0.762077200398818,
+      "delta_axis": -0.3695593804395867,
+      "delta_per_pair": -0.8923858113130015,
+      "equal_shape": 2,
+      "graph_deltas": {
+        "fee-twist-0": -3.3467932493184445,
+        "fee-twist-1": -0.5249565408072185,
+        "mixed-tilt-0": 0.40600102874358424,
+        "mixed-tilt-1": -0.3841068513891255,
+        "pinned-cross-0": -0.5984964520669911,
+        "pinned-cross-1": 0.07710940554796286,
+        "risk-balance-0": 2.2490885493326687,
+        "risk-balance-1": -1.0939326579720428,
+        "wide-dag-0": -3.642608035659755
+      },
+      "graphs": 9,
+      "identical_short": 131,
+      "leave_graph_out": [
+        -1.1384729191152538,
+        -0.40201084599120085
+      ],
+      "negative": 6,
+      "pairs": 135,
+      "positive": 3
+    },
+    "lag2_matched": {
+      "cells": {
+        "control": {
+          "axis_rate": 3.0329406542965174,
+          "excess": 37.81443675883144,
+          "graph_axis": 4.603596374434315,
+          "graph_per_pair": 1.7200149149058044,
+          "graph_rate": 4.46945853175906,
+          "n": 1610,
+          "per_pair": 1.2604812252943813,
+          "positive": 8,
+          "rate": 2.3487227800516424,
+          "short": 77
+        },
+        "recent": {
+          "axis_rate": 3.0970311887603312,
+          "excess": 45.62203559313523,
+          "graph_axis": 4.4664325244198535,
+          "graph_per_pair": 1.7513167036357775,
+          "graph_rate": 4.186512638884025,
+          "n": 1584,
+          "per_pair": 1.5207345197711744,
+          "positive": 8,
+          "rate": 2.8801790147181334,
+          "short": 86
+        }
+      },
+      "delta": -0.2829458928750344,
+      "delta_axis": -0.13716385001446163,
+      "delta_per_pair": 0.031301788729973135,
+      "equal_shape": 2,
+      "graph_deltas": {
+        "fee-twist-0": -1.7130906206692762,
+        "fee-twist-1": -0.32554203223254596,
+        "mixed-tilt-0": 1.2203290766913306,
+        "mixed-tilt-1": 2.050225868614313,
+        "pinned-cross-0": 0.9924262755639525,
+        "pinned-cross-1": 0.866951114739019,
+        "risk-balance-1": 1.1797085704077919,
+        "wide-dag-0": -6.53457539611486
+      },
+      "graphs": 8,
+      "identical_short": 50,
+      "leave_graph_out": [
+        -0.6162561445163698,
+        0.6101440361592264
+      ],
+      "negative": 3,
+      "pairs": 30,
+      "positive": 5
+    },
+    "lag2_no_final": {
+      "cells": {
+        "control": {
+          "axis_rate": 2.9792719615714343,
+          "excess": 35.04509930024438,
+          "graph_axis": 4.607053842707363,
+          "graph_per_pair": 1.5701116943799116,
+          "graph_rate": 4.375323650426477,
+          "n": 1556,
+          "per_pair": 1.208451700008427,
+          "positive": 7,
+          "rate": 2.252255739090256,
+          "short": 73
+        },
+        "recent": {
+          "axis_rate": 3.1057814426232992,
+          "excess": 43.88022643212212,
+          "graph_axis": 4.6996359061861455,
+          "graph_per_pair": 1.7526749240104444,
+          "graph_rate": 4.296684147236334,
+          "n": 1533,
+          "per_pair": 1.5131112562800733,
+          "positive": 7,
+          "rate": 2.8623761534326233,
+          "short": 83
+        }
+      },
+      "delta": -0.07863950319014275,
+      "delta_axis": 0.0925820634787824,
+      "delta_per_pair": 0.18256322963053284,
+      "equal_shape": 2,
+      "graph_deltas": {
+        "fee-twist-1": -0.32554203223254596,
+        "mixed-tilt-0": 1.2203290766913306,
+        "mixed-tilt-1": 2.050225868614313,
+        "pinned-cross-0": 0.9924262755639525,
+        "pinned-cross-1": 0.866951114739019,
+        "risk-balance-1": 1.1797085704077919,
+        "wide-dag-0": -6.53457539611486
+      },
+      "graphs": 7,
+      "identical_short": 47,
+      "leave_graph_out": [
+        -0.4334503984908854,
+        0.9973498122973101
+      ],
+      "negative": 2,
+      "pairs": 29,
+      "positive": 5
+    },
+    "lag2_same_n": {
+      "cells": {
+        "control": {
+          "axis_rate": 4.697477376261904,
+          "excess": 7.0161900275701035,
+          "graph_axis": 7.891988367661677,
+          "graph_per_pair": 2.7695556244865056,
+          "graph_rate": 9.729197194307122,
+          "n": 159,
+          "per_pair": 1.7540475068925259,
+          "positive": 2,
+          "rate": 4.412698130547235,
+          "short": 12
+        },
+        "recent": {
+          "axis_rate": 4.188553287126099,
+          "excess": 7.514168362589274,
+          "graph_axis": 7.585477268523066,
+          "graph_per_pair": 2.8525520136563673,
+          "graph_rate": 9.917825351511352,
+          "n": 159,
+          "per_pair": 1.8785420906473185,
+          "positive": 2,
+          "rate": 4.725892051942939,
+          "short": 13
+        }
+      },
+      "delta": 0.18862815720423098,
+      "delta_axis": -0.30651109913861063,
+      "delta_per_pair": 0.08299638916986174,
+      "equal_shape": 2,
+      "graph_deltas": {
+        "pinned-cross-1": 0.37725631440846197,
+        "risk-balance-1": 0.0
+      },
+      "graphs": 2,
+      "identical_short": 9,
+      "leave_graph_out": [
+        0.0,
+        0.37725631440846197
+      ],
+      "negative": 0,
+      "pairs": 4,
+      "positive": 1
+    },
+    "nearest_all": {
+      "cells": {
+        "control": {
+          "axis_rate": 3.3201663262558547,
+          "excess": 203.29033734417717,
+          "graph_axis": 4.260025563630203,
+          "graph_per_pair": 1.7494942733371255,
+          "graph_rate": 4.226021674604838,
+          "n": 6365,
+          "per_pair": 1.5058543506976088,
+          "positive": 9,
+          "rate": 3.1938780415424537,
+          "short": 379
+        },
+        "recent": {
+          "axis_rate": 3.15334983486324,
+          "excess": 110.09683319248124,
+          "graph_axis": 3.960812982914138,
+          "graph_per_pair": 0.8351276691920068,
+          "graph_rate": 3.4643805317525764,
+          "n": 3622,
+          "per_pair": 0.8155320977220832,
+          "positive": 9,
+          "rate": 3.0396696077438223,
+          "short": 308
+        }
+      },
+      "delta": -0.7616411428522617,
+      "delta_axis": -0.2992125807160648,
+      "delta_per_pair": -0.9143666041451187,
+      "equal_shape": 2,
+      "graph_deltas": {
+        "fee-twist-0": -3.3467932493184445,
+        "fee-twist-1": -0.9317131841243298,
+        "mixed-tilt-0": 0.644707977152347,
+        "mixed-tilt-1": -0.5843935925191421,
+        "pinned-cross-0": -0.9735932042800146,
+        "pinned-cross-1": 0.2278182756580609,
+        "risk-balance-0": 1.8177363441683125,
+        "risk-balance-1": -0.06593161674738912,
+        "wide-dag-0": -3.642608035659755
+      },
+      "graphs": 9,
+      "identical_short": 116,
+      "leave_graph_out": [
+        -1.0840633287298334,
+        -0.401520281251325
+      ],
+      "negative": 6,
+      "pairs": 135,
+      "positive": 3
+    },
+    "nearest_matched": {
+      "cells": {
+        "control": {
+          "axis_rate": 2.818695392698891,
+          "excess": 40.7625575675394,
+          "graph_axis": 4.612538066136928,
+          "graph_per_pair": 1.8589599231461076,
+          "graph_rate": 4.540159210454777,
+          "n": 1888,
+          "per_pair": 1.1988987519864531,
+          "positive": 8,
+          "rate": 2.1590337694671295,
+          "short": 84
+        },
+        "recent": {
+          "axis_rate": 2.94190160252694,
+          "excess": 56.70204501102016,
+          "graph_axis": 4.563420617069985,
+          "graph_per_pair": 1.8817341432804853,
+          "graph_rate": 4.439232684953634,
+          "n": 1838,
+          "per_pair": 1.6677072062064753,
+          "positive": 8,
+          "rate": 3.0849861268237304,
+          "short": 102
+        }
+      },
+      "delta": -0.10092652550114245,
+      "delta_axis": -0.0491174490669426,
+      "delta_per_pair": 0.022774220134377687,
+      "equal_shape": 2,
+      "graph_deltas": {
+        "fee-twist-0": -1.7130906206692762,
+        "fee-twist-1": -1.2154827755809616,
+        "mixed-tilt-0": 1.2203290766913306,
+        "mixed-tilt-1": 0.0012067510348394705,
+        "pinned-cross-0": 1.7000117576972074,
+        "pinned-cross-1": 0.6681511043989259,
+        "risk-balance-1": 5.066037898533655,
+        "wide-dag-0": -6.53457539611486
+      },
+      "graphs": 8,
+      "identical_short": 50,
+      "leave_graph_out": [
+        -0.8390643003632564,
+        0.8181661703008173
+      ],
+      "negative": 3,
+      "pairs": 34,
+      "positive": 5
+    },
+    "nearest_no_final": {
+      "cells": {
+        "control": {
+          "axis_rate": 2.949907164791258,
+          "excess": 38.40997455691144,
+          "graph_axis": 4.659355654836414,
+          "graph_per_pair": 1.7445293133863704,
+          "graph_rate": 4.494475902259369,
+          "n": 1672,
+          "per_pair": 1.2003117049034826,
+          "positive": 7,
+          "rate": 2.2972472821119285,
+          "short": 79
+        },
+        "recent": {
+          "axis_rate": 3.182100361678314,
+          "excess": 50.39717187119611,
+          "graph_axis": 4.868647112886249,
+          "graph_per_pair": 1.827122655160907,
+          "graph_rate": 4.520912927950452,
+          "n": 1639,
+          "per_pair": 1.5749116209748784,
+          "positive": 7,
+          "rate": 3.074873207516541,
+          "short": 93
+        }
+      },
+      "delta": 0.026437025691082496,
+      "delta_axis": 0.20929145804983484,
+      "delta_per_pair": 0.08259334177453659,
+      "equal_shape": 2,
+      "graph_deltas": {
+        "fee-twist-1": -1.2154827755809616,
+        "mixed-tilt-0": 1.2203290766913306,
+        "mixed-tilt-1": 0.0012067510348394705,
+        "pinned-cross-0": 0.9793925208746482,
+        "pinned-cross-1": 0.6681511043989259,
+        "risk-balance-1": 5.066037898533655,
+        "wide-dag-0": -6.53457539611486
+      },
+      "graphs": 7,
+      "identical_short": 46,
+      "leave_graph_out": [
+        -0.8134964531160129,
+        1.119939095992073
+      ],
+      "negative": 2,
+      "pairs": 32,
+      "positive": 5
+    },
+    "nearest_same_n": {
+      "cells": {
+        "control": {
+          "axis_rate": 4.841699701215451,
+          "excess": 13.414022104079889,
+          "graph_axis": 6.657617768819102,
+          "graph_per_pair": 2.9842358313706994,
+          "graph_rate": 8.123462683280552,
+          "n": 264,
+          "per_pair": 2.2356703506799813,
+          "positive": 4,
+          "rate": 5.08106897881814,
+          "short": 21
+        },
+        "recent": {
+          "axis_rate": 4.4346366588151565,
+          "excess": 16.84081374433512,
+          "graph_axis": 6.323083537062456,
+          "graph_per_pair": 3.757937352264645,
+          "graph_rate": 9.380104826546704,
+          "n": 264,
+          "per_pair": 2.8068022907225196,
+          "positive": 4,
+          "rate": 6.379096115278454,
+          "short": 25
+        }
+      },
+      "delta": 1.2566421432661532,
+      "delta_axis": -0.33453423175664554,
+      "delta_per_pair": 0.7737015208939457,
+      "equal_shape": 2,
+      "graph_deltas": {
+        "mixed-tilt-1": 0.0012067510348394705,
+        "pinned-cross-0": 4.648105507621311,
+        "pinned-cross-1": 0.37725631440846197,
+        "risk-balance-1": 0.0
+      },
+      "graphs": 4,
+      "identical_short": 14,
+      "leave_graph_out": [
+        0.12615435514776716,
+        1.6755228576882042
+      ],
+      "negative": 0,
+      "pairs": 6,
+      "positive": 3
+    },
+    "older3_all": {
+      "cells": {
+        "control": {
+          "axis_rate": 3.3330900048605114,
+          "excess": 256.52992837596,
+          "graph_axis": 4.302847132037581,
+          "graph_per_pair": 2.3155799274163535,
+          "graph_rate": 4.481897123026796,
+          "n": 7437,
+          "per_pair": 2.0359518125076193,
+          "positive": 9,
+          "rate": 3.4493737848051635,
+          "short": 421
+        },
+        "recent": {
+          "axis_rate": 3.1115130020421993,
+          "excess": 102.6688695859054,
+          "graph_axis": 3.9222435994115514,
+          "graph_per_pair": 0.8545989391227039,
+          "graph_rate": 3.3910243038409487,
+          "n": 3402,
+          "per_pair": 0.8148322983008365,
+          "positive": 9,
+          "rate": 3.017897401114209,
+          "short": 287
+        }
+      },
+      "delta": -1.0908728191858477,
+      "delta_axis": -0.3806035326260293,
+      "delta_per_pair": -1.4609809882936498,
+      "equal_shape": 1,
+      "graph_deltas": {
+        "fee-twist-0": -2.8922390261214614,
+        "fee-twist-1": -0.43291494431594835,
+        "mixed-tilt-0": -0.04901013150021116,
+        "mixed-tilt-1": -1.0978893103447454,
+        "pinned-cross-0": -1.2932808860053846,
+        "pinned-cross-1": 0.19172158585957777,
+        "risk-balance-0": 1.5565052602631546,
+        "risk-balance-1": -1.4071217493361443,
+        "wide-dag-0": -4.393626171171467
+      },
+      "graphs": 9,
+      "identical_short": 78,
+      "leave_graph_out": [
+        -1.421795079116973,
+        -0.6780286501876454
+      ],
+      "negative": 7,
+      "pairs": 126,
+      "positive": 2
+    },
+    "older3_matched": {
+      "cells": {
+        "control": {
+          "axis_rate": 2.557502692694012,
+          "excess": 26.426270897656963,
+          "graph_axis": 4.490800364240186,
+          "graph_per_pair": 2.5066913285259704,
+          "graph_rate": 4.213520215823537,
+          "n": 1312,
+          "per_pair": 1.554486523391586,
+          "positive": 6,
+          "rate": 2.014197476955561,
+          "short": 48
+        },
+        "recent": {
+          "axis_rate": 2.5359741600375756,
+          "excess": 40.507219513797814,
+          "graph_axis": 4.613093484898633,
+          "graph_per_pair": 3.3630344894825885,
+          "graph_rate": 6.403059928993963,
+          "n": 1255,
+          "per_pair": 2.382777618458695,
+          "positive": 6,
+          "rate": 3.2276668935297064,
+          "short": 63
+        }
+      },
+      "delta": 2.189539713170427,
+      "delta_axis": 0.12229312065844766,
+      "delta_per_pair": 0.8563431609566181,
+      "equal_shape": 1,
+      "graph_deltas": {
+        "fee-twist-1": -0.43898855220483846,
+        "mixed-tilt-0": 0.7163948279166839,
+        "mixed-tilt-1": 0.0012067510348394705,
+        "pinned-cross-0": 1.3587790488746343,
+        "pinned-cross-1": 0.40478819752830997,
+        "risk-balance-1": 11.095058005872934
+      },
+      "graphs": 6,
+      "identical_short": 25,
+      "leave_graph_out": [
+        0.4084360546299258,
+        2.7152453662454805
+      ],
+      "negative": 1,
+      "pairs": 17,
+      "positive": 5
+    },
+    "older3_no_final": {
+      "cells": {
+        "control": {
+          "axis_rate": 2.7941553844715314,
+          "excess": 26.843025345616066,
+          "graph_axis": 4.58082990817723,
+          "graph_per_pair": 2.608402341556488,
+          "graph_rate": 4.389572514572664,
+          "n": 1150,
+          "per_pair": 1.6776890841010041,
+          "positive": 6,
+          "rate": 2.3341761170100925,
+          "short": 47
+        },
+        "recent": {
+          "axis_rate": 2.832366187577457,
+          "excess": 35.944155534986876,
+          "graph_axis": 4.704757478594195,
+          "graph_per_pair": 3.2544594587082583,
+          "graph_rate": 6.366005721050137,
+          "n": 1107,
+          "per_pair": 2.2465097209366798,
+          "positive": 6,
+          "rate": 3.2469878532056797,
+          "short": 57
+        }
+      },
+      "delta": 1.9764332064774734,
+      "delta_axis": 0.12392757041696534,
+      "delta_per_pair": 0.6460571171517704,
+      "equal_shape": 1,
+      "graph_deltas": {
+        "fee-twist-1": -0.43898855220483846,
+        "mixed-tilt-0": 0.7163948279166839,
+        "mixed-tilt-1": 0.0012067510348394705,
+        "pinned-cross-0": 0.08014000871691174,
+        "pinned-cross-1": 0.40478819752830997,
+        "risk-balance-1": 11.095058005872934
+      },
+      "graphs": 6,
+      "identical_short": 24,
+      "leave_graph_out": [
+        0.1527082465983813,
+        2.459517558213936
+      ],
+      "negative": 1,
+      "pairs": 16,
+      "positive": 5
+    },
+    "older3_same_n": {
+      "cells": {
+        "control": {
+          "axis_rate": 6.76655444000655,
+          "excess": 10.198403936184251,
+          "graph_axis": 8.08309524647359,
+          "graph_per_pair": 3.3994679787280835,
+          "graph_rate": 9.037216139125452,
+          "n": 132,
+          "per_pair": 3.3994679787280835,
+          "positive": 3,
+          "rate": 7.726063588018372,
+          "short": 14
+        },
+        "recent": {
+          "axis_rate": 6.427709506651226,
+          "excess": 14.127217241420311,
+          "graph_axis": 7.616923445756913,
+          "graph_per_pair": 4.70907241380677,
+          "graph_rate": 11.821554793245403,
+          "n": 132,
+          "per_pair": 4.70907241380677,
+          "positive": 3,
+          "rate": 10.702437304106297,
+          "short": 18
+        }
+      },
+      "delta": 2.7843386541199515,
+      "delta_axis": -0.4661718007166771,
+      "delta_per_pair": 1.3096044350786866,
+      "equal_shape": 1,
+      "graph_deltas": {
+        "mixed-tilt-1": 0.0012067510348394705,
+        "pinned-cross-0": 4.648105507621311,
+        "risk-balance-1": 3.703703703703704
+      },
+      "graphs": 3,
+      "identical_short": 9,
+      "leave_graph_out": [
+        1.8524552273692718,
+        4.175904605662508
+      ],
+      "negative": 0,
+      "pairs": 3,
+      "positive": 3
+    }
+  }
+}

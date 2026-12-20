@@ -1,0 +1,4 @@
+all sets=1058 pairs=307 order=1058 best_fee_order=1021 best_log_order=1024 both=1021 near_mismatch=0
+fee_gt sets=15 pairs=7 order=15 best_fee_order=15 best_log_order=15 both=15 near_mismatch=0
+near_fee_gt sets=10 pairs=5 order=10 best_fee_order=10 best_log_order=10 both=10 near_mismatch=0
+tight_fee_gt sets=3 pairs=3 order=3 best_fee_order=3 best_log_order=3 both=3 near_mismatch=0

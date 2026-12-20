@@ -1,0 +1,156 @@
+{
+  "geometry": [
+    {
+      "n": 2,
+      "words": 1,
+      "real_defect": {
+        "0": 1
+      },
+      "mod5_defect": {
+        "0": 1
+      }
+    },
+    {
+      "n": 3,
+      "words": 2,
+      "real_defect": {
+        "0": 2
+      },
+      "mod5_defect": {
+        "0": 2
+      }
+    },
+    {
+      "n": 4,
+      "words": 4,
+      "real_defect": {
+        "0": 4
+      },
+      "mod5_defect": {
+        "0": 4
+      }
+    },
+    {
+      "n": 5,
+      "words": 8,
+      "real_defect": {
+        "0": 8
+      },
+      "mod5_defect": {
+        "0": 8
+      }
+    },
+    {
+      "n": 6,
+      "words": 16,
+      "real_defect": {
+        "0": 16
+      },
+      "mod5_defect": {
+        "0": 16
+      }
+    },
+    {
+      "n": 7,
+      "words": 32,
+      "real_defect": {
+        "0": 32
+      },
+      "mod5_defect": {
+        "0": 32
+      }
+    },
+    {
+      "n": 8,
+      "words": 64,
+      "real_defect": {
+        "0": 64
+      },
+      "mod5_defect": {
+        "0": 63,
+        "2": 1
+      }
+    },
+    {
+      "n": 9,
+      "words": 128,
+      "real_defect": {
+        "0": 128
+      },
+      "mod5_defect": null
+    },
+    {
+      "n": 10,
+      "words": 256,
+      "real_defect": {
+        "0": 256
+      },
+      "mod5_defect": null
+    },
+    {
+      "n": 11,
+      "words": 512,
+      "real_defect": {
+        "0": 512
+      },
+      "mod5_defect": null
+    },
+    {
+      "n": 12,
+      "words": 1024,
+      "real_defect": {
+        "0": 1019,
+        "2": 5
+      },
+      "mod5_defect": null
+    }
+  ],
+  "twelve": {
+    "word": "ABBAABAAABBB",
+    "fee_delta": [
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      9,
+      9,
+      10,
+      10,
+      10,
+      10,
+      8,
+      8,
+      9,
+      9,
+      9,
+      9,
+      6,
+      6,
+      6,
+      7,
+      7,
+      7,
+      5,
+      5,
+      5,
+      6,
+      6,
+      6,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5
+    ],
+    "signal": [
+      -1,
+      1
+    ],
+    "synchronized_lines": 6,
+    "independent_rank": 34
+  },
+  "sha256": "0edeaf366194ce87e2e4fbc341d7cf16c8328a6a7882b01eb57eb8aadcd09c66"
+}

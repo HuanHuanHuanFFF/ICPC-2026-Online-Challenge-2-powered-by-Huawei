@@ -1,0 +1,7 @@
+distinct strict orders up to edge orientation: regular 1148 special 16
+regular orientations matching a dimer and singleton {False: 1136, True: 12}
+g=1 mixed chain max=4 all special bounds=[4, 4]
+g=2 mixed chain max=25 all special bounds=[25, 26, 25]
+g=3 mixed chain max=168 all special bounds=[172, 171, 171, 172]
+g=4 mixed chain max=1200 all special bounds=[1201, 1195, 1212, 1195, 1201]
+five-cycle: mixed width=12 monochrome 13-subsets={'parity': 1120}

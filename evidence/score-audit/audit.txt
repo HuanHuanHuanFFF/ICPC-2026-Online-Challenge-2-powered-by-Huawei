@@ -1,0 +1,162 @@
+13.1.0
+x86_64-w64-mingw32
+sha256 solvers/search-dynamics/caravan-quay/CaravanQuayGale.cpp c441cbc2fc8ef93c38d7b291cf892f8c7edbce3826a7ca02626088c7ee0c2d43
+sha256 evidence/score-audit/audit.cpp 5db8bf42850d2014418c31ac5949489c8b3168f3c0794eef9f9ab66c5bda0a5b
+sha256 evidence/score-audit/audit.py f9d2aeb5c9d39ba82f2d727f156f432dc217faa8189780cf6a07606b75282856
+sha256 evidence/score-audit/PREDICTIONS.md 3336ac8a33415f15488ad50eeb108f1d8b71f6b0c8c35b5fa57e3624a7d94f19
+exhaustive n<=4
+graphs=37161 orders=886481 structural=70214 legal=57772 words=2363649 starts=603980 tightened=95170 removed=105312
+moves=862999 allowed=81855 cache=221482 at_budget=52994 over_by_one=49566 bf=93920 fb=8640 duplicate_checks=37160
+pairs=57418 contacting=57418 alternating=57418 packed=0 paths=0
+sampled n=5,6
+graphs=98 orders=41160 structural=1240 legal=1003 words=111769 starts=9335 tightened=368 removed=567
+moves=63525 allowed=50041 cache=101085 at_budget=18324 over_by_one=17226 bf=27668 fb=7882 duplicate_checks=98
+pairs=19822 contacting=19822 alternating=14759 packed=0 paths=0
+sha256 tiny-stream.txt 04492e6963cf8d8ee4f47f59f2ee48011e81a8ecd9894daa92d74d03e432641b
+sha256 budget.in 8a4d0a0bf4827a68083b6de506e8483cea18dfbf7135a525dd040a162bb555f9
+task=1 structural_starts=12 budget_starts=2 hull=1..2
+precondition_probe fallback_over_budget=1 stale_cost_accepted=1
+start=1 C=4 g=2000 e=0 valid=0 value=0x1.911fda419f189p+2 selected=0 order=12 retained=00
+start=2 C=3 g=1000 e=0 valid=1 value=0x1.7a18a998fffap+2 selected=2 order=21 retained=21
+graphs=1 orders=2 structural=2 legal=1 words=0 starts=0 tightened=0 removed=0
+moves=0 allowed=0 cache=0 at_budget=0 over_by_one=0 bf=0 fb=0 duplicate_checks=0
+pairs=0 contacting=0 alternating=0 packed=0 paths=0
+reference=12 points=0 recorded=0.0000000000
+reference=21 points=0.364237070466774575837152247684614720243377357457195875750333467027189599747 recorded=0.3642370705
+sha256 hole.in a8618813e28806af0f58c9555a36919ef003de8349ef41f4dedd99fc188845ce
+task=1 structural_starts=13 budget_starts=13 hull=1..3
+start=1 C=3 g=3000 e=0 valid=1 value=0x1.c0685383b4062p+2 selected=1 order=123 retained=123
+start=1 C=3 g=3000 e=0 valid=0 value=0x1.c0685383b4062p+2 selected=1 order=132 retained=123
+start=2 C=3 g=3000 e=0 valid=0 value=0x1.c0685383b4062p+2 selected=1 order=213 retained=123
+start=2 C=3 g=3000 e=0 valid=0 value=0x1.c0685383b4062p+2 selected=1 order=231 retained=123
+start=3 C=3 g=3000 e=0 valid=0 value=0x1.c0685383b4062p+2 selected=1 order=312 retained=123
+start=3 C=3 g=3000 e=0 valid=1 value=0x1.c0685383b4062p+2 selected=1 order=321 retained=123
+graphs=1 orders=6 structural=2 legal=2 words=0 starts=0 tightened=0 removed=0
+moves=5 allowed=1 cache=3 at_budget=1 over_by_one=0 bf=0 fb=1 duplicate_checks=0
+pairs=0 contacting=0 alternating=0 packed=30 paths=10
+reference=123 points=0.543664198775530524525404586445508671102183937485371184001729263592307629180 recorded=0.5436641988
+reference=132 points=0 recorded=0.0000000000
+reference=213 points=0 recorded=0.0000000000
+reference=231 points=0 recorded=0.0000000000
+reference=312 points=0 recorded=0.0000000000
+reference=321 points=0.543664198775530524525404586445508671102183937485371184001729263592307629180 recorded=0.5436641988
+sha256 inversion.in 1f2de64d1d4702e3aec9d1e7123a4d4a57bf5c01967523c2b23c27647d568277
+task=1 structural_starts=12 budget_starts=12 hull=1..2
+start=1 C=27282723 g=299976 e=0 valid=1 value=0x1.93910f76788c3p+3 selected=1 order=12 retained=12
+start=2 C=527282723 g=299977 e=0 valid=1 value=0x1.93910f76788c2p+3 selected=1 order=21 retained=12
+graphs=1 orders=2 structural=2 legal=2 words=0 starts=0 tightened=0 removed=0
+moves=1 allowed=1 cache=3 at_budget=1 over_by_one=1 bf=2 fb=0 duplicate_checks=0
+pairs=0 contacting=0 alternating=0 packed=20 paths=10
+reference=12 points=99.9919818115499744849559946217522248044383352677076368870388774967790491264 recorded=99.9919818115
+reference=21 points=99.9919818115500433788914720810613323623653531770831357716520252049961109906 recorded=99.9919818116
+measured_double=inversion selected_start=1
+sha256 linear.in a023d19b9fd0364f73ab7dba71ebf070095fc4ba7c568a25b9281748c0964ee2
+task=1 structural_starts=12 budget_starts=12 hull=1..2
+start=1 C=1012 g=100000 e=0 valid=1 value=0x1.6d79b9c956149p+3 selected=1 order=123 retained=123
+start=1 C=1022 g=109000 e=0 valid=1 value=0x1.703442d16d25ep+3 selected=1 order=132 retained=132
+start=2 C=1012 g=109000 e=0 valid=0 value=0x1.703bb183b6141p+3 selected=1 order=213 retained=132
+start=2 C=11012 g=200000 e=0 valid=0 value=0x1.669f945b6dcddp+3 selected=1 order=231 retained=132
+start=3 C=11022 g=200000 e=0 valid=1 value=0x1.669825a924dfap+3 selected=1 order=312 retained=132
+start=3 C=11022 g=100000 e=0 valid=0 value=0x1.5069e2aa2aa5bp+3 selected=1 order=321 retained=132
+graphs=1 orders=6 structural=3 legal=3 words=0 starts=0 tightened=0 removed=0
+moves=5 allowed=2 cache=5 at_budget=2 over_by_one=2 bf=4 fb=0 duplicate_checks=0
+pairs=0 contacting=0 alternating=0 packed=30 paths=10
+reference=123 points=30.4090885762454264000446131988164292807751886593144394843438336522041952545 recorded=30.4090885762
+reference=132 points=33.1158476886938333497216110996274234185973475714148999310821590522805678731 recorded=33.1158476887
+reference=213 points=0 recorded=0.0000000000
+reference=231 points=0 recorded=0.0000000000
+reference=312 points=24.5252960780961547730349180107640578297207420687845223005224534464974330497 recorded=24.5252960781
+reference=321 points=0 recorded=0.0000000000
+fixed=123 linear_delta=0 points_delta=0.000000000000
+fixed=132 linear_delta=49099/551100 points_delta=2.706759112448
+fixed=312 linear_delta=46/501 points_delta=-5.883792498149
+sha256 one.in 5031e724f183ddd3d74cd0d1b79595e51c6c817dd2a05aff050504c0bb6cb853
+task=1 structural_starts=1 budget_starts=1 hull=1..1
+start=1 C=1 g=0 e=0 valid=1 value=-0x1p+0 selected=1 order=1 retained=1
+graphs=1 orders=1 structural=1 legal=1 words=0 starts=0 tightened=0 removed=0
+moves=0 allowed=0 cache=1 at_budget=0 over_by_one=0 bf=0 fb=0 duplicate_checks=0
+pairs=0 contacting=0 alternating=0 packed=0 paths=0
+reference=1 points=36.7879441171442321595523770161460867445811131031767834507836801697461495745 recorded=36.7879441171
+sha256 risk.in 1b50d1542dac5312e2bef9abdb9ff30a2c6a30ca3be55b5cf815e75aa800f18c
+task=1 structural_starts=12 budget_starts=12 hull=1..2
+start=1 C=2 g=100000 e=1000 valid=1 value=0x1.5059805c57b4p+3 selected=1 order=12 retained=12
+start=2 C=2 g=100000 e=0 valid=1 value=0x1.5069e2aa2aa5bp+3 selected=2 order=21 retained=21
+graphs=1 orders=2 structural=2 legal=2 words=0 starts=0 tightened=0 removed=0
+moves=1 allowed=1 cache=3 at_budget=1 over_by_one=0 bf=1 fb=0 duplicate_checks=0
+pairs=0 contacting=0 alternating=0 packed=20 paths=10
+reference=12 points=36.7144417557721013167340521507175059202516160182442668239169641963499124785 recorded=36.7144417558
+reference=21 points=36.7879441171442321595523770161460867445811131031767834507836801697461495745 recorded=36.7879441171
+sha256 tie.in 006a6eef6ff4a0814551143009083c75a12c6dbe099137b911421a38a785fcbf
+task=1 structural_starts=12 budget_starts=12 hull=1..2
+start=1 C=9970992 g=299999 e=0 valid=1 value=0x1.9391b07e42078p+3 selected=1 order=12 retained=12
+start=2 C=509970992 g=300000 e=0 valid=1 value=0x1.9391b07e42078p+3 selected=1 order=21 retained=12
+graphs=1 orders=2 structural=2 legal=2 words=0 starts=0 tightened=0 removed=0
+moves=1 allowed=1 cache=3 at_budget=1 over_by_one=1 bf=2 fb=0 duplicate_checks=0
+pairs=0 contacting=0 alternating=0 packed=20 paths=10
+reference=12 points=99.9996600193499682664351241412944853933737491152604384894255377264322696822 recorded=99.9996600193
+reference=21 points=99.9996600193500571550716813391683662087898442767825616937006864289944891197 recorded=99.9996600194
+measured_double=tie selected_start=1
+sha256 zero.in 203029219239e8cfb532db70e77f053bc790c3af15465b5f5a6580fd9df4de74
+task=1 structural_starts=12 budget_starts=12 hull=1..2
+start=1 C=4 g=0 e=0 valid=1 value=-0x1.e8p+5 selected=1 order=12 retained=12
+start=2 C=3 g=0 e=0 valid=1 value=-0x1.e6p+5 selected=2 order=21 retained=21
+graphs=1 orders=2 structural=2 legal=2 words=0 starts=0 tightened=0 removed=0
+moves=1 allowed=1 cache=3 at_budget=0 over_by_one=0 bf=0 fb=0 duplicate_checks=0
+pairs=0 contacting=0 alternating=0 packed=20 paths=10
+reference=12 points=0E-75 recorded=0.0000000000
+reference=21 points=0E-75 recorded=0.0000000000
+sha256 wide-31.in ddc6073e961c78442c018083248faff05f9b8aed4394a1136afc68b7733549fb
+start=1 C=22559934538 g=2547432 e=9630 valid=1 value=0x1.d766ec2de8193p+3 selected=1
+start=31 C=27325633298 g=1982370 e=25250 valid=1 value=0x1.ce6078c187c32p+3 selected=1
+graphs=1 orders=2 structural=2 legal=2 words=91 starts=2703 tightened=0 removed=0
+moves=1002 allowed=1002 cache=2005 at_budget=300 over_by_one=293 bf=569 fb=24 duplicate_checks=0
+pairs=123 contacting=43 alternating=44 packed=310 paths=10
+sha256 wide-32.in 8852ff1769fa539fb8a2fbc410190b4d698f6bc78ad4fa9eee48d1f2d72d1968
+start=1 C=22974250256 g=2549752 e=9730 valid=1 value=0x1.d76cbcee6efccp+3 selected=1
+start=32 C=27326561424 g=1991633 e=26013 valid=1 value=0x1.ce7a290466596p+3 selected=1
+graphs=1 orders=2 structural=2 legal=2 words=96 starts=2890 tightened=0 removed=0
+moves=1002 allowed=1002 cache=2005 at_budget=222 over_by_one=211 bf=403 fb=30 duplicate_checks=0
+pairs=143 contacting=49 alternating=38 packed=320 paths=10
+sha256 wide-33.in 1ebfc01b27c3ca71bf3c113901c70c204f50682cc5cd98aba90dd46121d30da8
+start=1 C=27971920256 g=2749751 e=9830 valid=1 value=0x1.d9d5abe82bbdp+3 selected=1
+start=33 C=27336551424 g=2091632 e=26776 valid=1 value=0x1.cffefba0364e7p+3 selected=1
+graphs=1 orders=2 structural=2 legal=2 words=102 starts=3088 tightened=0 removed=0
+moves=1002 allowed=1002 cache=2005 at_budget=159 over_by_one=153 bf=291 fb=21 duplicate_checks=0
+pairs=132 contacting=43 alternating=41 packed=330 paths=10
+sha256 wide-63.in 828fd82a5d00c2f169440b8ef507c75aafea2eb1fe84a6926df2b39690bc674d
+start=1 C=90556475834 g=5297183 e=19460 valid=1 value=0x1.ee329645da8aap+3 selected=1
+start=63 C=100087873354 g=4074002 e=52026 valid=1 value=0x1.e3b624a98b529p+3 selected=1
+graphs=1 orders=2 structural=2 legal=2 words=283 starts=14609 tightened=0 removed=0
+moves=1002 allowed=1002 cache=2005 at_budget=221 over_by_one=216 bf=413 fb=24 duplicate_checks=0
+pairs=159 contacting=28 alternating=36 packed=630 paths=10
+sha256 wide-64.in 04015d3f516c741493751c7e865dd8c00913e1fc4ed4c7fb9a6992d605da8d84
+start=1 C=91384270240 g=5318316 e=20223 valid=1 value=0x1.ee46b22e8b4e2p+3 selected=1
+start=64 C=100088892576 g=4187072 e=53025 valid=1 value=0x1.e48609eb7d79p+3 selected=1
+graphs=1 orders=2 structural=2 legal=2 words=291 starts=15183 tightened=0 removed=0
+moves=1002 allowed=1002 cache=2005 at_budget=160 over_by_one=156 bf=313 fb=3 duplicate_checks=0
+pairs=153 contacting=27 alternating=32 packed=640 paths=10
+sha256 wide-65.in 86637b9d2800f6f3fdd2db9d794f594ebed9e51912e22d07d8e38d56d8a9bf07
+start=1 C=101369620240 g=5518316 e=20323 valid=1 value=0x1.ef736455e25e2p+3 selected=1
+start=65 C=100098882576 g=4287072 e=53788 valid=1 value=0x1.e53ae3412754bp+3 selected=1
+graphs=1 orders=2 structural=2 legal=2 words=300 starts=15774 tightened=0 removed=0
+moves=1002 allowed=1002 cache=2005 at_budget=135 over_by_one=128 bf=248 fb=15 duplicate_checks=0
+pairs=133 contacting=29 alternating=32 packed=650 paths=10
+sha256 wide-500.in 5222a263f866d0b3f4a4f2bf2d174f7de34d34acfc645545fecd4ddca71d16f7
+start=1 C=5549779824875 g=42456080 e=159958 valid=1 value=0x1.13d0f5021539bp+4 selected=1
+start=500 C=5617784686875 g=33031437 e=419913 valid=1 value=0x1.077afd15f4404p+4 selected=1
+graphs=1 orders=2 structural=2 legal=2 words=4590 starts=2119676 tightened=0 removed=0
+moves=1002 allowed=1002 cache=2005 at_budget=60 over_by_one=57 bf=115 fb=2 duplicate_checks=0
+pairs=1457 contacting=35 alternating=340 packed=5000 paths=10
+sha256 dense-500.in 059bb53de7cec6be9726fef5b5c3314c74f0c37a5cca298344f36e92c2802895
+start=1 C=5549779824875 g=42456080 e=159958 valid=1 value=0x1.03e7b05fc2ca7p+4 selected=1
+start=500 C=5617784686875 g=33031437 e=419913 valid=0 value=0x1.eebf9dd3f4ca1p+3 selected=1
+graphs=1 orders=2 structural=1 legal=1 words=4590 starts=4590 tightened=0 removed=0
+moves=1002 allowed=0 cache=1 at_budget=0 over_by_one=0 bf=0 fb=0 duplicate_checks=0
+pairs=1457 contacting=35 alternating=340 packed=5000 paths=10
+sha256 max-500.in a61a4205b39fe11ffad1c6fe0e5af037aeab128d7684da05fc10928da6a39664
+start=1 C=63625000000000 g=99900000 e=499000 valid=1 value=0x1.06bf33c87b644p+4 selected=1
+start=500 C=63625000000000 g=99900000 e=499000 valid=1 value=0x1.06bf33c87b644p+4 selected=1
+graphs=1 orders=2 structural=2 legal=2 words=4590 starts=2119676 tightened=0 removed=0
+moves=1002 allowed=1002 cache=2005 at_budget=125 over_by_one=0 bf=123 fb=2 duplicate_checks=0
+pairs=1457 contacting=35 alternating=340 packed=5000 paths=10
+integer_and_feasibility_checks=PASS tiny_rational_rounding_bounds=PASS

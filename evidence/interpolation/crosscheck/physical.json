@@ -1,0 +1,72 @@
+{
+  "total": 433,
+  "corners": 18204,
+  "unverified": 0,
+  "k": {
+    "0": 32,
+    "1": 114,
+    "2": 74,
+    "3": 68,
+    "4": 49,
+    "5": 32,
+    "6": 33,
+    "7": 13,
+    "8": 9,
+    "9": 4,
+    "10": 3,
+    "11": 2
+  },
+  "illegal": 63,
+  "budget_sensitive": 12,
+  "min_step_units": 6947431,
+  "off_grid": 164,
+  "clip_gain": 285,
+  "clip_risk": 319,
+  "with_seam": 232,
+  "dip_seam": 209,
+  "exact_seam": 164,
+  "display": 212,
+  "largest": "0.201810530215084593029571",
+  "real": {
+    "monotone": 212,
+    "returns": 212,
+    "improved": 0,
+    "removed": 0,
+    "created": 0
+  },
+  "add": {
+    "monotone": 2,
+    "returns": 2,
+    "improved": 0,
+    "removed": 210,
+    "created": 0
+  },
+  "floor": {
+    "monotone": 2,
+    "returns": 2,
+    "improved": 0,
+    "removed": 210,
+    "created": 0
+  },
+  "ceil": {
+    "monotone": 2,
+    "returns": 2,
+    "improved": 0,
+    "removed": 210,
+    "created": 0
+  },
+  "mid_floor": {
+    "monotone": 0,
+    "returns": 0,
+    "improved": 0,
+    "removed": 212,
+    "created": 0
+  },
+  "mid_ceil": {
+    "monotone": 0,
+    "returns": 0,
+    "improved": 0,
+    "removed": 212,
+    "created": 0
+  }
+}

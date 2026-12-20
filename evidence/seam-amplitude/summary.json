@@ -1,0 +1,603 @@
+{
+  "scalar_k_checks": 249,
+  "inputs": [
+    {
+      "input": "joint-milli-10.in.gz",
+      "native_sha256": "b0ccb56b468f8cb84ea3fee140e7ae50c6a5ce4aae1deb709be344f59f398dcf",
+      "n": 20,
+      "k": 10,
+      "distinct_orders_graded": 1024,
+      "account_orbits": 15,
+      "all_corners": "1024",
+      "max_fee": 20,
+      "root": "89.11660915267001719",
+      "full": "99.99999999999800000",
+      "gain": "10.88339084732798281",
+      "gain_round10": "10.8833908473",
+      "full10_minus_root10": "10.8833908473",
+      "first_prefix_minus_root": "-0.00005242147312337",
+      "proper_true_lt_eq_gt": [
+        "1022",
+        "0",
+        "0"
+      ],
+      "proper_round10_lt_eq_gt": [
+        "1022",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "input": "joint-milli-2.in.gz",
+      "native_sha256": "d6b3a0978461bccc7698da361c33ba61410716beeeccf6885e703be12e2983a0",
+      "n": 4,
+      "k": 2,
+      "distinct_orders_graded": 4,
+      "account_orbits": 3,
+      "all_corners": "4",
+      "max_fee": 4,
+      "root": "33.20093031679247894",
+      "full": "99.99999999999960000",
+      "gain": "66.79906968320712106",
+      "gain_round10": "66.7990696832",
+      "full10_minus_root10": "66.7990696832",
+      "first_prefix_minus_root": "-0.00033200266311466",
+      "proper_true_lt_eq_gt": [
+        "2",
+        "0",
+        "0"
+      ],
+      "proper_round10_lt_eq_gt": [
+        "2",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "input": "joint-milli-250.in.gz",
+      "native_sha256": "7ad105f168b7286ab38220de0e3722bc8116264244a10188b3286dd985499bc1",
+      "n": 500,
+      "k": 250,
+      "distinct_orders_graded": 997,
+      "account_orbits": 375,
+      "all_corners": "1809251394333065553493296640760748560207343510400633813116524750123642650624",
+      "max_fee": 500,
+      "root": "99.20160132743006827",
+      "full": "99.99999999995000000",
+      "gain": "0.79839867251993173",
+      "gain_round10": "0.7983986725",
+      "full10_minus_root10": "0.7983986726",
+      "first_prefix_minus_root": "-0.00000199600799468",
+      "proper_true_lt_eq_gt": [
+        "1809251394333065553493296640760748560207343510400633813116524750123642650622",
+        "0",
+        "0"
+      ],
+      "proper_round10_lt_eq_gt": [
+        "1809251394333065553493296640760748560207343510400633813116524750123642650622",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "input": "no-mix-10.in.gz",
+      "native_sha256": "57f2b8c897cdce4107622b82b3dfd6dabe5fdb4fd578b332aeaec51f3dc6e4d3",
+      "n": 20,
+      "k": 10,
+      "distinct_orders_graded": 1024,
+      "account_orbits": 15,
+      "all_corners": "1024",
+      "max_fee": 42,
+      "root": "89.11650430972198813",
+      "full": "99.99999999999580000",
+      "gain": "10.88349569027381187",
+      "gain_round10": "10.8834956903",
+      "full10_minus_root10": "10.8834956903",
+      "first_prefix_minus_root": "5.43105345875832069",
+      "proper_true_lt_eq_gt": [
+        "0",
+        "255",
+        "767"
+      ],
+      "proper_round10_lt_eq_gt": [
+        "0",
+        "255",
+        "767"
+      ]
+    },
+    {
+      "input": "no-mix-2.in.gz",
+      "native_sha256": "db2726fd29a317b441c253724234fa636424f7b54d07dd08e71de01a2f43e5d0",
+      "n": 4,
+      "k": 2,
+      "distinct_orders_graded": 4,
+      "account_orbits": 3,
+      "all_corners": "4",
+      "max_fee": 10,
+      "root": "33.20026631146611681",
+      "full": "99.99999999999900000",
+      "gain": "66.79973368853288319",
+      "gain_round10": "66.7997336885",
+      "full10_minus_root10": "66.7997336885",
+      "first_prefix_minus_root": "33.33320026635548884",
+      "proper_true_lt_eq_gt": [
+        "0",
+        "0",
+        "2"
+      ],
+      "proper_round10_lt_eq_gt": [
+        "0",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "input": "no-mix-250.in.gz",
+      "native_sha256": "de0602000dc41aa03c9ebfd432685ed4a9aa5f36be19f01cdeaa177a242307c1",
+      "n": 500,
+      "k": 250,
+      "distinct_orders_graded": 997,
+      "account_orbits": 375,
+      "all_corners": "1809251394333065553493296640760748560207343510400633813116524750123642650624",
+      "max_fee": 1002,
+      "root": "99.20159733536447811",
+      "full": "99.99999999989980000",
+      "gain": "0.79840266453532189",
+      "gain_round10": "0.7984026645",
+      "full10_minus_root10": "0.7984026645",
+      "first_prefix_minus_root": "0.39860213073459308",
+      "proper_true_lt_eq_gt": [
+        "0",
+        "452312848583266388373324160190187140051835877600158453279131187530910662655",
+        "1356938545749799165119972480570561420155507632800475359837393562592731987967"
+      ],
+      "proper_round10_lt_eq_gt": [
+        "0",
+        "452312848583266388373324160190187140051835877600158453279131187530910662655",
+        "1356938545749799165119972480570561420155507632800475359837393562592731987967"
+      ]
+    },
+    {
+      "input": "opt-10.in.gz",
+      "native_sha256": "afab1ca6bc7ed1cb54dfa082fc3da4be940c3b0c96717789000181e04fd91242",
+      "n": 20,
+      "k": 10,
+      "distinct_orders_graded": 1024,
+      "account_orbits": 15,
+      "all_corners": "1024",
+      "max_fee": 42,
+      "root": "89.11650430972198813",
+      "full": "99.99999999999580000",
+      "gain": "10.88349569027381187",
+      "gain_round10": "10.8834956903",
+      "full10_minus_root10": "10.8834956903",
+      "first_prefix_minus_root": "-0.00000000000008912",
+      "proper_true_lt_eq_gt": [
+        "1022",
+        "0",
+        "0"
+      ],
+      "proper_round10_lt_eq_gt": [
+        "968",
+        "54",
+        "0"
+      ]
+    },
+    {
+      "input": "opt-2.in.gz",
+      "native_sha256": "97653666ba70b839b822be64514f90f59c19314b94df50a11cc947a81007efd2",
+      "n": 4,
+      "k": 2,
+      "distinct_orders_graded": 4,
+      "account_orbits": 3,
+      "all_corners": "4",
+      "max_fee": 10,
+      "root": "33.20026631146611681",
+      "full": "99.99999999999900000",
+      "gain": "66.79973368853288319",
+      "gain_round10": "66.7997336885",
+      "full10_minus_root10": "66.7997336885",
+      "first_prefix_minus_root": "-0.00000000000003320",
+      "proper_true_lt_eq_gt": [
+        "2",
+        "0",
+        "0"
+      ],
+      "proper_round10_lt_eq_gt": [
+        "0",
+        "2",
+        "0"
+      ]
+    },
+    {
+      "input": "opt-25.in.gz",
+      "native_sha256": "bf3fd9d16e4b93958e9d3e33e4e5951e804c25e478350605aa35d7470c9caef9",
+      "n": 50,
+      "k": 25,
+      "distinct_orders_graded": 97,
+      "account_orbits": 38,
+      "all_corners": "33554432",
+      "max_fee": 102,
+      "root": "95.53546020237330197",
+      "full": "99.99999999998980000",
+      "gain": "4.46453979761649803",
+      "gain_round10": "4.4645397976",
+      "full10_minus_root10": "4.4645397976",
+      "first_prefix_minus_root": "-0.00000000000009554",
+      "proper_true_lt_eq_gt": [
+        "33554430",
+        "0",
+        "0"
+      ],
+      "proper_round10_lt_eq_gt": [
+        "33554106",
+        "324",
+        "0"
+      ]
+    },
+    {
+      "input": "opt-250.in.gz",
+      "native_sha256": "1885957e005855260c24ebe99c84b00c29655d54f4265b2d112092831c6c55f0",
+      "n": 500,
+      "k": 250,
+      "distinct_orders_graded": 997,
+      "account_orbits": 375,
+      "all_corners": "1809251394333065553493296640760748560207343510400633813116524750123642650624",
+      "max_fee": 1002,
+      "root": "99.20159733536447811",
+      "full": "99.99999999989980000",
+      "gain": "0.79840266453532189",
+      "gain_round10": "0.7984026645",
+      "full10_minus_root10": "0.7984026645",
+      "first_prefix_minus_root": "-0.00000000000009920",
+      "proper_true_lt_eq_gt": [
+        "1809251394333065553493296640760748560207343510400633813116524750123642650622",
+        "0",
+        "0"
+      ],
+      "proper_round10_lt_eq_gt": [
+        "1809251394333065553493296640760748560207343510400633813116524750123642619248",
+        "31374",
+        "0"
+      ]
+    },
+    {
+      "input": "opt-3.in.gz",
+      "native_sha256": "9ad59012f27f2075a80be37ecc549d56e1d240cbf719a1c04f5d3b46ccca7386",
+      "n": 6,
+      "k": 3,
+      "distinct_orders_graded": 8,
+      "account_orbits": 5,
+      "all_corners": "8",
+      "max_fee": 14,
+      "root": "59.76047936063877122",
+      "full": "99.99999999999860000",
+      "gain": "40.23952063935982878",
+      "gain_round10": "40.2395206394",
+      "full10_minus_root10": "40.2395206394",
+      "first_prefix_minus_root": "-0.00000000000005976",
+      "proper_true_lt_eq_gt": [
+        "6",
+        "0",
+        "0"
+      ],
+      "proper_round10_lt_eq_gt": [
+        "1",
+        "5",
+        "0"
+      ]
+    },
+    {
+      "input": "opt-4.in.gz",
+      "native_sha256": "dccee83d3314a5f0e8b716ec6944a1c9f14df3840bbff189c29d832d1d99a64b",
+      "n": 8,
+      "k": 4,
+      "distinct_orders_graded": 16,
+      "account_orbits": 6,
+      "all_corners": "16",
+      "max_fee": 18,
+      "root": "71.14342781028396687",
+      "full": "99.99999999999820000",
+      "gain": "28.85657218971423313",
+      "gain_round10": "28.8565721897",
+      "full10_minus_root10": "28.8565721897",
+      "first_prefix_minus_root": "-0.00000000000007114",
+      "proper_true_lt_eq_gt": [
+        "14",
+        "0",
+        "0"
+      ],
+      "proper_round10_lt_eq_gt": [
+        "5",
+        "9",
+        "0"
+      ]
+    },
+    {
+      "input": "quality-10.in.gz",
+      "native_sha256": "f67be2843a924743ac808fd2ed0d3aaa1027a1e35b77b3c6d9006743dc52ba91",
+      "n": 20,
+      "k": 10,
+      "distinct_orders_graded": 1024,
+      "account_orbits": 15,
+      "all_corners": "1024",
+      "max_fee": 20,
+      "root": "89.47378947368242105",
+      "full": "99.99999999999800000",
+      "gain": "10.52621052631557895",
+      "gain_round10": "10.5262105263",
+      "full10_minus_root10": "10.5262105263",
+      "first_prefix_minus_root": "-0.00005263157894737",
+      "proper_true_lt_eq_gt": [
+        "1022",
+        "0",
+        "0"
+      ],
+      "proper_round10_lt_eq_gt": [
+        "1022",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "input": "quality-2.in.gz",
+      "native_sha256": "4fca9e9ad7f691f71e1305e2e59cc3d027b01495c7825662ddb8777696b8dc1a",
+      "n": 4,
+      "k": 2,
+      "distinct_orders_graded": 4,
+      "account_orbits": 3,
+      "all_corners": "4",
+      "max_fee": 4,
+      "root": "33.33399999999986666",
+      "full": "99.99999999999960000",
+      "gain": "66.66599999999973334",
+      "gain_round10": "66.6660000000",
+      "full10_minus_root10": "66.6660000000",
+      "first_prefix_minus_root": "-0.00033333333333333",
+      "proper_true_lt_eq_gt": [
+        "2",
+        "0",
+        "0"
+      ],
+      "proper_round10_lt_eq_gt": [
+        "2",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "input": "quality-250.in.gz",
+      "native_sha256": "9cf80beac9d13eeb4ff6d73822dec54d46944818638b77c81f0e989024559a41",
+      "n": 500,
+      "k": 250,
+      "distinct_orders_graded": 997,
+      "account_orbits": 375,
+      "all_corners": "1809251394333065553493296640760748560207343510400633813116524750123642650624",
+      "max_fee": 500,
+      "root": "99.59920240475981964",
+      "full": "99.99999999995000000",
+      "gain": "0.40079759519018036",
+      "gain_round10": "0.4007975952",
+      "full10_minus_root10": "0.4007975952",
+      "first_prefix_minus_root": "-0.00000200400801603",
+      "proper_true_lt_eq_gt": [
+        "1809251394333065553493296640760748560207343510400633813116524750123642650622",
+        "0",
+        "0"
+      ],
+      "proper_round10_lt_eq_gt": [
+        "1809251394333065553493296640760748560207343510400633813116524750123642650622",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "input": "record-250.in.gz",
+      "native_sha256": "af96e6cd31a636c95fa65959ea198a76bfc1a7583925776c83a3e45eac3937b7",
+      "n": 500,
+      "k": 250,
+      "distinct_orders_graded": 997,
+      "account_orbits": 375,
+      "all_corners": "1809251394333065553493296640760748560207343510400633813116524750123642650624",
+      "max_fee": 1297,
+      "root": "99.20159733534691943",
+      "full": "99.99999999987030000",
+      "gain": "0.79840266452338057",
+      "gain_round10": "0.7984026645",
+      "full10_minus_root10": "0.7984026646",
+      "first_prefix_minus_root": "-0.00000000000595210",
+      "proper_true_lt_eq_gt": [
+        "1809251394333065553493296640760748560207343510400633813116524750123642650622",
+        "0",
+        "0"
+      ],
+      "proper_round10_lt_eq_gt": [
+        "1809251394333065553493296640760748560207343510400633813116524750123642619248",
+        "31374",
+        "0"
+      ]
+    },
+    {
+      "input": "risk-10.in.gz",
+      "native_sha256": "d200c5221de762dd2f723168b9d95147f7866f8b7b66c10999303b1d15252d80",
+      "n": 20,
+      "k": 10,
+      "distinct_orders_graded": 1024,
+      "account_orbits": 15,
+      "all_corners": "1024",
+      "max_fee": 20,
+      "root": "99.60119733838970026",
+      "full": "99.99999999999800000",
+      "gain": "0.39880266160829974",
+      "gain_round10": "0.3988026616",
+      "full10_minus_root10": "0.3988026616",
+      "first_prefix_minus_root": "-0.00019920219547452",
+      "proper_true_lt_eq_gt": [
+        "1022",
+        "0",
+        "0"
+      ],
+      "proper_round10_lt_eq_gt": [
+        "1022",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "input": "risk-2.in.gz",
+      "native_sha256": "41d85f61c36dc1aabe775936e02b8abc370376fc43e38e4536e81358f0f797d2",
+      "n": 4,
+      "k": 2,
+      "distinct_orders_graded": 4,
+      "account_orbits": 3,
+      "all_corners": "4",
+      "max_fee": 4,
+      "root": "99.60119733839129388",
+      "full": "99.99999999999960000",
+      "gain": "0.39880266160830612",
+      "gain_round10": "0.3988026616",
+      "full10_minus_root10": "0.3988026616",
+      "first_prefix_minus_root": "-0.00019920219547452",
+      "proper_true_lt_eq_gt": [
+        "2",
+        "0",
+        "0"
+      ],
+      "proper_round10_lt_eq_gt": [
+        "2",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "input": "risk-250.in.gz",
+      "native_sha256": "f177bd00177847cfa4845f70df1479e19bd5a8df341efc558bca6dd14de5c607",
+      "n": 500,
+      "k": 250,
+      "distinct_orders_graded": 997,
+      "account_orbits": 375,
+      "all_corners": "1809251394333065553493296640760748560207343510400633813116524750123642650624",
+      "max_fee": 500,
+      "root": "99.60119733834189169",
+      "full": "99.99999999995000000",
+      "gain": "0.39880266160810831",
+      "gain_round10": "0.3988026616",
+      "full10_minus_root10": "0.3988026617",
+      "first_prefix_minus_root": "-0.00019920219547442",
+      "proper_true_lt_eq_gt": [
+        "1809251394333065553493296640760748560207343510400633813116524750123642650622",
+        "0",
+        "0"
+      ],
+      "proper_round10_lt_eq_gt": [
+        "1809251394333065553493296640760748560207343510400633813116524750123642650622",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "input": "show-250.in.gz",
+      "native_sha256": "0c96460c6a112523d72b6d13809fb74443c5a03819722590454ba37e694c85b1",
+      "n": 500,
+      "k": 250,
+      "distinct_orders_graded": 997,
+      "account_orbits": 375,
+      "all_corners": "1809251394333065553493296640760748560207343510400633813116524750123642650624",
+      "max_fee": 1197,
+      "root": "99.20159733535287153",
+      "full": "99.99999999988030000",
+      "gain": "0.79840266452742847",
+      "gain_round10": "0.7984026645",
+      "full10_minus_root10": "0.7984026645",
+      "first_prefix_minus_root": "-0.00000000000396806",
+      "proper_true_lt_eq_gt": [
+        "1809251394333065553493296640760748560207343510400633813116524750123642650622",
+        "0",
+        "0"
+      ],
+      "proper_round10_lt_eq_gt": [
+        "1809251394333065553493296640760748560207343510400633813116524750123642650622",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "input": "ties-10.in.gz",
+      "native_sha256": "11338d48693376a792fd34be5bbdd1d0ad8d3e08bfa7802fbb74edfdca755853",
+      "n": 20,
+      "k": 10,
+      "distinct_orders_graded": 1024,
+      "account_orbits": 15,
+      "all_corners": "1024",
+      "max_fee": 20,
+      "root": "89.11650430972377046",
+      "full": "99.99999999999800000",
+      "gain": "10.88349569027422954",
+      "gain_round10": "10.8834956903",
+      "full10_minus_root10": "10.8834956903",
+      "first_prefix_minus_root": "0.00000000000000000",
+      "proper_true_lt_eq_gt": [
+        "968",
+        "54",
+        "0"
+      ],
+      "proper_round10_lt_eq_gt": [
+        "968",
+        "54",
+        "0"
+      ]
+    },
+    {
+      "input": "ties-2.in.gz",
+      "native_sha256": "a4a53d7c9f9089809592a5403fec6cc30035b0418ce04404c5bacb8337de9eb9",
+      "n": 4,
+      "k": 2,
+      "distinct_orders_graded": 4,
+      "account_orbits": 3,
+      "all_corners": "4",
+      "max_fee": 4,
+      "root": "33.20026631146624961",
+      "full": "99.99999999999960000",
+      "gain": "66.79973368853335039",
+      "gain_round10": "66.7997336885",
+      "full10_minus_root10": "66.7997336885",
+      "first_prefix_minus_root": "0.00000000000000000",
+      "proper_true_lt_eq_gt": [
+        "0",
+        "2",
+        "0"
+      ],
+      "proper_round10_lt_eq_gt": [
+        "0",
+        "2",
+        "0"
+      ]
+    },
+    {
+      "input": "ties-250.in.gz",
+      "native_sha256": "35bf8424ce5e87141d9035c68939f02c70265e18f2cc984de7fcae70ac35b00c",
+      "n": 500,
+      "k": 250,
+      "distinct_orders_graded": 997,
+      "account_orbits": 375,
+      "all_corners": "1809251394333065553493296640760748560207343510400633813116524750123642650624",
+      "max_fee": 500,
+      "root": "99.20159733541407891",
+      "full": "99.99999999995000000",
+      "gain": "0.79840266453592109",
+      "gain_round10": "0.7984026645",
+      "full10_minus_root10": "0.7984026646",
+      "first_prefix_minus_root": "0.00000000000000000",
+      "proper_true_lt_eq_gt": [
+        "1809251394333065553493296640760748560207343510400633813116524750123642619248",
+        "31374",
+        "0"
+      ],
+      "proper_round10_lt_eq_gt": [
+        "1809251394333065553493296640760748560207343510400633813116524750123642619248",
+        "31374",
+        "0"
+      ]
+    }
+  ]
+}

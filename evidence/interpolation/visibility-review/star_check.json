@@ -1,0 +1,10 @@
+{
+  "sizes_checked": 248,
+  "materialized_tables": 11,
+  "count_class_replays": 62744,
+  "masks_through_eight": 504,
+  "lower_bound_min_step": "7.07579751764471261808066987204803831149594011438985964396569661848990970538735E-8",
+  "strict_floor_1e20": 7075797517644,
+  "attained_at_k": 250,
+  "comparison": "full-next"
+}

@@ -1,0 +1,2925 @@
+{
+ "2bb1b281d23e31ba8a3ebc9aa93d85cc23b8bdb00ebfb5f8545acaabd07f96c1": [
+  {
+   "A": "any-opposite",
+   "B": "finite-stale",
+   "algebraic": 1,
+   "before": {
+    "C": [
+     9701,
+     10187
+    ],
+    "algebraic_sign": 1,
+    "box_safe": true,
+    "ceiling": [
+     9701,
+     10187
+    ],
+    "directions": [
+     "00000000000000",
+     "00000000000000"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": true,
+    "k": 0,
+    "maximum": -486,
+    "mixed_error": 0,
+    "tangent": -486,
+    "tangent_sign": 1,
+    "witness_safe": true
+   },
+   "hit": {
+    "C": [
+     8867,
+     9167
+    ],
+    "algebraic_sign": -1,
+    "box_safe": true,
+    "ceiling": [
+     11691,
+     12215
+    ],
+    "directions": [
+     "-------+-+---+",
+     "-+-+--0-+-----"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 1,
+    "maximum": -300,
+    "mixed_error": 0,
+    "tangent": -300,
+    "tangent_sign": -1,
+    "witness_safe": true
+   },
+   "inversions": 4,
+   "joint": {
+    "reuse_fee": true,
+    "strict": 1
+   },
+   "linear_radius": 1,
+   "same_direction_inversions": 0,
+   "strict": 1
+  },
+  {
+   "A": "guardian",
+   "B": "any-opposite",
+   "algebraic": 4,
+   "before": {
+    "C": [
+     11424,
+     9239
+    ],
+    "algebraic_sign": 1,
+    "box_safe": false,
+    "ceiling": [
+     15699,
+     16217
+    ],
+    "directions": [
+     "---++-++----++",
+     "+++--+0-++++--"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 3,
+    "maximum": 2185,
+    "mixed_error": 91,
+    "tangent": 2094,
+    "tangent_sign": 1,
+    "witness_safe": true
+   },
+   "hit": {
+    "C": [
+     12274,
+     9291
+    ],
+    "algebraic_sign": -1,
+    "box_safe": false,
+    "ceiling": [
+     18192,
+     18753
+    ],
+    "directions": [
+     "---++-++----++",
+     "+++--+0-++++--"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 4,
+    "maximum": 2983,
+    "mixed_error": 180,
+    "tangent": 2803,
+    "tangent_sign": -1,
+    "witness_safe": true
+   },
+   "inversions": 30,
+   "joint": {
+    "reuse_fee": true,
+    "strict": 4
+   },
+   "linear_radius": 4,
+   "same_direction_inversions": 5,
+   "strict": 4
+  },
+  {
+   "A": "any-opposite",
+   "B": "root",
+   "algebraic": 4,
+   "before": {
+    "C": [
+     8229,
+     8394
+    ],
+    "algebraic_sign": 1,
+    "box_safe": false,
+    "ceiling": [
+     16217,
+     17348
+    ],
+    "directions": [
+     "------++-----+",
+     "-+-+--0-++----"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 3,
+    "maximum": -165,
+    "mixed_error": 0,
+    "tangent": -165,
+    "tangent_sign": 1,
+    "witness_safe": true
+   },
+   "hit": {
+    "C": [
+     7919,
+     7836
+    ],
+    "algebraic_sign": -1,
+    "box_safe": false,
+    "ceiling": [
+     18753,
+     19966
+    ],
+    "directions": [
+     "------++-----+",
+     "-+-+--0-++----"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 4,
+    "maximum": 83,
+    "mixed_error": 8,
+    "tangent": 75,
+    "tangent_sign": -1,
+    "witness_safe": true
+   },
+   "inversions": 7,
+   "joint": {
+    "reuse_fee": true,
+    "strict": 4
+   },
+   "linear_radius": 4,
+   "same_direction_inversions": 1,
+   "strict": 4
+  },
+  {
+   "A": "guardian",
+   "B": "finite-stale",
+   "algebraic": 3,
+   "before": {
+    "C": [
+     10600,
+     9488
+    ],
+    "algebraic_sign": 1,
+    "box_safe": false,
+    "ceiling": [
+     13388,
+     14425
+    ],
+    "directions": [
+     "---++-++----++",
+     "+++--+0-++++--"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 2,
+    "maximum": 1112,
+    "mixed_error": 32,
+    "tangent": 1080,
+    "tangent_sign": 1,
+    "witness_safe": true
+   },
+   "hit": {
+    "C": [
+     11424,
+     9439
+    ],
+    "algebraic_sign": -1,
+    "box_safe": false,
+    "ceiling": [
+     15699,
+     16817
+    ],
+    "directions": [
+     "---++-++----++",
+     "+++--+0-++++--"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 3,
+    "maximum": 1985,
+    "mixed_error": 97,
+    "tangent": 1888,
+    "tangent_sign": -1,
+    "witness_safe": true
+   },
+   "inversions": 32,
+   "joint": {
+    "reuse_fee": true,
+    "strict": 3
+   },
+   "linear_radius": 3,
+   "same_direction_inversions": 5,
+   "strict": 3
+  },
+  {
+   "A": "finite-stale",
+   "B": "root",
+   "algebraic": 9,
+   "before": {
+    "C": [
+     4610,
+     4225
+    ],
+    "algebraic_sign": 1,
+    "box_safe": false,
+    "ceiling": [
+     31507,
+     32258
+    ],
+    "directions": [
+     "------+------+",
+     "------0-++----"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 8,
+    "maximum": 385,
+    "mixed_error": 128,
+    "tangent": 257,
+    "tangent_sign": 1,
+    "witness_safe": true
+   },
+   "hit": {
+    "C": [
+     4226,
+     3725
+    ],
+    "algebraic_sign": -1,
+    "box_safe": false,
+    "ceiling": [
+     34991,
+     35786
+    ],
+    "directions": [
+     "------+------+",
+     "------0-++----"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 9,
+    "maximum": 501,
+    "mixed_error": 162,
+    "tangent": 339,
+    "tangent_sign": 1,
+    "witness_safe": true
+   },
+   "inversions": 3,
+   "joint": {
+    "reuse_fee": true,
+    "strict": 9
+   },
+   "linear_radius": 10,
+   "same_direction_inversions": 0,
+   "strict": 9
+  },
+  {
+   "A": "guardian",
+   "B": "root",
+   "algebraic": 4,
+   "before": {
+    "C": [
+     11424,
+     9574
+    ],
+    "algebraic_sign": 1,
+    "box_safe": false,
+    "ceiling": [
+     15699,
+     17348
+    ],
+    "directions": [
+     "---++-++----++",
+     "+++--+0-++++--"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 3,
+    "maximum": 1850,
+    "mixed_error": 115,
+    "tangent": 1735,
+    "tangent_sign": 1,
+    "witness_safe": true
+   },
+   "hit": {
+    "C": [
+     12274,
+     9425
+    ],
+    "algebraic_sign": -1,
+    "box_safe": false,
+    "ceiling": [
+     18192,
+     19966
+    ],
+    "directions": [
+     "---++-++----++",
+     "+++--+0-++++--"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 4,
+    "maximum": 2849,
+    "mixed_error": 224,
+    "tangent": 2625,
+    "tangent_sign": -1,
+    "witness_safe": true
+   },
+   "inversions": 35,
+   "joint": {
+    "reuse_fee": true,
+    "strict": 4
+   },
+   "linear_radius": 4,
+   "same_direction_inversions": 5,
+   "strict": 4
+  }
+ ],
+ "42aef7204c8c257bcfe1caa4d8e058d171f383a31b14edcd4276fff44c39b5bc": [
+  {
+   "A": "dominator",
+   "B": "dominated",
+   "algebraic": 85,
+   "before": {
+    "C": [
+     19268,
+     11525
+    ],
+    "algebraic_sign": 1,
+    "box_safe": false,
+    "ceiling": [
+     300688,
+     300513
+    ],
+    "directions": [
+     "+------",
+     "-+-----"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 84,
+    "maximum": 7743,
+    "mixed_error": 7052,
+    "tangent": 691,
+    "tangent_sign": 1,
+    "witness_safe": true
+   },
+   "hit": {
+    "C": [
+     19421,
+     11501
+    ],
+    "algebraic_sign": -1,
+    "box_safe": false,
+    "ceiling": [
+     305808,
+     305631
+    ],
+    "directions": [
+     "+------",
+     "-+-----"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 85,
+    "maximum": 7920,
+    "mixed_error": 7221,
+    "tangent": 699,
+    "tangent_sign": 1,
+    "witness_safe": true
+   },
+   "inversions": 1,
+   "joint": {
+    "before": {
+     "C": [
+      19117,
+      11549
+     ],
+     "algebraic_sign": 1,
+     "box_safe": false,
+     "ceiling": [
+      295610,
+      295437
+     ],
+     "directions": [
+      "+------",
+      "-+-----"
+     ],
+     "exact": true,
+     "free": [
+      0,
+      0
+     ],
+     "invisible_saturation": false,
+     "k": 83,
+     "maximum": 7568,
+     "mixed_error": 6885,
+     "tangent": 683,
+     "tangent_sign": 1,
+     "witness_safe": true
+    },
+    "hit": {
+     "C": [
+      19268,
+      11525
+     ],
+     "algebraic_sign": 1,
+     "box_safe": false,
+     "ceiling": [
+      300688,
+      300513
+     ],
+     "directions": [
+      "+------",
+      "-+-----"
+     ],
+     "exact": true,
+     "free": [
+      0,
+      0
+     ],
+     "invisible_saturation": false,
+     "k": 84,
+     "maximum": 7743,
+     "mixed_error": 7052,
+     "tangent": 691,
+     "tangent_sign": 1,
+     "witness_safe": true
+    },
+    "reuse_fee": false,
+    "strict": 84
+   },
+   "linear_radius": 966,
+   "same_direction_inversions": 0,
+   "strict": 85
+  },
+  {
+   "A": "dominated",
+   "B": "guardian",
+   "algebraic": 1,
+   "before": {
+    "C": [
+     20541,
+     28638
+    ],
+    "algebraic_sign": 1,
+    "box_safe": true,
+    "ceiling": [
+     20541,
+     28638
+    ],
+    "directions": [
+     "0000000",
+     "0000000"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": true,
+    "k": 0,
+    "maximum": -8097,
+    "mixed_error": 0,
+    "tangent": -8097,
+    "tangent_sign": 1,
+    "witness_safe": true
+   },
+   "hit": {
+    "C": [
+     21623,
+     26517
+    ],
+    "algebraic_sign": -1,
+    "box_safe": false,
+    "ceiling": [
+     22131,
+     31245
+    ],
+    "directions": [
+     "+-+-++-",
+     "-+-+--+"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 1,
+    "maximum": -4894,
+    "mixed_error": 0,
+    "tangent": -4894,
+    "tangent_sign": -1,
+    "witness_safe": true
+   },
+   "inversions": 9,
+   "joint": {
+    "reuse_fee": true,
+    "strict": 1
+   },
+   "linear_radius": 1,
+   "same_direction_inversions": 0,
+   "strict": 1
+  },
+  {
+   "A": "dominated",
+   "B": "root",
+   "algebraic": 42,
+   "before": {
+    "C": [
+     16770,
+     12900
+    ],
+    "algebraic_sign": 1,
+    "box_safe": false,
+    "ceiling": [
+     120171,
+     120395
+    ],
+    "directions": [
+     "-+--+--",
+     "+------"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 41,
+    "maximum": 3870,
+    "mixed_error": 3337,
+    "tangent": 533,
+    "tangent_sign": 1,
+    "witness_safe": true
+   },
+   "hit": {
+    "C": [
+     16932,
+     12884
+    ],
+    "algebraic_sign": -1,
+    "box_safe": false,
+    "ceiling": [
+     123483,
+     123712
+    ],
+    "directions": [
+     "-+--+--",
+     "+------"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 42,
+    "maximum": 4048,
+    "mixed_error": 3503,
+    "tangent": 545,
+    "tangent_sign": 1,
+    "witness_safe": true
+   },
+   "inversions": 2,
+   "joint": {
+    "reuse_fee": true,
+    "strict": 42
+   },
+   "linear_radius": 331,
+   "same_direction_inversions": 0,
+   "strict": 42
+  },
+  {
+   "A": "dominator",
+   "B": "guardian",
+   "algebraic": 4,
+   "before": {
+    "C": [
+     23876,
+     23329
+    ],
+    "algebraic_sign": 1,
+    "box_safe": false,
+    "ceiling": [
+     25450,
+     36585
+    ],
+    "directions": [
+     "+-+-++-",
+     "-+-+--+"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 3,
+    "maximum": 547,
+    "mixed_error": 18,
+    "tangent": 529,
+    "tangent_sign": 1,
+    "witness_safe": true
+   },
+   "hit": {
+    "C": [
+     25008,
+     22246
+    ],
+    "algebraic_sign": -1,
+    "box_safe": false,
+    "ceiling": [
+     27168,
+     39318
+    ],
+    "directions": [
+     "+-+-++-",
+     "-+-+--+"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 4,
+    "maximum": 2762,
+    "mixed_error": 48,
+    "tangent": 2714,
+    "tangent_sign": -1,
+    "witness_safe": true
+   },
+   "inversions": 10,
+   "joint": {
+    "reuse_fee": true,
+    "strict": 4
+   },
+   "linear_radius": 4,
+   "same_direction_inversions": 0,
+   "strict": 4
+  },
+  {
+   "A": "dominator",
+   "B": "root",
+   "algebraic": 106,
+   "before": {
+    "C": [
+     21904,
+     10241
+    ],
+    "algebraic_sign": 1,
+    "box_safe": false,
+    "ceiling": [
+     417028,
+     417355
+    ],
+    "directions": [
+     "----+--",
+     "+------"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 105,
+    "maximum": 11663,
+    "mixed_error": 11010,
+    "tangent": 653,
+    "tangent_sign": 1,
+    "witness_safe": true
+   },
+   "hit": {
+    "C": [
+     22090,
+     10210
+    ],
+    "algebraic_sign": -1,
+    "box_safe": false,
+    "ceiling": [
+     423030,
+     423360
+    ],
+    "directions": [
+     "----+--",
+     "+------"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 106,
+    "maximum": 11880,
+    "mixed_error": 11221,
+    "tangent": 659,
+    "tangent_sign": 1,
+    "witness_safe": true
+   },
+   "inversions": 1,
+   "joint": {
+    "before": {
+     "C": [
+      21720,
+      10272
+     ],
+     "algebraic_sign": 1,
+     "box_safe": false,
+     "ceiling": [
+      411068,
+      411392
+     ],
+     "directions": [
+      "----+--",
+      "+------"
+     ],
+     "exact": true,
+     "free": [
+      0,
+      0
+     ],
+     "invisible_saturation": false,
+     "k": 104,
+     "maximum": 11448,
+     "mixed_error": 10801,
+     "tangent": 647,
+     "tangent_sign": 1,
+     "witness_safe": true
+    },
+    "hit": {
+     "C": [
+      21904,
+      10241
+     ],
+     "algebraic_sign": 1,
+     "box_safe": false,
+     "ceiling": [
+      417028,
+      417355
+     ],
+     "directions": [
+      "----+--",
+      "+------"
+     ],
+     "exact": true,
+     "free": [
+      0,
+      0
+     ],
+     "invisible_saturation": false,
+     "k": 105,
+     "maximum": 11663,
+     "mixed_error": 11010,
+     "tangent": 653,
+     "tangent_sign": 1,
+     "witness_safe": true
+    },
+    "reuse_fee": false,
+    "strict": 105
+   },
+   "linear_radius": 1956,
+   "same_direction_inversions": 0,
+   "strict": 106
+  },
+  {
+   "A": "guardian",
+   "B": "root",
+   "algebraic": 1,
+   "before": {
+    "C": [
+     28638,
+     20560
+    ],
+    "algebraic_sign": 1,
+    "box_safe": true,
+    "ceiling": [
+     28638,
+     20560
+    ],
+    "directions": [
+     "0000000",
+     "0000000"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 0,
+    "maximum": 8078,
+    "mixed_error": 0,
+    "tangent": 8078,
+    "tangent_sign": 1,
+    "witness_safe": true
+   },
+   "budget_certificate": {
+    "k": 2,
+    "possible_prices": 34241,
+    "tested_prices": 62500,
+    "upper": 10902
+   },
+   "hit": {
+    "C": [
+     30765,
+     19469
+    ],
+    "algebraic_sign": -1,
+    "box_safe": false,
+    "ceiling": [
+     31245,
+     22155
+    ],
+    "directions": [
+     "-+-+--+",
+     "+-+-++-"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 1,
+    "maximum": 11296,
+    "mixed_error": 0,
+    "tangent": 11296,
+    "tangent_sign": -1,
+    "witness_safe": false
+   },
+   "inversions": 11,
+   "joint": {
+    "reuse_fee": true,
+    "strict": 3
+   },
+   "linear_radius": 1,
+   "same_direction_inversions": 1,
+   "strict": 3,
+   "witness": {
+    "C": [
+     28621,
+     16210
+    ],
+    "O": [
+     2,
+     1,
+     125,
+     131,
+     1,
+     381,
+     385
+    ],
+    "p": [
+     1,
+     1,
+     13,
+     3,
+     7,
+     8,
+     2
+    ]
+   }
+  }
+ ],
+ "7289cc6fddcfce0163dbb327439525a5104f2673d5b03a0d7e3f39416d02de2e": [
+  {
+   "A": "dominated",
+   "B": "dominator",
+   "algebraic": 3,
+   "before": {
+    "C": [
+     7032,
+     6750
+    ],
+    "algebraic_sign": 1,
+    "box_safe": false,
+    "ceiling": [
+     9363,
+     9341
+    ],
+    "directions": [
+     "----+--",
+     "-+-+---"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 2,
+    "maximum": 282,
+    "mixed_error": 0,
+    "tangent": 282,
+    "tangent_sign": 1,
+    "witness_safe": true
+   },
+   "hit": {
+    "C": [
+     6761,
+     6347
+    ],
+    "algebraic_sign": -1,
+    "box_safe": false,
+    "ceiling": [
+     10299,
+     10275
+    ],
+    "directions": [
+     "----+--",
+     "-+-+---"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 3,
+    "maximum": 414,
+    "mixed_error": 0,
+    "tangent": 414,
+    "tangent_sign": -1,
+    "witness_safe": true
+   },
+   "inversions": 2,
+   "joint": {
+    "reuse_fee": true,
+    "strict": 3
+   },
+   "linear_radius": 3,
+   "same_direction_inversions": 0,
+   "strict": 3
+  },
+  {
+   "A": "guardian",
+   "B": "dominated",
+   "algebraic": 5,
+   "before": {
+    "C": [
+     7668,
+     6901
+    ],
+    "algebraic_sign": 1,
+    "box_safe": false,
+    "ceiling": [
+     10164,
+     11277
+    ],
+    "directions": [
+     "-+--++-",
+     "+-++--+"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 4,
+    "maximum": 767,
+    "mixed_error": 0,
+    "tangent": 767,
+    "tangent_sign": 1,
+    "witness_safe": true
+   },
+   "hit": {
+    "C": [
+     7906,
+     6737
+    ],
+    "algebraic_sign": -1,
+    "box_safe": false,
+    "ceiling": [
+     11116,
+     12297
+    ],
+    "directions": [
+     "-+--++-",
+     "+-++--+"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 5,
+    "maximum": 1169,
+    "mixed_error": 0,
+    "tangent": 1169,
+    "tangent_sign": -1,
+    "witness_safe": true
+   },
+   "inversions": 8,
+   "joint": {
+    "reuse_fee": true,
+    "strict": 5
+   },
+   "linear_radius": 5,
+   "same_direction_inversions": 1,
+   "strict": 5
+  },
+  {
+   "A": "root",
+   "B": "dominated",
+   "algebraic": 2,
+   "before": {
+    "C": [
+     8032,
+     7469
+    ],
+    "algebraic_sign": 1,
+    "box_safe": false,
+    "ceiling": [
+     8790,
+     8469
+    ],
+    "directions": [
+     "--++--+",
+     "+---+++"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 1,
+    "maximum": 563,
+    "mixed_error": 4,
+    "tangent": 559,
+    "tangent_sign": 1,
+    "witness_safe": false
+   },
+   "hit": {
+    "C": [
+     8160,
+     7323
+    ],
+    "algebraic_sign": -1,
+    "box_safe": false,
+    "ceiling": [
+     9708,
+     9363
+    ],
+    "directions": [
+     "--++--+",
+     "+---+++"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 2,
+    "maximum": 837,
+    "mixed_error": 16,
+    "tangent": 821,
+    "tangent_sign": -1,
+    "witness_safe": false
+   },
+   "inversions": 5,
+   "joint": {
+    "reuse_fee": true,
+    "strict": 2
+   },
+   "linear_radius": 2,
+   "same_direction_inversions": 0,
+   "strict": 2,
+   "witness": {
+    "C": [
+     7878,
+     7056
+    ],
+    "O": [
+     11,
+     4,
+     22,
+     25,
+     18,
+     8,
+     19
+    ],
+    "p": [
+     20,
+     5,
+     15,
+     18,
+     20,
+     16,
+     4
+    ]
+   }
+  },
+  {
+   "A": "guardian",
+   "B": "dominator",
+   "algebraic": 5,
+   "before": {
+    "C": [
+     7668,
+     6659
+    ],
+    "algebraic_sign": 1,
+    "box_safe": false,
+    "ceiling": [
+     10164,
+     11251
+    ],
+    "directions": [
+     "-+--++-",
+     "+-++--+"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 4,
+    "maximum": 1009,
+    "mixed_error": 0,
+    "tangent": 1009,
+    "tangent_sign": 1,
+    "witness_safe": true
+   },
+   "hit": {
+    "C": [
+     7906,
+     6439
+    ],
+    "algebraic_sign": -1,
+    "box_safe": false,
+    "ceiling": [
+     11116,
+     12269
+    ],
+    "directions": [
+     "-+--++-",
+     "+-++--+"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 5,
+    "maximum": 1467,
+    "mixed_error": 0,
+    "tangent": 1467,
+    "tangent_sign": -1,
+    "witness_safe": true
+   },
+   "inversions": 8,
+   "joint": {
+    "reuse_fee": true,
+    "strict": 5
+   },
+   "linear_radius": 5,
+   "same_direction_inversions": 0,
+   "strict": 5
+  },
+  {
+   "A": "root",
+   "B": "dominator",
+   "algebraic": 3,
+   "before": {
+    "C": [
+     8144,
+     7349
+    ],
+    "algebraic_sign": 1,
+    "box_safe": false,
+    "ceiling": [
+     9708,
+     9341
+    ],
+    "directions": [
+     "--+-+-+",
+     "++---++"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 2,
+    "maximum": 795,
+    "mixed_error": 16,
+    "tangent": 779,
+    "tangent_sign": 1,
+    "witness_safe": false
+   },
+   "hit": {
+    "C": [
+     8274,
+     7227
+    ],
+    "algebraic_sign": -1,
+    "box_safe": false,
+    "ceiling": [
+     10668,
+     10275
+    ],
+    "directions": [
+     "--+-+-+",
+     "++---++"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 3,
+    "maximum": 1047,
+    "mixed_error": 36,
+    "tangent": 1011,
+    "tangent_sign": -1,
+    "witness_safe": false
+   },
+   "inversions": 5,
+   "joint": {
+    "reuse_fee": true,
+    "strict": 3
+   },
+   "linear_radius": 3,
+   "same_direction_inversions": 0,
+   "strict": 3,
+   "witness": {
+    "C": [
+     7894,
+     6875
+    ],
+    "O": [
+     10,
+     3,
+     23,
+     20,
+     23,
+     7,
+     19
+    ],
+    "p": [
+     21,
+     10,
+     14,
+     17,
+     15,
+     17,
+     5
+    ]
+   }
+  },
+  {
+   "A": "guardian",
+   "B": "root",
+   "algebraic": 3,
+   "before": {
+    "C": [
+     7422,
+     7356
+    ],
+    "algebraic_sign": 1,
+    "box_safe": false,
+    "ceiling": [
+     8386,
+     9708
+    ],
+    "directions": [
+     "++--++-",
+     "--++--+"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 2,
+    "maximum": 66,
+    "mixed_error": 0,
+    "tangent": 66,
+    "tangent_sign": 1,
+    "witness_safe": true
+   },
+   "hit": {
+    "C": [
+     7754,
+     7086
+    ],
+    "algebraic_sign": -1,
+    "box_safe": false,
+    "ceiling": [
+     9254,
+     10668
+    ],
+    "directions": [
+     "++--++-",
+     "--++--+"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 3,
+    "maximum": 668,
+    "mixed_error": 0,
+    "tangent": 668,
+    "tangent_sign": -1,
+    "witness_safe": true
+   },
+   "inversions": 13,
+   "joint": {
+    "reuse_fee": true,
+    "strict": 3
+   },
+   "linear_radius": 3,
+   "same_direction_inversions": 3,
+   "strict": 3
+  }
+ ],
+ "86723c8b61862658514bbc94bea9d31ae34b4e8daa2887089539c3a5a964d374": [
+  {
+   "A": "dominated",
+   "B": "guardian",
+   "algebraic": 1,
+   "before": {
+    "C": [
+     4667,
+     4363
+    ],
+    "algebraic_sign": 1,
+    "box_safe": true,
+    "ceiling": [
+     4667,
+     4363
+    ],
+    "directions": [
+     "0000000",
+     "0000000"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": true,
+    "k": 0,
+    "maximum": 304,
+    "mixed_error": 0,
+    "tangent": 304,
+    "tangent_sign": 1,
+    "witness_safe": true
+   },
+   "hit": {
+    "C": [
+     4614,
+     4141
+    ],
+    "algebraic_sign": -1,
+    "box_safe": false,
+    "ceiling": [
+     5342,
+     5017
+    ],
+    "directions": [
+     "+-+-+--",
+     "-+---+-"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 1,
+    "maximum": 473,
+    "mixed_error": 0,
+    "tangent": 473,
+    "tangent_sign": -1,
+    "witness_safe": true
+   },
+   "inversions": 4,
+   "joint": {
+    "reuse_fee": true,
+    "strict": 1
+   },
+   "linear_radius": 1,
+   "same_direction_inversions": 0,
+   "strict": 1
+  },
+  {
+   "A": "root",
+   "B": "dominated",
+   "algebraic": 20,
+   "before": {
+    "C": [
+     4323,
+     2577
+    ],
+    "algebraic_sign": 1,
+    "box_safe": false,
+    "ceiling": [
+     24795,
+     24674
+    ],
+    "directions": [
+     "---++--",
+     "-+----+"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 19,
+    "maximum": 1746,
+    "mixed_error": 587,
+    "tangent": 1159,
+    "tangent_sign": 1,
+    "witness_safe": true
+   },
+   "hit": {
+    "C": [
+     4559,
+     2693
+    ],
+    "algebraic_sign": -1,
+    "box_safe": false,
+    "ceiling": [
+     26271,
+     26147
+    ],
+    "directions": [
+     "---++--",
+     "-+----+"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 20,
+    "maximum": 1866,
+    "mixed_error": 665,
+    "tangent": 1201,
+    "tangent_sign": 1,
+    "witness_safe": true
+   },
+   "inversions": 2,
+   "joint": {
+    "before": {
+     "C": [
+      4093,
+      2463
+     ],
+     "algebraic_sign": 1,
+     "box_safe": false,
+     "ceiling": [
+      23361,
+      23243
+     ],
+     "directions": [
+      "---++--",
+      "-+----+"
+     ],
+     "exact": true,
+     "free": [
+      0,
+      0
+     ],
+     "invisible_saturation": false,
+     "k": 18,
+     "maximum": 1630,
+     "mixed_error": 513,
+     "tangent": 1117,
+     "tangent_sign": 1,
+     "witness_safe": true
+    },
+    "hit": {
+     "C": [
+      4323,
+      2577
+     ],
+     "algebraic_sign": 1,
+     "box_safe": false,
+     "ceiling": [
+      24795,
+      24674
+     ],
+     "directions": [
+      "---++--",
+      "-+----+"
+     ],
+     "exact": true,
+     "free": [
+      0,
+      0
+     ],
+     "invisible_saturation": false,
+     "k": 19,
+     "maximum": 1746,
+     "mixed_error": 587,
+     "tangent": 1159,
+     "tangent_sign": 1,
+     "witness_safe": true
+    },
+    "reuse_fee": false,
+    "strict": 19
+   },
+   "linear_radius": 34,
+   "same_direction_inversions": 0,
+   "strict": 20
+  },
+  {
+   "A": "root",
+   "B": "guardian",
+   "algebraic": 8,
+   "before": {
+    "C": [
+     5813,
+     3826
+    ],
+    "algebraic_sign": 1,
+    "box_safe": false,
+    "ceiling": [
+     10359,
+     9823
+    ],
+    "directions": [
+     "+-+++--",
+     "-+---++"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 7,
+    "maximum": 1987,
+    "mixed_error": 137,
+    "tangent": 1850,
+    "tangent_sign": 1,
+    "witness_safe": false
+   },
+   "budget_certificate": {
+    "corners": 16384,
+    "k": 11,
+    "support": -892,
+    "upper": 2069
+   },
+   "hit": {
+    "C": [
+     6074,
+     3847
+    ],
+    "algebraic_sign": -1,
+    "box_safe": false,
+    "ceiling": [
+     11331,
+     10771
+    ],
+    "directions": [
+     "+-+++--",
+     "-+---++"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 8,
+    "maximum": 2227,
+    "mixed_error": 198,
+    "tangent": 2029,
+    "tangent_sign": 1,
+    "witness_safe": false
+   },
+   "inversions": 6,
+   "joint": {
+    "reuse_fee": true,
+    "strict": 12
+   },
+   "linear_radius": 9,
+   "same_direction_inversions": 0,
+   "strict": 12,
+   "witness": {
+    "C": [
+     4702,
+     2543
+    ],
+    "O": [
+     27,
+     0,
+     7,
+     34,
+     0,
+     0,
+     6
+    ],
+    "p": [
+     5,
+     21,
+     7,
+     1,
+     1,
+     26,
+     1
+    ]
+   }
+  }
+ ],
+ "8a8d0470d858474e50a6d45c812ae04d0feebb3ee9a75576c5522f732f217cfc": [
+  {
+   "A": "guardian",
+   "B": "warm",
+   "algebraic": 1,
+   "before": {
+    "C": [
+     6005,
+     6336
+    ],
+    "algebraic_sign": 1,
+    "box_safe": true,
+    "ceiling": [
+     6005,
+     6336
+    ],
+    "directions": [
+     "0000000",
+     "0000000"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 0,
+    "maximum": -331,
+    "mixed_error": 0,
+    "tangent": -331,
+    "tangent_sign": 1,
+    "witness_safe": true
+   },
+   "hit": {
+    "C": [
+     6025,
+     6057
+    ],
+    "algebraic_sign": -1,
+    "box_safe": false,
+    "ceiling": [
+     6803,
+     7153
+    ],
+    "directions": [
+     "+--+--+",
+     "-+--++-"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 1,
+    "maximum": -32,
+    "mixed_error": -4,
+    "tangent": -28,
+    "tangent_sign": -1,
+    "witness_safe": true
+   },
+   "inversions": 8,
+   "joint": {
+    "reuse_fee": true,
+    "strict": 1
+   },
+   "linear_radius": 1,
+   "same_direction_inversions": 0,
+   "strict": 1
+  }
+ ],
+ "af33a7b064e97479973e95cfd05c1b1304993f6d66c599b17851dbc76e6728b6": [
+  {
+   "A": "branch",
+   "B": "clamp",
+   "algebraic": 2058,
+   "before": {
+    "C": [
+     5382681831433,
+     5381864449490
+    ],
+    "algebraic_sign": 1,
+    "box_safe": false,
+    "ceiling": [
+     13254864049670,
+     13256400892402
+    ],
+    "directions": [
+     "-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------+--",
+     "------------------------------------------------+---+----+--------------------------------------------------------+----------------------------------------+------------------------------------------------+----------++--------+--------------------------------------------------------------------------------------------------------------------------------------------------------"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 2057,
+    "maximum": 817381943,
+    "mixed_error": -3645004,
+    "tangent": 821026947,
+    "tangent_sign": -1,
+    "witness_safe": true
+   },
+   "hit": {
+    "C": [
+     5381241454926,
+     5380422866344
+    ],
+    "algebraic_sign": -1,
+    "box_safe": false,
+    "ceiling": [
+     13256932044420,
+     13258468799930
+    ],
+    "directions": [
+     "-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------+--",
+     "------------------------------------------------+---+----+--------------------------------------------------------+----------------------------------------+------------------------------------------------+----------++--------+--------------------------------------------------------------------------------------------------------------------------------------------------------"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 2058,
+    "maximum": 818588582,
+    "mixed_error": -3650892,
+    "tangent": 822239474,
+    "tangent_sign": -1,
+    "witness_safe": true
+   },
+   "inversions": 18,
+   "joint": {
+    "before": {
+     "C": [
+      8875599672957,
+      8877301565066
+     ],
+     "algebraic_sign": 1,
+     "box_safe": true,
+     "ceiling": [
+      8967572564369,
+      8969306631786
+     ],
+     "directions": [
+      "-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------+--",
+      "------------------------------------------------+---+----+--------------------------------------------------------+----------------------------------------+------------------------------------------------+----------++--------+--------------------------------------------------------------------------------------------------------------------------------------------------------"
+     ],
+     "exact": true,
+     "free": [
+      0,
+      0
+     ],
+     "invisible_saturation": false,
+     "k": 22,
+     "maximum": -1701892109,
+     "mixed_error": 0,
+     "tangent": -1701892109,
+     "tangent_sign": 1,
+     "witness_safe": true
+    },
+    "hit": {
+     "C": [
+      8873573191132,
+      8875273822475
+     ],
+     "algebraic_sign": 1,
+     "box_safe": true,
+     "ceiling": [
+      8969724201395,
+      8971458470560
+     ],
+     "directions": [
+      "-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------+--",
+      "------------------------------------------------+---+----+--------------------------------------------------------+----------------------------------------+------------------------------------------------+----------++--------+--------------------------------------------------------------------------------------------------------------------------------------------------------"
+     ],
+     "exact": true,
+     "free": [
+      0,
+      0
+     ],
+     "invisible_saturation": false,
+     "k": 23,
+     "maximum": -1700631343,
+     "mixed_error": 0,
+     "tangent": -1700631343,
+     "tangent_sign": 1,
+     "witness_safe": true
+    },
+    "reuse_fee": false,
+    "strict": 23
+   },
+   "linear_radius": 2055,
+   "same_direction_inversions": 0,
+   "strict": 2058
+  },
+  {
+   "A": "guardian",
+   "B": "branch",
+   "algebraic": 5030,
+   "before": {
+    "C": [
+     1880158240572,
+     1872702230316
+    ],
+    "algebraic_sign": 1,
+    "box_safe": false,
+    "ceiling": [
+     18746885018667,
+     18745604995641
+    ],
+    "directions": [
+     "------------------------------------------------+---+----+--------------------------------------------------------+----------------------------------------+------------------------------------------------+----------++--------+------------------+-+-------+-------------------------------------+-------------------------------------------------------------------------------------",
+     "-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------+--"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 5029,
+    "maximum": 7456010256,
+    "mixed_error": -207153379,
+    "tangent": 7663163635,
+    "tangent_sign": -1,
+    "witness_safe": true
+   },
+   "hit": {
+    "C": [
+     1879372457385,
+     1871915441423
+    ],
+    "algebraic_sign": -1,
+    "box_safe": false,
+    "ceiling": [
+     18748517370937,
+     18747237209544
+    ],
+    "directions": [
+     "------------------------------------------------+---+----+--------------------------------------------------------+----------------------------------------+------------------------------------------------+----------++--------+------------------+-+-------+-------------------------------------+-------------------------------------------------------------------------------------",
+     "-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------+--"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 5030,
+    "maximum": 7457015962,
+    "mixed_error": -207214718,
+    "tangent": 7664230680,
+    "tangent_sign": -1,
+    "witness_safe": true
+   },
+   "inversions": 26,
+   "joint": {
+    "before": {
+     "C": [
+      8814616096966,
+      8812889462183
+     ],
+     "algebraic_sign": 1,
+     "box_safe": true,
+     "ceiling": [
+      9031632358173,
+      9029984027056
+     ],
+     "directions": [
+      "------------------------------------------------+---+----+--------------------------------------------------------+----------------------------------------+------------------------------------------------+----------++--------+------------------+-+-------+-------------------------------------+-------------------------------------------------------------------------------------",
+      "-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------+--"
+     ],
+     "exact": true,
+     "free": [
+      0,
+      0
+     ],
+     "invisible_saturation": false,
+     "k": 51,
+     "maximum": 1726634783,
+     "mixed_error": -4641,
+     "tangent": 1726639424,
+     "tangent_sign": 1,
+     "witness_safe": true
+    },
+    "hit": {
+     "C": [
+      8812511090768,
+      8810783135363
+     ],
+     "algebraic_sign": 1,
+     "box_safe": true,
+     "ceiling": [
+      9033781647688,
+      9032133531315
+     ],
+     "directions": [
+      "------------------------------------------------+---+----+--------------------------------------------------------+----------------------------------------+------------------------------------------------+----------++--------+------------------+-+-------+-------------------------------------+-------------------------------------------------------------------------------------",
+      "-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------+--"
+     ],
+     "exact": true,
+     "free": [
+      0,
+      0
+     ],
+     "invisible_saturation": false,
+     "k": 52,
+     "maximum": 1727955405,
+     "mixed_error": -5408,
+     "tangent": 1727960813,
+     "tangent_sign": 1,
+     "witness_safe": true
+    },
+    "reuse_fee": false,
+    "strict": 52
+   },
+   "linear_radius": 4836,
+   "same_direction_inversions": 0,
+   "strict": 5030
+  },
+  {
+   "A": "branch",
+   "B": "weak",
+   "algebraic": null,
+   "inversions": 10,
+   "joint": {
+    "before": {
+     "C": [
+      8781280654740,
+      8782761882767
+     ],
+     "algebraic_sign": 1,
+     "box_safe": true,
+     "ceiling": [
+      9068671866326,
+      9070203191196
+     ],
+     "directions": [
+      "---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--",
+      "------------------------------------------------+---+----+--------------------------------------------------------+----------------------------------------+------------------------------------------------+----------++--------+-------------------------------------------------------------------------------------------------------------+------------------------------------------"
+     ],
+     "exact": true,
+     "free": [
+      0,
+      0
+     ],
+     "invisible_saturation": false,
+     "k": 69,
+     "maximum": -1481228027,
+     "mixed_error": 0,
+     "tangent": -1481228027,
+     "tangent_sign": 1,
+     "witness_safe": true
+    },
+    "hit": {
+     "C": [
+      8779272003943,
+      8780752431677
+     ],
+     "algebraic_sign": 1,
+     "box_safe": true,
+     "ceiling": [
+      9070822360107,
+      9072353404755
+     ],
+     "directions": [
+      "---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--",
+      "------------------------------------------------+---+----+--------------------------------------------------------+----------------------------------------+------------------------------------------------+----------++--------+-------------------------------------------------------------------------------------------------------------+------------------------------------------"
+     ],
+     "exact": true,
+     "free": [
+      0,
+      0
+     ],
+     "invisible_saturation": false,
+     "k": 70,
+     "maximum": -1480427734,
+     "mixed_error": 0,
+     "tangent": -1480427734,
+     "tangent_sign": 1,
+     "witness_safe": true
+    },
+    "reuse_fee": false,
+    "strict": 70
+   },
+   "linear_radius": 20694,
+   "same_direction_inversions": 0,
+   "strict": null,
+   "universal_cap": 5000000000
+  },
+  {
+   "A": "guardian",
+   "B": "clamp",
+   "algebraic": null,
+   "inversions": 8,
+   "joint": {
+    "before": {
+     "C": [
+      8763298001668,
+      8763354344421
+     ],
+     "algebraic_sign": 1,
+     "box_safe": true,
+     "ceiling": [
+      9083220116707,
+      9083312185560
+     ],
+     "directions": [
+      "----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-+-------+-------------------------------------+-------------------------------------------------------------------------------------",
+      "-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------+--"
+     ],
+     "exact": true,
+     "free": [
+      0,
+      0
+     ],
+     "invisible_saturation": false,
+     "k": 75,
+     "maximum": -56342753,
+     "mixed_error": -9300,
+     "tangent": -56333453,
+     "tangent_sign": 1,
+     "witness_safe": true
+    },
+    "hit": {
+     "C": [
+      8761185523448,
+      8761241499548
+     ],
+     "algebraic_sign": 1,
+     "box_safe": true,
+     "ceiling": [
+      9085371242362,
+      9085463420910
+     ],
+     "directions": [
+      "----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-+-------+-------------------------------------+-------------------------------------------------------------------------------------",
+      "-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------+--"
+     ],
+     "exact": true,
+     "free": [
+      0,
+      0
+     ],
+     "invisible_saturation": false,
+     "k": 76,
+     "maximum": -55976100,
+     "mixed_error": -9728,
+     "tangent": -55966372,
+     "tangent_sign": 1,
+     "witness_safe": true
+    },
+    "reuse_fee": false,
+    "strict": 76
+   },
+   "linear_radius": null,
+   "same_direction_inversions": 0,
+   "strict": null,
+   "universal_cap": 4000000000
+  },
+  {
+   "A": "clamp",
+   "B": "weak",
+   "algebraic": null,
+   "inversions": 10,
+   "joint": {
+    "before": {
+     "C": [
+      8824464329758,
+      8824244319587
+     ],
+     "algebraic_sign": 1,
+     "box_safe": true,
+     "ceiling": [
+      9020976929706,
+      9020776398537
+     ],
+     "directions": [
+      "------------------------------------------------+---+----+--------------------------------------------------------+----------------------------------------+------------------------------------------------+----------++--------+-----------------------------------------------------------------------------------------------------------------------------------------------------+--",
+      "-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------"
+     ],
+     "exact": true,
+     "free": [
+      0,
+      0
+     ],
+     "invisible_saturation": false,
+     "k": 46,
+     "maximum": 220010171,
+     "mixed_error": 0,
+     "tangent": 220010171,
+     "tangent_sign": 1,
+     "witness_safe": true
+    },
+    "hit": {
+     "C": [
+      8822348383289,
+      8822127789869
+     ],
+     "algebraic_sign": 1,
+     "box_safe": true,
+     "ceiling": [
+      9023125619374,
+      9022924913594
+     ],
+     "directions": [
+      "------------------------------------------------+---+----+--------------------------------------------------------+----------------------------------------+------------------------------------------------+----------++--------+-----------------------------------------------------------------------------------------------------------------------------------------------------+--",
+      "-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------"
+     ],
+     "exact": true,
+     "free": [
+      0,
+      0
+     ],
+     "invisible_saturation": false,
+     "k": 47,
+     "maximum": 220593420,
+     "mixed_error": 0,
+     "tangent": 220593420,
+     "tangent_sign": 1,
+     "witness_safe": true
+    },
+    "reuse_fee": false,
+    "strict": 47
+   },
+   "linear_radius": null,
+   "same_direction_inversions": 0,
+   "strict": null,
+   "universal_cap": 5000000000
+  },
+  {
+   "A": "guardian",
+   "B": "weak",
+   "algebraic": null,
+   "inversions": 18,
+   "joint": {
+    "before": {
+     "C": [
+      8768345150852,
+      8768168744167
+     ],
+     "algebraic_sign": 1,
+     "box_safe": true,
+     "ceiling": [
+      9078918289105,
+      9078804892224
+     ],
+     "directions": [
+      "------------------------------------------------+---+----+--------------------------------------------------------+----------------------------------------+------------------------------------------------+----------++--------+------------------+-+-------+-------------------------------------+-------------------------------------------------------------------------------------",
+      "-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------+--"
+     ],
+     "exact": true,
+     "free": [
+      0,
+      0
+     ],
+     "invisible_saturation": false,
+     "k": 73,
+     "maximum": 176406685,
+     "mixed_error": -10585,
+     "tangent": 176417270,
+     "tangent_sign": 1,
+     "witness_safe": true
+    },
+    "hit": {
+     "C": [
+      8766243490862,
+      8766066156191
+     ],
+     "algebraic_sign": 1,
+     "box_safe": true,
+     "ceiling": [
+      9081069132288,
+      9080955670421
+     ],
+     "directions": [
+      "------------------------------------------------+---+----+--------------------------------------------------------+----------------------------------------+------------------------------------------------+----------++--------+------------------+-+-------+-------------------------------------+-------------------------------------------------------------------------------------",
+      "-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------+--"
+     ],
+     "exact": true,
+     "free": [
+      0,
+      0
+     ],
+     "invisible_saturation": false,
+     "k": 74,
+     "maximum": 177334671,
+     "mixed_error": -11100,
+     "tangent": 177345771,
+     "tangent_sign": 1,
+     "witness_safe": true
+    },
+    "reuse_fee": false,
+    "strict": 74
+   },
+   "linear_radius": null,
+   "same_direction_inversions": 1,
+   "strict": null,
+   "universal_cap": 9000000000
+  }
+ ],
+ "f21ee3ff9b11d989b2ca7e0c50545f17cc5b5e7e5c34fc94eedec0d4edd106fb": [
+  {
+   "A": "any-opposite",
+   "B": "finite-stale",
+   "algebraic": 14989,
+   "before": {
+    "C": [
+     39861249586,
+     33595251702
+    ],
+    "algebraic_sign": 1,
+    "box_safe": false,
+    "ceiling": [
+     36842068661065,
+     36845791921065
+    ],
+    "directions": [
+     "--------------++-----+--------------------------------------------+---+-----------------------------------------------------------+--------------------+-------------+-------------------------------------------+---------------+-+-------------------------------------------------+---+----------------------+-----------------------++----------------------+----------------------------------+--------+--------------------+-+-----------+----------------------+-+-",
+     "----------------------------------------+---------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 14988,
+    "maximum": 6265997884,
+    "mixed_error": -1938459846,
+    "tangent": 8204457730,
+    "tangent_sign": -1,
+    "witness_safe": true
+   },
+   "hit": {
+    "C": [
+     39860038996,
+     33593761088
+    ],
+    "algebraic_sign": -1,
+    "box_safe": false,
+    "ceiling": [
+     36842857257272,
+     36846580517272
+    ],
+    "directions": [
+     "--------------++-----+--------------------------------------------+---+-----------------------------------------------------------+--------------------+-------------+-------------------------------------------+---------------+-+-------------------------------------------------+---+----------------------+-----------------------++----------------------+----------------------------------+--------+--------------------+-+-----------+----------------------+-+-",
+     "----------------------------------------+---------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 14989,
+    "maximum": 6266277908,
+    "mixed_error": -1938569151,
+    "tangent": 8204847059,
+    "tangent_sign": -1,
+    "witness_safe": true
+   },
+   "inversions": 28,
+   "joint": {
+    "before": {
+     "C": [
+      10133682897860,
+      10135580445222
+     ],
+     "algebraic_sign": 1,
+     "box_safe": true,
+     "ceiling": [
+      10290448574725,
+      10292390390877
+     ],
+     "directions": [
+      "--------------++-----+--------------------------------------------+---+-----------------------------------------------------------+--------------------+-------------+-------------------------------------------+---------------+-+-------------------------------------------------+---+----------------------+-----------------------++----------------------+----------------------------------+--------+--------------------+-+-----------+----------------------+-+-",
+      "----------------------------------------+---------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------"
+     ],
+     "exact": true,
+     "free": [
+      0,
+      0
+     ],
+     "invisible_saturation": false,
+     "k": 29,
+     "maximum": -1897547362,
+     "mixed_error": 0,
+     "tangent": -1897547362,
+     "tangent_sign": 1,
+     "witness_safe": true
+    },
+    "hit": {
+     "C": [
+      10131044706026,
+      10132941045759
+     ],
+     "algebraic_sign": 1,
+     "box_safe": true,
+     "ceiling": [
+      10293208948391,
+      10295151083424
+     ],
+     "directions": [
+      "--------------++-----+--------------------------------------------+---+-----------------------------------------------------------+--------------------+-------------+-------------------------------------------+---------------+-+-------------------------------------------------+---+----------------------+-----------------------++----------------------+----------------------------------+--------+--------------------+-+-----------+----------------------+-+-",
+      "----------------------------------------+---------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------"
+     ],
+     "exact": true,
+     "free": [
+      0,
+      0
+     ],
+     "invisible_saturation": false,
+     "k": 30,
+     "maximum": -1896339733,
+     "mixed_error": 0,
+     "tangent": -1896339733,
+     "tangent_sign": 1,
+     "witness_safe": true
+    },
+    "reuse_fee": false,
+    "strict": 30
+   },
+   "linear_radius": 10010,
+   "same_direction_inversions": 0,
+   "strict": 14989
+  },
+  {
+   "A": "guardian",
+   "B": "any-opposite",
+   "algebraic": 26993,
+   "before": {
+    "C": [
+     76317777856,
+     42240733752
+    ],
+    "algebraic_sign": 1,
+    "box_safe": false,
+    "ceiling": [
+     44996112360638,
+     44996144210638
+    ],
+    "directions": [
+     "----------------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------",
+     "-------+-----+++-----++---+---------+-+-+++----+------------------+---+-----------+---------------------+-----+----------+------+-+--------------------+--+----------+--------+-------+--------------------------+---------------+-+--++-----+-+--------+--------------------+-------+---+-++-+---------------+-+-+---------------------++-----+----------------+--------+-----++----+0------+-----+-----+--+-+----+-+--------+--+-+-+---------+-----------------+----+++-"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 26992,
+    "maximum": 34077044104,
+    "mixed_error": 728776408,
+    "tangent": 33348267696,
+    "tangent_sign": 1,
+    "witness_safe": true
+   },
+   "hit": {
+    "C": [
+     76316752211,
+     42239028101
+    ],
+    "algebraic_sign": -1,
+    "box_safe": false,
+    "ceiling": [
+     44996685790034,
+     44996717740034
+    ],
+    "directions": [
+     "----------------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------",
+     "-------+-----+++-----++---+---------+-+-+++----+------------------+---+-----------+---------------------+-----+----------+------+-+--------------------+--+----------+--------+-------+--------------------------+---------------+-+--++-----+-+--------+--------------------+-------+---+-++-+---------------+-+-+---------------------++-----+----------------+--------+-----++----+0------+-----+-----+--+-+----+-+--------+--+-+-+---------+-----------------+----+++-"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 26993,
+    "maximum": 34077724110,
+    "mixed_error": 728968697,
+    "tangent": 33348755413,
+    "tangent_sign": 1,
+    "witness_safe": true
+   },
+   "inversions": 90,
+   "joint": {
+    "before": {
+     "C": [
+      9879140032429,
+      9881595834515
+     ],
+     "algebraic_sign": 1,
+     "box_safe": true,
+     "ceiling": [
+      10547495867623,
+      10550399370097
+     ],
+     "directions": [
+      "----------------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------",
+      "-------+-----+++-----++---+---------+-+--++----+------------------+---+-----------+---------------------+-----+----------+------+-+--------------------+--+----------+--------+-------+--------------------------+---------------+-+--++-----+-+--------+--------------------+-------+---+-++-+---------------+-+-+---------------------++-----+----------------+--------+-----++----+0------+-----+-----+--+-+----+-+--------+--+-+-+---------+-----------------+----+++-"
+     ],
+     "exact": true,
+     "free": [
+      0,
+      0
+     ],
+     "invisible_saturation": false,
+     "k": 123,
+     "maximum": -2455802086,
+     "mixed_error": -4059,
+     "tangent": -2455798027,
+     "tangent_sign": 1,
+     "witness_safe": true
+    },
+    "hit": {
+     "C": [
+      9876503114695,
+      9878955571005
+     ],
+     "algebraic_sign": 1,
+     "box_safe": true,
+     "ceiling": [
+      10550259562055,
+      10553163357970
+     ],
+     "directions": [
+      "----------------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------",
+      "-------+-----+++-----++---+---------+-+--++----+------------------+---+-----------+---------------------+-----+----------+------+-+--------------------+--+----------+--------+-------+--------------------------+---------------+-+--++-----+-+--------+--------------------+-------+---+-++-+---------------+-+-+---------------------++-----+----------------+--------+-----++----+0------+-----+-----+--+-+----+-+--------+--+-+-+---------+-----------------+----+++-"
+     ],
+     "exact": true,
+     "free": [
+      0,
+      0
+     ],
+     "invisible_saturation": false,
+     "k": 124,
+     "maximum": -2452456310,
+     "mixed_error": -4216,
+     "tangent": -2452452094,
+     "tangent_sign": 1,
+     "witness_safe": true
+    },
+    "reuse_fee": false,
+    "strict": 124
+   },
+   "linear_radius": 28487,
+   "same_direction_inversions": 1,
+   "strict": 26993
+  },
+  {
+   "A": "any-opposite",
+   "B": "root",
+   "algebraic": 39020,
+   "before": {
+    "C": [
+     63491049268,
+     23923329268
+    ],
+    "algebraic_sign": 1,
+    "box_safe": false,
+    "ceiling": [
+     50489654933090,
+     50490125253090
+    ],
+    "directions": [
+     "-------+-----+++-----++---+---------+-+--++----+------------------+---+-----------+---------------------------+----------+------+-+--------------------+--+----------+--------+-------+--------------------------+---------------+-+--++-----+-+--------+--------------------+-------+---+-++-+---------------+-+-+---------------------++-----+----------------+--------+-----++----++------+-----+-----+--+------+-+--------+--+-+-+---------+-----------------+----+++-",
+     "----------------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------+-----------------------------------------------------------"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 39019,
+    "maximum": 39567720000,
+    "mixed_error": -1176093373,
+    "tangent": 40743813373,
+    "tangent_sign": -1,
+    "witness_safe": true
+   },
+   "hit": {
+    "C": [
+     63491301789,
+     23923101789
+    ],
+    "algebraic_sign": -1,
+    "box_safe": false,
+    "ceiling": [
+     50489995993340,
+     50490466443340
+    ],
+    "directions": [
+     "-------+-----+++-----++---+---------+-+--++----+------------------+---+-----------+---------------------------+----------+------+-+--------------------+--+----------+--------+-------+--------------------------+---------------+-+--++-----+-+--------+--------------------+-------+---+-++-+---------------+-+-+---------------------++-----+----------------+--------+-----++----++------+-----+-----+--+------+-+--------+--+-+-+---------+-----------------+----+++-",
+     "----------------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------+-----------------------------------------------------------"
+    ],
+    "exact": true,
+    "free": [
+     0,
+     0
+    ],
+    "invisible_saturation": false,
+    "k": 39020,
+    "maximum": 39568200000,
+    "mixed_error": -1176012681,
+    "tangent": 40744212681,
+    "tangent_sign": -1,
+    "witness_safe": true
+   },
+   "inversions": 85,
+   "joint": {
+    "before": {
+     "C": [
+      9990875872129,
+      9988236193907
+     ],
+     "algebraic_sign": 1,
+     "box_safe": true,
+     "ceiling": [
+      10456401377950,
+      10454027706310
+     ],
+     "directions": [
+      "-------+-----+++-----++---+---------+-+--++----+------------------+---+-----------+---------------------------+----------+------+-+--------------------+--+----------+--------+-------+--------------------------+---------------+-+--++-----+-+--------+--------------------+-------+---+-++-+---------------+-+-+---------------------++-----+----------------+--------+-----++----++------+-----+-----+--+------+-+--------+--+-+-+---------+-----------------+----+++-",
+      "----------------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------+-----------------------------------------------------------"
+     ],
+     "exact": true,
+     "free": [
+      0,
+      0
+     ],
+     "invisible_saturation": false,
+     "k": 89,
+     "maximum": 2639678222,
+     "mixed_error": 0,
+     "tangent": 2639678222,
+     "tangent_sign": 1,
+     "witness_safe": true
+    },
+    "hit": {
+     "C": [
+      9988424334447,
+      9985781446139
+     ],
+     "algebraic_sign": 1,
+     "box_safe": true,
+     "ceiling": [
+      10459166608311,
+      10456792715333
+     ],
+     "directions": [
+      "-------+-----+++-----++---+---------+-+--++----+------------------+---+-----------+---------------------------+----------+------+-+--------------------+--+----------+--------+-------+--------------------------+---------------+-+--++-----+-+--------+--------------------+-------+---+-++-+---------------+-+-+---------------------++-----+----------------+--------+-----++----++------+-----+-----+--+------+-+--------+--+-+-+---------+-----------------+----+++-",
+      "----------------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------+-----------------------------------------------------------"
+     ],
+     "exact": true,
+     "free": [
+      0,
+      0
+     ],
+     "invisible_saturation": false,
+     "k": 90,
+     "maximum": 2642888308,
+     "mixed_error": 0,
+     "tangent": 2642888308,
+     "tangent_sign": 1,
+     "witness_safe": true
+    },
+    "reuse_fee": false,
+    "strict": 90
+   },
+   "linear_radius": 36258,
+   "same_direction_inversions": 0,
+   "strict": 39020
+  },
+  {
+   "A": "guardian",
+   "B": "finite-stale",
+   "algebraic": null,
+   "inversions": 78,
+   "joint": {
+    "before": {
+     "C": [
+      9728650072202,
+      9732982731983
+     ],
+     "algebraic_sign": 1,
+     "box_safe": true,
+     "ceiling": [
+      10710884607141,
+      10715796034423
+     ],
+     "directions": [
+      "--------------+-------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+----------------------------------------------------------------------------+--------------------------------+--------------+---------------------------------------------------------------------------------------------------------",
+      "-------+-----+-+-----++---+---------+-+--++----+------------------+---+-----------+---------------------+-----+----------+------+-+--------------------+--+----------+--------+-------+--------------------------+---------------+----++-----+-+--------+--------------------+-------+---+-++-+---------------+---+---------------------++-----+-------------------------+-----++----+0------+-----+-----+--+-+----+-+--------+--+-+-+---------+-----------------+----+++-"
+     ],
+     "exact": true,
+     "free": [
+      0,
+      0
+     ],
+     "invisible_saturation": false,
+     "k": 182,
+     "maximum": -4332659781,
+     "mixed_error": -16744,
+     "tangent": -4332643037,
+     "tangent_sign": 1,
+     "witness_safe": true
+    },
+    "hit": {
+     "C": [
+      9726098336306,
+      9730428428926
+     ],
+     "algebraic_sign": 1,
+     "box_safe": true,
+     "ceiling": [
+      10713659674365,
+      10718571714205
+     ],
+     "directions": [
+      "--------------+-------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+----------------------------------------------------------------------------+--------------------------------+--------------+---------------------------------------------------------------------------------------------------------",
+      "-------+-----+-+-----++---+---------+-+--++----+------------------+---+-----------+---------------------+-----+----------+------+-+--------------------+--+----------+--------+-------+--------------------------+---------------+----++-----+-+--------+--------------------+-------+---+-++-+---------------+---+---------------------++-----+-------------------------+-----++----+0------+-----+-----+--+-+----+-+--------+--+-+-+---------+-----------------+----+++-"
+     ],
+     "exact": true,
+     "free": [
+      0,
+      0
+     ],
+     "invisible_saturation": false,
+     "k": 183,
+     "maximum": -4330092620,
+     "mixed_error": -17019,
+     "tangent": -4330075601,
+     "tangent_sign": 1,
+     "witness_safe": true
+    },
+    "reuse_fee": false,
+    "strict": 183
+   },
+   "linear_radius": null,
+   "same_direction_inversions": 5,
+   "strict": null,
+   "universal_cap": 39000000000
+  },
+  {
+   "A": "finite-stale",
+   "B": "root",
+   "algebraic": null,
+   "inversions": 65,
+   "joint": {
+    "before": {
+     "C": [
+      9976717507615,
+      9972217242359
+     ],
+     "algebraic_sign": 1,
+     "box_safe": true,
+     "ceiling": [
+      10474958733684,
+      10470620871688
+     ],
+     "directions": [
+      "-------+-----+-+-----++---+---------+-+--++----+------------------+---+-----------+---------------------+-----+----------+------+-+--------------------+--+----------+--------+-------+--------------------------+---------------+----++-----+-+--------+--------------------+-------+---+-++-+---------------+---+---------------------++-----+-------------------------+-----++----++------+-----+-----+--+------+-+--------+--+-+-+---------+-----------------+----+++-",
+      "--------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+----------------------------------------------------------------------------+--------------------------------+--------------+---------------------------------------------------------------------------------------------------------"
+     ],
+     "exact": true,
+     "free": [
+      0,
+      0
+     ],
+     "invisible_saturation": false,
+     "k": 95,
+     "maximum": 4500265256,
+     "mixed_error": 0,
+     "tangent": 4500265256,
+     "tangent_sign": 1,
+     "witness_safe": true
+    },
+    "hit": {
+     "C": [
+      9974252261002,
+      9969749746103
+     ],
+     "algebraic_sign": 1,
+     "box_safe": true,
+     "ceiling": [
+      10477725527434,
+      10473387125207
+     ],
+     "directions": [
+      "-------+-----+-+-----++---+---------+-+--++----+------------------+---+-----------+---------------------+-----+----------+------+-+--------------------+--+----------+--------+-------+--------------------------+---------------+----++-----+-+--------+--------------------+-------+---+-++-+---------------+---+---------------------++-----+-------------------------+-----++----++------+-----+-----+--+------+-+--------+--+-+-+---------+-----------------+----+++-",
+      "--------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+----------------------------------------------------------------------------+--------------------------------+--------------+---------------------------------------------------------------------------------------------------------"
+     ],
+     "exact": true,
+     "free": [
+      0,
+      0
+     ],
+     "invisible_saturation": false,
+     "k": 96,
+     "maximum": 4502514899,
+     "mixed_error": 0,
+     "tangent": 4502514899,
+     "tangent_sign": 1,
+     "witness_safe": true
+    },
+    "reuse_fee": false,
+    "strict": 96
+   },
+   "linear_radius": null,
+   "same_direction_inversions": 0,
+   "strict": null,
+   "universal_cap": 32500000000
+  },
+  {
+   "A": "guardian",
+   "B": "root",
+   "algebraic": null,
+   "inversions": 13,
+   "joint": {
+    "before": {
+     "C": [
+      9593570564593,
+      9594005360675
+     ],
+     "algebraic_sign": 1,
+     "box_safe": true,
+     "ceiling": [
+      10841465518131,
+      10841994550919
+     ],
+     "directions": [
+      "----------------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------",
+      "--------------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------"
+     ],
+     "exact": true,
+     "free": [
+      0,
+      0
+     ],
+     "invisible_saturation": false,
+     "k": 229,
+     "maximum": -434796082,
+     "mixed_error": -839056,
+     "tangent": -433957026,
+     "tangent_sign": 1,
+     "witness_safe": true
+    },
+    "hit": {
+     "C": [
+      9590972076277,
+      9591406529469
+     ],
+     "algebraic_sign": 1,
+     "box_safe": true,
+     "ceiling": [
+      10844248638273,
+      10844777736005
+     ],
+     "directions": [
+      "----------------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------",
+      "--------------------------------------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------------------------------------------------"
+     ],
+     "exact": true,
+     "free": [
+      0,
+      0
+     ],
+     "invisible_saturation": false,
+     "k": 230,
+     "maximum": -434453192,
+     "mixed_error": -846400,
+     "tangent": -433606792,
+     "tangent_sign": 1,
+     "witness_safe": true
+    },
+    "reuse_fee": false,
+    "strict": 230
+   },
+   "linear_radius": null,
+   "same_direction_inversions": 1,
+   "strict": null,
+   "universal_cap": 6500000000
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+[
+  {
+    "h": 1,
+    "b": 1,
+    "tasks": 8,
+    "states": 14,
+    "nonpeak_atom_evaluations": 168,
+    "designated": [
+      {
+        "path": "L",
+        "before": 7,
+        "both_within": 6,
+        "exact_layer": 4
+      },
+      {
+        "path": "M",
+        "before": 7,
+        "both_within": 6,
+        "exact_layer": 4
+      },
+      {
+        "path": "R",
+        "before": 7,
+        "both_within": 6,
+        "exact_layer": 4
+      }
+    ]
+  },
+  {
+    "h": 2,
+    "b": 1,
+    "tasks": 26,
+    "states": 50,
+    "nonpeak_atom_evaluations": 2400,
+    "designated": [
+      {
+        "path": "L",
+        "before": 19,
+        "both_within": 6,
+        "exact_layer": 4
+      },
+      {
+        "path": "M",
+        "before": 19,
+        "both_within": 6,
+        "exact_layer": 4
+      },
+      {
+        "path": "R",
+        "before": 19,
+        "both_within": 6,
+        "exact_layer": 4
+      }
+    ]
+  },
+  {
+    "h": 2,
+    "b": 2,
+    "tasks": 26,
+    "states": 490,
+    "nonpeak_atom_evaluations": 239120,
+    "designated": [
+      {
+        "path": "LL",
+        "before": 245,
+        "both_within": 116,
+        "exact_layer": 72
+      },
+      {
+        "path": "LM",
+        "before": 245,
+        "both_within": 116,
+        "exact_layer": 72
+      },
+      {
+        "path": "LR",
+        "before": 245,
+        "both_within": 116,
+        "exact_layer": 72
+      },
+      {
+        "path": "ML",
+        "before": 245,
+        "both_within": 116,
+        "exact_layer": 72
+      },
+      {
+        "path": "MM",
+        "before": 245,
+        "both_within": 116,
+        "exact_layer": 72
+      },
+      {
+        "path": "MR",
+        "before": 245,
+        "both_within": 116,
+        "exact_layer": 72
+      },
+      {
+        "path": "RL",
+        "before": 245,
+        "both_within": 116,
+        "exact_layer": 72
+      },
+      {
+        "path": "RM",
+        "before": 245,
+        "both_within": 116,
+        "exact_layer": 72
+      },
+      {
+        "path": "RR",
+        "before": 245,
+        "both_within": 116,
+        "exact_layer": 72
+      }
+    ]
+  }
+]

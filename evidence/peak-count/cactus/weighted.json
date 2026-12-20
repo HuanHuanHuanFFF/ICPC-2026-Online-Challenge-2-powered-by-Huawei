@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "cycle_square_bounds": 123,
+    "layer_pairs": 8000,
+    "nine_cycle_label_sets": 512,
+    "nonnegative_transports": 674750,
+    "paired_or_checks": 28,
+    "path_square_bounds": 124
+  },
+  "log_gap_lower": "8.21633402721389131061901758709458435150230542123118155869004186448496E-8",
+  "point_gap_lower": "5.520997274021197165295500179789986299787730062253996178490706495070156E-9"
+}

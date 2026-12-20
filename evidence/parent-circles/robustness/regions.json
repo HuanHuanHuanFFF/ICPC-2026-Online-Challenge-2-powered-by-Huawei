@@ -1,0 +1,90 @@
+[
+  {
+    "label": [
+      6,
+      [
+        101,
+        125,
+        165
+      ]
+    ],
+    "counts": {
+      "boundary_even": 10366,
+      "boundary_single": 4534,
+      "regions": 56,
+      "physical_tests": 4536
+    }
+  },
+  {
+    "label": [
+      5,
+      [
+        106,
+        125,
+        152
+      ]
+    ],
+    "counts": {
+      "boundary_even": 10366,
+      "boundary_single": 3742,
+      "regions": 56,
+      "physical_tests": 4536
+    }
+  },
+  {
+    "label": [
+      5,
+      [
+        108,
+        125,
+        148
+      ]
+    ],
+    "counts": {
+      "boundary_even": 10366,
+      "boundary_single": 3742,
+      "regions": 56,
+      "physical_tests": 4536
+    }
+  },
+  {
+    "label": [
+      5,
+      [
+        114,
+        125,
+        138
+      ]
+    ],
+    "boundary_witness": [
+      [
+        1,
+        0,
+        1,
+        1
+      ],
+      12,
+      238,
+      -295804
+    ],
+    "physical_witness": [
+      12,
+      [
+        2,
+        0,
+        1,
+        2
+      ],
+      238,
+      -295804
+    ],
+    "counts": {
+      "boundary_even": 10366,
+      "boundary_single": 3742,
+      "boundary_affordable": 1,
+      "regions": 56,
+      "physical_tests": 4536,
+      "physical_affordable": 1
+    }
+  }
+]

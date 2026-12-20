@@ -1,0 +1,34 @@
+{
+  "all_bases_through_five": 6635,
+  "color_counts": {
+    "eligible": 279,
+    "possible": 185,
+    "cycles": 45174,
+    "size_3": 1,
+    "size_4": 2,
+    "size_5": 1,
+    "size_6": 6,
+    "size_7": 16,
+    "size_8": 36,
+    "size_9": 217
+  },
+  "first_triple_collision": 8,
+  "examples": [
+    {
+      "word": "00001001",
+      "p": "4/15",
+      "one": "7/12",
+      "two": "1/2",
+      "sum": "13/12",
+      "jump_mass_above_three": "11/20"
+    },
+    {
+      "word": "00010001",
+      "p": "3/10",
+      "one": "2/3",
+      "two": "7/9",
+      "sum": "13/9",
+      "jump_mass_above_three": "7/10"
+    }
+  ]
+}

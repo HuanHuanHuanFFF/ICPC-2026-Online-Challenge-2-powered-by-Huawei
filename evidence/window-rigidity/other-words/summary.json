@@ -1,0 +1,1031 @@
+{
+  "summary": {
+    "all": {
+      "pairs": 209,
+      "distinct_AB": 206,
+      "high_pairs": 100,
+      "word_counts": {
+        "unique": 14050924,
+        "budget_ok": 13910983,
+        "single": 698336,
+        "script": 13609240,
+        "high": 1148,
+        "single_high": 164,
+        "script_high": 1071
+      },
+      "highs_by_type": {
+        "active": 74,
+        "last": 41,
+        "first": 44,
+        "physical": 5,
+        "paired": 1,
+        "all_physical": 1
+      },
+      "physical_projection": {
+        "tail": 41,
+        "head": 44,
+        "some_join": 5,
+        "whole": 1,
+        "contact": 1
+      },
+      "either_extreme": 68,
+      "slot_pairs": 432518,
+      "slot_refuted": 83223,
+      "with_slot_refuted": 73,
+      "orders": 8399663,
+      "order_refuted": 1480430,
+      "with_order_refuted": 74,
+      "all_order_refuted": 1,
+      "literal_pairs": 0
+    },
+    "record": {
+      "pairs": 50,
+      "distinct_AB": 50,
+      "high_pairs": 10,
+      "word_counts": {
+        "unique": 350314,
+        "budget_ok": 350314,
+        "single": 10590,
+        "script": 344440,
+        "high": 29,
+        "single_high": 7,
+        "script_high": 23
+      },
+      "highs_by_type": {
+        "active": 6,
+        "last": 1,
+        "first": 2
+      },
+      "physical_projection": {
+        "tail": 1,
+        "head": 2
+      },
+      "either_extreme": 3,
+      "slot_pairs": 71150,
+      "slot_refuted": 336,
+      "with_slot_refuted": 6,
+      "orders": 534508,
+      "order_refuted": 2273,
+      "with_order_refuted": 6,
+      "all_order_refuted": 0,
+      "literal_pairs": 0
+    },
+    "4": {
+      "pairs": 72,
+      "distinct_AB": 72,
+      "high_pairs": 42,
+      "word_counts": {
+        "unique": 7376914,
+        "budget_ok": 7306081,
+        "single": 392756,
+        "script": 7125214,
+        "high": 623,
+        "script_high": 593,
+        "single_high": 82
+      },
+      "highs_by_type": {
+        "active": 33,
+        "first": 20,
+        "last": 21,
+        "paired": 1,
+        "physical": 3,
+        "all_physical": 1
+      },
+      "physical_projection": {
+        "head": 20,
+        "tail": 21,
+        "whole": 1,
+        "contact": 1,
+        "some_join": 3
+      },
+      "either_extreme": 31,
+      "slot_pairs": 130956,
+      "slot_refuted": 73995,
+      "with_slot_refuted": 33,
+      "orders": 1936476,
+      "order_refuted": 1442814,
+      "with_order_refuted": 33,
+      "all_order_refuted": 1,
+      "literal_pairs": 0
+    },
+    "6": {
+      "pairs": 87,
+      "distinct_AB": 87,
+      "high_pairs": 48,
+      "word_counts": {
+        "unique": 6323696,
+        "budget_ok": 6254588,
+        "single": 294990,
+        "script": 6139586,
+        "high": 496,
+        "single_high": 75,
+        "script_high": 455
+      },
+      "highs_by_type": {
+        "active": 35,
+        "first": 22,
+        "last": 19,
+        "physical": 2
+      },
+      "physical_projection": {
+        "head": 22,
+        "tail": 19,
+        "some_join": 2
+      },
+      "either_extreme": 34,
+      "slot_pairs": 230412,
+      "slot_refuted": 8892,
+      "with_slot_refuted": 34,
+      "orders": 5928679,
+      "order_refuted": 35343,
+      "with_order_refuted": 35,
+      "all_order_refuted": 0,
+      "literal_pairs": 0
+    },
+    "at_least_4": {
+      "pairs": 129,
+      "distinct_AB": 127,
+      "high_pairs": 77,
+      "word_counts": {
+        "unique": 13572624,
+        "budget_ok": 13458634,
+        "single": 680896,
+        "script": 13145808,
+        "high": 1085,
+        "single_high": 153,
+        "script_high": 1017
+      },
+      "highs_by_type": {
+        "active": 55,
+        "last": 29,
+        "first": 37,
+        "physical": 2
+      },
+      "physical_projection": {
+        "tail": 29,
+        "head": 37,
+        "some_join": 2
+      },
+      "either_extreme": 53,
+      "slot_pairs": 103339,
+      "slot_refuted": 10096,
+      "with_slot_refuted": 55,
+      "orders": 850020,
+      "order_refuted": 41152,
+      "with_order_refuted": 55,
+      "all_order_refuted": 0,
+      "literal_pairs": 0
+    },
+    "at_least_6": {
+      "pairs": 58,
+      "distinct_AB": 58,
+      "high_pairs": 35,
+      "word_counts": {
+        "unique": 12225696,
+        "budget_ok": 12138667,
+        "single": 619008,
+        "script": 11846752,
+        "high": 857,
+        "script_high": 827,
+        "single_high": 92
+      },
+      "highs_by_type": {
+        "active": 24,
+        "first": 13,
+        "last": 15,
+        "physical": 1
+      },
+      "physical_projection": {
+        "head": 13,
+        "tail": 15,
+        "some_join": 1
+      },
+      "either_extreme": 24,
+      "slot_pairs": 22428,
+      "slot_refuted": 3778,
+      "with_slot_refuted": 24,
+      "orders": 116364,
+      "order_refuted": 19486,
+      "with_order_refuted": 24,
+      "all_order_refuted": 0,
+      "literal_pairs": 0
+    },
+    "cross": {
+      "word_joins": 9,
+      "ids": [
+        165,
+        245,
+        283,
+        300,
+        389
+      ],
+      "different_AB": 4,
+      "task_edges": [
+        [
+          "dev-chain-braid-01",
+          447,
+          244
+        ],
+        [
+          "dev-chain-braid-02",
+          198,
+          264
+        ],
+        [
+          "dev-wide-mesh-01",
+          438,
+          21
+        ],
+        [
+          "dev-window-pins-02",
+          187,
+          251
+        ]
+      ],
+      "graph_count": 4
+    },
+    "new": {
+      "word_joins": 20,
+      "ids": [
+        145,
+        155,
+        159,
+        265,
+        294,
+        300,
+        303
+      ],
+      "different_AB": 7,
+      "task_edges": [
+        [
+          "dev-chain-braid-01",
+          47,
+          102
+        ],
+        [
+          "dev-chain-braid-01",
+          358,
+          109
+        ],
+        [
+          "dev-chain-braid-02",
+          440,
+          135
+        ],
+        [
+          "dev-window-pins-01",
+          311,
+          100
+        ]
+      ],
+      "graph_count": 3
+    },
+    "single": {
+      "all_high": 164,
+      "pairs": 50,
+      "direct_cross": 1
+    },
+    "script": {
+      "all_high": 1071,
+      "pairs": 94,
+      "direct_cross": 5
+    }
+  },
+  "other_record": [
+    [
+      376,
+      "c3ff4d72e2ff9fc2debb502b1b1f69ad916a0f5e40693c54ff272d2f3c8e7a70",
+      [
+        "dev-risk-coupled-02",
+        "2305159874271924643:1"
+      ]
+    ]
+  ],
+  "seam_readings": [
+    {
+      "id": 145,
+      "case": "dev-chain-braid-01",
+      "arm": "4",
+      "seed": "2305159874271924643",
+      "kind": "new",
+      "slot": 58,
+      "A": [
+        363,
+        101
+      ],
+      "B": [
+        401,
+        102
+      ],
+      "actual": [
+        47,
+        102
+      ],
+      "word_sha": "e47208bc650ba63b3284b35f3cb4bcbdb3f841511e766fc115d773815ad8d014",
+      "score": "30.10764738489920880357129994723390574297028943126647138438926161975673",
+      "low": "30.0701406484238893555560811551878093720037369326",
+      "single": false,
+      "script": true
+    },
+    {
+      "id": 145,
+      "case": "dev-chain-braid-01",
+      "arm": "4",
+      "seed": "2305159874271924643",
+      "kind": "new",
+      "slot": 58,
+      "A": [
+        363,
+        101
+      ],
+      "B": [
+        401,
+        102
+      ],
+      "actual": [
+        47,
+        102
+      ],
+      "word_sha": "ba6ad367aa086bd8bf9e83d9e420922498c065e95e801bf3ccca67bbe55efe60",
+      "score": "30.09943504606531920352038645603150700720373625260104816315758955837213",
+      "low": "30.0701406484238893555560811551878093720037369326",
+      "single": false,
+      "script": true
+    },
+    {
+      "id": 145,
+      "case": "dev-chain-braid-01",
+      "arm": "4",
+      "seed": "2305159874271924643",
+      "kind": "new",
+      "slot": 58,
+      "A": [
+        363,
+        101
+      ],
+      "B": [
+        401,
+        102
+      ],
+      "actual": [
+        47,
+        102
+      ],
+      "word_sha": "b7c0d40154becda6a91802428230059558790d8fc3e924498ecb57cee29f11ef",
+      "score": "30.09102520028852463720920512245172322916135823999981539771107236946670",
+      "low": "30.0701406484238893555560811551878093720037369326",
+      "single": false,
+      "script": true
+    },
+    {
+      "id": 145,
+      "case": "dev-chain-braid-01",
+      "arm": "4",
+      "seed": "2305159874271924643",
+      "kind": "new",
+      "slot": 58,
+      "A": [
+        363,
+        101
+      ],
+      "B": [
+        401,
+        102
+      ],
+      "actual": [
+        47,
+        102
+      ],
+      "word_sha": "acb33762a3d1a41632e7de5bb7f3450270fc8616124687edc4b317d7847e8ef7",
+      "score": "30.08845988393323920679742355538355670399484127367439465650088184421395",
+      "low": "30.0701406484238893555560811551878093720037369326",
+      "single": false,
+      "script": true
+    },
+    {
+      "id": 145,
+      "case": "dev-chain-braid-01",
+      "arm": "4",
+      "seed": "2305159874271924643",
+      "kind": "new",
+      "slot": 58,
+      "A": [
+        363,
+        101
+      ],
+      "B": [
+        401,
+        102
+      ],
+      "actual": [
+        47,
+        102
+      ],
+      "word_sha": "b654d7835051bb3d1188e3a72dec5bdf8807d24b7137a3c80072c6469c4ebeb9",
+      "score": "30.07183709325817225506595642136584370839475704552254027810071653123534",
+      "low": "30.0701406484238893555560811551878093720037369326",
+      "single": false,
+      "script": true
+    },
+    {
+      "id": 145,
+      "case": "dev-chain-braid-01",
+      "arm": "4",
+      "seed": "2305159874271924643",
+      "kind": "new",
+      "slot": 58,
+      "A": [
+        363,
+        101
+      ],
+      "B": [
+        401,
+        102
+      ],
+      "actual": [
+        47,
+        102
+      ],
+      "word_sha": "e1f7e9f8467e8b438ca84583c45edb9c751086d3134c41124df55fb922f6516d",
+      "score": "30.07170466834904823705296671357491971001720438039382693392490234486620",
+      "low": "30.0701406484238893555560811551878093720037369326",
+      "single": false,
+      "script": true
+    },
+    {
+      "id": 155,
+      "case": "dev-chain-braid-01",
+      "arm": "4",
+      "seed": "15890483739553499579",
+      "kind": "new",
+      "slot": 58,
+      "A": [
+        401,
+        102
+      ],
+      "B": [
+        363,
+        101
+      ],
+      "actual": [
+        47,
+        102
+      ],
+      "word_sha": "559c1843f02d6f9ecfec40bfac7ecc8b7077ea8afca1ce73d725e8d4f9973bd0",
+      "score": "30.11821814166663292653070605076422224739789938047478883793948211755553",
+      "low": "30.0905496403609737253413664182310742958667720365",
+      "single": false,
+      "script": true
+    },
+    {
+      "id": 155,
+      "case": "dev-chain-braid-01",
+      "arm": "4",
+      "seed": "15890483739553499579",
+      "kind": "new",
+      "slot": 58,
+      "A": [
+        401,
+        102
+      ],
+      "B": [
+        363,
+        101
+      ],
+      "actual": [
+        47,
+        102
+      ],
+      "word_sha": "76cc1a9cd3b0ad2fbc1602f02dd29047d614a1472f45ae6a6a19fc676b4d9cad",
+      "score": "30.10595522222572211947541801929337718183153445367701183354363646693255",
+      "low": "30.0905496403609737253413664182310742958667720365",
+      "single": false,
+      "script": true
+    },
+    {
+      "id": 294,
+      "case": "dev-chain-braid-01",
+      "arm": "6",
+      "seed": "11654215392936181404",
+      "kind": "new",
+      "slot": 58,
+      "A": [
+        363,
+        101
+      ],
+      "B": [
+        401,
+        102
+      ],
+      "actual": [
+        47,
+        102
+      ],
+      "word_sha": "3c50d3a044b8125057ff30ef3b425c4e4e95cbc808829df9dc952d925b0a40df",
+      "score": "30.09407847015567599841345818624178988516692134910398936761442271251795",
+      "low": "30.0732395079508233270217777654815145892451962623",
+      "single": false,
+      "script": true
+    },
+    {
+      "id": 294,
+      "case": "dev-chain-braid-01",
+      "arm": "6",
+      "seed": "11654215392936181404",
+      "kind": "new",
+      "slot": 58,
+      "A": [
+        363,
+        101
+      ],
+      "B": [
+        401,
+        102
+      ],
+      "actual": [
+        47,
+        102
+      ],
+      "word_sha": "3b23b2575ee56547111ffc4eff0c7a589d77b47ebbbda97481a80b344eb5aebb",
+      "score": "30.09257876455294685217346745604456205703702277024538705056251074444618",
+      "low": "30.0732395079508233270217777654815145892451962623",
+      "single": false,
+      "script": true
+    },
+    {
+      "id": 294,
+      "case": "dev-chain-braid-01",
+      "arm": "6",
+      "seed": "11654215392936181404",
+      "kind": "new",
+      "slot": 58,
+      "A": [
+        363,
+        101
+      ],
+      "B": [
+        401,
+        102
+      ],
+      "actual": [
+        47,
+        102
+      ],
+      "word_sha": "3674243c0b05f896f8af6cd7befea2bc820f289d147b8a5f49b4c5a085a50df3",
+      "score": "30.07484905907091404042215961027272900459416179670569245518060779578409",
+      "low": "30.0732395079508233270217777654815145892451962623",
+      "single": false,
+      "script": true
+    },
+    {
+      "id": 294,
+      "case": "dev-chain-braid-01",
+      "arm": "6",
+      "seed": "11654215392936181404",
+      "kind": "new",
+      "slot": 58,
+      "A": [
+        363,
+        101
+      ],
+      "B": [
+        401,
+        102
+      ],
+      "actual": [
+        47,
+        102
+      ],
+      "word_sha": "69cb74bf681132001fe034bbe51ca29652a38c1c0b0c0abe391cc3f462e19e74",
+      "score": "30.07471695197421355270636754717005775983668641462966028117214176783641",
+      "low": "30.0732395079508233270217777654815145892451962623",
+      "single": false,
+      "script": true
+    },
+    {
+      "id": 294,
+      "case": "dev-chain-braid-01",
+      "arm": "6",
+      "seed": "11654215392936181404",
+      "kind": "new",
+      "slot": 58,
+      "A": [
+        363,
+        101
+      ],
+      "B": [
+        401,
+        102
+      ],
+      "actual": [
+        47,
+        102
+      ],
+      "word_sha": "2d89cb16d639595d8a95f99ae94a3d0bffe59a2943e5194cca3bdb2a76a3d3c1",
+      "score": "30.07335046396531451678149732295528714280612901122765944353106003803898",
+      "low": "30.0732395079508233270217777654815145892451962623",
+      "single": false,
+      "script": true
+    },
+    {
+      "id": 300,
+      "case": "dev-chain-braid-01",
+      "arm": "6",
+      "seed": "16582623052815959827",
+      "kind": "new",
+      "slot": 10,
+      "A": [
+        251,
+        447
+      ],
+      "B": [
+        225,
+        109
+      ],
+      "actual": [
+        358,
+        109
+      ],
+      "word_sha": "a3b31272acceba5c9f2c784086592f619dcfbe896204b7fc130684c342b0b657",
+      "score": "30.10862975655975023618937206732618365817585244344898352439718717820638",
+      "low": "30.1079057772539718813947426095115809885046107277",
+      "single": false,
+      "script": true
+    },
+    {
+      "id": 300,
+      "case": "dev-chain-braid-01",
+      "arm": "6",
+      "seed": "16582623052815959827",
+      "kind": "cross",
+      "slot": 12,
+      "A": [
+        109,
+        244
+      ],
+      "B": [
+        447,
+        51
+      ],
+      "actual": [
+        447,
+        244
+      ],
+      "word_sha": "a3b31272acceba5c9f2c784086592f619dcfbe896204b7fc130684c342b0b657",
+      "score": "30.10862975655975023618937206732618365817585244344898352439718717820638",
+      "low": "30.1079057772539718813947426095115809885046107277",
+      "single": false,
+      "script": true
+    },
+    {
+      "id": 159,
+      "case": "dev-chain-braid-02",
+      "arm": "4",
+      "seed": "8681186804281067399",
+      "kind": "new",
+      "slot": 89,
+      "A": [
+        440,
+        188
+      ],
+      "B": [
+        394,
+        154
+      ],
+      "actual": [
+        440,
+        135
+      ],
+      "word_sha": "ba7274f0ea5591d28795ad324d4dd7b19f9d04beeedbcab63dd25793dd9b10d9",
+      "score": "30.47576320080882003444788703664610890312598860143968023397759962728532",
+      "low": "30.4673230759508923035958750226222469519831966851",
+      "single": true,
+      "script": false
+    },
+    {
+      "id": 159,
+      "case": "dev-chain-braid-02",
+      "arm": "4",
+      "seed": "8681186804281067399",
+      "kind": "new",
+      "slot": 89,
+      "A": [
+        440,
+        188
+      ],
+      "B": [
+        394,
+        154
+      ],
+      "actual": [
+        440,
+        135
+      ],
+      "word_sha": "613d56c95573978939decbc9b048d39b0fd0cadf7e5f2fd98a3f48d62cb6fb4e",
+      "score": "30.46873164942065068286870509549674316612327929514835223160219177928666",
+      "low": "30.4673230759508923035958750226222469519831966851",
+      "single": true,
+      "script": false
+    },
+    {
+      "id": 165,
+      "case": "dev-chain-braid-02",
+      "arm": "4",
+      "seed": "13770187700417583193",
+      "kind": "cross",
+      "slot": 263,
+      "A": [
+        198,
+        320
+      ],
+      "B": [
+        114,
+        264
+      ],
+      "actual": [
+        198,
+        264
+      ],
+      "word_sha": "61a8b91f72953d74bd1caa7775c888746a7590fcad0938acd99214dbfa6d51db",
+      "score": "30.51950877332146646342334819539609639191056456659917872582516058767715",
+      "low": "30.4899207036268144612722848393950778081082472185",
+      "single": false,
+      "script": true
+    },
+    {
+      "id": 303,
+      "case": "dev-chain-braid-02",
+      "arm": "6",
+      "seed": "8681186804281067399",
+      "kind": "new",
+      "slot": 89,
+      "A": [
+        440,
+        188
+      ],
+      "B": [
+        394,
+        154
+      ],
+      "actual": [
+        440,
+        135
+      ],
+      "word_sha": "d3ca27c11bb1362af896e7a3cf621b0c9f2cccc24c7f4da312dcbee265bf7801",
+      "score": "30.47840582191539048588494347639011822482921315479406460391017362084557",
+      "low": "30.4487443703646283061910036215408637539098711288",
+      "single": true,
+      "script": false
+    },
+    {
+      "id": 303,
+      "case": "dev-chain-braid-02",
+      "arm": "6",
+      "seed": "8681186804281067399",
+      "kind": "new",
+      "slot": 89,
+      "A": [
+        440,
+        188
+      ],
+      "B": [
+        394,
+        154
+      ],
+      "actual": [
+        440,
+        135
+      ],
+      "word_sha": "a4be6516dbbde7cf42f15d192527705e48d7cf21d85e815e288f1b0af065ddb2",
+      "score": "30.45723432824152325748165687969538275473884800340642103246837439640581",
+      "low": "30.4487443703646283061910036215408637539098711288",
+      "single": true,
+      "script": false
+    },
+    {
+      "id": 303,
+      "case": "dev-chain-braid-02",
+      "arm": "6",
+      "seed": "8681186804281067399",
+      "kind": "new",
+      "slot": 89,
+      "A": [
+        440,
+        188
+      ],
+      "B": [
+        394,
+        154
+      ],
+      "actual": [
+        440,
+        135
+      ],
+      "word_sha": "75815dec35ca5b9f4ac1b33b8108970e14253f913cf0c1c7c64a375e31320d57",
+      "score": "30.45306443591197146885222809678955539208018702692864237676987054868967",
+      "low": "30.4487443703646283061910036215408637539098711288",
+      "single": true,
+      "script": false
+    },
+    {
+      "id": 245,
+      "case": "dev-wide-mesh-01",
+      "arm": "4",
+      "seed": "9330259598369933578",
+      "kind": "cross",
+      "slot": 217,
+      "A": [
+        196,
+        21
+      ],
+      "B": [
+        438,
+        439
+      ],
+      "actual": [
+        438,
+        21
+      ],
+      "word_sha": "f4e24685c21f5cee0af136e1872694b2d6e6afc6d18b15abd10c76dc8b23ae70",
+      "score": "41.31569211683413109156066124923708016410685832725832716074436231478086",
+      "low": "41.3145295507734664730154094970074069809956056823",
+      "single": false,
+      "script": true
+    },
+    {
+      "id": 389,
+      "case": "dev-wide-mesh-01",
+      "arm": "6",
+      "seed": "9330259598369933578",
+      "kind": "cross",
+      "slot": 217,
+      "A": [
+        196,
+        21
+      ],
+      "B": [
+        438,
+        439
+      ],
+      "actual": [
+        438,
+        21
+      ],
+      "word_sha": "f4e24685c21f5cee0af136e1872694b2d6e6afc6d18b15abd10c76dc8b23ae70",
+      "score": "41.31569211683413109156066124923708016410685832725832716074436231478086",
+      "low": "41.3145295507734664730154094970074069809956056823",
+      "single": false,
+      "script": true
+    },
+    {
+      "id": 265,
+      "case": "dev-window-pins-01",
+      "arm": "4",
+      "seed": "2305159874271924643",
+      "kind": "new",
+      "slot": 29,
+      "A": [
+        287,
+        193
+      ],
+      "B": [
+        311,
+        314
+      ],
+      "actual": [
+        311,
+        100
+      ],
+      "word_sha": "6dc86ccd6a9250d21e4d4a20b026daac9443ee452ad3c1c163b828c1c520bff3",
+      "score": "29.45087609899321989475176739849960718573241209310608000213229464452083",
+      "low": "29.4450933846959344086756339625377136690798323615",
+      "single": true,
+      "script": false
+    },
+    {
+      "id": 283,
+      "case": "dev-window-pins-02",
+      "arm": "4",
+      "seed": "11817949964510859231",
+      "kind": "cross",
+      "slot": 176,
+      "A": [
+        50,
+        251
+      ],
+      "B": [
+        187,
+        172
+      ],
+      "actual": [
+        187,
+        251
+      ],
+      "word_sha": "fa8e8c754d938c7d54d032bad13e1721627f6041dd325f339ef62a3fb46a6337",
+      "score": "30.33823956747174601589326552903157898777744950011615331334672250209745",
+      "low": "30.3222455464710622728182850822198502826777507501",
+      "single": true,
+      "script": true
+    },
+    {
+      "id": 283,
+      "case": "dev-window-pins-02",
+      "arm": "4",
+      "seed": "11817949964510859231",
+      "kind": "cross",
+      "slot": 176,
+      "A": [
+        50,
+        251
+      ],
+      "B": [
+        187,
+        172
+      ],
+      "actual": [
+        187,
+        251
+      ],
+      "word_sha": "42e6a6480bb14ec1cb6e06932588930c59e451c89dccaa77b11818a1e176c1b4",
+      "score": "30.33293685326220102572854081357192288557028442705554051639645577470294",
+      "low": "30.3222455464710622728182850822198502826777507501",
+      "single": true,
+      "script": true
+    },
+    {
+      "id": 283,
+      "case": "dev-window-pins-02",
+      "arm": "4",
+      "seed": "11817949964510859231",
+      "kind": "cross",
+      "slot": 176,
+      "A": [
+        50,
+        251
+      ],
+      "B": [
+        187,
+        172
+      ],
+      "actual": [
+        187,
+        251
+      ],
+      "word_sha": "59f83dca978f09f5ff2f3ea004f6d4d6a0f0af92f0c4a79c3ad86c78746b3590",
+      "score": "30.32854162073629746941260105641768646944620858447705888242084464587106",
+      "low": "30.3222455464710622728182850822198502826777507501",
+      "single": true,
+      "script": true
+    },
+    {
+      "id": 283,
+      "case": "dev-window-pins-02",
+      "arm": "4",
+      "seed": "11817949964510859231",
+      "kind": "cross",
+      "slot": 176,
+      "A": [
+        50,
+        251
+      ],
+      "B": [
+        187,
+        172
+      ],
+      "actual": [
+        187,
+        251
+      ],
+      "word_sha": "7c422a45a4f7d4b0ad830930fba35963bc3beb17693c0210834c67fd7ae109b4",
+      "score": "30.32354381432941182106493165918353037908647319353523766322718629561695",
+      "low": "30.3222455464710622728182850822198502826777507501",
+      "single": true,
+      "script": true
+    },
+    {
+      "id": 283,
+      "case": "dev-window-pins-02",
+      "arm": "4",
+      "seed": "11817949964510859231",
+      "kind": "cross",
+      "slot": 176,
+      "A": [
+        50,
+        251
+      ],
+      "B": [
+        187,
+        172
+      ],
+      "actual": [
+        187,
+        251
+      ],
+      "word_sha": "e087f9fc919db87c8e9aa5fbe8a61adcc82836cddff511f33c3a6e2715b783d1",
+      "score": "30.32325074016793886003670469221492739288990523150069609319459719184530",
+      "low": "30.3222455464710622728182850822198502826777507501",
+      "single": true,
+      "script": true
+    }
+  ]
+}

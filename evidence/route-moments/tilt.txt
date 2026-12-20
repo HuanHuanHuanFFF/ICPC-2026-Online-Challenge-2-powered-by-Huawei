@@ -1,0 +1,51 @@
+beta=1.80601455937e-05 eta=7.81076046593e-05 xi=7.85776590403e-05
+n=500 sd units, risk error <= 2.7978657245798145e-06 full H error <= 9.906081885616673e-05
+n=2 mode=risk seed=112272 sd=15 shift/sd=-0.00099999967 plain_error/sd=0.00099999967 fit_error/sd=3.3333314e-10 bound/sd=1.8060146e-05
+  budgets=3 max_cdf_delta=0.00049999983 max_cdf_width=0.0019980013 max_point_delta=0.0054579986 max_point_bound=0.012872663
+n=3 mode=risk seed=112273 sd=273.99072 shift/sd=-0.00088689134 plain_error/sd=0.00088689134 fit_error/sd=8.1750029e-17 bound/sd=1.6017387e-05
+  budgets=11 max_cdf_delta=0.00033355556 max_cdf_width=0.0039920107 max_point_delta=0.0040058791 max_point_bound=0.06799236
+n=5 mode=risk seed=112275 sd=433.78095 shift/sd=-0.00069205436 plain_error/sd=0.00069205436 fit_error/sd=2.9433207e-18 bound/sd=1.2498602e-05
+  budgets=221 max_cdf_delta=0.00026667498 max_cdf_width=0.0079680852 max_point_delta=0.0023226347 max_point_bound=0.10007795
+n=6 mode=risk seed=112276 sd=564.66598 shift/sd=-0.00071723818 plain_error/sd=0.00071723818 fit_error/sd=9.3392547e-18 bound/sd=1.2953426e-05
+  budgets=991 max_cdf_delta=0.00025972313 max_cdf_width=0.0099501663 max_point_delta=0.0022956377 max_point_bound=0.11822444
+n=2 mode=edge seed=112282 sd=33 shift/sd=-1 plain_error/sd=0 fit_error/sd=0 bound/sd=3.6120291e-05
+  budgets=3 max_cdf_delta=0.5 max_cdf_width=1 max_point_delta=9.9681031 max_point_bound=13.733557
+n=3 mode=edge seed=112283 sd=86.096845 shift/sd=-0.37765409 plain_error/sd=0.00017219562 fit_error/sd=2.2730773e-12 bound/sd=2.2444906e-05
+  budgets=11 max_cdf_delta=0.33343283 max_cdf_width=1 max_point_delta=2.294828 max_point_bound=9.5556925
+n=5 mode=edge seed=112285 sd=330.91338 shift/sd=-0.32639168 plain_error/sd=2.2284131e-05 fit_error/sd=9.4676595e-09 bound/sd=1.7491818e-05
+  budgets=233 max_cdf_delta=0.21672043 max_cdf_width=1 max_point_delta=0.42859154 max_point_bound=2.9081476
+n=6 mode=edge seed=112286 sd=407.64568 shift/sd=-0.19377923 plain_error/sd=1.6523734e-05 fit_error/sd=7.4645014e-08 bound/sd=1.4513839e-05
+  budgets=899 max_cdf_delta=0.11108871 max_cdf_width=0.99724986 max_point_delta=0.1498227 max_point_bound=1.7246278
+n=2 mode=step seed=112292 sd=14.5 shift/sd=0.18624948 plain_error/sd=0.00096513105 fit_error/sd=3.4085426e-08 bound/sd=0.00011470413
+  budgets=3 max_cdf_delta=0.09312474 max_cdf_width=1 max_point_delta=2.8760839 max_point_bound=20.65788
+n=3 mode=step seed=112293 sd=260.25292 shift/sd=0.13769492 plain_error/sd=0.00064750845 fit_error/sd=6.2026982e-08 bound/sd=8.6801441e-05
+  budgets=11 max_cdf_delta=0.08686744 max_cdf_width=1 max_point_delta=1.9761318 max_point_bound=39.074792
+n=5 mode=step seed=112295 sd=170.27037 shift/sd=0.0084441298 plain_error/sd=0.00073040129 fit_error/sd=6.6853509e-09 bound/sd=4.5036306e-05
+  budgets=195 max_cdf_delta=0.010810473 max_cdf_width=1 max_point_delta=0.22605102 max_point_bound=18.463957
+n=6 mode=step seed=112296 sd=372.75584 shift/sd=-0.010373087 plain_error/sd=0.00069639719 fit_error/sd=6.064078e-09 bound/sd=4.8609942e-05
+  budgets=969 max_cdf_delta=0.0064931053 max_cdf_width=0.99587479 max_point_delta=0.1674694 max_point_bound=37.546021
+n=2 mode=dense seed=112302 sd=17.5 shift/sd=-0.16842117 plain_error/sd=0.00041000051 fit_error/sd=5.1983209e-09 bound/sd=0.00011470413
+  budgets=3 max_cdf_delta=0.084210584 max_cdf_width=1 max_point_delta=2.7761701 max_point_bound=22.928885
+n=3 mode=dense seed=112303 sd=160.39197 shift/sd=0.032996408 plain_error/sd=0.00040627521 fit_error/sd=1.9998502e-08 bound/sd=8.9551768e-05
+  budgets=11 max_cdf_delta=0.031629103 max_cdf_width=1 max_point_delta=0.9611801 max_point_bound=36.020858
+n=5 mode=dense seed=112305 sd=669.63267 shift/sd=0.041079099 plain_error/sd=2.0470914e-05 fit_error/sd=4.1596265e-08 bound/sd=4.7985098e-05
+  budgets=235 max_cdf_delta=0.024025047 max_cdf_width=1 max_point_delta=0.55372066 max_point_bound=40.000761
+n=6 mode=dense seed=112306 sd=837.12902 shift/sd=0.017073597 plain_error/sd=6.4150219e-06 fit_error/sd=1.7690349e-08 bound/sd=3.8380964e-05
+  budgets=1091 max_cdf_delta=0.011836937 max_cdf_width=0.98899945 max_point_delta=0.31577205 max_point_bound=34.037634
+n=2 mode=extreme seed=112312 sd=2.4999988e+08 shift/sd=-0.33260069 plain_error/sd=0.00073264551 fit_error/sd=4.4328713e-08 bound/sd=0.00011470413
+  budgets=3 max_cdf_delta=0.16630034 max_cdf_width=1 max_point_delta=12.085834 max_point_bound=59.397813
+n=3 mode=extreme seed=112313 sd=2.5008489e+08 shift/sd=0.015131752 plain_error/sd=0.00014226373 fit_error/sd=1.6003245e-07 bound/sd=9.6629531e-05
+  budgets=11 max_cdf_delta=0.040302719 max_cdf_width=1 max_point_delta=0.419131 max_point_bound=36.626411
+n=5 mode=extreme seed=112315 sd=2.5026495e+08 shift/sd=-0.0081475769 plain_error/sd=3.449175e-05 fit_error/sd=6.2578232e-08 bound/sd=8.7549784e-05
+  budgets=239 max_cdf_delta=0.011922388 max_cdf_width=1 max_point_delta=0.32329661 max_point_bound=52.691586
+n=6 mode=extreme seed=112316 sd=2.503702e+08 shift/sd=-0.0096164546 plain_error/sd=3.5688489e-05 fit_error/sd=9.1114154e-09 bound/sd=8.5713045e-05
+  budgets=1439 max_cdf_delta=0.0085643173 max_cdf_width=1 max_point_delta=0.3600818 max_point_bound=52.645541
+n=2 mode=flat seed=112322 sd=0 shift/sd=0 plain_error/sd=0 fit_error/sd=0 bound/sd=0
+  budgets=1 max_cdf_delta=0 max_cdf_width=0 max_point_delta=0 max_point_bound=0
+n=3 mode=flat seed=112323 sd=0 shift/sd=0 plain_error/sd=0 fit_error/sd=0 bound/sd=0
+  budgets=1 max_cdf_delta=0 max_cdf_width=0 max_point_delta=1.9602874e-15 max_point_bound=0
+n=5 mode=flat seed=112325 sd=0 shift/sd=0 plain_error/sd=0 fit_error/sd=0 bound/sd=0
+  budgets=1 max_cdf_delta=0 max_cdf_width=0 max_point_delta=7.758045e-16 max_point_bound=0
+n=6 mode=flat seed=112326 sd=0 shift/sd=0 plain_error/sd=0 fit_error/sd=0 bound/sd=0
+  budgets=1 max_cdf_delta=0 max_cdf_width=0 max_point_delta=1.4728988e-15 max_point_bound=0
+All means, conditional responses and hard-gate enclosures OK.

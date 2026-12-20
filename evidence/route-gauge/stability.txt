@@ -1,0 +1,19 @@
+n=4 recovered ordered pairs=36
+n=5 recovered ordered pairs=60
+n=6 recovered ordered pairs=90
+n=7 recovered ordered pairs=126
+n=4 D direct paths=24 range=2
+n=5 D direct paths=120 range=4
+n=6 D direct paths=720 range=6
+n=7 D direct paths=5040 range=8
+D compact cases=497 max cost upper bound=887790/1000000
+n=4 skew direct paths=24 range=2
+n=5 skew direct paths=120 range=2
+n=6 skew direct paths=720 range=2
+n=7 skew direct paths=5040 range=2
+skew compact cases=497 max cost upper bound=128766/1000000
+n=4 sym direct paths=24 range=1
+n=5 sym direct paths=120 range=1
+n=6 sym direct paths=720 range=1
+n=7 sym direct paths=5040 range=1
+sym compact cases=497 max cost upper bound=127757/1000000

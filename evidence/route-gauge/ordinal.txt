@@ -1,0 +1,6 @@
+all pairs=307 valid_sets=1058 ranks=[(8, 63), (9, 995)] ordinal8=1058 ordinal10=995
+lex pairs=302 valid_sets=570 ranks=[(8, 58), (9, 512)] ordinal8=570 ordinal10=512
+max pairs=276 valid_sets=488 ranks=[(8, 5), (9, 483)] ordinal8=488 ordinal10=483
+fee_gt pairs=7 valid_sets=15 ranks=[(9, 15)] ordinal8=15 ordinal10=15
+near_and_fee_gt pairs=5 valid_sets=10 ranks=[(9, 10)] ordinal8=10 ordinal10=10
+tight_and_fee_gt pairs=3 valid_sets=3 ranks=[(9, 3)] ordinal8=3 ordinal10=3

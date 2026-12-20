@@ -1,0 +1,5 @@
+capacity {'raw_sha256': '83b411b194f1ad008d0c55e43dbf57277da62ffa2176a2960b4092ee7c8e0240', 'orders_checked': 87376, 'integer_inverse_sizes': 125, 'cardinalities': 7750}
+m=125 {'m': 125, 'old': 44784821838, 'new': 44784714088, 'six': ['1016000', '16171875/16', '4026375/4', '4444625', '7505875/2', '736250'], 'min_gap': 736250, 'min_count': 1}
+detour {'exact_small_states': 3752, 'steps': 7998, 'first_bad_coarse': 15, 'first_bad_order': 5}
+m=125 {'m': 125, 'shift': 123, 'steps': 126, 'exact_small_states': 0, 'start': -83337216, 'half': -202699454, 'final': -2084312, 'goal': -107750, 'upper_L': '-5766376', 'upper_R_failed_attempt': '56297809/2', 'quadratic_certificate': -4891368, 'right_first': 117277926}
+color exact Counter({'cyclic_trials': 45174, 'color_words': 279, 'words_n9': 217, 'feasible': 185, 'forced_jump_checks': 62, 'words_n8': 36, 'words_n7': 16, 'extra_base': 12, 'words_n6': 6, 'words_n4': 2, 'words_n3': 1, 'words_n5': 1}) [[{'w': '00001001', 'p': '4/15', 'short': '13/12'}, {'w': '00010001', 'p': '3/10', 'short': '13/9'}]]
