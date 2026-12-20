@@ -1,6 +1,6 @@
 {
   "scope": "Official visible aggregate results only; no inference from hidden tests.",
-  "verifiedAt": "2026-12-20T21:26:08Z",
+  "verifiedAt": "2026-12-20T21:45:59Z",
   "records": {
     "402992961": {
       "name": "CaravanPacketSnapshot",
@@ -29,6 +29,20 @@
       "points": 912.016,
       "timeMs": 4484,
       "memoryKB": 57876
+    },
+    "402995989": {
+      "name": "CaravanLiveQuota",
+      "sourceGitBlob": "8c5e154483d5637a4a0f6dd085b7cbacd8e6f58f",
+      "points": 911.882,
+      "timeMs": 4500,
+      "memoryKB": 57696
+    },
+    "402996565": {
+      "name": "CaravanPacketQuota",
+      "sourceGitBlob": "63024f0bec3badee4ea89fd90af8194c0660c9e6",
+      "points": 911.121,
+      "timeMs": 4468,
+      "memoryKB": 57848
     }
   }
 }
