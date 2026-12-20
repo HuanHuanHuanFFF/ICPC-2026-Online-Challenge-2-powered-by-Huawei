@@ -1,0 +1,13 @@
+uniform raw lower 1.6641711054845494e-08
+adjacent extreme states False
+g 2 words 64 peaks both 22 minimum ten-place units 62707
+g 3 words 512 peaks both 150 minimum ten-place units 43907
+g 4 words 4096 peaks both 1064 minimum ten-place units 33622
+g 5 words 32768 peaks both 7728 minimum ten-place units 27135
+g 83 local assignments 664 expanded SHA256 ea48ce5d23f224da3e3cecf2f285099af05899a95aea2fa712bcedbaac0edd73
+adjacent extreme states True
+g 2 words 64 peaks both 22 minimum ten-place units 62561
+g 3 words 512 peaks both 150 minimum ten-place units 43804
+g 4 words 4096 peaks both 1064 minimum ten-place units 33543
+g 5 words 32768 peaks both 7728 minimum ten-place units 27071
+g 83 local assignments 664 expanded SHA256 9d444437005e4824ecd03be745e39acea34f117223c73d55efbc1a7a2dc03b1b

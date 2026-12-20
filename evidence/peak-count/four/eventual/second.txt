@@ -1,0 +1,9 @@
+directed edges 12 one-factor ideals 28 two HH closures >=35
+mixed support envelopes 57 lowest forced Z sum 8
+mixed mean 7/64 mean square 83/64 centered variance 5263/4096
+g 2 matching 24 directional next formula 22 irregular ordinary only 20 two-special asymptotic formula 26
+g 3 matching 160 directional next formula 150 irregular ordinary only 140 two-special asymptotic formula 160
+g 4 matching 1120 directional next formula 1064 irregular ordinary only 1008 two-special asymptotic formula 1100
+g 5 matching 8064 directional next formula 7728 irregular ordinary only 7392 two-special asymptotic formula 7880
+g 83 matching 55937220649331974150805845247235745428356404191461417960654628107531059200 directional next formula 55770740825970867084880827850666591424105343464701116121486013142925312000 irregular ordinary only 55604261002609760018955810454097437419854282737940814282317398178319564800 two-special asymptotic formula 55745207110731433485812573648738807067625119426854444060263832933629952000
+extended tables 32 distinct g=3 template sets 18432

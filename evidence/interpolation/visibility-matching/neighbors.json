@@ -1,0 +1,15 @@
+{
+  "4": {
+    "sizes": 14,
+    "candidate_special_edges": 56,
+    "first_faces": 277
+  },
+  "5": {
+    "sizes": 42,
+    "candidate_special_edges": 2,
+    "first_faces": 0
+  },
+  "6": {
+    "sizes": 42
+  }
+}

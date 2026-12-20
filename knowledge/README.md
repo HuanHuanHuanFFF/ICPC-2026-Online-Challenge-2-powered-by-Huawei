@@ -6,9 +6,11 @@
 
 - [任意异质加性开关的同步步幅](visibility.md)用两个方向的投影宽度给出锐界。250 位要同时翻至少 125 位时，任意模式都可扩展的宽度至多 63。[两群的整条观测曲线](../evidence/interpolation/visibility-cohorts/two.md)和[星形舍入断裂](../evidence/interpolation/visibility-star/README.md)另有更细的条件。
 - [Lean 认证的范围](../evidence/interpolation/visibility-general/formal/README.md)列出路径、交换引理和取等模型的依赖。[混缝](visibility-seams.md)给出新锐界，250 位、任意 64 位都能扩展时，无缝、一缝、三角形分别最多需 124、125、126 位同步。[独立核验](../evidence/interpolation/visibility-seams/review/README.md)包括最小分差。
+- [两条不交的混缝](../evidence/interpolation/visibility-matching/README.md)在 $k=2d-1,2d$ 已有精确界，另见[删除小增量](../evidence/interpolation/visibility-matching/tail/README.md)和[两个高角族的最近距离](../evidence/interpolation/visibility-bridge/README.md)。一般异质情况仍有缺口。
 - [一个真实预算截面](../evidence/interpolation/visibility-cost/README.md)足以破坏无缝界。[三分之二阈值](../evidence/interpolation/visibility-cost/subsidy.md)和[单孔引理](../evidence/interpolation/visibility-cost/puncture.md)说明何时能恢复单翻或小步连通。
 - [合看多少位才能判定步幅](../evidence/interpolation/visibility-cohorts/ext/small/bound.md)在实模型有四档锐界，依靠[三群反例](../evidence/interpolation/visibility-counter/README.md)、[四群取等](../evidence/interpolation/visibility-counter/next/README.md)和[最宽一档的必要条件](../evidence/interpolation/visibility-cohorts/ext/sharp.md)。原题另见[小步幅的 101 组核验](../evidence/interpolation/visibility-cohorts/ext/small/native.md)、[54 个边界实例](../evidence/interpolation/visibility-counter/range/README.md)及[五群](../evidence/interpolation/visibility-counter/fifth/README.md)。
 - [500 项实例](../evidence/interpolation/visibility-cohorts/ext/near/actual.md)有 250 位，任意 119 位的模式全能延拓，联合 129 位仍低估真实步幅 5。[步幅 5 的实参数界](../evidence/interpolation/visibility-cohorts/ext/near/five.md)与[一般调和权重构造](../evidence/interpolation/visibility-counter/harmonic/README.md)说明所需位数可以多接近下限。
+- [五群族的下界](../evidence/interpolation/visibility-cohorts/ext/rates/README.md)与[限定子族的常数取等](../evidence/interpolation/visibility-cohorts/ext/nine/proof.md)解释哪些条件会卡住规模。[大步幅的线性构造](../evidence/interpolation/visibility-counter/linear/extension/README.md)与[更多原生图](../evidence/interpolation/visibility-counter/larger/README.md)分别核对渐近式和整数可达性。
 - [双亲两种支撑的精确交集](dual-support.md)解释按槽位取值和按后继取边时，哪些改变必须同步。
 - [单缝证据与 943 对给定端点](slot-barriers.md)给出完整账本、失配边干预、按行置换对照和跨家族失败。对照[完整域反例](full-domain-barriers.md)，注意额外中间词可以推翻槽位域的证据。
 - [最小同步步幅](synchronous-moves.md)检验两位信息的极限。另有一张[463 任务原生图](../evidence/interpolation/physical/README.md)，可以严格区分四任务局部峰、四条断弧和三个外来槽。
@@ -19,13 +21,16 @@
 - [预算删角后的仙人掌峰数](../evidence/peak-count/budget-cactus/proof.md)、[峰率的渐近刚性](../evidence/peak-count/four/CACTUS.md)、[四个三角形的有限缺口](../evidence/peak-count/four/README.md)。全图渐近结论不能代替 12 位的确切答案。
 - [充分多组不交三角形的精确峰数与取等分类](../evidence/peak-count/four/eventual/README.md)不指定生效组数。[四组的有限上界](../evidence/peak-count/four/mixed/DELTA.md)已压到 1146，仍与 1120 相隔。另见[恰有两个单极端组](../evidence/peak-count/four/eventual/TWO.md)从第四组起的严格界。
 - [缺少局部状态](../evidence/peak-count/four/eventual/MISSING.md)、[三个单极端组](../evidence/peak-count/four/eventual/THREE.md)有额外的有限规模界。
+- [三角形计数独立复算入口](../evidence/peak-count/four/READBACK.md)及[方向分类第三档](../evidence/peak-count/four/eventual/THIRD.md)区分有限缺口与充分大时的分类结论。
 
 ## 线性价格能看见哪些冠军
 
 - [最大原分差与近取等条件](price-loss.md)讨论扫描所有严格正权重并保留所有并列的极限。[单块与可加直积](../evidence/price-loss/independent/README.md)说明哪些额外结构能大幅压低缺口。
 - 极值的[通用上界](../evidence/price-loss/chords/rigidity/upper.md)、[三位赢家取等](../evidence/price-loss/chords/rigidity/attain.md)、[位置恰三种](../evidence/price-loss/chords/positions/README.md)和[两位赢家的较小极值](../evidence/price-loss/transfer/two-support/README.md)分开证明。另见[整数第二档](../evidence/price-loss/chords/price-rank/README.md)与[一格千分改动使损失从零跳到全域最大](../evidence/price-loss/ratio-gap/ATTAIN.md)。
 - [三个费险比的必要性](../evidence/price-loss/ratio-gap/README.md)、[最小连续区间](../evidence/price-loss/inverse-check/universal/low-cut/README.md)、[有限个具体有理价格](../evidence/price-loss/discrete-net/README.md)分别回答取多少方向、取多宽、还需多少个不同权重。
-- [99 个具体定价](../evidence/price-loss/discrete-net/sparse/README.md)足以达到全价最坏界。即使全部正价都读，同一图上的[一格改动](../evidence/price-loss/chords/multiplicity/README.md)也能使价格赢家从 $2^{80}+2$ 份缩到 3 份，超过 $2^{102}$ 份真冠军保持原样。
+- 给定菜单需要[至少 76 个具体价](../evidence/price-loss/few/native/README.md)，[98 个已足够](../evidence/price-loss/discrete-net/endpoints/four/README.md)。[一个窗口端点收紧一格](../evidence/price-loss/discrete-net/window/README.md)能让整段价格的返回值不动、全价遗漏从最大变成零。背后有[恰好 357 份决定性的答卷](../evidence/price-loss/discrete-net/window/alternates/README.md)、[全部收益格扰动判据](../evidence/price-loss/discrete-net/window/perturbation/README.md)与[52 种价格三角形](../evidence/price-loss/discrete-net/window/cone/README.md)。
+- [定点误差与观察精度](../evidence/price-loss/discrete-net/window/cone/precision/README.md)把存在格点、直接舍入和任意半格扰动分开。[同一精确价格在三种运算顺序下分别胜、平、负](../evidence/price-loss/discrete-net/window/cone/precision/readback/README.md)有独立 C++ 复读。
+- [一格变动](../evidence/price-loss/chords/fan/README.md)可使全部正价的赢家从 $2^{106}+2$ 份缩到 3 份，超过 $2^{144}$ 份真冠军保持原样。允许零系数时的[极端端点](../evidence/price-loss/transfer/two-support/axes/EXTREMES.md)也可用完整图实现。
 - [父本处的切线](parent-prices.md)给出单次比较的两种精确极值和 18187 个历史父词逐一复核。[原有答卷的价格审计](../evidence/price-loss/records/README.md)和[最小失手集](../evidence/price-loss/CHAIN.md)解释为何换一份父词、删掉一行或更改两格收益会产生不同结论。
 - [失手随表大小先升后降](../evidence/price-loss/cluster/README.md)给出固定历史表上的精确计数。[逐项归因](../evidence/price-loss/cluster/ATTRIBUTION.md)分清删掉原冠军和抬价人加入。
 - [只允许两个正价赢家的冠军数](../evidence/cut-law/transfer/THEOREM.md)在[原生全域](../evidence/panel-identification/transfer/general/README.md)取到 99802。[还要领先八分](../evidence/price-loss/angular/contact-edge/README.md)时，曾被所有价格遗漏的严格冠军数最多 53138。[允许零权重](../evidence/route-gauge/envelope/README.md)时注意分清指定菜单与全域。

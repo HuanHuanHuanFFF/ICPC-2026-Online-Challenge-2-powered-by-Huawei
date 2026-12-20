@@ -1,0 +1,6 @@
+three factors 3 centered chain energy 2 first loss 1/2
+three factors 2 centered chain energy 15/8 first loss 3/8
+uniform raw gap lower 5.067062755767251e-10
+full words 32768 peaks 7880 ten-place gap 2660
+g 15 second formula 5003470725120 third 5004079308800 expanded SHA256 31c7d7529f7793e001777b3cd268875731844a58a976ee8b4083fa81636306f1
+g 16 second formula 38813104373760 third 38810204651520 expanded SHA256 985ddb61fa0d0d8d101862285b8065b368b380146d210d445d1feb3093f4e84f

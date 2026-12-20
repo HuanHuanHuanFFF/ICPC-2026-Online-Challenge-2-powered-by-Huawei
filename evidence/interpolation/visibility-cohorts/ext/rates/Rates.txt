@@ -1,0 +1,6 @@
+'FiveGroups.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveGroups.two_deletions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveGroups.large_item' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveGroups.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveGroups.gap_at_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveGroups.gap_positive' depends on axioms: [propext, Classical.choice, Quot.sound]

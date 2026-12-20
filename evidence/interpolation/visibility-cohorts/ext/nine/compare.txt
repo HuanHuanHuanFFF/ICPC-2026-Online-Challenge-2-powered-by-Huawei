@@ -1,0 +1,1 @@
+cases 27000 minimum prefix gaps [0, 10, 112, 189]

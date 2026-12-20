@@ -1,0 +1,21 @@
+{
+  "levels": {
+    "ordered_pairs": 576,
+    "clipped": 1152,
+    "two_levels": 779648
+  },
+  "increments": {
+    "first_opposite": 7350,
+    "two_lower_absent": 1230,
+    "middle_pair": 560,
+    "large_comparison": 3948,
+    "one_lower_neighbor": 786
+  },
+  "invalid_positive_tail": [
+    3,
+    3,
+    -5,
+    -5,
+    4
+  ]
+}

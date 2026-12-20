@@ -1,0 +1,26 @@
+{
+  "4": {
+    "sizes": 14,
+    "candidate_adjacent_levels": 14,
+    "edge_faces": 743,
+    "paired_faces": 21867,
+    "all_dimension_two": 8,
+    "full_visibility": 2
+  },
+  "5": {
+    "sizes": 42,
+    "candidate_adjacent_levels": 140,
+    "edge_faces": 1929,
+    "paired_faces": 34821,
+    "all_dimension_two": 45,
+    "full_visibility": 10
+  },
+  "6": {
+    "sizes": 42,
+    "candidate_adjacent_levels": 184,
+    "edge_faces": 1806,
+    "paired_faces": 28909,
+    "all_dimension_two": 32,
+    "full_visibility": 14
+  }
+}

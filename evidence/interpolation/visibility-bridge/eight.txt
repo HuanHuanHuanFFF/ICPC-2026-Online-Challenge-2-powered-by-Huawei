@@ -1,0 +1,3 @@
+8! x 256 signed relative orders 10321920
+rows 1120 nontrivial implications 166
+unresolved after each step 39216 5536 0

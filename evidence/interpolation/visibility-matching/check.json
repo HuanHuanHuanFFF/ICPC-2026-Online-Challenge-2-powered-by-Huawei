@@ -1,0 +1,61 @@
+{
+  "threshold": {
+    "d_and_shapes": 488,
+    "regular_special_states": 7320,
+    "without_comparable_threshold": 244
+  },
+  "color": {
+    "cross_in_two_blocks": 65506,
+    "parallel": 28
+  },
+  "chain": {
+    "chain_integer_cases": 2510394,
+    "exceptional_parameter_triples": 410984,
+    "unit_distributions": 3125
+  },
+  "false_pivot": [
+    {
+      "t": 2,
+      "high": 8
+    },
+    {
+      "t": 3,
+      "high": 32
+    },
+    {
+      "t": 4,
+      "high": 122
+    },
+    {
+      "t": 5,
+      "high": 457
+    },
+    {
+      "t": 6,
+      "high": 1710
+    }
+  ],
+  "signed": [
+    {
+      "d": 4,
+      "tests": 1024,
+      "passes": 0
+    },
+    {
+      "d": 5,
+      "tests": 1536,
+      "passes": 0
+    },
+    {
+      "d": 6,
+      "tests": 2048,
+      "passes": 0
+    },
+    {
+      "d": 7,
+      "tests": 2560,
+      "passes": 0
+    }
+  ],
+  "isolated_inequalities": 3136
+}

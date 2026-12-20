@@ -1,0 +1,5 @@
+'Nine.eight_items' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nine.cover_two' depends on axioms: [propext, Quot.sound]
+'Nine.lighter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nine.labelled_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nine.endpoint_size' depends on axioms: [propext, Quot.sound]

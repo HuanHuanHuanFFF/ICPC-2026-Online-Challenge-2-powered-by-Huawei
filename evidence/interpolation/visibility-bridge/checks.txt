@@ -1,0 +1,19 @@
+mod4 m=6 t=3 sizes 16 16 delta 2
+moduli verified 95
+prefix m=1 t=1 core=2 signed=2 common=2
+prefix m=2 t=2 core=4 signed=8 common=8
+prefix m=3 t=2 core=4 signed=48 common=46
+prefix m=4 t=3 core=11 signed=384 common=384
+prefix m=5 t=3 core=10 signed=3840 common=3742
+prefix m=6 t=4 core=32 signed=46080 common=46080
+prefix m=7 t=4 core=28 signed=645120 common=637384
+uniform families=1125 cap checks=4518
+heterogeneous cap failure [1, 2, 3, 4, 5, 7, 10, 11, 13]
+heterogeneous radius failure [3, 6, 9]
+panel m=6 t=3 rows=160 largest=14 {'split': 4, 'incomplete': 92}
+panel m=8 t=4 rows=1120 largest=74 {'split': 4, 'incomplete': 92}
+corridor m=6 t=3 160 {'forward': 46080}
+odd cap 3 128
+odd cap 5 2048
+odd cap 7 32768
+odd cap 9 524288

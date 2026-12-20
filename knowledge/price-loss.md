@@ -176,7 +176,13 @@ $$
 \left\{\frac{4771325132413}{11950041400000},\quad 1,\quad
  \frac{3408073460273}{1260285812500}\right\}
 $$
-就够。[最小连续区间](../evidence/price-loss/inverse-check/universal/low-cut/README.md)正是两个外端点围成的闭区间，左右端点的并列都重要。若连 $\lambda$ 也只准取事先给定的值，[99 点有理价格表](../evidence/price-loss/discrete-net/sparse/README.md)用三个方向、合计 99 个具体价格就能得到同一个最大损失。这些都是表间最坏值的保证，逐表的可见最佳分仍可相差整个 $\mathcal D$。
+就够。[最小连续区间](../evidence/price-loss/inverse-check/universal/low-cut/README.md)正是两个外端点围成的闭区间，左右端点的并列都重要。
+
+**具体价格。** 统一用 $h-\lambda C/B-\mu R/500$，此时 $\omega=\lambda/\mu$。若两个系数都要事先选好，恢复全价最坏保证所需的具体价数满足
+$$
+76\ \le K_{\rm menu}\le98,\qquad K_{\rm full}\le98.
+$$
+[76 的必要性](../evidence/price-loss/few/native/README.md)只用同图给定的三、四词菜单，不能直接断言全部合法排列也至少需要这么多。[首个有限证书](../evidence/price-loss/discrete-net/README.md)与[中心空档的收缩](../evidence/price-loss/discrete-net/sparse/README.md)分别给出 116、99 个。[98 点证明](../evidence/price-loss/discrete-net/endpoints/four/README.md)还把全部比值放在最小闭区间内。在这个附加限制下，把三元权重写成互素正整数，三种比值时最大系数至少为 57950880270856，四种时降为 19316960090285。两界均可达到。
 
 **精确取等时的第二档。** 把增益与风险放大一千倍为整数 $g,r$，按
 $$
@@ -185,6 +191,20 @@ $$
 由小到大排序。若全价损失恰为 $\mathcal D$，[第一档为 0，第二档为 17，之后至少 80](../evidence/price-loss/chords/price-rank/README.md)。第二档恰是所有真冠军。80 在完整域可达。没有证明这个结论能外推到略低于 $\mathcal D$ 的图。
 
 **单格跳变。** [这对图](../evidence/price-loss/ratio-gap/ATTAIN.md)上，只把第 17 到 18 项的邻接收益从 44.999 提高到 45.000，原分唯一冠军及其分数都不动，全部正价的损失却从 0 跳到 $\mathcal D$。这也解释了为什么要检查最优面上的第三行、所有并列以及整数缩放。
+
+另一个[完整域大并列实例](../evidence/price-loss/chords/fan/README.md)里，单格增加千分之一使线性第一名的并集从 $2^{106}+2$ 份缩到 3 份，原分冠军集合始终不变，大小超过 $2^{144}$。若允许任一价格为零、但不全为零，[仍能在只有三份可见者时取等](../evidence/price-loss/transfer/two-support/axes/README.md)，并能控制[第三份的费用端值](../evidence/price-loss/transfer/two-support/axes/EXTREMES.md)。
+
+## 6. 恢复最坏界和恢复逐图赢家差多远
+
+[这一对图](../evidence/price-loss/discrete-net/window/README.md)只把第 17 个任务的最晚位置从 451 收紧到 450。原分唯一冠军及其得分不变。在所有 $0<\omega<3.10379633$ 的每一种价格下，赢家、并列及其读数都不变。这个范围盖住了上面的整个最小充分闭区间。但用所有严格正价，收紧前遗漏 $\mathcal D$，收紧后遗漏 0。因此即使用恢复最坏界的整条最小区间，逐图也可能相差最大值。
+
+**哪些排列在起作用。** 固定低端、高端和原分冠军，在原始达界图的全部合法排列中任意删行。要让冠军成为某个正价的赢家，[必须且只需移走固定的 357 行](../evidence/price-loss/discrete-net/window/alternates/README.md)。其中原来只有一行是价格赢家。[只删这一行](../evidence/price-loss/discrete-net/window/reserve/README.md)会有替补。只从这 357 行中删时，[删完之前损失始终为 $\mathcal D$](../evidence/price-loss/discrete-net/window/reserve/ALL.md)。这解释了为什么收紧一个窗口能发生集合删除一行做不到的事。
+
+**双重变化。** 若所有非对角邻接收益格还可各自改变至多千分之一，则有一个[带符号的整数判据](../evidence/price-loss/discrete-net/window/perturbation/README.md)。正号总可见，负号总不可见，只有零层需要检查上述同一组 357 行。原分冠军在整个范围内不变。
+
+**看见的价格有多窄。** 不变动收益时，218 处窗口改动任意非空组合产生 434 种合法域。[完整支持区域](../evidence/price-loss/discrete-net/window/cone/README.md)恰有 52 个嵌套三角形。能让冠军同时严格获胜的[最小整数三元价](../evidence/price-loss/discrete-net/window/height/README.md)为 $(1676251,1102902,346735)$。另见[整数高度与领先幅度](../evidence/price-loss/discrete-net/window/height/MARGIN.md)。按两个归一化价格各取二进制小数，[存在一组精确价格](../evidence/price-loss/discrete-net/window/cone/precision/README.md)只需 30 位，抵御任意方向的半格扰动则要 51 位。这些都是固定表上的数学界，未声称原程序能盲找到这些排列。
+
+**同一个价格算出三种名次。** [两张完整图的逐格实验](../evidence/price-loss/discrete-net/window/cone/precision/readback/README.md)在 35 位小数给出一组可由 binary64 精确表示的价格。同一词精确为严格第一，三种运算顺序却分别得到并列、落后、获胜。40 位下 371968 个严格命中价格全部用有理舍入、128 位整数和本机浮点复核。只有在这套固定输入、价格尺度和舍入方式下才有这些频数。
 
 ## 核对
 
