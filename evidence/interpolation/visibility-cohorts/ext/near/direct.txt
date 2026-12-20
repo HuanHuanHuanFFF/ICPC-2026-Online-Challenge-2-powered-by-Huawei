@@ -1,0 +1,2 @@
+accepted=20545 nearest=5 max_fee=12088302652 min_score_gap=1.40671931135e-10
+first_forbidden_pattern=120 first_rejection_of_Y=130

@@ -1,0 +1,349 @@
+{
+  "sharp": [
+    {
+      "name": "bench0-chains",
+      "rows": [
+        {
+          "rank": 1,
+          "sha": "0d6f58858e5f7d6bb38088a483b82979bbb7ce0215ef7694587e586ccc0d6b67",
+          "h": 46221322,
+          "d": 1756674604475889170
+        },
+        {
+          "rank": 573,
+          "sha": "7579d207918730daacea1f1ebcb1d2c90b0d6b876493692ae899d3b5a867a9f2",
+          "h": 45705027,
+          "d": 1826028348086480382
+        },
+        {
+          "rank": 574,
+          "sha": "b578cd50401fa9836268277152c5490f9735c4bdf36b437d676aea71f80f7125",
+          "h": 45674752,
+          "d": 1824680712428418610
+        },
+        {
+          "rank": 576,
+          "sha": "6fd5f4d42d1f65dd9e962fabf8659804209864ca7b37e17f90cfba689ca6a524",
+          "h": 45742918,
+          "d": 1828046330170851126
+        },
+        {
+          "rank": 577,
+          "sha": "a35b7c27725ff091da8de5df7bab1173616186de39024a16042423555c07d334",
+          "h": 46059354,
+          "d": 1842828366984387382
+        },
+        {
+          "rank": 578,
+          "sha": "ea7775bcc0da1d961c903514dcec3c389b21a7837b0e13e71679221f4bd25231",
+          "h": 45690457,
+          "d": 1827762767233323822
+        }
+      ],
+      "b": 2048477020799000000,
+      "roles": [
+        573,
+        577,
+        574
+      ],
+      "failures": [
+        [],
+        [],
+        [
+          [
+            573,
+            574,
+            577
+          ]
+        ],
+        [
+          [
+            573,
+            574,
+            576,
+            577
+          ],
+          [
+            573,
+            574,
+            577,
+            578
+          ]
+        ],
+        [
+          [
+            573,
+            574,
+            576,
+            577,
+            578
+          ]
+        ],
+        []
+      ]
+    }
+  ],
+  "full_suffix": {
+    "all": 3660,
+    "sum_length": 7198,
+    "length_1": 2213,
+    "adjacent_triple": 1606,
+    "full_neighbors": 3564,
+    "adjacent_triple_full_neighbors": 1606,
+    "adjacent_single": 1837,
+    "adjacent_single_full_neighbors": 1837,
+    "length_2": 691,
+    "length_3plus": 756,
+    "price_last": 217,
+    "price_last_full_neighbors": 121
+  },
+  "pair_span": {
+    "total": 602,
+    "first": {
+      "name": "bench0-chains",
+      "b": 2048477020799000000,
+      "rows": [
+        {
+          "rank": 199,
+          "sha": "f4b386f7f6f47c79d99b2a51c6e850db5921ba68112fa3b1b49f221f295abfb1",
+          "h": 46709478,
+          "d": 1792477618747631286
+        },
+        {
+          "rank": 200,
+          "sha": "3b9a549fe35741d8fdc8015c46d1b011fcf037012880c927b90fd6ea6b1990c7",
+          "h": 46306660,
+          "d": 1774830561291880162
+        },
+        {
+          "rank": 201,
+          "sha": "aea0e258346c6c63e8a3268bd2adca9a7bbfcf4743200f8d3f29042e4bebcb49",
+          "h": 46174594,
+          "d": 1768994191930401502
+        }
+      ]
+    },
+    "tables": {
+      "atomic500-exact-min": 0,
+      "batch-1491": 0,
+      "bench0-chains": 5,
+      "bench0-cluster": 0,
+      "bench0-corr": 1,
+      "bench0-cost": 0,
+      "bench0-dense": 1,
+      "bench0-fixed": 1,
+      "bench0-mix": 0,
+      "bench0-risk": 0,
+      "bench0-small": 0,
+      "bench0-sparse": 9,
+      "bench0-tight": 0,
+      "bench0-wide": 0,
+      "bench1-chains": 0,
+      "bench1-cluster": 0,
+      "bench1-corr": 0,
+      "bench1-cost": 0,
+      "bench1-dense": 1,
+      "bench1-fixed": 0,
+      "bench1-mix": 0,
+      "bench1-risk": 0,
+      "bench1-small": 0,
+      "bench1-sparse": 0,
+      "bench1-tight": 0,
+      "bench1-wide": 0,
+      "bench2-chains": 0,
+      "bench2-cluster": 0,
+      "bench2-corr": 0,
+      "bench2-cost": 0,
+      "bench2-dense": 0,
+      "bench2-fixed": 0,
+      "bench2-mix": 0,
+      "bench2-risk": 0,
+      "bench2-small": 0,
+      "bench2-sparse": 0,
+      "bench2-tight": 0,
+      "bench2-wide": 0,
+      "bench3-chains": 0,
+      "bench3-cluster": 0,
+      "bench3-corr": 0,
+      "bench3-cost": 0,
+      "bench3-dense": 0,
+      "bench3-fixed": 0,
+      "bench3-mix": 0,
+      "bench3-risk": 0,
+      "bench3-small": 0,
+      "bench3-sparse": 0,
+      "bench3-tight": 0,
+      "bench3-wide": 0,
+      "bench4-chains": 0,
+      "bench4-cluster": 0,
+      "bench4-corr": 0,
+      "bench4-cost": 0,
+      "bench4-dense": 0,
+      "bench4-fixed": 0,
+      "bench4-mix": 0,
+      "bench4-risk": 0,
+      "bench4-small": 0,
+      "bench4-sparse": 0,
+      "bench4-tight": 0,
+      "bench4-wide": 0,
+      "bench5-chains": 0,
+      "bench5-cluster": 0,
+      "bench5-corr": 0,
+      "bench5-cost": 0,
+      "bench5-dense": 0,
+      "bench5-fixed": 0,
+      "bench5-mix": 0,
+      "bench5-risk": 0,
+      "bench5-small": 0,
+      "bench5-sparse": 0,
+      "bench5-tight": 0,
+      "bench5-wide": 0,
+      "braid24-35001": 6,
+      "braid6-35001": 2,
+      "braid60-35001": 8,
+      "bursts-1491": 0,
+      "chem-1491": 0,
+      "clockwall500-at-budget": 0,
+      "cross-1491": 0,
+      "decline-1491": 0,
+      "dense5000-smith-exact": 0,
+      "density-35001": 5,
+      "dev-chain-braid-01": 1,
+      "dev-chain-braid-01-cheap-plus-one": 0,
+      "dev-chain-braid-02": 0,
+      "dev-directed-affinity-01": 1,
+      "dev-directed-affinity-01-cheap-plus-one": 0,
+      "dev-directed-affinity-02": 0,
+      "dev-fee-front-01": 1,
+      "dev-fee-front-02": 0,
+      "dev-risk-coupled-01": 432,
+      "dev-risk-coupled-01-cheap-plus-one": 0,
+      "dev-risk-coupled-02": 7,
+      "dev-wide-mesh-01": 3,
+      "dev-wide-mesh-01-cheap-plus-one": 0,
+      "dev-wide-mesh-02": 0,
+      "dev-window-pins-01": 78,
+      "dev-window-pins-01-cheap-plus-one": 0,
+      "dev-window-pins-02": 1,
+      "drift-35001": 0,
+      "fee-twist-0": 0,
+      "fee-twist-1": 0,
+      "feefront500-witness-plus-one": 0,
+      "fragile-1491": 0,
+      "gamut-35001": 4,
+      "hardcross-1491": 0,
+      "hurdle-1491": 0,
+      "mixed-tilt-0": 0,
+      "mixed-tilt-1": 0,
+      "open500-exact-constant": 0,
+      "pages-1491": 0,
+      "pinned-cross-0": 1,
+      "pinned-cross-1": 5,
+      "pivot-1491": 0,
+      "risk-balance-0": 2,
+      "risk-balance-1": 0,
+      "runway-35001": 0,
+      "saddle-35001": 0,
+      "scattercost-35001": 4,
+      "shock-35001": 19,
+      "stairs-35001": 0,
+      "strings-1491": 0,
+      "switching-35001": 4,
+      "trails-1491": 0,
+      "waltz-1491": 0,
+      "wide-dag-0": 0,
+      "wide-dag-1": 0,
+      "witness-1491": 0
+    }
+  },
+  "verified": {
+    "subsets": 44024,
+    "errors": 1131
+  },
+  "conditional": {
+    "2": {
+      "all": 1.0,
+      "sum_length": 1.0,
+      "length_1": 1.0,
+      "length_2": 0.0,
+      "length_3plus": 0.0,
+      "adjacent_triple": 0.0,
+      "full_neighbors": 0.5193880800299552,
+      "adjacent_triple_full_neighbors": 0.0,
+      "price_last": 1.0,
+      "price_last_full_neighbors": 0.5193880800299552,
+      "adjacent_single": 0.0,
+      "adjacent_single_full_neighbors": 0.0
+    },
+    "3": {
+      "all": 1.0,
+      "sum_length": 1.0044891006717136,
+      "length_1": 0.9955108993282865,
+      "length_2": 0.004489100671713488,
+      "length_3plus": 0.0,
+      "adjacent_triple": 0.15441929175617153,
+      "full_neighbors": 0.4986030586351343,
+      "adjacent_triple_full_neighbors": 0.06030575813448116,
+      "price_last": 0.7026336088988402,
+      "price_last_full_neighbors": 0.35659340750169993,
+      "adjacent_single": 0.14294709934498825,
+      "adjacent_single_full_neighbors": 0.08170389299895325
+    },
+    "5": {
+      "all": 1.0,
+      "sum_length": 1.0180477077116,
+      "length_1": 0.9824034064039703,
+      "length_2": 0.017150842003154892,
+      "length_3plus": 0.0004457515928748326,
+      "adjacent_triple": 0.2922817057205237,
+      "full_neighbors": 0.5071676698409384,
+      "adjacent_triple_full_neighbors": 0.12045625439682574,
+      "price_last": 0.4473901868838174,
+      "price_last_full_neighbors": 0.2304395790721656,
+      "adjacent_single": 0.2603281073956589,
+      "adjacent_single_full_neighbors": 0.15627183637194703
+    },
+    "10": {
+      "all": 1.0,
+      "sum_length": 1.0463307055774942,
+      "length_1": 0.9577546808202007,
+      "length_2": 0.038489410905293196,
+      "length_3plus": 0.0037559082745061505,
+      "adjacent_triple": 0.4074112641803985,
+      "full_neighbors": 0.5681878080640745,
+      "adjacent_triple_full_neighbors": 0.19753716620836434,
+      "price_last": 0.22990789351255336,
+      "price_last_full_neighbors": 0.13194217488470045,
+      "adjacent_single": 0.36268084230704806,
+      "adjacent_single_full_neighbors": 0.23870846697100975
+    },
+    "20": {
+      "all": 1.0,
+      "sum_length": 1.0838282567602588,
+      "length_1": 0.932398733195632,
+      "length_2": 0.05439934877344413,
+      "length_3plus": 0.01320191803092379,
+      "adjacent_triple": 0.4623406876988635,
+      "full_neighbors": 0.6687225472177597,
+      "adjacent_triple_full_neighbors": 0.2850995268294102,
+      "price_last": 0.11302095418325273,
+      "price_last_full_neighbors": 0.07608247644549979,
+      "adjacent_single": 0.42463835811788375,
+      "adjacent_single_full_neighbors": 0.30754054394284974
+    },
+    "50": {
+      "all": 1.0,
+      "sum_length": 1.116948312824991,
+      "length_1": 0.9196453049792105,
+      "length_2": 0.05695141795829031,
+      "length_3plus": 0.02340327706249915,
+      "adjacent_triple": 0.5076283146827556,
+      "full_neighbors": 0.8019626813104963,
+      "adjacent_triple_full_neighbors": 0.39792438945992303,
+      "price_last": 0.038391746575524965,
+      "price_last_full_neighbors": 0.03193833322771134,
+      "adjacent_single": 0.45397993874171944,
+      "adjacent_single_full_neighbors": 0.37209995862286194
+    }
+  }
+}

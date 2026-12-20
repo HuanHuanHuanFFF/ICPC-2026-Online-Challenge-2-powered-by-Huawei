@@ -1,0 +1,5 @@
+six H-E choices extend, mixed parity shift witnesses {'forced energy 13': 6, 'forced energy 18': 2, 'large closure': 24}
+single-special width and four-point chain loss checked through g=83
+g 2 candidate sets 264 multiplicity 2
+g 3 candidate sets 4320 multiplicity 2
+g 4 candidate sets 65664 multiplicity 2

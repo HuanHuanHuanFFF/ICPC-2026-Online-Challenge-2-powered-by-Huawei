@@ -17,7 +17,9 @@ TOPICS = (
     'seam-amplitude window-rigidity price-loss'
 ).split()
 NAMES = {'SHA256SUMS', 'sha256.txt', 'MANIFEST.sha256', 'DEPENDENCIES.sha256', 'INPUTS.sha256',
-         'MATCH-SHA256SUMS'}
+         'MATCH-SHA256SUMS', 'DELTA-SHA256SUMS', 'MINIMUM-SHA256SUMS', 'PAIR-SHA256SUMS',
+         'REVERSALS-SHA256SUMS', 'TRANSFER-SHA256SUMS', 'TWO-SHA256SUMS', 'THREE-SHA256SUMS',
+         'MISSING-SHA256SUMS', 'UPSTREAM_SHA256SUMS'}
 counts = Counter()
 failures = []
 

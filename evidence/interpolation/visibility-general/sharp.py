@@ -68,7 +68,7 @@ def all_sizes():
     # 1+0.000008(a+h/10) < 1.003. The normalization factor exceeds 50.
     assert 50*nexp(F('1.003'))[0]>18
     gap=18*min(margins.values())
-    assert gap>F(4,10**10)
+    assert gap>F(460,10**12)
     assert total==comb(252,4)
     return {'all_parameter_tuples':total,'distinct_center_shifts':len(margins),
             'gap_to_every_bad_word_more_than':show(gap,gap,19)[0]}

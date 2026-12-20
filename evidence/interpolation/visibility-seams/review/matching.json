@@ -1,0 +1,153 @@
+{
+  "profiles": 16608,
+  "cases": [
+    {
+      "k": 5,
+      "edges": 0,
+      "pattern": "empty",
+      "splits": 30,
+      "labelled": 1,
+      "counts": {
+        "same": 26,
+        "opposite_demands": 6
+      }
+    },
+    {
+      "k": 5,
+      "edges": 0,
+      "pattern": "one",
+      "splits": 30,
+      "labelled": 1,
+      "counts": {
+        "same": 26,
+        "opposite_demands": 6
+      }
+    },
+    {
+      "k": 5,
+      "edges": 1,
+      "pattern": "empty",
+      "splits": 24,
+      "labelled": 10,
+      "counts": {
+        "same": 144
+      }
+    },
+    {
+      "k": 5,
+      "edges": 1,
+      "pattern": "one",
+      "splits": 42,
+      "labelled": 10,
+      "counts": {
+        "same": 144
+      }
+    },
+    {
+      "k": 5,
+      "edges": 2,
+      "pattern": "empty",
+      "splits": 18,
+      "labelled": 15,
+      "counts": {
+        "same": 648
+      }
+    },
+    {
+      "k": 5,
+      "edges": 2,
+      "pattern": "one",
+      "splits": 34,
+      "labelled": 15,
+      "counts": {
+        "same": 648
+      }
+    },
+    {
+      "k": 6,
+      "edges": 0,
+      "pattern": "empty",
+      "splits": 105,
+      "labelled": 1,
+      "counts": {
+        "same": 36,
+        "opposite_demands": 28
+      }
+    },
+    {
+      "k": 6,
+      "edges": 0,
+      "pattern": "one",
+      "splits": 105,
+      "labelled": 1,
+      "counts": {
+        "same": 36,
+        "opposite_demands": 28
+      }
+    },
+    {
+      "k": 6,
+      "edges": 1,
+      "pattern": "empty",
+      "splits": 81,
+      "labelled": 15,
+      "counts": {
+        "same": 216,
+        "opposite_demands": 72
+      }
+    },
+    {
+      "k": 6,
+      "edges": 1,
+      "pattern": "one",
+      "splits": 137,
+      "labelled": 15,
+      "counts": {
+        "same": 216,
+        "opposite_demands": 72
+      }
+    },
+    {
+      "k": 6,
+      "edges": 2,
+      "pattern": "empty",
+      "splits": 59,
+      "labelled": 45,
+      "counts": {
+        "same": 1092,
+        "opposite_demands": 204
+      }
+    },
+    {
+      "k": 6,
+      "edges": 2,
+      "pattern": "one",
+      "splits": 111,
+      "labelled": 45,
+      "counts": {
+        "same": 1170,
+        "opposite_demands": 126
+      }
+    },
+    {
+      "k": 6,
+      "edges": 3,
+      "pattern": "empty",
+      "splits": 39,
+      "labelled": 15,
+      "counts": {
+        "same": 5832
+      }
+    },
+    {
+      "k": 6,
+      "edges": 3,
+      "pattern": "one",
+      "splits": 75,
+      "labelled": 15,
+      "counts": {
+        "same": 5832
+      }
+    }
+  ]
+}

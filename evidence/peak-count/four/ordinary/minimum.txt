@@ -1,0 +1,3 @@
+starting level 2 entries 34 total 828
+starting level 4 entries 72 total 1000
++++0 upper 1154 all types upper 1160

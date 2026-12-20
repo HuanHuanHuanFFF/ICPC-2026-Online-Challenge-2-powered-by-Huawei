@@ -1,0 +1,48 @@
+[
+  {
+    "M_free": false,
+    "k": 249,
+    "d": 8,
+    "r": 11,
+    "w": 239,
+    "earliest_full": 241,
+    "A0_and_eight_B0_forbidden": true,
+    "last_width_for_each_radius": [
+      10,
+      21,
+      62,
+      107,
+      151,
+      195,
+      222,
+      222,
+      222,
+      238,
+      249
+    ],
+    "high_count_vectors": 5784
+  },
+  {
+    "M_free": true,
+    "k": 250,
+    "d": 9,
+    "r": 11,
+    "w": 240,
+    "earliest_full": 241,
+    "A0_and_eight_B0_forbidden": false,
+    "last_width_for_each_radius": [
+      11,
+      22,
+      62,
+      107,
+      151,
+      195,
+      223,
+      223,
+      223,
+      239,
+      250
+    ],
+    "high_count_vectors": 11345
+  }
+]

@@ -1,0 +1,2 @@
+labels=1048576 projected=448 accepted=64342 nearest_to_V=5 max_cost=5562127379
+accepted_layers=33 nearest_gap=1.773555e-08

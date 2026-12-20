@@ -1,0 +1,47 @@
+[
+  {
+    "accepted": 3779,
+    "axioms": 133,
+    "checked": 155860,
+    "one_hole": 0,
+    "outside": 0,
+    "two_holes": 0,
+    "weights": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "without_neighbor": 0
+  },
+  {
+    "accepted": 6126,
+    "axioms": 100,
+    "checked": 242841,
+    "one_hole": 294,
+    "outside": 0,
+    "two_holes": 306,
+    "weights": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "without_neighbor": 78
+  },
+  {
+    "accepted": 5856,
+    "axioms": 102,
+    "checked": 234343,
+    "one_hole": 228,
+    "outside": 0,
+    "two_holes": 232,
+    "weights": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "without_neighbor": 82
+  }
+]

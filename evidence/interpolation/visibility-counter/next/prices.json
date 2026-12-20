@@ -1,0 +1,29 @@
+{
+  "count": {
+    "trials": 19545,
+    "anchors_impossible": 17300
+  },
+  "by_n": {
+    "2": {
+      "forces_Y": 1942,
+      "crosses_before_5": 303
+    },
+    "4": {
+      "forces_Y": 1942,
+      "crosses_before_5": 303
+    },
+    "6": {
+      "forces_Y": 1942,
+      "crosses_before_5": 303
+    },
+    "8": {
+      "forces_Y": 1942,
+      "crosses_before_5": 303
+    },
+    "10": {
+      "forces_Y": 1942,
+      "crosses_before_5": 303
+    }
+  },
+  "examples": []
+}

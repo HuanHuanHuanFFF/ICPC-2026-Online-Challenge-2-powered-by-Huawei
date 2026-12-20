@@ -1,0 +1,26 @@
+[
+  {
+    "k": 5,
+    "antipodal_pairs": 817,
+    "nontrivial_caps": 817,
+    "failures": []
+  },
+  {
+    "k": 6,
+    "antipodal_pairs": 3357,
+    "nontrivial_caps": 3357,
+    "failures": []
+  },
+  {
+    "k": 7,
+    "antipodal_pairs": 8970,
+    "nontrivial_caps": 8970,
+    "failures": []
+  },
+  {
+    "k": 8,
+    "antipodal_pairs": 26414,
+    "nontrivial_caps": 26414,
+    "failures": []
+  }
+]

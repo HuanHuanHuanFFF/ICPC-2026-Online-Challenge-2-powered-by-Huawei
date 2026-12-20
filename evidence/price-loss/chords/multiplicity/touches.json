@@ -1,0 +1,44 @@
+[
+  {
+    "arcs": 1,
+    "orders": 13,
+    "b_min": 0,
+    "a_min": 1
+  },
+  {
+    "arcs": 2,
+    "orders": 91,
+    "b_min": 0,
+    "a_min": 1
+  },
+  {
+    "arcs": 3,
+    "orders": 279,
+    "b_min": 1,
+    "a_min": 2
+  },
+  {
+    "arcs": 4,
+    "orders": 273,
+    "b_min": 1,
+    "a_min": 3
+  },
+  {
+    "arcs": 5,
+    "orders": 72,
+    "b_min": 3,
+    "a_min": 3
+  },
+  {
+    "arcs": 6,
+    "orders": 3,
+    "b_min": 3,
+    "a_min": 4
+  },
+  {
+    "arcs": 7,
+    "orders": 0,
+    "b_min": null,
+    "a_min": null
+  }
+]

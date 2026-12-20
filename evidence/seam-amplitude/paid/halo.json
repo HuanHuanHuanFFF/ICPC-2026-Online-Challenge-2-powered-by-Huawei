@@ -1,0 +1,85 @@
+{
+  "series": {
+    "first": {
+      "two_step_corners": 31127,
+      "distinct_rows": 622,
+      "rank": 370,
+      "missed_columns": [
+        125,
+        126
+      ],
+      "far_vertex_blocks": 126,
+      "two_row_blocks": [
+        248
+      ],
+      "patterns": {
+        "0:0:0": 7750,
+        "0:0:1": 371,
+        "0:0:2": 7627,
+        "1:0:0": 7626,
+        "1:1:0": 125,
+        "1:1:1": 123,
+        "1:2:0": 1,
+        "1:2:1": 1,
+        "1:2:2": 7503
+      }
+    },
+    "base": {
+      "two_step_corners": 31128,
+      "distinct_rows": 624,
+      "rank": 372,
+      "missed_columns": [],
+      "far_vertex_blocks": 126,
+      "two_row_blocks": [
+        0,
+        2,
+        4,
+        6,
+        248
+      ],
+      "patterns": {
+        "0:0:0": 7750,
+        "0:0:1": 369,
+        "0:0:2": 7626,
+        "1:0:0": 7626,
+        "1:1:0": 125,
+        "1:1:1": 123,
+        "1:2:0": 1,
+        "1:2:1": 4,
+        "1:2:2": 7504
+      }
+    },
+    "wide": {
+      "two_step_corners": 31128,
+      "distinct_rows": 624,
+      "rank": 372,
+      "missed_columns": [],
+      "far_vertex_blocks": 126,
+      "two_row_blocks": [
+        0,
+        2,
+        4,
+        6,
+        248
+      ],
+      "patterns": {
+        "0:0:0": 7750,
+        "0:0:1": 369,
+        "0:0:2": 7626,
+        "1:0:0": 7626,
+        "1:1:0": 125,
+        "1:1:1": 123,
+        "1:2:0": 1,
+        "1:2:1": 4,
+        "1:2:2": 7504
+      }
+    }
+  },
+  "entropy": {
+    "side_length": 33332,
+    "plain_lower": 301,
+    "refined_lower": 303,
+    "plain_integer_ratio_floor": 2,
+    "refined_integer_ratio_floor": 96
+  }
+}

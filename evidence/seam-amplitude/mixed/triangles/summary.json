@@ -1,0 +1,87 @@
+{
+  "rings": 124,
+  "unknowns": 123,
+  "local_coefficients": [
+    -1,
+    0,
+    1
+  ],
+  "unrestricted_lower": 99,
+  "pair_query_exact": 123,
+  "certified_steps": 30876,
+  "observed_per_panel": 500,
+  "panels": [
+    {
+      "name": "zero",
+      "raw_sha256": "08bab876dd33b580d03811abee1510f7e4c52fa3c3e8e374b1a8be6d4c120486",
+      "seed": 1,
+      "best_z": 0,
+      "C0": 213051,
+      "C1": 181926,
+      "old": "31.87608344640821237",
+      "new": "43.45705703249951300",
+      "given_path_min": "31.87608243763279826",
+      "no_valley": false
+    },
+    {
+      "name": "negative",
+      "raw_sha256": "6cfbc370bd88c16dceb572dae3960b0b299fb812fbb575245f1e6a495f40a69a",
+      "seed": 1,
+      "best_z": -24999,
+      "C0": 213051,
+      "C1": 181926,
+      "old": "31.87608344640821237",
+      "new": "43.45705703249951300",
+      "given_path_min": "31.83106183608904728",
+      "no_valley": false
+    },
+    {
+      "name": "positive",
+      "raw_sha256": "406112ad9b6510361823974ed90caac43fbc8da414b83995bba2daaf7516dc68",
+      "seed": 2,
+      "best_z": 49998,
+      "C0": 213051,
+      "C1": 181926,
+      "old": "31.87608344640821237",
+      "new": "43.45705703249951300",
+      "given_path_min": "31.87608344640821237",
+      "no_valley": true
+    },
+    {
+      "name": "one",
+      "raw_sha256": "dda0df423972b0cce85acc1101452e8ef27fd1a97d5ef80072de58ffd2fd94e1",
+      "seed": 62,
+      "best_z": 1,
+      "C0": 213051,
+      "C1": 181926,
+      "old": "31.87608344640821237",
+      "new": "43.45705703249951300",
+      "given_path_min": "31.87608344640821237",
+      "no_valley": true
+    },
+    {
+      "name": "last",
+      "raw_sha256": "461f20203d355b6a82577da98fad319d497da07205a879cd73326163e492ce29",
+      "seed": 123,
+      "best_z": 1,
+      "C0": 213051,
+      "C1": 181926,
+      "old": "31.87608344640821237",
+      "new": "43.45705703249951300",
+      "given_path_min": "31.87608344640821237",
+      "no_valley": true
+    },
+    {
+      "name": "alternating",
+      "raw_sha256": "24d897132493947c61946a251e9beba01fa9313227dfc2e3139862d079109c22",
+      "seed": 2,
+      "best_z": 0,
+      "C0": 213051,
+      "C1": 181926,
+      "old": "31.87608344640821237",
+      "new": "43.45705703249951300",
+      "given_path_min": "31.87608243125758178",
+      "no_valley": false
+    }
+  ]
+}

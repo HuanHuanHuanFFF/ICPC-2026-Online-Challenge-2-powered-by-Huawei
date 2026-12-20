@@ -1,0 +1,34 @@
+[
+  {
+    "k": 4,
+    "weights_max": 4,
+    "noncrossing_words": 14,
+    "contact_graphs": 40,
+    "ideals": 69,
+    "missing_with_endpoints": 828,
+    "has_cubic_face": 26760,
+    "no_cubic_face": 6360,
+    "degree_two_half": 2112,
+    "triangle_pendant_exception": 4
+  },
+  {
+    "k": 5,
+    "weights_max": 2,
+    "noncrossing_words": 42,
+    "contact_graphs": 216,
+    "ideals": 203,
+    "missing_with_endpoints": 23700,
+    "has_cubic_face": 5080320,
+    "no_cubic_face": 38880,
+    "degree_two_half": 12672
+  },
+  {
+    "k": 6,
+    "weights_max": 1,
+    "noncrossing_words": 132,
+    "contact_graphs": 1224,
+    "ideals": 81,
+    "missing_with_endpoints": 73030,
+    "has_cubic_face": 89388720
+  }
+]

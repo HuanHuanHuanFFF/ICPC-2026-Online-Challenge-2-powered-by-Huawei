@@ -1,0 +1,7 @@
+sympy 1.14.0
+physical derivatives exact
+scaled Jacobian and both independent forms exact
+positive multiplier and numerator exact
+both axes exact
+F_t(0,d) = d*(2*d + 1)*(64*d**5 + 188*d**4 + 208*d**3 + 108*d**2 + 26*d + 3)/(192*(d + 1)**5)
+F_td(0,0) = 1/64, G_td(0,0) = 0, F_t(0,1) = 597/2048

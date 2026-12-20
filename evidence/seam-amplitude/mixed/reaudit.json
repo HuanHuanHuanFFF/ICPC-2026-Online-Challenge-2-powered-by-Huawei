@@ -1,0 +1,102 @@
+{
+  "eight": {
+    "four-0": {
+      "legal": 9,
+      "legal_monotone": 6,
+      "matches": 2,
+      "strictly_above_from_old": []
+    },
+    "four-40": {
+      "legal": 9,
+      "legal_monotone": 6,
+      "matches": 2,
+      "strictly_above_from_old": [
+        2,
+        4,
+        6
+      ]
+    },
+    "four-80": {
+      "legal": 9,
+      "legal_monotone": 6,
+      "matches": 2,
+      "strictly_above_from_old": [
+        2,
+        4,
+        6
+      ]
+    },
+    "ring-first": {
+      "legal": 13,
+      "legal_monotone": 14,
+      "matches": 2,
+      "strictly_above_from_old": [
+        0,
+        1,
+        2
+      ]
+    },
+    "ring-minus": {
+      "legal": 13,
+      "legal_monotone": 14,
+      "matches": 1,
+      "strictly_above_from_old": [
+        0
+      ]
+    },
+    "ring-origin": {
+      "legal": 13,
+      "legal_monotone": 14,
+      "matches": 1,
+      "strictly_above_from_old": [
+        0
+      ]
+    },
+    "ring-plus": {
+      "legal": 13,
+      "legal_monotone": 14,
+      "matches": 2,
+      "strictly_above_from_old": [
+        0,
+        1,
+        2
+      ]
+    },
+    "small-high": {
+      "legal": 11,
+      "legal_monotone": 8,
+      "matches": 1,
+      "strictly_above_from_old": [
+        0
+      ]
+    },
+    "small-low": {
+      "legal": 11,
+      "legal_monotone": 8,
+      "matches": 1,
+      "strictly_above_from_old": [
+        0,
+        2,
+        8
+      ]
+    }
+  },
+  "series": {
+    "inputs": {
+      "charts": 19,
+      "records": 6586
+    },
+    "rings": {
+      "charts": 5,
+      "records": 1255
+    },
+    "star": {
+      "charts": 18,
+      "records": 4518
+    },
+    "triangles": {
+      "charts": 6,
+      "records": 1500
+    }
+  }
+}

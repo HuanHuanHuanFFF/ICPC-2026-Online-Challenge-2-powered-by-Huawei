@@ -1,0 +1,68 @@
+{
+  "extra_queries_lower": 68,
+  "extra_queries_upper": 83,
+  "least_gain_per_active_connector_milli": "2000",
+  "seed_steps": 20750,
+  "panels": [
+    {
+      "name": "zero",
+      "sha256": "135f2367e46ddbc30e6f109711659d92ca096e4f0ab39bbd7da65945b49a46cb",
+      "seed_1based": 1,
+      "radius_one": 502,
+      "C0": 178820,
+      "C1": 199820,
+      "old": "40.77420208253141580",
+      "new": "47.02375610227065719",
+      "low": "40.77420028718105330",
+      "no_valley": false
+    },
+    {
+      "name": "left",
+      "sha256": "39e6d12732b8e5494482800aa9ac0b893093fdde461ec8af7704ecf527514b1c",
+      "seed_1based": 1,
+      "radius_one": 502,
+      "C0": 178820,
+      "C1": 199820,
+      "old": "40.77420208253141580",
+      "new": "47.02375610227065719",
+      "low": "40.77420208253141580",
+      "no_valley": true
+    },
+    {
+      "name": "middle",
+      "sha256": "09f41e82ab8273a6295d4bcac0fe26e1ff29e94f7864b7ca428c495ff7dd8019",
+      "seed_1based": 42,
+      "radius_one": 502,
+      "C0": 178820,
+      "C1": 199820,
+      "old": "40.77420208253141580",
+      "new": "47.02375610227065719",
+      "low": "40.77420208253141580",
+      "no_valley": true
+    },
+    {
+      "name": "right",
+      "sha256": "ecd37011e0f26861876e5227ec61bd94fe6cacbfeb7444f7d1356646ee8fb1ab",
+      "seed_1based": 83,
+      "radius_one": 502,
+      "C0": 178820,
+      "C1": 199820,
+      "old": "40.77420208253141580",
+      "new": "47.02375610227065719",
+      "low": "40.77420208253141580",
+      "no_valley": true
+    },
+    {
+      "name": "max",
+      "sha256": "b3da6250801c31806238ef152a089343de6c2d62e951321cd5eb9bcd8855c639",
+      "seed_1based": 1,
+      "radius_one": 502,
+      "C0": 178820,
+      "C1": 199820,
+      "old": "40.77420208253141580",
+      "new": "47.02375610227065719",
+      "low": "40.77420208253141580",
+      "no_valley": true
+    }
+  ]
+}

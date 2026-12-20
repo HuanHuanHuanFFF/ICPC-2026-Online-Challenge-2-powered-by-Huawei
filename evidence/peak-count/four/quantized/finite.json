@@ -1,0 +1,47 @@
+{
+  "window": {
+    "rank_intervals": 63,
+    "pair_configurations": 4096,
+    "largest_layer": 3432,
+    "first_N": 631490,
+    "first_g": 315747
+  },
+  "formulas": {
+    "checked_n": [
+      3,
+      149
+    ],
+    "in_radius": "4017/8500",
+    "out_radius": "4483/8500"
+  },
+  "tables": [
+    {
+      "mixed": false,
+      "reverse": false,
+      "states": 32768,
+      "levels": 206,
+      "peaks": 7392
+    },
+    {
+      "mixed": false,
+      "reverse": true,
+      "states": 32768,
+      "levels": 206,
+      "peaks": 7392
+    },
+    {
+      "mixed": true,
+      "reverse": false,
+      "states": 32768,
+      "levels": 279,
+      "peaks": 7880
+    },
+    {
+      "mixed": true,
+      "reverse": true,
+      "states": 32768,
+      "levels": 279,
+      "peaks": 7880
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+'Coverage.side_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coverage.low_middle' depends on axioms: [propext, Quot.sound]
+'Coverage.low_low' depends on axioms: [propext, Quot.sound]
+'Coverage.low_high' depends on axioms: [propext, Quot.sound]
+'Coverage.all_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coverage.attain' depends on axioms: [propext, Quot.sound]

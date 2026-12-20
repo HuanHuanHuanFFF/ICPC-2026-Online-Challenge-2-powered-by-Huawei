@@ -1,0 +1,21 @@
+{
+  "alpha": "3408063341503/4479508594128",
+  "alpha_decimal": [
+    "0.76081187699259855014",
+    "0.76081187699259855015"
+  ],
+  "integer_gain": [
+    10722483,
+    16531701
+  ],
+  "risk_min": 397562,
+  "cost_increment_upper": 319835611127,
+  "max_cost": 319845729891,
+  "loss_hundreds_lower": "29033692.06576110600403078989159927",
+  "unique_to_third_edges_min": 291,
+  "unique_cold_edges_min": 263,
+  "minimum_cost_risk_corner_gain": [
+    10722483,
+    10722485
+  ]
+}

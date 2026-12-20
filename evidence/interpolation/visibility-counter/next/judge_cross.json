@@ -1,0 +1,37 @@
+[
+  {
+    "d": 4,
+    "k": 46,
+    "scored_permutations": 189,
+    "threshold_1e10": 220393035879,
+    "nearest_layer_types": 5
+  },
+  {
+    "d": 5,
+    "k": 72,
+    "scored_permutations": 298,
+    "threshold_1e10": 149756320988,
+    "nearest_layer_types": 6
+  },
+  {
+    "d": 6,
+    "k": 119,
+    "scored_permutations": 484,
+    "threshold_1e10": 92945058896,
+    "nearest_layer_types": 7
+  },
+  {
+    "d": 7,
+    "k": 165,
+    "scored_permutations": 743,
+    "threshold_1e10": 65878141404,
+    "nearest_layer_types": 8
+  },
+  {
+    "d": 8,
+    "k": 242,
+    "scored_permutations": 1115,
+    "threshold_1e10": 64299425397,
+    "nearest_layer_types": 9
+  }
+]

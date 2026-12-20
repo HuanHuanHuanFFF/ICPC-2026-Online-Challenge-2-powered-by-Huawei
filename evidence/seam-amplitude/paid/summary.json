@@ -1,0 +1,258 @@
+{
+  "physical_entries": 1744,
+  "common_per_series": 252,
+  "activation": {
+    "base": {
+      "trigger_paths": 372,
+      "total_steps": 93000,
+      "least_extra_milli": 40000,
+      "example": [
+        1,
+        "D",
+        65,
+        1,
+        1
+      ],
+      "loose_hist": [
+        45399,
+        45576,
+        912,
+        183
+      ]
+    },
+    "first": {
+      "trigger_paths": 372,
+      "total_steps": 93000,
+      "least_extra_milli": 40000,
+      "example": [
+        1,
+        "D",
+        65,
+        1,
+        1
+      ],
+      "loose_hist": [
+        45399,
+        45576,
+        912,
+        183
+      ]
+    },
+    "wide": {
+      "trigger_paths": 372,
+      "total_steps": 93000,
+      "least_extra_milli": 2,
+      "example": [
+        1,
+        "D",
+        65,
+        1,
+        1
+      ],
+      "loose_hist": [
+        45399,
+        45576,
+        912,
+        183
+      ]
+    }
+  },
+  "panels": [
+    {
+      "name": "base-first",
+      "raw_sha256": "b546db6fb317ef1d352bccc499b4636cb9a8b415383d9e7ae7e3ccf0b6020d0c",
+      "budget": 757512876940,
+      "t": 19998,
+      "m": 80000,
+      "old": "11.81094977831329897",
+      "new": "18.36831695056979456",
+      "old_gain_milli": 17379379,
+      "trigger": "U",
+      "triangle": 1,
+      "trigger_step": 63,
+      "floor": "11.81094977831329897",
+      "drop": "0"
+    },
+    {
+      "name": "base-zero",
+      "raw_sha256": "ba30f428bbb072ab2ebc830300f808c9b985349e319a0fdb48f9c75ed1722c6b",
+      "budget": 757512876940,
+      "t": 19998,
+      "m": 80000,
+      "old": "11.81094977831329897",
+      "new": "18.36831695056979456",
+      "old_gain_milli": 17379379,
+      "trigger": "floor",
+      "triangle": 1,
+      "trigger_step": 63,
+      "floor": "11.81094936617718554",
+      "drop": "0.00000041213611344"
+    },
+    {
+      "name": "first-first",
+      "raw_sha256": "48cb2b33a9b2dd00ef5ffb085656eaec254ba547399bbfcef0f22b5ad402c606",
+      "budget": 757512876862,
+      "t": 19998,
+      "m": 80000,
+      "old": "11.81094977831329897",
+      "new": "18.36831695056979456",
+      "old_gain_milli": 17379379,
+      "trigger": "U",
+      "triangle": 1,
+      "trigger_step": 63,
+      "floor": "11.81094977831329897",
+      "drop": "0"
+    },
+    {
+      "name": "first-zero",
+      "raw_sha256": "847cf7a5a372d65faaf7fd8ea997332cd13cc1979f91509c9c3cf554f0ce6cbf",
+      "budget": 757512876862,
+      "t": 19998,
+      "m": 80000,
+      "old": "11.81094977831329897",
+      "new": "18.36831695056979456",
+      "old_gain_milli": 17379379,
+      "trigger": "floor",
+      "triangle": 1,
+      "trigger_step": 63,
+      "floor": "11.81094936617718556",
+      "drop": "0.00000041213611341"
+    },
+    {
+      "name": "wide-d1",
+      "raw_sha256": "c1d5097f81d29fbb0f64f757e6c5bbc5be5ee01a909e91080201888ea65d1b70",
+      "budget": 757512876940,
+      "t": 33331,
+      "m": 66668,
+      "old": "14.00413766884020505",
+      "new": "19.46971070473305943",
+      "old_gain_milli": 20699420,
+      "trigger": "D",
+      "triangle": 1,
+      "trigger_step": 63,
+      "floor": "14.00413766884020505",
+      "drop": "0"
+    },
+    {
+      "name": "wide-d124",
+      "raw_sha256": "4953a7759115606919bdc6bab1fc623950112ee5e143bcdcdcd067d978ae478c",
+      "budget": 757512876940,
+      "t": 33331,
+      "m": 66668,
+      "old": "14.00413766884020505",
+      "new": "19.46971070473305943",
+      "old_gain_milli": 20699420,
+      "trigger": "D",
+      "triangle": 124,
+      "trigger_step": 2,
+      "floor": "14.00413766884020505",
+      "drop": "0"
+    },
+    {
+      "name": "wide-d3",
+      "raw_sha256": "aa5788acf816db6db5d5059a37618fe769de4274ada19a7bc1eb684fb86d89f3",
+      "budget": 757512876940,
+      "t": 33331,
+      "m": 66668,
+      "old": "14.00413766884020505",
+      "new": "19.46971070473305943",
+      "old_gain_milli": 20699420,
+      "trigger": "D",
+      "triangle": 3,
+      "trigger_step": 3,
+      "floor": "14.00413766884020505",
+      "drop": "0"
+    },
+    {
+      "name": "wide-extreme",
+      "raw_sha256": "3da8f832b7007bab0d49b9005720839bb499ba5a14805043c6915af0fc602011",
+      "budget": 757512876940,
+      "t": 33331,
+      "m": 66668,
+      "old": "14.00413766884020505",
+      "new": "19.46971070473305943",
+      "old_gain_milli": 20699420,
+      "trigger": "D",
+      "triangle": 1,
+      "trigger_step": 63,
+      "floor": "14.00413766884020505",
+      "drop": "0"
+    },
+    {
+      "name": "wide-first",
+      "raw_sha256": "1f9d189745ab5b24627ad7b74dbfcb48e42a664547b324b35dd3edd0eb4f575e",
+      "budget": 757512876940,
+      "t": 33331,
+      "m": 66668,
+      "old": "14.00413766884020505",
+      "new": "19.46971070473305943",
+      "old_gain_milli": 20699420,
+      "trigger": "U",
+      "triangle": 1,
+      "trigger_step": 63,
+      "floor": "14.00413766884020505",
+      "drop": "0"
+    },
+    {
+      "name": "wide-negative",
+      "raw_sha256": "e7e7f5f0e99786c7071de9d6acf9b6b64d09c7b118980e66fa810e427321dfcf",
+      "budget": 757512876940,
+      "t": 33331,
+      "m": 66668,
+      "old": "14.00413766884020505",
+      "new": "19.46971070473305943",
+      "old_gain_milli": 20699420,
+      "trigger": "floor",
+      "triangle": 1,
+      "trigger_step": 63,
+      "floor": "14.00413730283987421",
+      "drop": "0.00000036600033084"
+    },
+    {
+      "name": "wide-u3",
+      "raw_sha256": "1dcff02ed8f49d6587534f060306205a9faeff87ff3f7ad47ba37550ea8d1b90",
+      "budget": 757512876940,
+      "t": 33331,
+      "m": 66668,
+      "old": "14.00413766884020505",
+      "new": "19.46971070473305943",
+      "old_gain_milli": 20699420,
+      "trigger": "U",
+      "triangle": 3,
+      "trigger_step": 3,
+      "floor": "14.00413766884020505",
+      "drop": "0"
+    },
+    {
+      "name": "wide-w124",
+      "raw_sha256": "76d99ee21e4732356bd72a6aa0e1e4d47c53161f4bac11ec3874db1c6c057e89",
+      "budget": 757512876940,
+      "t": 33331,
+      "m": 66668,
+      "old": "14.00413766884020505",
+      "new": "19.46971070473305943",
+      "old_gain_milli": 20699420,
+      "trigger": "V",
+      "triangle": 124,
+      "trigger_step": 2,
+      "floor": "14.00413766884020505",
+      "drop": "0"
+    },
+    {
+      "name": "wide-zero",
+      "raw_sha256": "b667dace5c7b559b046232937f8ed52d57b747ba506ec59d48ab57f4299124ef",
+      "budget": 757512876940,
+      "t": 33331,
+      "m": 66668,
+      "old": "14.00413766884020505",
+      "new": "19.46971070473305943",
+      "old_gain_milli": 20699420,
+      "trigger": "floor",
+      "triangle": 1,
+      "trigger_step": 63,
+      "floor": "14.00413730283987421",
+      "drop": "0.00000036600033084"
+    }
+  ],
+  "actual_path_states": 3263
+}

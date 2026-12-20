@@ -1,0 +1,35 @@
+{
+  "G": {
+    "degrees": [
+      14,
+      4,
+      2
+    ],
+    "total": 225,
+    "zero": 3,
+    "minimum_positive": "1/84",
+    "index": [
+      1,
+      0,
+      0
+    ],
+    "stream_sha256": "23195038e7cd9b59ca196f06c0e1f18d04a803723d317eb696a0a0c4e9d1ee59"
+  },
+  "P": {
+    "degrees": [
+      26,
+      6,
+      3
+    ],
+    "total": 756,
+    "zero": 1,
+    "minimum_positive": "106587311/2582118000000",
+    "index": [
+      6,
+      0,
+      0
+    ],
+    "stream_sha256": "cae54993c768549e8b9a8e918fafeaa33ec4fb8a9c080d6583e57968ba7795b0"
+  },
+  "old_at_2_07_0": "-11204236721050106963243/47829690000000000000000"
+}

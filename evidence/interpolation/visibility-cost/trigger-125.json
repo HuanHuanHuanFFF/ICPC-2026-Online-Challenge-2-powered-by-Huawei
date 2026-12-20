@@ -1,0 +1,15 @@
+{
+  "R": 125,
+  "W": 62,
+  "checked": 502,
+  "checked_good": 3,
+  "checked_unfunded": 1,
+  "d": 64,
+  "endpoint10": "18.0993842690",
+  "h": 63,
+  "k": 250,
+  "min_checked_gap": "2.7601182905491e-7",
+  "n": 500,
+  "p": 1,
+  "sha256": "7e3db8219ee4af3c8a2c64c2dcd515d379a49e5c0841d3e7028e9a6d0fae1483"
+}

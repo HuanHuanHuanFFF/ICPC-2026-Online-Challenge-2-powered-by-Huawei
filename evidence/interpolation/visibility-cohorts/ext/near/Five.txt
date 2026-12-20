@@ -1,0 +1,3 @@
+'Five.lift_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Five.coefficients' depends on axioms: [propext, Quot.sound]
+'Five.hidden' depends on axioms: [propext, Classical.choice, Quot.sound]

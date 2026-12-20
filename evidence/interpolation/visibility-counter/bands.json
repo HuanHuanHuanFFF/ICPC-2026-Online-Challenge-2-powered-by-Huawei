@@ -1,0 +1,34 @@
+[
+  {
+    "k": 5,
+    "counts": {
+      "tested": 384,
+      "tight": 17
+    },
+    "first": {}
+  },
+  {
+    "k": 6,
+    "counts": {
+      "tested": 813,
+      "tight": 104
+    },
+    "first": {}
+  },
+  {
+    "k": 7,
+    "counts": {
+      "tested": 1317,
+      "tight": 26
+    },
+    "first": {}
+  },
+  {
+    "k": 8,
+    "counts": {
+      "tested": 2059,
+      "tight": 111
+    },
+    "first": {}
+  }
+]

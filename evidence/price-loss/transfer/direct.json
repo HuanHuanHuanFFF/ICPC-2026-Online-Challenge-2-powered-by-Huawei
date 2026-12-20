@@ -1,0 +1,20 @@
+{
+  "five": {
+    "direct": 6868506,
+    "lower_than_nominal": 573800,
+    "occupied": 99802,
+    "at_least_two": 98821,
+    "smallest_fee_gap": 1,
+    "vector_sha": "2605e9e0360a5128447e960a6bf11fd49f076ac0fdb87af739baf0be6225b9c7",
+    "fee_sha": "8b2b0a2f50a28e23b62c542f2959e3d4470497960c07d98d7b06b630bda87a9e"
+  },
+  "ten": {
+    "direct": 6868506,
+    "lower_than_nominal": 529620,
+    "occupied": 99802,
+    "at_least_two": 98821,
+    "smallest_fee_gap": 1703,
+    "vector_sha": "9bd161811bf20abc31bd2cc08b9341ecdbdd0eb433ee4ce6fe08c342cadff4ff",
+    "fee_sha": "939b377731db86309e33cefea0db247ee9d358cc5a9564de04222fa1610ce592"
+  }
+}

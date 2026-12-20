@@ -1,0 +1,9 @@
++++0 -1 reserved 162 ordered pivot extensions 2688 transport entries 113
++++0 0 reserved 162 ordered pivot extensions 2944 transport entries 117
++++0 1 reserved 162 ordered pivot extensions 2944 transport entries 115
++++0 2 reserved 162 ordered pivot extensions 2944 transport entries 111
++-00 -1 reserved 240 ordered pivot extensions 1792 transport entries 108
+two-row numerical consequences 293
+three nonempty excessive failure tables {3: 3166, 4: 3}
++++0 upper 1119
++-00 upper 1112

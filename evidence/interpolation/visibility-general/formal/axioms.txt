@@ -1,0 +1,8 @@
+'Visibility.connectedLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Visibility.reachability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Visibility.visible_bill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Visibility.dyadic_connectivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Visibility.bandMust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Visibility.bandCounter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Visibility.sharp_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Visibility.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]

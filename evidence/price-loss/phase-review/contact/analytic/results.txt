@@ -1,0 +1,9 @@
+g degree (15, 5, 2, 4) monomials 335
+bernstein 1440 zeros 15 positive 1425
+minimum positive (1, 0, 0, 0) 1/90
+f_low degree (33, 7, 5, 8) monomials 2619
+bernstein 14688 zeros 54 positive 14634
+minimum positive (1, 0, 0, 0) 1/990
+f_high degree (31, 7, 5, 8) monomials 2326
+bernstein 13824 zeros 54 positive 13770
+minimum positive (19, 0, 0, 8) 1651936232010697/11718317644769531250

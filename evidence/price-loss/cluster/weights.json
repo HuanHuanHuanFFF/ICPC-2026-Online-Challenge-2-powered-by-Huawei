@@ -1,0 +1,331 @@
+{
+  "weighted": {
+    "equal": {
+      "2": [
+        0.000936085898390762,
+        3.576712741049592e-07
+      ],
+      "20": [
+        0.008902113487664155,
+        3.5221929255708617e-06
+      ],
+      "50": [
+        0.013159610104232338,
+        5.041456865588741e-06
+      ]
+    },
+    "words": {
+      "2": [
+        0.0008723906771643744,
+        3.5002197122164635e-07
+      ],
+      "20": [
+        0.007803408592596425,
+        3.286238253611554e-06
+      ],
+      "50": [
+        0.010816612077307502,
+        4.796026724085333e-06
+      ]
+    },
+    "records": {
+      "2": [
+        0.0007659505246546809,
+        3.03536601151545e-07
+      ],
+      "20": [
+        0.007797151034496966,
+        2.8771726823703325e-06
+      ],
+      "50": [
+        0.012937767177951831,
+        4.3597405490211085e-06
+      ]
+    },
+    "subsets": {
+      "2": [
+        0.0007570338250068807,
+        3.1810187996941095e-07
+      ],
+      "20": [
+        0.0024183866373838135,
+        9.467505550783685e-07
+      ],
+      "50": [
+        0.0010051341225750712,
+        2.3207828671132188e-07
+      ]
+    }
+  },
+  "limits": {
+    "2-20": {
+      "positive": 53,
+      "negative": 2,
+      "equal": 0.007966027589273393,
+      "weight_ratio": 540.8400288753363,
+      "tv": 0.5937540874656123,
+      "to": "pinned-cross-1",
+      "deletions": 49,
+      "removed": [
+        "dev-risk-coupled-01",
+        "bench0-small",
+        "bench1-fixed",
+        "dev-risk-coupled-02",
+        "dev-window-pins-01",
+        "dev-window-pins-02",
+        "dev-wide-mesh-02",
+        "shock-35001",
+        "bench0-chains",
+        "bench1-chains",
+        "braid6-35001",
+        "dev-wide-mesh-01",
+        "bench1-dense",
+        "bench1-cost",
+        "bench0-corr",
+        "saddle-35001",
+        "dev-fee-front-02",
+        "braid60-35001",
+        "switching-35001",
+        "bench0-sparse",
+        "bench1-mix",
+        "dev-directed-affinity-01",
+        "dev-chain-braid-01",
+        "dev-chain-braid-02",
+        "bench0-cluster",
+        "density-35001",
+        "risk-balance-0",
+        "pinned-cross-0",
+        "scattercost-35001",
+        "wide-dag-0",
+        "dev-fee-front-01",
+        "stairs-35001",
+        "bench0-tight",
+        "bench0-fixed",
+        "dev-directed-affinity-02",
+        "braid24-35001",
+        "bench0-dense",
+        "fee-twist-1",
+        "gamut-35001",
+        "wide-dag-1",
+        "bench1-wide",
+        "fee-twist-0",
+        "bench0-risk",
+        "risk-balance-1",
+        "bench0-mix",
+        "bench1-sparse",
+        "bench0-wide",
+        "bench0-cost",
+        "drift-35001"
+      ]
+    },
+    "20-50": {
+      "positive": 24,
+      "negative": 31,
+      "equal": 0.004257496616568184,
+      "weight_ratio": 4.774838973150813,
+      "tv": 0.06266950418607026,
+      "to": "dev-window-pins-02",
+      "deletions": 8,
+      "removed": [
+        "bench0-small",
+        "bench1-fixed",
+        "dev-risk-coupled-01",
+        "saddle-35001",
+        "bench0-chains",
+        "braid60-35001",
+        "bench1-chains",
+        "dev-wide-mesh-02"
+      ]
+    },
+    "2-50": {
+      "positive": 47,
+      "negative": 8,
+      "equal": 0.012223524205841578,
+      "weight_ratio": 268.753371838477,
+      "tv": 0.48106472452711524,
+      "to": "pinned-cross-1",
+      "deletions": 39,
+      "removed": [
+        "bench0-small",
+        "bench1-fixed",
+        "dev-risk-coupled-01",
+        "dev-window-pins-01",
+        "bench0-chains",
+        "dev-risk-coupled-02",
+        "saddle-35001",
+        "dev-wide-mesh-02",
+        "bench1-chains",
+        "braid6-35001",
+        "bench0-corr",
+        "braid60-35001",
+        "bench1-cost",
+        "dev-directed-affinity-01",
+        "bench0-cluster",
+        "density-35001",
+        "wide-dag-0",
+        "dev-fee-front-02",
+        "shock-35001",
+        "bench0-sparse",
+        "dev-wide-mesh-01",
+        "bench0-tight",
+        "scattercost-35001",
+        "bench0-dense",
+        "bench1-mix",
+        "switching-35001",
+        "dev-chain-braid-01",
+        "fee-twist-1",
+        "bench1-dense",
+        "dev-window-pins-02",
+        "dev-chain-braid-02",
+        "bench0-fixed",
+        "pinned-cross-0",
+        "dev-fee-front-01",
+        "bench0-risk",
+        "risk-balance-0",
+        "braid24-35001",
+        "bench0-mix",
+        "bench0-wide"
+      ]
+    }
+  },
+  "retained": {
+    "all": {
+      "n": 57,
+      "rates": {
+        "1/10": 0.00916990540465205,
+        "1/4": 0.012348331138391046,
+        "1/2": 0.01351904923241801,
+        "3/4": 0.010885473205291625
+      },
+      "stationary": {
+        "derivative_variations": 1,
+        "roots": [
+          {
+            "type": "max",
+            "left": "31439918977/68719476736",
+            "right": "62879837955/137438953472",
+            "x": 0.45751103574366425,
+            "p": 0.01356482501908919
+          }
+        ]
+      },
+      "up": 6,
+      "down": 49
+    },
+    "without_first": {
+      "n": 53,
+      "rates": {
+        "1/10": 0.008316395322663098,
+        "1/4": 0.008943662637542912,
+        "1/2": 0.004760884400832763,
+        "3/4": 0.001051681768871785
+      },
+      "stationary": {
+        "derivative_variations": 1,
+        "roots": [
+          {
+            "type": "max",
+            "left": "13187908023/68719476736",
+            "right": "26375816047/137438953472",
+            "x": 0.19190931959383306,
+            "p": 0.009197407561544064
+          }
+        ]
+      },
+      "up": 2,
+      "down": 49
+    },
+    "h1": {
+      "n": 4,
+      "rates": {
+        "1/10": 0.020478913991005664,
+        "1/4": 0.05746018877462879,
+        "1/2": 0.12956473325092255,
+        "3/4": 0.1411832097378545
+      },
+      "stationary": {
+        "derivative_variations": 1,
+        "roots": [
+          {
+            "type": "max",
+            "left": "11332660451/17179869184",
+            "right": "90661283609/137438953472",
+            "x": 0.6596476567829086,
+            "p": 0.14962211605134593
+          }
+        ]
+      },
+      "up": 4,
+      "down": 0
+    },
+    "h2_5": {
+      "n": 12,
+      "rates": {
+        "1/10": 0.020051948160674432,
+        "1/4": 0.028989710261190318,
+        "1/2": 0.019569657549916488,
+        "3/4": 0.004613937020648575
+      },
+      "stationary": {
+        "derivative_variations": 1,
+        "roots": [
+          {
+            "type": "max",
+            "left": "38948068829/137438953472",
+            "right": "19474034415/68719476736",
+            "x": 0.2833844979577407,
+            "p": 0.029316320128115976
+          }
+        ]
+      },
+      "up": 2,
+      "down": 10
+    },
+    "h6_10": {
+      "n": 10,
+      "rates": {
+        "1/10": 0.0107541328766248,
+        "1/4": 0.009708584475634717,
+        "1/2": 0.0016820895864216598,
+        "3/4": 3.71382672681168e-05
+      },
+      "stationary": {
+        "derivative_variations": 1,
+        "roots": [
+          {
+            "type": "max",
+            "left": "21269624659/137438953472",
+            "right": "5317406165/34359738368",
+            "x": 0.15475688749211258,
+            "p": 0.011781913315167225
+          }
+        ]
+      },
+      "up": 0,
+      "down": 10
+    },
+    "h11+": {
+      "n": 29,
+      "rates": {
+        "1/10": 0.003193249841613897,
+        "1/4": 0.0010017845482463248,
+        "1/2": 2.310644072144682e-05,
+        "3/4": 1.747688760457795e-08
+      },
+      "stationary": {
+        "derivative_variations": 1,
+        "roots": [
+          {
+            "type": "max",
+            "left": "10116851293/137438953472",
+            "right": "5058425647/68719476736",
+            "x": 0.07360978120050277,
+            "p": 0.003352685131747674
+          }
+        ]
+      },
+      "up": 0,
+      "down": 29
+    }
+  }
+}

@@ -1,0 +1,6 @@
+adjacent levels 4 entries 291 incoming each 928
+classified 1350 kept by cost [(14, 4), (15, 8), (16, 23)]
+shift contradictions 1936 other pairing 1120
+strict integer contradictions 4371
+counterexample coupled [0, 4, 10] independent cost numerator 658 of 81
+++-- upper 1159

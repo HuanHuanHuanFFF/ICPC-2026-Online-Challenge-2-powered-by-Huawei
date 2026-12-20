@@ -1,0 +1,6 @@
+'Angles.signed_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Angles.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Angles.exact_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Angles.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Angles.critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Angles.gap' depends on axioms: [propext, Classical.choice, Quot.sound]

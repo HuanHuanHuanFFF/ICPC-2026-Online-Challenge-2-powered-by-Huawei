@@ -1,0 +1,9 @@
+two-L pivot directions 128 transport profiles 160 entries 30327
+row pairing 0 kept 135 minimum 45
+row pairing 1 kept 159 minimum 54
+row pairing 2 kept 217 minimum 51
+single contradictions 1056
+combined pairings 0 1 states 703 contradictions 3358
+combined pairings 0 2 states 1192 contradictions 5185
+combined pairings 1 2 states 510 contradictions 922
+++-- upper 1146

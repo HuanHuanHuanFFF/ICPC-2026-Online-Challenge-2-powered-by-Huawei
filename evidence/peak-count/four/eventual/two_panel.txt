@@ -1,0 +1,1 @@
+g 3 admissible 512 strict peaks 168 rounded 168 raw gap lower 8.833263878524737e-07 ten-place units 8833

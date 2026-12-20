@@ -1,0 +1,5 @@
+'SixAngles.coarse' depends on axioms: [propext, Quot.sound]
+'SixAngles.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAngles.distribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAngles.fixed_gains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixAngles.linear_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]

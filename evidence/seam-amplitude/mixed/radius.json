@@ -1,0 +1,43 @@
+[
+  {
+    "k": 4,
+    "cost_upper": 4,
+    "ideals": 69,
+    "words": 14,
+    "max_contact_degree": 3,
+    "cross_nullity_counts": {
+      "0": 200
+    }
+  },
+  {
+    "k": 5,
+    "cost_upper": 2,
+    "ideals": 203,
+    "words": 42,
+    "max_contact_degree": 4,
+    "cross_nullity_counts": {
+      "0": 1556
+    }
+  },
+  {
+    "k": 6,
+    "cost_upper": 2,
+    "ideals": 918,
+    "words": 132,
+    "max_contact_degree": 4,
+    "cross_nullity_counts": {
+      "0": 15174,
+      "1": 90
+    }
+  },
+  {
+    "k": 7,
+    "cost_upper": 1,
+    "ideals": 193,
+    "words": 429,
+    "max_contact_degree": 4,
+    "cross_nullity_counts": {
+      "0": 8394
+    }
+  }
+]

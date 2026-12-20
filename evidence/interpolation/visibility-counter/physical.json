@@ -1,0 +1,376 @@
+[
+  {
+    "k": 7,
+    "input_sha256": "aa1ab6a2105fdd6f693257a4a28a9e9e8d39fe003f749f3e3801872f73028a69",
+    "tested": 128,
+    "d": 2,
+    "r": 5,
+    "width": 3,
+    "two_cohort_cap": 3,
+    "abstract_cap": 4,
+    "views": [
+      {
+        "d": 1,
+        "kept": 128,
+        "r": 1,
+        "path": [
+          0,
+          1,
+          3,
+          7,
+          15,
+          31,
+          63,
+          127
+        ]
+      },
+      {
+        "d": 2,
+        "kept": 128,
+        "r": 1,
+        "path": [
+          0,
+          1,
+          3,
+          7,
+          15,
+          31,
+          63,
+          127
+        ]
+      },
+      {
+        "d": 3,
+        "kept": 13,
+        "r": 5,
+        "path": [
+          0,
+          31,
+          127
+        ]
+      },
+      {
+        "d": 4,
+        "kept": 11,
+        "r": 5,
+        "path": [
+          0,
+          31,
+          127
+        ]
+      },
+      {
+        "d": 5,
+        "kept": 11,
+        "r": 5,
+        "path": [
+          0,
+          31,
+          127
+        ]
+      },
+      {
+        "d": 6,
+        "kept": 11,
+        "r": 5,
+        "path": [
+          0,
+          31,
+          127
+        ]
+      },
+      {
+        "d": 7,
+        "kept": 11,
+        "r": 5,
+        "path": [
+          0,
+          31,
+          127
+        ]
+      }
+    ],
+    "good": [
+      {
+        "flip_bits": "0000000",
+        "reoriented": "1100011",
+        "layer": 58,
+        "points_1e10": 76377856122
+      },
+      {
+        "flip_bits": "1111100",
+        "reoriented": "0011111",
+        "layer": 66,
+        "points_1e10": 76377856722
+      },
+      {
+        "flip_bits": "1111110",
+        "reoriented": "0011101",
+        "layer": 63,
+        "points_1e10": 76377859304
+      },
+      {
+        "flip_bits": "1111101",
+        "reoriented": "0011110",
+        "layer": 63,
+        "points_1e10": 76377859304
+      },
+      {
+        "flip_bits": "1011011",
+        "reoriented": "0111000",
+        "layer": 66,
+        "points_1e10": 76377856722
+      },
+      {
+        "flip_bits": "0111011",
+        "reoriented": "1011000",
+        "layer": 66,
+        "points_1e10": 76377856722
+      },
+      {
+        "flip_bits": "1010111",
+        "reoriented": "0110100",
+        "layer": 66,
+        "points_1e10": 76377856722
+      },
+      {
+        "flip_bits": "0110111",
+        "reoriented": "1010100",
+        "layer": 66,
+        "points_1e10": 76377856722
+      },
+      {
+        "flip_bits": "1001111",
+        "reoriented": "0101100",
+        "layer": 66,
+        "points_1e10": 76377856722
+      },
+      {
+        "flip_bits": "0101111",
+        "reoriented": "1001100",
+        "layer": 66,
+        "points_1e10": 76377856722
+      },
+      {
+        "flip_bits": "1111111",
+        "reoriented": "0011100",
+        "layer": 60,
+        "points_1e10": 76377858518
+      }
+    ],
+    "best_bad": {
+      "flip_bits": "1011010",
+      "reoriented": "0111001",
+      "layer": 69,
+      "points_1e10": 76377850774
+    },
+    "probe": {
+      "flip_bits": "1111100",
+      "reoriented": "0011111",
+      "layer": 66,
+      "points_1e10": 76377856722
+    }
+  },
+  {
+    "k": 8,
+    "input_sha256": "06b4ec4eeaf5535020272d59000d92e8c9c95e0e5e4990e01bb6b289e4e98cf1",
+    "tested": 256,
+    "d": 2,
+    "r": 6,
+    "width": 4,
+    "two_cohort_cap": 3,
+    "abstract_cap": 4,
+    "views": [
+      {
+        "d": 1,
+        "kept": 256,
+        "r": 1,
+        "path": [
+          0,
+          1,
+          3,
+          7,
+          15,
+          31,
+          63,
+          127,
+          255
+        ]
+      },
+      {
+        "d": 2,
+        "kept": 256,
+        "r": 1,
+        "path": [
+          0,
+          1,
+          3,
+          7,
+          15,
+          31,
+          63,
+          127,
+          255
+        ]
+      },
+      {
+        "d": 3,
+        "kept": 17,
+        "r": 5,
+        "path": [
+          0,
+          31,
+          255
+        ]
+      },
+      {
+        "d": 4,
+        "kept": 14,
+        "r": 6,
+        "path": [
+          0,
+          63,
+          255
+        ]
+      },
+      {
+        "d": 5,
+        "kept": 14,
+        "r": 6,
+        "path": [
+          0,
+          63,
+          255
+        ]
+      },
+      {
+        "d": 6,
+        "kept": 14,
+        "r": 6,
+        "path": [
+          0,
+          63,
+          255
+        ]
+      },
+      {
+        "d": 7,
+        "kept": 14,
+        "r": 6,
+        "path": [
+          0,
+          63,
+          255
+        ]
+      },
+      {
+        "d": 8,
+        "kept": 14,
+        "r": 6,
+        "path": [
+          0,
+          63,
+          255
+        ]
+      }
+    ],
+    "good": [
+      {
+        "flip_bits": "00000000",
+        "reoriented": "11000111",
+        "layer": 59,
+        "points_1e10": 67883031874
+      },
+      {
+        "flip_bits": "11111100",
+        "reoriented": "00111011",
+        "layer": 64,
+        "points_1e10": 67883033703
+      },
+      {
+        "flip_bits": "11111010",
+        "reoriented": "00111101",
+        "layer": 64,
+        "points_1e10": 67883033703
+      },
+      {
+        "flip_bits": "11111110",
+        "reoriented": "00111001",
+        "layer": 61,
+        "points_1e10": 67883033604
+      },
+      {
+        "flip_bits": "11111001",
+        "reoriented": "00111110",
+        "layer": 66,
+        "points_1e10": 67883032107
+      },
+      {
+        "flip_bits": "11111101",
+        "reoriented": "00111010",
+        "layer": 63,
+        "points_1e10": 67883034003
+      },
+      {
+        "flip_bits": "11111011",
+        "reoriented": "00111100",
+        "layer": 63,
+        "points_1e10": 67883034003
+      },
+      {
+        "flip_bits": "10110111",
+        "reoriented": "01110000",
+        "layer": 66,
+        "points_1e10": 67883032107
+      },
+      {
+        "flip_bits": "01110111",
+        "reoriented": "10110000",
+        "layer": 66,
+        "points_1e10": 67883032107
+      },
+      {
+        "flip_bits": "10101111",
+        "reoriented": "01101000",
+        "layer": 66,
+        "points_1e10": 67883032107
+      },
+      {
+        "flip_bits": "01101111",
+        "reoriented": "10101000",
+        "layer": 66,
+        "points_1e10": 67883032107
+      },
+      {
+        "flip_bits": "10011111",
+        "reoriented": "01011000",
+        "layer": 66,
+        "points_1e10": 67883032107
+      },
+      {
+        "flip_bits": "01011111",
+        "reoriented": "10011000",
+        "layer": 66,
+        "points_1e10": 67883032107
+      },
+      {
+        "flip_bits": "11111111",
+        "reoriented": "00111000",
+        "layer": 60,
+        "points_1e10": 67883032905
+      }
+    ],
+    "best_bad": {
+      "flip_bits": "11111000",
+      "reoriented": "00111111",
+      "layer": 67,
+      "points_1e10": 67883030810
+    },
+    "probe": {
+      "flip_bits": "11111000",
+      "reoriented": "00111111",
+      "layer": 67,
+      "points_1e10": 67883030810
+    }
+  }
+]

@@ -1,0 +1,134 @@
+{
+  "path_states": 3263,
+  "double_queries": 4832,
+  "panels": {
+    "first-first": {
+      "changes": 1,
+      "nonzero_answers": 0,
+      "differing_entries": [
+        [
+          1,
+          3,
+          1
+        ]
+      ]
+    },
+    "first-zero": {
+      "changes": 0,
+      "nonzero_answers": 0,
+      "differing_entries": []
+    },
+    "base-first": {
+      "changes": 1,
+      "nonzero_answers": 1,
+      "differing_entries": [
+        [
+          1,
+          3,
+          1
+        ]
+      ]
+    },
+    "base-zero": {
+      "changes": 0,
+      "nonzero_answers": 0,
+      "differing_entries": []
+    },
+    "wide-d1": {
+      "changes": 2,
+      "nonzero_answers": 2,
+      "differing_entries": [
+        [
+          1,
+          500,
+          -1
+        ],
+        [
+          4,
+          1,
+          1
+        ]
+      ]
+    },
+    "wide-d124": {
+      "changes": 2,
+      "nonzero_answers": 2,
+      "differing_entries": [
+        [
+          1,
+          500,
+          -1
+        ],
+        [
+          373,
+          370,
+          1
+        ]
+      ]
+    },
+    "wide-d3": {
+      "changes": 2,
+      "nonzero_answers": 4,
+      "differing_entries": [
+        [
+          1,
+          500,
+          -1
+        ],
+        [
+          10,
+          7,
+          1
+        ]
+      ]
+    },
+    "wide-extreme": {
+      "changes": 372,
+      "nonzero_answers": 371,
+      "differing_entries": null
+    },
+    "wide-first": {
+      "changes": 1,
+      "nonzero_answers": 1,
+      "differing_entries": [
+        [
+          1,
+          3,
+          1
+        ]
+      ]
+    },
+    "wide-negative": {
+      "changes": 248,
+      "nonzero_answers": 248,
+      "differing_entries": null
+    },
+    "wide-u3": {
+      "changes": 1,
+      "nonzero_answers": 1,
+      "differing_entries": [
+        [
+          7,
+          9,
+          1
+        ]
+      ]
+    },
+    "wide-w124": {
+      "changes": 1,
+      "nonzero_answers": 1,
+      "differing_entries": [
+        [
+          371,
+          373,
+          1
+        ]
+      ]
+    },
+    "wide-zero": {
+      "changes": 0,
+      "nonzero_answers": 0,
+      "differing_entries": []
+    }
+  }
+}

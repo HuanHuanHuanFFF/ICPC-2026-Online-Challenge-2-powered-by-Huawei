@@ -1,0 +1,4 @@
+mixed False constant normalization 11130134400 horizontal mass 7397881920
+mixed True constant normalization 2576448000 horizontal mass 2246175360
+tables 232 integer shipments 84219
+mixed g=5,6 excess vs deduction per exterior face (224, 228) (672, 720)

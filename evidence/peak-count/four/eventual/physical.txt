@@ -1,0 +1,7 @@
+panel counts and uniform separation checked for g=1..83
+log gap lower 3.418246158661752e-07 raw gap lower 1.704011046192299e-08
+g 1 words 8 peaks 4 gap lower 1.080499003678545e-05 ten-place units 108050
+g 2 words 64 peaks 24 gap lower 6.283406524456999e-06 ten-place units 62834
+g 3 words 512 peaks 160 gap lower 4.3996961630689774e-06 ten-place units 43997
+g 4 words 4096 peaks 1120 gap lower 3.369164283441029e-06 ten-place units 33692
+g 83 local assignments 664 expanded SHA256 cf9113b0dbeafbdceb70d1a1118ef37b1e72785dec75908b9409d3973a3b0ca3

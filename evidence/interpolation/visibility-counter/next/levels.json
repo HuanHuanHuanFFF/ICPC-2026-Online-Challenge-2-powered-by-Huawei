@@ -1,0 +1,28 @@
+{
+  "by_radius": {
+    "5": {
+      "projection_gap": 744,
+      "already_joined": 12
+    },
+    "6": {
+      "projection_gap": 1098,
+      "already_joined": 603
+    },
+    "7": {
+      "projection_gap": 1856,
+      "already_joined": 136,
+      "one_in_A_impossible": 1032
+    },
+    "8": {
+      "projection_gap": 1250,
+      "already_joined": 1175,
+      "one_in_A_impossible": 725
+    },
+    "9": {
+      "projection_gap": 1565,
+      "already_joined": 371,
+      "one_in_A_impossible": 1844
+    }
+  },
+  "examples": []
+}
