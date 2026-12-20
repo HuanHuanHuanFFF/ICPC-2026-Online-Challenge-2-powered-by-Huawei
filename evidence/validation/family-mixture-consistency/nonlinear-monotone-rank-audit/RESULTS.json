@@ -1,0 +1,734 @@
+{
+  "rows": 126,
+  "coordinate_order": [
+    "dev-chain-braid-01",
+    "dev-directed-affinity-01",
+    "dev-fee-front-01",
+    "dev-risk-coupled-01",
+    "dev-wide-mesh-01",
+    "dev-window-pins-01"
+  ],
+  "origin_counts": {
+    "preexisting_independent_run": 42,
+    "archived_same_binary_reuse": 2,
+    "fresh completion after old panel pause": 78,
+    "pre-existing same binary native baseline per protocol": 4
+  },
+  "residual_checker_delta_archived": "1.4210854715202004E-14",
+  "old_historical_same_rows": {
+    "n": 44,
+    "origins": {
+      "preexisting_independent_run": 42,
+      "archived_same_binary_reuse": 2
+    },
+    "max_decimal_score_gap": "1.1768958787E-14"
+  },
+  "pairs": 209,
+  "displayed_ties": [
+    [
+      "ChalkHot",
+      "DrydockBreeze",
+      "911.629"
+    ]
+  ],
+  "identical_local_vectors": [],
+  "fixed_conflicts": [
+    {
+      "lower_official": "KeystonePocket",
+      "higher_official": "BreezeDock",
+      "official_gap": "0.824",
+      "minimum_local_low_minus_high": "0.011005174969036646325214",
+      "local_low_minus_high": [
+        "0.020226136650455771366916",
+        "0.011005174969036646325214",
+        "0.019439978800750919150502",
+        "0.011915942543394550048692",
+        "0.199017249811174928483718",
+        "0.045172193782639578063766"
+      ]
+    },
+    {
+      "lower_official": "QuarrySpliceSwift",
+      "higher_official": "BreezeDock",
+      "official_gap": "0.275",
+      "minimum_local_low_minus_high": "0.003202357403036676543165",
+      "local_low_minus_high": [
+        "0.049607374210175141841267",
+        "0.050843474231588729164651",
+        "0.037905997873640512665879",
+        "0.003202357403036676543165",
+        "0.178264211421269525450184",
+        "0.008863584514003405494929"
+      ]
+    },
+    {
+      "lower_official": "TrioCircuitSwift",
+      "higher_official": "ClockHaven",
+      "official_gap": "0.259",
+      "minimum_local_low_minus_high": "0.003625297777533374120232",
+      "local_low_minus_high": [
+        "0.069669131067660896171266",
+        "0.096910383304380181080721",
+        "0.003625297777533374120232",
+        "0.010674451100231752370732",
+        "0.080325670624045692669099",
+        "0.012193252652427715978287"
+      ]
+    },
+    {
+      "lower_official": "PortagePocket",
+      "higher_official": "ClockHaven",
+      "official_gap": "0.227",
+      "minimum_local_low_minus_high": "0.008526900925571490844818",
+      "local_low_minus_high": [
+        "0.014439582999714520024493",
+        "0.047329217407550416466843",
+        "0.008526900925571490844818",
+        "0.014223527775799626759536",
+        "0.118511029384288767390189",
+        "0.031152605736508244131959"
+      ]
+    },
+    {
+      "lower_official": "QuarrySpliceSwift",
+      "higher_official": "ClockHaven",
+      "official_gap": "0.146",
+      "minimum_local_low_minus_high": "0.000269358884147260107690",
+      "local_low_minus_high": [
+        "0.166377740725250090854939",
+        "0.024863541215160494844710",
+        "0.035291931159024316607502",
+        "0.000269358884147260107690",
+        "0.119834762605294529451456",
+        "0.034348006607882969871846"
+      ]
+    }
+  ],
+  "certificate": {
+    "size_largest_exact_label_subset": 19,
+    "min_source_deletions": 2,
+    "cover": [
+      [
+        "BraidedBarge"
+      ],
+      [
+        "ChalkHot"
+      ],
+      [
+        "ChalkSwift"
+      ],
+      [
+        "DrydockBreeze"
+      ],
+      [
+        "DuoRivetLite"
+      ],
+      [
+        "EveningGale"
+      ],
+      [
+        "GaleBarge"
+      ],
+      [
+        "GapQuiltLite"
+      ],
+      [
+        "KeystonePocket",
+        "BreezeDock"
+      ],
+      [
+        "PocketCutSwift"
+      ],
+      [
+        "PortagePocket",
+        "ClockHaven"
+      ],
+      [
+        "QuarrySpliceSwift"
+      ],
+      [
+        "RelicPlain"
+      ],
+      [
+        "SkiffDock"
+      ],
+      [
+        "SwiftDock"
+      ],
+      [
+        "TideglassBarge"
+      ],
+      [
+        "TrioCircuitSwift"
+      ],
+      [
+        "TrioMedianSwift"
+      ],
+      [
+        "WakeBarge"
+      ]
+    ],
+    "antichain": [
+      "BraidedBarge",
+      "ChalkHot",
+      "ChalkSwift",
+      "DrydockBreeze",
+      "DuoRivetLite",
+      "EveningGale",
+      "GaleBarge",
+      "GapQuiltLite",
+      "KeystonePocket",
+      "PocketCutSwift",
+      "PortagePocket",
+      "QuarrySpliceSwift",
+      "RelicPlain",
+      "SkiffDock",
+      "SwiftDock",
+      "TideglassBarge",
+      "TrioCircuitSwift",
+      "TrioMedianSwift",
+      "WakeBarge"
+    ]
+  },
+  "exact_minimal_deletion_sets": [
+    [
+      "BreezeDock",
+      "ClockHaven"
+    ]
+  ],
+  "best_case_local_error_full_interpolation": {
+    "infimum": "0.005502587484518323162607",
+    "infimum_attained": false,
+    "cut_lower_open": "911.554",
+    "cut_upper_closed": "911.700",
+    "cut_witness": "911.618",
+    "endpoint_conflict": {
+      "lower_official": "KeystonePocket",
+      "higher_official": "BreezeDock",
+      "official_gap": "0.824",
+      "minimum_local_low_minus_high": "0.011005174969036646325214",
+      "local_low_minus_high": [
+        "0.020226136650455771366916",
+        "0.011005174969036646325214",
+        "0.019439978800750919150502",
+        "0.011915942543394550048692",
+        "0.199017249811174928483718",
+        "0.045172193782639578063766"
+      ]
+    },
+    "exact_min_uniform_official_residual_for_0_through_infimum": "0.412",
+    "exact_min_uniform_official_residual_above_infimum": "0"
+  },
+  "sensitivity": [
+    {
+      "eps": "0",
+      "robust_count": 5,
+      "possible_count": 5,
+      "guaranteed_minimum_uniform_official_error": "0.412",
+      "sharp_maximum_uniform_official_error": "0.412",
+      "robust_pair": {
+        "lower_official": "KeystonePocket",
+        "higher_official": "BreezeDock",
+        "official_gap": "0.824",
+        "minimum_local_low_minus_high": "0.011005174969036646325214",
+        "local_low_minus_high": [
+          "0.020226136650455771366916",
+          "0.011005174969036646325214",
+          "0.019439978800750919150502",
+          "0.011915942543394550048692",
+          "0.199017249811174928483718",
+          "0.045172193782639578063766"
+        ]
+      },
+      "possible_pair": {
+        "lower_official": "KeystonePocket",
+        "higher_official": "BreezeDock",
+        "official_gap": "0.824",
+        "minimum_local_low_minus_high": "0.011005174969036646325214",
+        "local_low_minus_high": [
+          "0.020226136650455771366916",
+          "0.011005174969036646325214",
+          "0.019439978800750919150502",
+          "0.011915942543394550048692",
+          "0.199017249811174928483718",
+          "0.045172193782639578063766"
+        ]
+      },
+      "minimum_robust_source_deletions": 2,
+      "sharp_lower_witness": {
+        "official_threshold": "911.005",
+        "low_shift": "0",
+        "upper_shift": "0",
+        "remaining": [
+          {
+            "lower_official": "KeystonePocket",
+            "higher_official": "BreezeDock",
+            "official_gap": "0.824",
+            "minimum_local_low_minus_high": "0.011005174969036646325214",
+            "local_low_minus_high": [
+              "0.020226136650455771366916",
+              "0.011005174969036646325214",
+              "0.019439978800750919150502",
+              "0.011915942543394550048692",
+              "0.199017249811174928483718",
+              "0.045172193782639578063766"
+            ]
+          },
+          {
+            "lower_official": "QuarrySpliceSwift",
+            "higher_official": "BreezeDock",
+            "official_gap": "0.275",
+            "minimum_local_low_minus_high": "0.003202357403036676543165",
+            "local_low_minus_high": [
+              "0.049607374210175141841267",
+              "0.050843474231588729164651",
+              "0.037905997873640512665879",
+              "0.003202357403036676543165",
+              "0.178264211421269525450184",
+              "0.008863584514003405494929"
+            ]
+          },
+          {
+            "lower_official": "TrioCircuitSwift",
+            "higher_official": "ClockHaven",
+            "official_gap": "0.259",
+            "minimum_local_low_minus_high": "0.003625297777533374120232",
+            "local_low_minus_high": [
+              "0.069669131067660896171266",
+              "0.096910383304380181080721",
+              "0.003625297777533374120232",
+              "0.010674451100231752370732",
+              "0.080325670624045692669099",
+              "0.012193252652427715978287"
+            ]
+          },
+          {
+            "lower_official": "PortagePocket",
+            "higher_official": "ClockHaven",
+            "official_gap": "0.227",
+            "minimum_local_low_minus_high": "0.008526900925571490844818",
+            "local_low_minus_high": [
+              "0.014439582999714520024493",
+              "0.047329217407550416466843",
+              "0.008526900925571490844818",
+              "0.014223527775799626759536",
+              "0.118511029384288767390189",
+              "0.031152605736508244131959"
+            ]
+          },
+          {
+            "lower_official": "QuarrySpliceSwift",
+            "higher_official": "ClockHaven",
+            "official_gap": "0.146",
+            "minimum_local_low_minus_high": "0.000269358884147260107690",
+            "local_low_minus_high": [
+              "0.166377740725250090854939",
+              "0.024863541215160494844710",
+              "0.035291931159024316607502",
+              "0.000269358884147260107690",
+              "0.119834762605294529451456",
+              "0.034348006607882969871846"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "eps": "0.001",
+      "robust_count": 4,
+      "possible_count": 5,
+      "guaranteed_minimum_uniform_official_error": "0.412",
+      "sharp_maximum_uniform_official_error": "0.412",
+      "robust_pair": {
+        "lower_official": "KeystonePocket",
+        "higher_official": "BreezeDock",
+        "official_gap": "0.824",
+        "minimum_local_low_minus_high": "0.011005174969036646325214",
+        "local_low_minus_high": [
+          "0.020226136650455771366916",
+          "0.011005174969036646325214",
+          "0.019439978800750919150502",
+          "0.011915942543394550048692",
+          "0.199017249811174928483718",
+          "0.045172193782639578063766"
+        ]
+      },
+      "possible_pair": {
+        "lower_official": "KeystonePocket",
+        "higher_official": "BreezeDock",
+        "official_gap": "0.824",
+        "minimum_local_low_minus_high": "0.011005174969036646325214",
+        "local_low_minus_high": [
+          "0.020226136650455771366916",
+          "0.011005174969036646325214",
+          "0.019439978800750919150502",
+          "0.011915942543394550048692",
+          "0.199017249811174928483718",
+          "0.045172193782639578063766"
+        ]
+      },
+      "minimum_robust_source_deletions": 2,
+      "sharp_lower_witness": {
+        "official_threshold": "911.005",
+        "low_shift": "-0.001",
+        "upper_shift": "0.001",
+        "remaining": [
+          {
+            "lower_official": "KeystonePocket",
+            "higher_official": "BreezeDock",
+            "official_gap": "0.824",
+            "minimum_local_low_minus_high": "0.011005174969036646325214",
+            "local_low_minus_high": [
+              "0.020226136650455771366916",
+              "0.011005174969036646325214",
+              "0.019439978800750919150502",
+              "0.011915942543394550048692",
+              "0.199017249811174928483718",
+              "0.045172193782639578063766"
+            ]
+          },
+          {
+            "lower_official": "QuarrySpliceSwift",
+            "higher_official": "BreezeDock",
+            "official_gap": "0.275",
+            "minimum_local_low_minus_high": "0.003202357403036676543165",
+            "local_low_minus_high": [
+              "0.049607374210175141841267",
+              "0.050843474231588729164651",
+              "0.037905997873640512665879",
+              "0.003202357403036676543165",
+              "0.178264211421269525450184",
+              "0.008863584514003405494929"
+            ]
+          },
+          {
+            "lower_official": "TrioCircuitSwift",
+            "higher_official": "ClockHaven",
+            "official_gap": "0.259",
+            "minimum_local_low_minus_high": "0.003625297777533374120232",
+            "local_low_minus_high": [
+              "0.069669131067660896171266",
+              "0.096910383304380181080721",
+              "0.003625297777533374120232",
+              "0.010674451100231752370732",
+              "0.080325670624045692669099",
+              "0.012193252652427715978287"
+            ]
+          },
+          {
+            "lower_official": "PortagePocket",
+            "higher_official": "ClockHaven",
+            "official_gap": "0.227",
+            "minimum_local_low_minus_high": "0.008526900925571490844818",
+            "local_low_minus_high": [
+              "0.014439582999714520024493",
+              "0.047329217407550416466843",
+              "0.008526900925571490844818",
+              "0.014223527775799626759536",
+              "0.118511029384288767390189",
+              "0.031152605736508244131959"
+            ]
+          },
+          {
+            "lower_official": "QuarrySpliceSwift",
+            "higher_official": "ClockHaven",
+            "official_gap": "0.146",
+            "minimum_local_low_minus_high": "0.000269358884147260107690",
+            "local_low_minus_high": [
+              "0.166377740725250090854939",
+              "0.024863541215160494844710",
+              "0.035291931159024316607502",
+              "0.000269358884147260107690",
+              "0.119834762605294529451456",
+              "0.034348006607882969871846"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "eps": "0.0025",
+      "robust_count": 2,
+      "possible_count": 8,
+      "guaranteed_minimum_uniform_official_error": "0.412",
+      "sharp_maximum_uniform_official_error": "0.412",
+      "robust_pair": {
+        "lower_official": "KeystonePocket",
+        "higher_official": "BreezeDock",
+        "official_gap": "0.824",
+        "minimum_local_low_minus_high": "0.011005174969036646325214",
+        "local_low_minus_high": [
+          "0.020226136650455771366916",
+          "0.011005174969036646325214",
+          "0.019439978800750919150502",
+          "0.011915942543394550048692",
+          "0.199017249811174928483718",
+          "0.045172193782639578063766"
+        ]
+      },
+      "possible_pair": {
+        "lower_official": "KeystonePocket",
+        "higher_official": "BreezeDock",
+        "official_gap": "0.824",
+        "minimum_local_low_minus_high": "0.011005174969036646325214",
+        "local_low_minus_high": [
+          "0.020226136650455771366916",
+          "0.011005174969036646325214",
+          "0.019439978800750919150502",
+          "0.011915942543394550048692",
+          "0.199017249811174928483718",
+          "0.045172193782639578063766"
+        ]
+      },
+      "minimum_robust_source_deletions": 2,
+      "sharp_lower_witness": {
+        "official_threshold": "911.005",
+        "low_shift": "-0.0025",
+        "upper_shift": "0.0025",
+        "remaining": [
+          {
+            "lower_official": "KeystonePocket",
+            "higher_official": "BreezeDock",
+            "official_gap": "0.824",
+            "minimum_local_low_minus_high": "0.011005174969036646325214",
+            "local_low_minus_high": [
+              "0.020226136650455771366916",
+              "0.011005174969036646325214",
+              "0.019439978800750919150502",
+              "0.011915942543394550048692",
+              "0.199017249811174928483718",
+              "0.045172193782639578063766"
+            ]
+          },
+          {
+            "lower_official": "QuarrySpliceSwift",
+            "higher_official": "BreezeDock",
+            "official_gap": "0.275",
+            "minimum_local_low_minus_high": "0.003202357403036676543165",
+            "local_low_minus_high": [
+              "0.049607374210175141841267",
+              "0.050843474231588729164651",
+              "0.037905997873640512665879",
+              "0.003202357403036676543165",
+              "0.178264211421269525450184",
+              "0.008863584514003405494929"
+            ]
+          },
+          {
+            "lower_official": "TrioCircuitSwift",
+            "higher_official": "ClockHaven",
+            "official_gap": "0.259",
+            "minimum_local_low_minus_high": "0.003625297777533374120232",
+            "local_low_minus_high": [
+              "0.069669131067660896171266",
+              "0.096910383304380181080721",
+              "0.003625297777533374120232",
+              "0.010674451100231752370732",
+              "0.080325670624045692669099",
+              "0.012193252652427715978287"
+            ]
+          },
+          {
+            "lower_official": "PortagePocket",
+            "higher_official": "ClockHaven",
+            "official_gap": "0.227",
+            "minimum_local_low_minus_high": "0.008526900925571490844818",
+            "local_low_minus_high": [
+              "0.014439582999714520024493",
+              "0.047329217407550416466843",
+              "0.008526900925571490844818",
+              "0.014223527775799626759536",
+              "0.118511029384288767390189",
+              "0.031152605736508244131959"
+            ]
+          },
+          {
+            "lower_official": "QuarrySpliceSwift",
+            "higher_official": "ClockHaven",
+            "official_gap": "0.146",
+            "minimum_local_low_minus_high": "0.000269358884147260107690",
+            "local_low_minus_high": [
+              "0.166377740725250090854939",
+              "0.024863541215160494844710",
+              "0.035291931159024316607502",
+              "0.000269358884147260107690",
+              "0.119834762605294529451456",
+              "0.034348006607882969871846"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "eps": "0.005",
+      "robust_count": 1,
+      "possible_count": 12,
+      "guaranteed_minimum_uniform_official_error": "0.412",
+      "sharp_maximum_uniform_official_error": "0.412",
+      "robust_pair": {
+        "lower_official": "KeystonePocket",
+        "higher_official": "BreezeDock",
+        "official_gap": "0.824",
+        "minimum_local_low_minus_high": "0.011005174969036646325214",
+        "local_low_minus_high": [
+          "0.020226136650455771366916",
+          "0.011005174969036646325214",
+          "0.019439978800750919150502",
+          "0.011915942543394550048692",
+          "0.199017249811174928483718",
+          "0.045172193782639578063766"
+        ]
+      },
+      "possible_pair": {
+        "lower_official": "KeystonePocket",
+        "higher_official": "BreezeDock",
+        "official_gap": "0.824",
+        "minimum_local_low_minus_high": "0.011005174969036646325214",
+        "local_low_minus_high": [
+          "0.020226136650455771366916",
+          "0.011005174969036646325214",
+          "0.019439978800750919150502",
+          "0.011915942543394550048692",
+          "0.199017249811174928483718",
+          "0.045172193782639578063766"
+        ]
+      },
+      "minimum_robust_source_deletions": 1,
+      "sharp_lower_witness": {
+        "official_threshold": "911.005",
+        "low_shift": "-0.005",
+        "upper_shift": "0.005",
+        "remaining": [
+          {
+            "lower_official": "KeystonePocket",
+            "higher_official": "BreezeDock",
+            "official_gap": "0.824",
+            "minimum_local_low_minus_high": "0.011005174969036646325214",
+            "local_low_minus_high": [
+              "0.020226136650455771366916",
+              "0.011005174969036646325214",
+              "0.019439978800750919150502",
+              "0.011915942543394550048692",
+              "0.199017249811174928483718",
+              "0.045172193782639578063766"
+            ]
+          },
+          {
+            "lower_official": "QuarrySpliceSwift",
+            "higher_official": "BreezeDock",
+            "official_gap": "0.275",
+            "minimum_local_low_minus_high": "0.003202357403036676543165",
+            "local_low_minus_high": [
+              "0.049607374210175141841267",
+              "0.050843474231588729164651",
+              "0.037905997873640512665879",
+              "0.003202357403036676543165",
+              "0.178264211421269525450184",
+              "0.008863584514003405494929"
+            ]
+          },
+          {
+            "lower_official": "TrioCircuitSwift",
+            "higher_official": "ClockHaven",
+            "official_gap": "0.259",
+            "minimum_local_low_minus_high": "0.003625297777533374120232",
+            "local_low_minus_high": [
+              "0.069669131067660896171266",
+              "0.096910383304380181080721",
+              "0.003625297777533374120232",
+              "0.010674451100231752370732",
+              "0.080325670624045692669099",
+              "0.012193252652427715978287"
+            ]
+          },
+          {
+            "lower_official": "PortagePocket",
+            "higher_official": "ClockHaven",
+            "official_gap": "0.227",
+            "minimum_local_low_minus_high": "0.008526900925571490844818",
+            "local_low_minus_high": [
+              "0.014439582999714520024493",
+              "0.047329217407550416466843",
+              "0.008526900925571490844818",
+              "0.014223527775799626759536",
+              "0.118511029384288767390189",
+              "0.031152605736508244131959"
+            ]
+          },
+          {
+            "lower_official": "QuarrySpliceSwift",
+            "higher_official": "ClockHaven",
+            "official_gap": "0.146",
+            "minimum_local_low_minus_high": "0.000269358884147260107690",
+            "local_low_minus_high": [
+              "0.166377740725250090854939",
+              "0.024863541215160494844710",
+              "0.035291931159024316607502",
+              "0.000269358884147260107690",
+              "0.119834762605294529451456",
+              "0.034348006607882969871846"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "eps": "0.010",
+      "robust_count": 0,
+      "possible_count": 24,
+      "guaranteed_minimum_uniform_official_error": "0",
+      "sharp_maximum_uniform_official_error": "0.412",
+      "robust_pair": null,
+      "possible_pair": {
+        "lower_official": "KeystonePocket",
+        "higher_official": "BreezeDock",
+        "official_gap": "0.824",
+        "minimum_local_low_minus_high": "0.011005174969036646325214",
+        "local_low_minus_high": [
+          "0.020226136650455771366916",
+          "0.011005174969036646325214",
+          "0.019439978800750919150502",
+          "0.011915942543394550048692",
+          "0.199017249811174928483718",
+          "0.045172193782639578063766"
+        ]
+      },
+      "minimum_robust_source_deletions": 0,
+      "sharp_lower_witness": {
+        "official_threshold": "911.618",
+        "low_shift": "-0.010",
+        "upper_shift": "0.010",
+        "remaining": []
+      }
+    },
+    {
+      "eps": "0.020",
+      "robust_count": 0,
+      "possible_count": 43,
+      "guaranteed_minimum_uniform_official_error": "0",
+      "sharp_maximum_uniform_official_error": "0.481",
+      "robust_pair": null,
+      "possible_pair": {
+        "lower_official": "KeystonePocket",
+        "higher_official": "GaleBarge",
+        "official_gap": "0.962",
+        "minimum_local_low_minus_high": "-0.038443040349900526330447",
+        "local_low_minus_high": [
+          "-0.014935491060526970646835",
+          "0.121049533908611987715004",
+          "-0.038443040349900526330447",
+          "-0.000183235080542164549595",
+          "0.078342728843646469695921",
+          "0.079557129605921722463861"
+        ]
+      },
+      "minimum_robust_source_deletions": 0,
+      "sharp_lower_witness": {
+        "official_threshold": "911.618",
+        "low_shift": "-0.020",
+        "upper_shift": "0.020",
+        "remaining": []
+      }
+    }
+  ]
+}

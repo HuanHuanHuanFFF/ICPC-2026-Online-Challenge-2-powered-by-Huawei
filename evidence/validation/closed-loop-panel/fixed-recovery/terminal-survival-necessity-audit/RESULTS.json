@@ -1,0 +1,638 @@
+{
+  "rows": 432,
+  "n_graphs": 12,
+  "continuation_seed_count": 12,
+  "exact_final_hashes": 432,
+  "case_target_edge_sets_recovered_under_old_rows": [
+    "dev-chain-braid-02",
+    "dev-directed-affinity-01",
+    "dev-fee-front-01",
+    "dev-fee-front-02",
+    "dev-risk-coupled-02",
+    "dev-wide-mesh-02",
+    "dev-window-pins-02"
+  ],
+  "exact_target_arc_coverage_rows": 252,
+  "max_score_recalc_from_recorded_components": "4.9700740698099560568223791158117107166116644E-25",
+  "max_matched_csv_vs_raw_score": "5.868877563E-15",
+  "overlaps_verified_not_counted": [
+    [
+      "dev-chain-braid-02",
+      "2305159874271924643",
+      1
+    ],
+    [
+      "dev-chain-braid-02",
+      "2305159874271924643",
+      4
+    ],
+    [
+      "dev-chain-braid-02",
+      "2305159874271924643",
+      6
+    ]
+  ],
+  "row_origin_counts": {
+    "recovered-missing": 200,
+    "old-complete-line": 232
+  },
+  "old_fallbacks_exact_root": 35,
+  "arm4_returns_exact_root": 42,
+  "score_sign_unchanged_at_tol": "1e-12",
+  "comparisons": {
+    "1": {
+      "base": {
+        "n": 144,
+        "positive_gain_sum": "0.994829703605043040115399",
+        "win_tie_loss": [
+          68,
+          21,
+          55
+        ],
+        "net_score_sum": "0.228054433031223786860157"
+      },
+      "table_score_sign_first_retained_sign_second": {
+        "WW": 14,
+        "WT": 45,
+        "WL": 9,
+        "TW": 0,
+        "TT": 21,
+        "TL": 0,
+        "LW": 6,
+        "LT": 40,
+        "LL": 9
+      },
+      "by_graph": {
+        "dev-chain-braid-01": {
+          "win_tie_loss": [
+            8,
+            0,
+            4
+          ],
+          "retained_up_same_down": [
+            0,
+            9,
+            3
+          ],
+          "win_no_higher_retained": 8,
+          "win_zero_retained4": 8,
+          "loss_higher_retained": 0
+        },
+        "dev-chain-braid-02": {
+          "win_tie_loss": [
+            9,
+            0,
+            3
+          ],
+          "retained_up_same_down": [
+            2,
+            8,
+            2
+          ],
+          "win_no_higher_retained": 8,
+          "win_zero_retained4": 1,
+          "loss_higher_retained": 1
+        },
+        "dev-directed-affinity-01": {
+          "win_tie_loss": [
+            6,
+            2,
+            4
+          ],
+          "retained_up_same_down": [
+            0,
+            11,
+            1
+          ],
+          "win_no_higher_retained": 6,
+          "win_zero_retained4": 6,
+          "loss_higher_retained": 0
+        },
+        "dev-directed-affinity-02": {
+          "win_tie_loss": [
+            7,
+            0,
+            5
+          ],
+          "retained_up_same_down": [
+            1,
+            10,
+            1
+          ],
+          "win_no_higher_retained": 6,
+          "win_zero_retained4": 6,
+          "loss_higher_retained": 0
+        },
+        "dev-fee-front-01": {
+          "win_tie_loss": [
+            7,
+            2,
+            3
+          ],
+          "retained_up_same_down": [
+            4,
+            6,
+            2
+          ],
+          "win_no_higher_retained": 3,
+          "win_zero_retained4": 0,
+          "loss_higher_retained": 0
+        },
+        "dev-fee-front-02": {
+          "win_tie_loss": [
+            4,
+            5,
+            3
+          ],
+          "retained_up_same_down": [
+            1,
+            11,
+            0
+          ],
+          "win_no_higher_retained": 3,
+          "win_zero_retained4": 3,
+          "loss_higher_retained": 0
+        },
+        "dev-risk-coupled-01": {
+          "win_tie_loss": [
+            4,
+            1,
+            7
+          ],
+          "retained_up_same_down": [
+            2,
+            9,
+            1
+          ],
+          "win_no_higher_retained": 3,
+          "win_zero_retained4": 0,
+          "loss_higher_retained": 1
+        },
+        "dev-risk-coupled-02": {
+          "win_tie_loss": [
+            6,
+            0,
+            6
+          ],
+          "retained_up_same_down": [
+            1,
+            7,
+            4
+          ],
+          "win_no_higher_retained": 6,
+          "win_zero_retained4": 6,
+          "loss_higher_retained": 1
+        },
+        "dev-wide-mesh-01": {
+          "win_tie_loss": [
+            3,
+            4,
+            5
+          ],
+          "retained_up_same_down": [
+            1,
+            9,
+            2
+          ],
+          "win_no_higher_retained": 2,
+          "win_zero_retained4": 2,
+          "loss_higher_retained": 0
+        },
+        "dev-wide-mesh-02": {
+          "win_tie_loss": [
+            3,
+            5,
+            4
+          ],
+          "retained_up_same_down": [
+            2,
+            10,
+            0
+          ],
+          "win_no_higher_retained": 3,
+          "win_zero_retained4": 2,
+          "loss_higher_retained": 2
+        },
+        "dev-window-pins-01": {
+          "win_tie_loss": [
+            9,
+            0,
+            3
+          ],
+          "retained_up_same_down": [
+            5,
+            6,
+            1
+          ],
+          "win_no_higher_retained": 5,
+          "win_zero_retained4": 1,
+          "loss_higher_retained": 1
+        },
+        "dev-window-pins-02": {
+          "win_tie_loss": [
+            2,
+            2,
+            8
+          ],
+          "retained_up_same_down": [
+            1,
+            10,
+            1
+          ],
+          "win_no_higher_retained": 1,
+          "win_zero_retained4": 1,
+          "loss_higher_retained": 0
+        }
+      },
+      "wins_with_no_higher_retention": {
+        "n": 54,
+        "positive_gain_sum": "0.868625377962550592609270",
+        "win_tie_loss": [
+          54,
+          0,
+          0
+        ],
+        "net_score_sum": "0.868625377962550592609270"
+      },
+      "wins_with_fewer_retained": {
+        "n": 9,
+        "positive_gain_sum": "0.194034006152162432997693",
+        "win_tie_loss": [
+          9,
+          0,
+          0
+        ],
+        "net_score_sum": "0.194034006152162432997693"
+      },
+      "treated_zero_retained": {
+        "n": 96,
+        "positive_gain_sum": "0.564755268078627490218613",
+        "win_tie_loss": [
+          36,
+          21,
+          39
+        ],
+        "net_score_sum": "0.025777680227842959229921"
+      },
+      "loss_with_higher_retention": {
+        "n": 6,
+        "positive_gain_sum": "0",
+        "win_tie_loss": [
+          0,
+          0,
+          6
+        ],
+        "net_score_sum": "-0.074805191534720879429117"
+      },
+      "treated_old_fallback": {
+        "n": 35,
+        "positive_gain_sum": "0",
+        "win_tie_loss": [
+          0,
+          16,
+          19
+        ],
+        "net_score_sum": "-0.260026832394202074803608"
+      },
+      "treated_not_old_fallback": {
+        "n": 109,
+        "positive_gain_sum": "0.994829703605043040115399",
+        "win_tie_loss": [
+          68,
+          5,
+          36
+        ],
+        "net_score_sum": "0.488081265425425861663765"
+      },
+      "bounds_using_graph_sign_margins_only": [
+        48,
+        66
+      ],
+      "bounds_positive_mass_using_graph_score_values_and_retained_sign_margins": [
+        "0.501613902615868150643249",
+        "0.989376256282419706962016"
+      ],
+      "largest_win_zero_vs_control_positive_retained": {
+        "graph": "dev-chain-braid-01",
+        "seed": "13642743282519047216",
+        "exact_score_delta": "0.043242334183498498426296",
+        "delta_retained": -1,
+        "treated_retained": 0,
+        "control_retained": 1,
+        "oldfallback": 0,
+        "treated_return_root": false
+      },
+      "wins_zero_vs_control_positive_retained": 6,
+      "wins_zero_vs_control_positive_retained_in_recounted_graphs": 3,
+      "largest_recounted_win_zero_vs_control_positive_retained": {
+        "graph": "dev-chain-braid-02",
+        "seed": "13770187700417583193",
+        "exact_score_delta": "0.013276334019741901314407",
+        "delta_retained": -1,
+        "treated_retained": 0,
+        "control_retained": 1,
+        "oldfallback": 0,
+        "treated_return_root": false
+      },
+      "score_wins_treated_return_root": 0,
+      "mean_true_score_delta": "0.0015837113404946096309733125"
+    },
+    "6": {
+      "base": {
+        "n": 144,
+        "positive_gain_sum": "1.122912312282309501265118",
+        "win_tie_loss": [
+          70,
+          10,
+          64
+        ],
+        "net_score_sum": "-0.107214625984162767856685"
+      },
+      "table_score_sign_first_retained_sign_second": {
+        "WW": 14,
+        "WT": 50,
+        "WL": 6,
+        "TW": 0,
+        "TT": 10,
+        "TL": 0,
+        "LW": 5,
+        "LT": 42,
+        "LL": 17
+      },
+      "by_graph": {
+        "dev-chain-braid-01": {
+          "win_tie_loss": [
+            6,
+            0,
+            6
+          ],
+          "retained_up_same_down": [
+            0,
+            10,
+            2
+          ],
+          "win_no_higher_retained": 6,
+          "win_zero_retained4": 6,
+          "loss_higher_retained": 0
+        },
+        "dev-chain-braid-02": {
+          "win_tie_loss": [
+            8,
+            0,
+            4
+          ],
+          "retained_up_same_down": [
+            1,
+            10,
+            1
+          ],
+          "win_no_higher_retained": 7,
+          "win_zero_retained4": 1,
+          "loss_higher_retained": 0
+        },
+        "dev-directed-affinity-01": {
+          "win_tie_loss": [
+            7,
+            1,
+            4
+          ],
+          "retained_up_same_down": [
+            0,
+            12,
+            0
+          ],
+          "win_no_higher_retained": 7,
+          "win_zero_retained4": 7,
+          "loss_higher_retained": 0
+        },
+        "dev-directed-affinity-02": {
+          "win_tie_loss": [
+            6,
+            1,
+            5
+          ],
+          "retained_up_same_down": [
+            1,
+            11,
+            0
+          ],
+          "win_no_higher_retained": 6,
+          "win_zero_retained4": 6,
+          "loss_higher_retained": 1
+        },
+        "dev-fee-front-01": {
+          "win_tie_loss": [
+            6,
+            2,
+            4
+          ],
+          "retained_up_same_down": [
+            4,
+            6,
+            2
+          ],
+          "win_no_higher_retained": 3,
+          "win_zero_retained4": 0,
+          "loss_higher_retained": 1
+        },
+        "dev-fee-front-02": {
+          "win_tie_loss": [
+            4,
+            2,
+            6
+          ],
+          "retained_up_same_down": [
+            1,
+            10,
+            1
+          ],
+          "win_no_higher_retained": 3,
+          "win_zero_retained4": 3,
+          "loss_higher_retained": 0
+        },
+        "dev-risk-coupled-01": {
+          "win_tie_loss": [
+            8,
+            0,
+            4
+          ],
+          "retained_up_same_down": [
+            1,
+            10,
+            1
+          ],
+          "win_no_higher_retained": 7,
+          "win_zero_retained4": 0,
+          "loss_higher_retained": 0
+        },
+        "dev-risk-coupled-02": {
+          "win_tie_loss": [
+            7,
+            0,
+            5
+          ],
+          "retained_up_same_down": [
+            1,
+            9,
+            2
+          ],
+          "win_no_higher_retained": 6,
+          "win_zero_retained4": 6,
+          "loss_higher_retained": 0
+        },
+        "dev-wide-mesh-01": {
+          "win_tie_loss": [
+            4,
+            2,
+            6
+          ],
+          "retained_up_same_down": [
+            1,
+            9,
+            2
+          ],
+          "win_no_higher_retained": 3,
+          "win_zero_retained4": 3,
+          "loss_higher_retained": 0
+        },
+        "dev-wide-mesh-02": {
+          "win_tie_loss": [
+            3,
+            1,
+            8
+          ],
+          "retained_up_same_down": [
+            2,
+            3,
+            7
+          ],
+          "win_no_higher_retained": 2,
+          "win_zero_retained4": 2,
+          "loss_higher_retained": 1
+        },
+        "dev-window-pins-01": {
+          "win_tie_loss": [
+            8,
+            0,
+            4
+          ],
+          "retained_up_same_down": [
+            6,
+            3,
+            3
+          ],
+          "win_no_higher_retained": 3,
+          "win_zero_retained4": 1,
+          "loss_higher_retained": 1
+        },
+        "dev-window-pins-02": {
+          "win_tie_loss": [
+            3,
+            1,
+            8
+          ],
+          "retained_up_same_down": [
+            1,
+            9,
+            2
+          ],
+          "win_no_higher_retained": 3,
+          "win_zero_retained4": 3,
+          "loss_higher_retained": 1
+        }
+      },
+      "wins_with_no_higher_retention": {
+        "n": 56,
+        "positive_gain_sum": "0.911324492660375039346451",
+        "win_tie_loss": [
+          56,
+          0,
+          0
+        ],
+        "net_score_sum": "0.911324492660375039346451"
+      },
+      "wins_with_fewer_retained": {
+        "n": 6,
+        "positive_gain_sum": "0.073809139484776660854477",
+        "win_tie_loss": [
+          6,
+          0,
+          0
+        ],
+        "net_score_sum": "0.073809139484776660854477"
+      },
+      "treated_zero_retained": {
+        "n": 96,
+        "positive_gain_sum": "0.582873641072745386583734",
+        "win_tie_loss": [
+          38,
+          10,
+          48
+        ],
+        "net_score_sum": "-0.399712703637322508306963"
+      },
+      "loss_with_higher_retention": {
+        "n": 5,
+        "positive_gain_sum": "0",
+        "win_tie_loss": [
+          0,
+          0,
+          5
+        ],
+        "net_score_sum": "-0.125906698266194096294888"
+      },
+      "treated_old_fallback": {
+        "n": 35,
+        "positive_gain_sum": "0",
+        "win_tie_loss": [
+          0,
+          8,
+          27
+        ],
+        "net_score_sum": "-0.490463636997340934583603"
+      },
+      "treated_not_old_fallback": {
+        "n": 109,
+        "positive_gain_sum": "1.122912312282309501265118",
+        "win_tie_loss": [
+          70,
+          2,
+          37
+        ],
+        "net_score_sum": "0.383249011013178166726918"
+      },
+      "bounds_using_graph_sign_margins_only": [
+        51,
+        68
+      ],
+      "bounds_positive_mass_using_graph_score_values_and_retained_sign_margins": [
+        "0.615545840369745638831780",
+        "1.112395713195661003846125"
+      ],
+      "largest_win_zero_vs_control_positive_retained": {
+        "graph": "dev-chain-braid-01",
+        "seed": "11654215392936181404",
+        "exact_score_delta": "0.022953615558777339067195",
+        "delta_retained": -2,
+        "treated_retained": 0,
+        "control_retained": 2,
+        "oldfallback": 0,
+        "treated_return_root": false
+      },
+      "wins_zero_vs_control_positive_retained": 5,
+      "wins_zero_vs_control_positive_retained_in_recounted_graphs": 4,
+      "largest_recounted_win_zero_vs_control_positive_retained": {
+        "graph": "dev-chain-braid-02",
+        "seed": "13770187700417583193",
+        "exact_score_delta": "0.018792722694436233187332",
+        "delta_retained": -1,
+        "treated_retained": 0,
+        "control_retained": 1,
+        "oldfallback": 0,
+        "treated_return_root": false
+      },
+      "score_wins_treated_return_root": 0,
+      "mean_true_score_delta": "-0.0007445460137789081101158680555555555555555555555555555555555555555555556"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+# 2026-12-20 20:10 CST: cloud workspace incident
+
+At ~20:10 Beijing the cloud executor returned an earlier filesystem snapshot. All six research roles and the coordinator independently found the shared sprint staging directory missing. Remote main was reread and still exactly `f2c920db0bbd52ef472f4da5cd11bbf19147489d` (tree e14938428ecb512827b7af842a968125858b2e3a): the 19:30 checkpoint with 131 changed files is safe. This note records observations, not automatic recovery.
+
+Before the incident, the isolated original-code SparseSync candidate was independently observed by the engineering role with LF SHA-256 `592b190de464ce511c51a8eb968c26e207c92b266621eca9c1331cf4e0e9398f` and CRLF size 64853. Fixed-work on the same ordinary chain matched 38 syncs, exact early/during/post state and 16,577,792 whole-grid comparisons per side, 17,632 auxiliary-column values, and native output; two true-clock ordinary pairs all passed legality. These are pre-incident observed receipts, not evidence that the original file is currently present. The candidate has not been submitted. Restore byte-for-byte and hash-check before treating it as the same release.
+
+All research after the checkpoint will use exact remote verified artifacts or explicitly labelled reconstruction. A reconstructed report is not a byte-identical old sealed packet unless the original hash is independently reproduced. If raw data are irrecoverable, retained proof and reported observations are separated from missing executable evidence. No team member may overwrite the main branch or submit a recovered filename without independent identity validation.
+
+Official status at 20:00: eight sprint submissions, all 25/25; sprint best 911.942, latest #402927330 at 911.503, historical best #402832037 at 912.247. No new candidate submission since that check.

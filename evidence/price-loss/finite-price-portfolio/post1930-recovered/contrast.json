@@ -1,0 +1,113 @@
+{
+  "actual_higher_corner_global_mask": 48097,
+  "actual_higher_corner_nine_place_quote_single_row_projection": [
+    61138672,
+    61138673
+  ],
+  "actual_higher_corner_ten_place_quote_single_row_projection": [
+    61138673,
+    61138673
+  ],
+  "bill_sha": "8828e6e6bed179c79ed6dd99de60986ee6ecf59cdc01f99fc98e2e7d9513359c",
+  "case": "H/dev-chain-braid-02/quorum-head-active-1",
+  "conservative_modular_sign_from_only_five_quote_pairs": {
+    "conservative_positive_floor_for_all_quality_continuous_faces_at_six_digits": 60875539,
+    "increment_projection_intervals_by_digit_count": {
+      "5": [
+        [
+          -153718,
+          -129342
+        ],
+        [
+          -72795,
+          -48419
+        ],
+        [
+          248187,
+          272563
+        ],
+        [
+          -9479,
+          14897
+        ]
+      ],
+      "6": [
+        [
+          -144102,
+          -141666
+        ],
+        [
+          -67716,
+          -65280
+        ],
+        [
+          253063,
+          255498
+        ],
+        [
+          -5822,
+          -3386
+        ]
+      ]
+    },
+    "known_physical_quality_additive": true
+  },
+  "exact_fourth_log_contrast": [
+    "0.000000000005173907877313105749820322",
+    "0.000000000005173907877313105749820323"
+  ],
+  "exact_fourth_log_ratio": "1126051525720134158182135811382480832076738393366503055312/1126051525714308071322967039775015889635590899634658563061",
+  "global_mask_map": [
+    47456,
+    47457,
+    47584,
+    47585,
+    47968,
+    47969,
+    48096,
+    48097,
+    63840,
+    63841,
+    63968,
+    63969,
+    64352,
+    64353,
+    64480,
+    64481
+  ],
+  "native_B": 8868109471526,
+  "native_U": 67717734,
+  "nine_decimal_input_low_masks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    12
+  ],
+  "root_quote_nine_place_number_of_integer_C_aggregate_values_strictly_inside_cells_at_actual_known_X_and_r": 7666,
+  "scope": "Exact ordinal and curvature observations from one archived physical face. Unknown aggregate fees refer only to compatible integer readings, not candidate arrangements.",
+  "true_X_reconstructed_from_only_eleven_lower_order_price_pairs": [
+    61093822,
+    60950742,
+    61027240,
+    60884160,
+    61348335,
+    61205255,
+    61281753,
+    61138673,
+    61088861,
+    60945781,
+    61022279,
+    60879199,
+    61343374,
+    61200294,
+    61276792,
+    61133712
+  ]
+}

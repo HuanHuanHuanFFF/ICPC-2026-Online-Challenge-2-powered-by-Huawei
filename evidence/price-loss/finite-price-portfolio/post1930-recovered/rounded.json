@@ -1,0 +1,210 @@
+{
+  "case": "H/dev-chain-braid-02/quorum-head-active-1",
+  "exact_fourth_log_interaction": [
+    "0.00000000000517390787731310574982032",
+    "0.00000000000517390787731310574982033"
+  ],
+  "input_score_scope": "hypothetical nearest-even displays of fixed native raw scores, no native reconstruction assumed from the rounded box",
+  "known_mask_ids": [
+    47456,
+    47457,
+    47584,
+    47585,
+    47968,
+    47969,
+    48096,
+    48097,
+    63840,
+    63841,
+    63968,
+    63969,
+    64352,
+    64353,
+    64480,
+    64481
+  ],
+  "observations": [
+    {
+      "all_120_pair_orders_certifiable": false,
+      "can_take_relaxed_positive_negative_score_vectors": true,
+      "contrast_of_rounded_centers": [
+        "0.00000000000000000000000",
+        "0.00000000000000000000000"
+      ],
+      "decimal_places": 0,
+      "interval_sign": "not_certified_from_display_box",
+      "outer_log_contrast": [
+        "-0.26669136214073438508271",
+        "0.26669136214073438508271"
+      ]
+    },
+    {
+      "all_120_pair_orders_certifiable": false,
+      "can_take_relaxed_positive_negative_score_vectors": true,
+      "contrast_of_rounded_centers": [
+        "0.00000000000000000000000",
+        "0.00000000000000000000000"
+      ],
+      "decimal_places": 1,
+      "interval_sign": "not_certified_from_display_box",
+      "outer_log_contrast": [
+        "-0.02665561713028547642766",
+        "0.02665561713028547642766"
+      ]
+    },
+    {
+      "all_120_pair_orders_certifiable": false,
+      "can_take_relaxed_positive_negative_score_vectors": true,
+      "contrast_of_rounded_centers": [
+        "0.00000000000266312639316",
+        "0.00000000000266312639317"
+      ],
+      "decimal_places": 2,
+      "interval_sign": "not_certified_from_display_box",
+      "outer_log_contrast": [
+        "-0.00266578179599125049573",
+        "0.00266578180131750476059"
+      ]
+    },
+    {
+      "all_120_pair_orders_certifiable": false,
+      "can_take_relaxed_positive_negative_score_vectors": true,
+      "contrast_of_rounded_centers": [
+        "0.00003325727316345262671",
+        "0.00003325727316345262672"
+      ],
+      "decimal_places": 3,
+      "interval_sign": "not_certified_from_display_box",
+      "outer_log_contrast": [
+        "-0.00023331588294154139084",
+        "0.00029983042928683848462"
+      ]
+    },
+    {
+      "all_120_pair_orders_certifiable": false,
+      "can_take_relaxed_positive_negative_score_vectors": true,
+      "contrast_of_rounded_centers": [
+        "-0.00000332812400475890097",
+        "-0.00000332812400475890096"
+      ],
+      "decimal_places": 4,
+      "interval_sign": "not_certified_from_display_box",
+      "outer_log_contrast": [
+        "-0.00002998543396128579264",
+        "0.00002332918595174955912"
+      ]
+    },
+    {
+      "all_120_pair_orders_certifiable": false,
+      "can_take_relaxed_positive_negative_score_vectors": true,
+      "contrast_of_rounded_centers": [
+        "0.00000000063819631973116",
+        "0.00000000063819631973117"
+      ],
+      "decimal_places": 5,
+      "interval_sign": "not_certified_from_display_box",
+      "outer_log_contrast": [
+        "-0.00000266509257849142142",
+        "0.00000266636897113088386"
+      ]
+    },
+    {
+      "all_120_pair_orders_certifiable": false,
+      "can_take_relaxed_positive_negative_score_vectors": true,
+      "contrast_of_rounded_centers": [
+        "-0.00000003336150592552749",
+        "-0.00000003336150592552748"
+      ],
+      "decimal_places": 6,
+      "interval_sign": "not_certified_from_display_box",
+      "outer_log_contrast": [
+        "-0.00000029993458614586265",
+        "0.00000023321157429480766"
+      ]
+    },
+    {
+      "all_120_pair_orders_certifiable": true,
+      "can_take_relaxed_positive_negative_score_vectors": true,
+      "contrast_of_rounded_centers": [
+        "0.00000000333227228582090",
+        "0.00000000333227228582091"
+      ],
+      "decimal_places": 7,
+      "interval_sign": "not_certified_from_display_box",
+      "outer_log_contrast": [
+        "-0.00000002332503570861964",
+        "0.00000002998958028026146"
+      ]
+    },
+    {
+      "all_120_pair_orders_certifiable": true,
+      "can_take_relaxed_positive_negative_score_vectors": true,
+      "contrast_of_rounded_centers": [
+        "-0.00000000000109127991737",
+        "-0.00000000000109127991736"
+      ],
+      "decimal_places": 8,
+      "interval_sign": "not_certified_from_display_box",
+      "outer_log_contrast": [
+        "-0.00000000266682207969158",
+        "0.00000000266463951985685"
+      ]
+    },
+    {
+      "all_120_pair_orders_certifiable": true,
+      "can_take_relaxed_positive_negative_score_vectors": true,
+      "contrast_of_rounded_centers": [
+        "-0.00000000000017223342674",
+        "-0.00000000000017223342673"
+      ],
+      "decimal_places": 9,
+      "interval_sign": "not_certified_from_display_box",
+      "outer_log_contrast": [
+        "-0.00000000026674531341306",
+        "0.00000000026640084655960"
+      ]
+    },
+    {
+      "all_120_pair_orders_certifiable": true,
+      "can_take_relaxed_positive_negative_score_vectors": true,
+      "contrast_of_rounded_centers": [
+        "0.00000000000651328667408",
+        "0.00000000000651328667409"
+      ],
+      "decimal_places": 10,
+      "interval_sign": "not_certified_from_display_box",
+      "outer_log_contrast": [
+        "-0.00000000002014402132454",
+        "0.00000000003317059467271"
+      ]
+    },
+    {
+      "all_120_pair_orders_certifiable": true,
+      "can_take_relaxed_positive_negative_score_vectors": false,
+      "contrast_of_rounded_centers": [
+        "0.00000000000551543582302",
+        "0.00000000000551543582303"
+      ],
+      "decimal_places": 11,
+      "interval_sign": "positive",
+      "outer_log_contrast": [
+        "0.00000000000284970502316",
+        "0.00000000000818116662290"
+      ]
+    },
+    {
+      "all_120_pair_orders_certifiable": true,
+      "can_take_relaxed_positive_negative_score_vectors": false,
+      "contrast_of_rounded_centers": [
+        "0.00000000000518213739396",
+        "0.00000000000518213739397"
+      ],
+      "decimal_places": 12,
+      "interval_sign": "positive",
+      "outer_log_contrast": [
+        "0.00000000000491556431397",
+        "0.00000000000544871047396"
+      ]
+    }
+  ]
+}
