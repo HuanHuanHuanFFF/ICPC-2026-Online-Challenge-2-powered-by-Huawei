@@ -2,7 +2,7 @@
   "contest": 2291,
   "problem": "A",
   "handle": "HuanF",
-  "observedBeijing": "2026-12-21 18:46",
+  "observedBeijing": "2026-12-21 19:10",
   "source": "official own My Submissions; compiler timeout verified in own submission details, individual tests not retrieved",
   "submissions": [
     {
@@ -300,8 +300,37 @@
       "gitBlob": "1f7db1a63aacd8d11f9aa248ece30858ec60dfaf",
       "compiler": "GNU G++23 14.2 (64 bit, msys2)",
       "sourcePath": "solvers/search-dynamics/A335MirrorLedger.cpp",
-      "state": "In queue",
-      "timeBeijing": "2026-12-21 18:46:01"
+      "state": "Partial result",
+      "timeBeijing": "2026-12-21 18:46:01",
+      "score": 905.93,
+      "timeMs": 4156,
+      "memoryKB": 134888
+    },
+    {
+      "name": "A335LateParity",
+      "id": 403052899,
+      "sourceSHA256": "0b5dc59085717548c277fca53bbba81482561db1db1bc6e5b7c9246695b385ff",
+      "gitBlob": "0e7785d7983fe5608ca25e3954a63b6f0924e378",
+      "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+      "sourcePath": "solvers/search-dynamics/A335LateParity.cpp",
+      "state": "Partial result",
+      "timeBeijing": "2026-12-21 18:52:52",
+      "score": 905.936,
+      "timeMs": 4218,
+      "memoryKB": 142968
+    },
+    {
+      "name": "AL262LateParityScope",
+      "id": 403054263,
+      "sourceSHA256": "8c87bf322e5cb29ce34be007e9d6725598222692de24023410dd009ee58899f0",
+      "gitBlob": "28b3dc6392b16042ce5e622d6267cb165beeeef5",
+      "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+      "sourcePath": "solvers/search-dynamics/AL262LateParityScope.cpp",
+      "state": "Partial result",
+      "timeBeijing": "2026-12-21 19:05:32",
+      "score": 911.415,
+      "timeMs": 4531,
+      "memoryKB": 54668
     }
   ]
 }
