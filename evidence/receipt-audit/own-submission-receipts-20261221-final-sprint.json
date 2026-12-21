@@ -2,8 +2,8 @@
   "contest": 2291,
   "problem": "A",
   "handle": "HuanF",
-  "observedBeijing": "2026-12-21 16:10",
-  "source": "official My Submissions UI; aggregate scores and resources; individual test details not retrieved",
+  "observedBeijing": "2026-12-21 16:30",
+  "source": "official own My Submissions; compiler timeout verified in own submission details, no individual test details retrieved",
   "submissions": [
     {
       "name": "CaravanRepeatSeal",
@@ -42,7 +42,7 @@
       "timeBeijing": "2026-12-21 16:01:19",
       "score": 912.038,
       "timeMs": 4453,
-      "memoryKB": 58300
+      "memoryKB": 58268
     },
     {
       "name": "SkiffRankLedger",
@@ -56,7 +56,59 @@
       "gitBlob": "89df03bc05bff47b936744ab328ba9f340d2d310",
       "score": 911.425,
       "timeMs": 4531,
-      "memoryKB": 27000
+      "memoryKB": 27036
+    },
+    {
+      "name": "CaravanTrueMenuWire",
+      "id": 403036316,
+      "sourceSHA256": "7322404e7dd5c0b11fc5e564889d91333c0f9b75874a3f85a7728c1a170cc720",
+      "gitBlob": "50739e8cd40ed2d0911d72318ab3cf0127085c7a",
+      "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+      "sourcePath": "solvers/search-dynamics/caravan-quay/CaravanTrueMenuWire.cpp",
+      "state": "Partial result",
+      "timeBeijing": "2026-12-21 16:12:18",
+      "score": 911.269,
+      "timeMs": 4515,
+      "memoryKB": 57748
+    },
+    {
+      "name": "CaravanHNTrueWire",
+      "id": 403036363,
+      "sourceSHA256": "5cd92a8a02a7981c8838629c4c1b60dd7e9ae8f49152b45b629b8e2d8e8073bd",
+      "gitBlob": "dec7e6c2da879f3bd6f98579435f647e65a89146",
+      "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+      "sourcePath": "solvers/search-dynamics/caravan-quay/CaravanHNTrueWire.cpp",
+      "state": "Partial result",
+      "timeBeijing": "2026-12-21 16:12:45",
+      "score": 911.53,
+      "timeMs": 4453,
+      "memoryKB": 57832
+    },
+    {
+      "name": "V213Header",
+      "id": 403037366,
+      "sourceSHA256": "b9e48477eb563eab548effc16ae182ea65b8a90018801b3ada7b16b85b01d6e3",
+      "gitBlob": "8330dd238dee5b987545f173d4ccfd9720367c69",
+      "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+      "sourcePath": "solvers/search-dynamics/V213Header.cpp",
+      "state": "Compilation error",
+      "timeBeijing": "2026-12-21 16:23:31",
+      "compilerDiagnostic": "Can't compile file: Compilation process timed out.",
+      "timeMs": 0,
+      "memoryKB": 0
+    },
+    {
+      "name": "CaravanBidLinksWireExact",
+      "id": 403037396,
+      "sourceSHA256": "d3543e7efc829c62a366ee3b321e1fdfd3a4c9a56a977c03b7e00dbc4e6e3f37",
+      "gitBlob": "df56d85cb0161db5926d242ec2243698a42b2c84",
+      "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+      "sourcePath": "solvers/search-dynamics/caravan-quay/CaravanBidLinksWireExact.cpp",
+      "state": "Partial result",
+      "timeBeijing": "2026-12-21 16:23:56",
+      "score": 911.955,
+      "timeMs": 4453,
+      "memoryKB": 58000
     }
   ]
 }
