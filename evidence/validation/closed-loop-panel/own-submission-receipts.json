@@ -2,8 +2,8 @@
   "contest": 2291,
   "problem": "A",
   "handle": "HuanF",
-  "observedBeijing": "2026-12-21 21:30",
-  "source": "Official own My Submissions (source, compiler, time, memory, scores observed earlier); public official contest.status recheck 21:30 Beijing of latest four and three best; 25 tests, PARTIAL verified for these IDs",
+  "observedBeijing": "2026-12-21 22:03",
+  "source": "Own official UI confirmed new IDs; official public API 22:03 verified creation seconds and pending status. Earlier score resources preserved.",
   "submissions": [
     {
       "name": "CaravanRepeatSeal",
@@ -383,11 +383,59 @@
       "score": 911.183,
       "timeMs": 4468,
       "memoryKB": 59508
+    },
+    {
+      "name": "RefitQuotientHaven",
+      "id": 403074445,
+      "sourceSHA256": "b25ba917c83dc20422980c42c4be2d2bc3a9ac98efa8cb661119fcd87f7b6709",
+      "gitBlob": "cbab8fc4e36ae31451d9074756d336df3ed48803",
+      "sourcePath": "solvers/search-dynamics/RefitQuotientHaven.cpp",
+      "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+      "state": "In queue",
+      "observedBeijing": "2026-12-21 22:01:24",
+      "timeBeijing": "2026-12-21 22:01:23",
+      "timestampKind": "official API creationTimeSeconds",
+      "score": null,
+      "timeMs": 0,
+      "memoryKB": 0,
+      "creationTimeSeconds": 1797861683,
+      "passedTestCount": 0
+    },
+    {
+      "name": "AL262FluxShelfGuard",
+      "id": 403074597,
+      "sourceSHA256": "fd9a7e0ace58f3cbb328671c01d323d95742f5e47116c0413e2db0bb10adc132",
+      "gitBlob": "319edc2a7d96204e29ab498fc502a42b2f709d61",
+      "sourcePath": "solvers/search-dynamics/AL262FluxShelfGuard.cpp",
+      "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+      "state": "In queue",
+      "observedBeijing": "2026-12-21 22:02:44",
+      "timeBeijing": "2026-12-21 22:02:44",
+      "timestampKind": "official API creationTimeSeconds",
+      "score": null,
+      "timeMs": 0,
+      "memoryKB": 0,
+      "creationTimeSeconds": 1797861764,
+      "passedTestCount": 0
     }
   ],
   "publicApiLatestCheck": {
-    "observedBeijing": "2026-12-21 21:30",
+    "observedBeijing": "2026-12-21 22:03",
     "latest": [
+      {
+        "id": 403074597,
+        "creationTimeSeconds": 1797861764,
+        "passedTestCount": 0,
+        "verdict": null,
+        "points": null
+      },
+      {
+        "id": 403074445,
+        "creationTimeSeconds": 1797861683,
+        "passedTestCount": 0,
+        "verdict": null,
+        "points": null
+      },
       {
         "id": 403058970,
         "passedTestCount": 25,
@@ -398,18 +446,6 @@
         "id": 403057446,
         "passedTestCount": 25,
         "points": 911.574,
-        "verdict": "PARTIAL"
-      },
-      {
-        "id": 403055877,
-        "passedTestCount": 25,
-        "points": 911.04,
-        "verdict": "PARTIAL"
-      },
-      {
-        "id": 403055822,
-        "passedTestCount": 25,
-        "points": 911.773,
         "verdict": "PARTIAL"
       }
     ],
