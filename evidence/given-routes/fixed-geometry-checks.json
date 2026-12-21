@@ -1,0 +1,414 @@
+{
+  "schema": "cf-fixed-object-review/checks-v1",
+  "baseline_commit": "35e610152b5eba99b04094a976f1a09455f84a55",
+  "index_scope": "evidence/given-routes/ in the pinned tree; see fixed-geometry-packages.tsv. No competition solver, score run, new physical instance, or submission.",
+  "result": {
+    "matrix": {
+      "degree_histogram": {
+        "2": 4,
+        "3": 4,
+        "4": 4
+      },
+      "edges": 18,
+      "idempotents_by_rank": {
+        "0": 1,
+        "6": 2048,
+        "12": 1
+      },
+      "matrix_slots": 144,
+      "mod2_commutant_nullity": 14,
+      "mod2_linear_rank": 130,
+      "names": 12,
+      "nontrivial_distinct_images": 260,
+      "nontrivial_projectors_lift_mod4_as_commutant": 0,
+      "tested_endomorphisms": 16384,
+      "unordered_complements": 1024
+    },
+    "other": {
+      "C15_exterior_augmentation_inv_ranks_k3_14": [
+        24,
+        67,
+        134,
+        201,
+        228,
+        201,
+        134,
+        67,
+        24,
+        7,
+        0,
+        1
+      ],
+      "C24_exterior_augmentation_inv_ranks_k_3_4_20_21_22": [
+        74,
+        371,
+        75,
+        10,
+        1
+      ],
+      "D119_maximal_minor_gcd_sums_by_size": [
+        9,
+        60,
+        3228751824,
+        134,
+        1
+      ]
+    },
+    "planes": {
+      "all_plane_counts": [
+        803,
+        1200,
+        2560,
+        2560,
+        2560
+      ],
+      "mod2_origins_with_descendants": [
+        803,
+        7,
+        5,
+        5,
+        5
+      ],
+      "odd4dim_hist": {
+        "1": 7,
+        "2": 789,
+        "3": 7
+      },
+      "one_step_image_sizes": [
+        7,
+        26,
+        26,
+        26
+      ],
+      "order": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "seven_origin_lift_trees": [
+        [
+          1,
+          16,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          16,
+          128,
+          128,
+          128
+        ],
+        [
+          1,
+          16,
+          128,
+          128,
+          128
+        ],
+        [
+          1,
+          32,
+          128,
+          128,
+          128
+        ],
+        [
+          1,
+          32,
+          128,
+          128,
+          128
+        ],
+        [
+          1,
+          64,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1024,
+          2048,
+          2048,
+          2048
+        ]
+      ]
+    },
+    "root_disks": {
+      "01": {
+        "canonical_records": 923,
+        "jsonl_bytes": 23748817,
+        "parts": 8,
+        "xz_bytes": 3643020
+      },
+      "03": {
+        "canonical_records": 984,
+        "jsonl_bytes": 25624756,
+        "parts": 8,
+        "xz_bytes": 3843940
+      }
+    },
+    "trees": {
+      "8": {
+        "color_sizes": [
+          16,
+          17
+        ],
+        "degrees_multiplicities": [
+          [
+            1,
+            1
+          ],
+          [
+            32,
+            1
+          ]
+        ],
+        "hasse_edges": 32,
+        "positive_roots_gt_one": 2,
+        "power_torusdim_components": [
+          [
+            1,
+            0,
+            99502
+          ],
+          [
+            2,
+            1,
+            49751
+          ],
+          [
+            3,
+            0,
+            99502
+          ],
+          [
+            4,
+            1,
+            49751
+          ],
+          [
+            5,
+            0,
+            99502
+          ],
+          [
+            6,
+            1,
+            75671271
+          ]
+        ],
+        "unique_windows": 33
+      },
+      "10": {
+        "color_sizes": [
+          20,
+          21
+        ],
+        "degrees_multiplicities": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            38,
+            1
+          ]
+        ],
+        "hasse_edges": 40,
+        "positive_roots_gt_one": 3,
+        "power_torusdim_components": [
+          [
+            1,
+            0,
+            1720002
+          ],
+          [
+            2,
+            1,
+            860001
+          ],
+          [
+            3,
+            2,
+            573334
+          ],
+          [
+            4,
+            1,
+            860001
+          ],
+          [
+            5,
+            0,
+            1720002
+          ],
+          [
+            6,
+            3,
+            3532024107
+          ]
+        ],
+        "unique_windows": 41
+      }
+    },
+    "fixed_physical_prefixes": {
+      "archived_patch_records_checked": 98,
+      "closed_internal_cuts_raw_propagated": [
+        0,
+        0
+      ],
+      "fixed_prefix_nonmatroid": {
+        "1": {
+          "arc_cut_certificates": 9213,
+          "distinct_proven_cuts": 492,
+          "maximum_witness_arcs_at_one_cut": 33,
+          "native_arcs": 731,
+          "used_arcs": 480
+        },
+        "3": {
+          "arc_cut_certificates": 766,
+          "distinct_proven_cuts": 352,
+          "maximum_witness_arcs_at_one_cut": 7,
+          "native_arcs": 248,
+          "used_arcs": 45
+        }
+      },
+      "four_chain_lower_bounds_by_graph": [
+        171,
+        149,
+        30,
+        156,
+        139,
+        79,
+        172,
+        128,
+        42,
+        145,
+        166,
+        64,
+        202,
+        51,
+        49,
+        129,
+        158,
+        65,
+        202,
+        59,
+        35,
+        124,
+        125,
+        38
+      ],
+      "graphs": 24,
+      "independent_witness_histogram": {
+        "0": 10822,
+        "1": 87,
+        "2": 6,
+        "3": 4,
+        "5": 1
+      },
+      "internal_cuts_checked": 10920,
+      "maximum_witness_Kendall_distance": 5,
+      "old_words_checked": 96,
+      "scope": "Upper witnesses only for K>1; no new candidate was sought. Tight lower bounds and gn proof are not independently rederived by this routine.",
+      "source_payload_hashes_matched": 4,
+      "tasks_min_max": [
+        384,
+        500
+      ]
+    },
+    "root_disk_incidence": {
+      "01": {
+        "all_three_graph_vertices_degree_two": true,
+        "certified_disk_disjointness_pair_count": 56990648,
+        "checked_endpoint_incidences": 459654,
+        "endpoint_microdisks": 229827,
+        "intervals": 923,
+        "moving_disks": 229801,
+        "ordered_exchanged_real_circles": 67,
+        "ordered_real_circles": 99,
+        "ordinary_intervals": 897,
+        "q_conjugate_only": 27,
+        "q_mixed": 4,
+        "q_realpair_only": 43,
+        "scope": "Independent connectivity/fold/endpoint-attachment replay on all given root-disk records. Assumes each moving disk has its stated number of roots; no Rouché arithmetic recomputation for every polynomial/disk.",
+        "simple_fold_intervals": 26,
+        "unordered_real_circles": 74
+      },
+      "03": {
+        "all_three_graph_vertices_degree_two": true,
+        "certified_disk_disjointness_pair_count": 60759504,
+        "checked_endpoint_incidences": 490032,
+        "endpoint_microdisks": 245016,
+        "intervals": 984,
+        "moving_disks": 244998,
+        "ordered_exchanged_real_circles": 65,
+        "ordered_real_circles": 43,
+        "ordinary_intervals": 966,
+        "q_conjugate_only": 28,
+        "q_mixed": 3,
+        "q_realpair_only": 17,
+        "scope": "Independent connectivity/fold/endpoint-attachment replay on all given root-disk records. Assumes each moving disk has its stated number of roots; no Rouché arithmetic recomputation for every polynomial/disk.",
+        "simple_fold_intervals": 18,
+        "unordered_real_circles": 48
+      }
+    }
+  },
+  "provenance": {
+    "source_12": "fixed-native-score-move-transport.tar.gz / EXACT.json. Edges rederived by comparing the twelve given words pairwise and checked against the eighteen named edges; A,D reconstructed from these edges.",
+    "matrix": "Direct elimination on the original 144 matrix-coordinate commuting equations modulo two; enumerate every solution and test idempotence. For each nontrivial idempotent separately test whether its residual can be cancelled modulo four even without retaining idempotence.",
+    "planes": "Independent row-echelon subspaces inside the two original degree-parity spaces. Test actual invariance under the original adjacency matrix and cross-block inclusion. In each surviving point's own normalized pivot chart, solve both integral stability residuals at each lift (up to 32), not a sample of planes.",
+    "trees": "Read the last 66 and 82 window rows of immutable comb-8.in and comb-10.in. Multiply actual integral coordinate reflections on the strict containment Hasse trees. Factor charpoly over Q; independently count positive expanding roots by exact polynomial signs and derive number of connected fixed components as product of nonzero Smith factors of C^k-I for k=1..6.",
+    "other": "C15/C24: enumerate the cycles of every concrete rotation, compute traces on exterior powers and remove the trivial summand. Counts are integer invariants only, not verification of the homotopy-fixed-space theorems. D119: use the five printed columns and compute gcd of all maximal minors per subset; add by size. Does not verify the topological or group-theoretic deductions by itself.",
+    "root_disks": "Verify all 16 part Git IDs and SHA-256s against the pinned root disk index, reassemble in order, verify complete XZ and uncompressed JSONL hashes and lengths, count/parse all canonical records. This is transport and structural completeness, NOT a Rouché inequality root proof replay. Additionally: from each stated multiplicity and both incident endpoint labels in the canonical records, independently check every dyadic microdisk containment claim, conjugacy, both endpoint partitions, cyclic gluing, and build three different degree-two graphs (ordered real pairs, unordered conjugation-fixed pairs including conjugate nonreal pairs, and the ordered exchange twist). Count their components conditional on the recorded root multiplicities. This is not a polynomial root-proof re-execution. Also verify every pair of proposed disks in each endpoint and each tube row is disjoint (exact chart-wise separation, including inverse charts).",
+    "fixed_physical_prefixes": "Match the four archived source payloads byte for byte via the physical C441 packet and two separate existing route packages. Verify all 96 historic words and the 98 preexisting local witness records (exact native cost by reverse suffix p sweep, all windows/arcs/permutation); recompute each prefix disagreement, proper right-window cuts before/after DAG propagation, per-arc basis-exchange obstruction on fixed 01/03, and four-chain bounds from forward/backward levels in the four-word relation plus first four rows of each of the six pairwise insertion tableaux. No further word, algorithm or solver sought."
+  },
+  "archive_inventory": {
+    "packages": 315,
+    "regular_members": 2743,
+    "md_occurrences": 598,
+    "distinct_md": 566,
+    "bytes_distinct_md": 2745517,
+    "standalone_md": 134,
+    "archive_bytes": 14782185,
+    "unpacked_bytes": 37542641,
+    "direct_top_packages": 151,
+    "standalone_and_archived_md_hashes_in_common": 69,
+    "standalone_distinct_md": 134,
+    "scanned_knowledge_pages": 43,
+    "conventional_internal_sha256": {
+      "packages": 156,
+      "manifests": 184,
+      "checks": 1249,
+      "external": 29,
+      "bad": 0,
+      "skipped": 0
+    },
+    "known_top_level_gzip_git_ids_all_checked": true,
+    "other_files_uncertified": "Some large split empirical archives and nested tar members have independent scope; none of the cumulative/no-reference hash counts certifies the mathematical claims. 29 SHA lines were not resolved against that same tar member table; no mismatch amongst the 1249 resolved."
+  },
+  "not_reverified": [
+    "For a C441 witness of positive distance, legality, old-to-new Kendall distance and changed prefix are checked. For distances above one the proof of minimal distance is reviewed in the source, not rederived by this routine. Neither all C++ reachable paths nor every proof about tightened windows were re-executed.",
+    "No full recalculation of integral Grassmann tangent Smith/valuation theorem for all k; k<=5 is finite independent observation plus separately reviewed proof in original.",
+    "No independent recomputation of splitting-field disjointness, zeta-curve full automorphism/real model classifications, all 249-degree root inequalities, or high-dimensional homotopy/group-theoretic classifications.",
+    "No theorem here is evidence of an improved online score or of priority in the literature."
+  ],
+  "runtime": {
+    "python": "3.12",
+    "numpy": "2.3.5",
+    "sympy": "1.14.0",
+    "replay": "Copy replay_python to a local .py file after inspection; run python -B FILE /path/to/the/pinned/checkout. Read-only; prints the result object to stdout. Use the checkpoint that supplies this review's JSON separately from the pinned inputs.",
+    "method_of_this_run": "Replay functions executed read-only against pinned Git bytes (cache replicas were content-identified), with independent comparisons to all output fields. No repository code was executed, no new candidate or general theorem was investigated."
+  },
+  "replay_python": "\"\"\"Independent arithmetic spot-checks of fixed objects. Read-only; no solver or network.\nUsage: python -B verify_fixed_geometry.py /path/to/pinned/checkout  (NumPy and SymPy).\nRead only the preexisting fixed source objects and root-parts manifest/payloads named below.\nExpected baseline 35e610152b5eba99b04094a976f1a09455f84a55. Python 3, NumPy 2.3.5, SymPy 1.14.0 used.\n\"\"\"\nimport json, hashlib, io, sys, tarfile\nfrom pathlib import Path\nROOT=Path(sys.argv[1]).resolve()\ndef gitid(data):return hashlib.sha1(('blob '+str(len(data))+'\\0').encode()+data).hexdigest()\ndef raw(path,sha):\n    d=(ROOT/path).read_bytes()\n    assert gitid(d)==sha,(path,gitid(d))\n    return d\ndef member(path,sha,key):\n    with tarfile.open(fileobj=io.BytesIO(raw(path,sha)),mode='r:gz') as f:\n        return json.loads(f.extractfile(key).read())\ndef input_originals():\n    j=member('evidence/given-routes/fixed-native-score-move-transport.tar.gz','a44af178eccc82600f629e43521945f0b247edd6','EXACT.json')\n    d=member('evidence/given-routes/fixed-d119-toric-group-and-133-spheres.tar.gz','acfb5c9b01c52d68b05529aa016c4be8f58d8123','d119-toric-fibers/FIXED.json')['g']\n    w={}\n    for s,path,sha in [(8,'evidence/interpolation/nested-budget/comb-8.in','c6b3a1677c475a0f117df914a949479b689ee67b'),(10,'evidence/interpolation/nested-budget/comb-10.in','a6209c30320c57031c4e5657de85bffa7a3ad101')]:\n        rows=raw(path,sha).decode('utf-8').strip().splitlines()\n        n=int(rows[0].split()[0])\n        w[s]=[list(map(int,x.split())) for x in rows[-n:]]\n    return j,d,w\n\ndef check_matrix(j):\n    import sys,json,itertools,collections\n    v=sorted(j[\"labels\"]); n=len(v); adj=[[] for _ in v]; edges={tuple(sorted(e)) for e in j['edges']}\n    assert len(v)==12 and len(edges)==18\n    for u,w in edges:\n     i=v.index(u); k=v.index(w);adj[i].append(k);adj[k].append(i)\n    assert edges=={(i,jj) for i,jj in itertools.combinations(v,2) if sum(x!=y for x,y in zip(j[\"labels\"][i],j[\"labels\"][jj]))==2}\n    deg=[len(row) for row in adj]\n    def rref(bits):\n     p={}\n     for w in bits:\n      while w:\n       lead=w.bit_length()-1\n       if lead in p:w^=p[lead]\n       else:p[lead]=w;break\n     for i in sorted(p):\n      for k in p:\n       if k!=i and p[k]>>i&1:p[k]^=p[i]\n     return p\n    rows=[]\n    for i in range(n):\n     for k in range(n):\n      a=0\n      for h in adj[k]:a^=1<<(n*i+h)\n      for h in adj[i]:a^=1<<(n*h+k)\n      rows.append(a)\n    for i in range(n):\n     for k in range(n):\n      rows.append((1<<(n*i+k))if (deg[i]-deg[k])%2 else 0)\n    N=n*n;P=rref(rows);free=sorted(set(range(N))-P.keys())\n    B=[]\n    for f in free:\n     b=1<<f\n     for g,w in P.items():\n      if (w>>f)&1:b|=1<<g\n     B.append(b)\n    constraints={}\n    for ix,line in enumerate(rows):\n     a=line;comb=1<<ix\n     while a:\n      g=a.bit_length()-1\n      if g not in constraints:constraints[g]=(a,comb);break\n      x,y=constraints[g];a^=x;comb^=y\n     if not a:constraints[-ix-1]=(a,comb)\n    dual=[w[1] for k,w in constraints.items() if k<0]\n    def rows_of(mat):return [mat>>(i*n)&((1<<n)-1) for i in range(n)]\n    def colbasis(rows):\n     cols=[sum(((a>>j)&1)<<i for i,a in enumerate(rows))for j in range(n)];return tuple(sorted(rref(cols).values()))\n    def prod(rows):\n     out=[]\n     for w in rows:\n      h=0; j=0;g=w\n      while g:\n       b=g&-g;h^=rows[b.bit_length()-1];g-=b\n      out.append(h)\n     return out\n    Id=sum(1<<(n*i+i)for i in range(n));tab=collections.Counter();images=set();pairs=set();lift=0;mat=0\n    for i in range(1<<len(B)):\n     if i:mat^=B[(i&-i).bit_length()-1]\n     X=rows_of(mat)\n     if prod(X)!=X:continue\n     im=colbasis(X);tab[len(im)]+=1\n     if mat in (0,Id):continue\n     images.add(im);pairs.add(tuple(sorted([im,colbasis(rows_of(mat^Id))])))\n     # L(X+2Y)=0 mod4 iff -L(X)/2 lies in im(L mod 2). Sign immaterial here.\n     rhs=0\n     for a in range(n):\n      for b in range(n):\n       c=sum((X[a]>>h)&1 for h in adj[b])-sum((X[h]>>b)&1 for h in adj[a])\n       d=((X[a]>>b)&1)*(deg[b]-deg[a])\n       assert c%2==d%2==0\n       rhs|=((c//2)&1)<<(a*n+b);rhs|=((d//2)&1)<<(N+a*n+b)\n     if all(not((u&rhs).bit_count()&1) for u in dual):lift+=1\n    return dict(names=len(v),edges=len(edges),degree_histogram=dict(collections.Counter(deg)),matrix_slots=N,\n    mod2_linear_rank=len(P),mod2_commutant_nullity=len(B),tested_endomorphisms=1<<len(B),idempotents_by_rank=dict(tab),\n    nontrivial_distinct_images=len(images),unordered_complements=len(pairs),nontrivial_projectors_lift_mod4_as_commutant=lift)\n\ndef check_planes(j):\n    import itertools,collections,json,sys\n    import numpy as np\n    names=sorted(j['labels']);n=12;r=6;A=np.zeros((n,n),dtype=np.int64)\n    for a,b in j['edges']:\n     i,k=names.index(a),names.index(b);A[i,k]=A[k,i]=1\n    D=np.diag(A.sum(0)); ev=[i for i in range(12) if D[i,i]%2==0];od=[i for i in range(12) if D[i,i]%2==1]\n    def subspaces(vec,dim):\n     m=len(vec)\n     for piv in itertools.combinations(range(m),dim):\n      pset=set(piv); cells=[(i,1<<vec[e]) for i,p in enumerate(piv) for e in range(p+1,m) if e not in pset]\n      base=[1<<vec[p] for p in piv]; pv=[vec[p] for p in piv]\n      for v in range(1<<len(cells)):\n       if v:\n        bit=(v&-v).bit_length()-1;i,e=cells[bit];base[i]^=e\n       yield tuple(base),tuple(pv)\n    def inspan(v,base,pvs):\n     for b,p in zip(base,pvs):\n      if v>>p&1:v^=b\n     return v==0\n    def dense(rows):return np.array([[(v>>k)&1 for k in range(n)] for v in rows],dtype='int64')\n    N2=1<<12;adjcol=[int(sum((int(A[i,k])<<i for i in range(n)))) for k in range(n)]\n    aX=[0]*N2\n    for v in range(1,N2):\n     bit=v&-v;aX[v]=aX[v^bit]^adjcol[bit.bit_length()-1]\n    EM=sum(1<<i for i in ev);OM=sum(1<<i for i in od)\n    def half(pos,k,M,N):\n     ret=[]\n     for b,p in subspaces(pos,k):\n      av=[aX[v] for v in b]\n      if all(inspan(x&M,b,p) for x in av):ret.append([b,p,tuple(x&N for x in av if x&N)])\n     return ret\n    st=[]\n    for odim in range(5):\n     E=half(ev,6-odim,EM,OM); O=half(od,odim,OM,EM)\n     for eb,ep,eo in E:\n      for ob,op,oe in O:\n       if not all(inspan(v,ob,op) for v in eo):continue\n       if not all(inspan(v,eb,ep) for v in oe):continue\n       st.append((eb+ob,ep+op,odim))\n    def echelon(columns,linear_rows):\n     piv={}; null=[]\n     for j,c in enumerate(columns):\n      vec=1<<j\n      while c:\n       i=c.bit_length()-1\n       if i not in piv:piv[i]=(c,vec);break\n       y,z=piv[i];c^=y;vec^=z\n      if not c:null.append(vec)\n     return piv,null\n    def solvers(b,p):\n     pj=tuple(i for i in range(n)if i not in p);Y=dense(b)[:,pj];data=[]\n     for mat in [A,D]:\n      U=mat[np.ix_(p,p)];V=mat[np.ix_(p,pj)];W=mat[np.ix_(pj,p)];Z=mat[np.ix_(pj,pj)]\n      data.append((U,V,W,Z))\n     def residual(Y):return np.vstack([(U+Y@W)@Y-V-Y@Z for U,V,W,Z in data]).ravel()\n     def tobits(mat):\n      return int.from_bytes(np.packbits(mat.astype(np.uint8),bitorder='little').tobytes(),'little')\n     cols=[]\n     for a,h in itertools.product(range(r),repeat=2):\n      H=np.zeros((r,r),dtype='int64');H[a,h]=1\n      delta=np.vstack([(U+Y@W)@H+(H@W)@Y-H@Z for U,V,W,Z in data])\n      cols.append(tobits(delta&1))\n     piv,ker=echelon(cols,2*r*r);kernels=[0]\n     for k in ker:kernels+= [a^k for a in kernels]\n     lut={}\n     def unpack(s):\n      if s not in lut:lut[s]=np.array([(s>>i)&1 for i in range(r*r)],dtype='int64').reshape((r,r))\n      return lut[s]\n     def lift(M,m):\n      f=residual(M)\n      assert not np.any(f % m)\n      target=tobits((f//m)&1);out=0\n      while target:\n       i=target.bit_length()-1\n       if i not in piv:return []\n       u,v=piv[i];out^=v;target^=u\n      return [M+m*unpack(out^s) for s in kernels]\n     return Y,lift\n    maxk=5;levels=[0]*maxk; liftable=[0]*(maxk-1); origins_to=[0]*maxk;rows=[]\n    for b,p,odim in st:\n     y,l=solvers(b,p);cur=[y];counts=[]\n     for k in range(1,maxk+1):\n      levels[k-1]+=len(cur);origins_to[k-1]+=bool(cur);counts.append(len(cur))\n      if k<maxk:\n       children=[]\n       for x in cur:\n        c=l(x,1<<k);children+=c;liftable[k-1]+=bool(c)\n       cur=children\n     if counts[1]:rows.append(counts)\n    return dict(odd4dim_hist=dict(collections.Counter(o for b,p,o in st)),order=list(range(1,maxk+1)),all_plane_counts=levels,mod2_origins_with_descendants=origins_to,one_step_image_sizes=liftable,seven_origin_lift_trees=sorted(rows))\n\ndef check_trees(raw):\n    import sys,math,json,itertools,collections\n    import sympy as sp\n    from sympy.matrices.normalforms import smith_normal_form\n    z=sp.Symbol('z');out={}\n    for ss,rows in raw.items():\n     s=int(ss); multiplicity=collections.Counter(map(tuple,rows)); w=sorted(multiplicity)\n     assert set(multiplicity.values())=={2};N=len(w)\n     parent=[None]*N\n     for j,(a,b) in enumerate(w):\n      fits=[k for k,(x,y) in enumerate(w) if x<=a<=b<=y and k!=j]\n      if fits:\n       minsize=min(w[k][1]-w[k][0] for k in fits);cand=[k for k in fits if w[k][1]-w[k][0]==minsize]\n       assert len(cand)==1;parent[j]=cand[0]\n     A=sp.zeros(N); col=[None]*N;root=parent.index(None); col[root]=0\n     for j,k in enumerate(parent):\n      if k is not None:A[j,k]=A[k,j]=1\n     stack=[root]\n     while stack:\n      j=stack.pop()\n      for k,pa in enumerate(parent):\n       if pa==j:col[k]=1-col[j];stack.append(k)\n     # Multiply the actual integral reflecting maps, not the source block determinant implementation.\n     G=2*sp.eye(N)-A;C=sp.eye(N)\n     for c in [0,1]:\n      for j in range(N):\n       if col[j]!=c:continue\n       # right multiplication by I - e_j (row j of G)\n       C-=C[:,j]*G[j,:]\n     assert C.T*G*C==G\n     p=sp.Poly(C.charpoly(z).as_expr(),z);facs=sp.factor_list(p)[1]\n     dims=sorted((b.degree(),e) for b,e in facs); main=max(facs,key=lambda x:x[0].degree())[0]\n     # count positive real roots outside +1 by exact Sturm signs.\n     positive=main.count_roots(1,sp.oo);Nper=[];power=sp.eye(N)\n     for k in range(1,7):\n      power=power*C;sm=smith_normal_form(power-sp.eye(N),domain=sp.ZZ)\n      vals=[abs(int(sm[i,i])) for i in range(N)]\n      Nper.append([k,sum(v==0 for v in vals),math.prod(v for v in vals if v)])\n     out[s]=dict(unique_windows=N,hasse_edges=sum(k is not None for k in parent),color_sizes=sorted(collections.Counter(col).values()),degrees_multiplicities=dims,positive_roots_gt_one=int(positive),power_torusdim_components=Nper)\n    return out\n\ndef small_invariants(g):\n    import math, collections, json,sys,itertools\n    from sympy import Matrix\n    def ranks(n):\n     # Signed exterior-basis traces of each of the n concrete rotations.\n     totals=[0]*(n+1)\n     for shift in range(n):\n      remain=set(range(n));cycles=[]\n      while remain:\n       x=next(iter(remain));c=0\n       while x in remain:remain.remove(x);x=(x+shift)%n;c+=1\n       cycles.append(c)\n      poly=[1]+[0]*n\n      for c in cycles:\n       for k in range(n,c-1,-1):poly[k]+=(-1)**(c-1)*poly[k-c]\n      totals=[a+b for a,b in zip(totals,poly)]\n     assert all(z%n==0 for z in totals); inv=[z//n for z in totals]\n     aug=[1]\n     for k in range(1,n): aug.append(inv[k]-aug[-1])\n     return aug\n    idx=[]\n    for k in range(1,6):\n     vals=[]\n     for choose in itertools.combinations(g,k):\n      M=Matrix(choose);d=min(k,3)\n      vals.append(math.gcd(*[abs(int(M.extract(rows,cols).det())) for rows in itertools.combinations(range(k),d) for cols in itertools.combinations(range(3),d)]))\n     idx.append(sum(vals))\n    a,b=ranks(15),ranks(24)\n    return dict(C15_exterior_augmentation_inv_ranks_k3_14=a[3:15],C24_exterior_augmentation_inv_ranks_k_3_4_20_21_22=[b[k]for k in [3,4,20,21,22]],D119_maximal_minor_gcd_sums_by_size=idx)\n\n\ndef root_incidence_graph(lines):\n    \"\"\"Check the fixed R-case endpoint and tube incident records; count three different curves.\"\"\"\n    import math, collections, itertools\n    from array import array\n    from fractions import Fraction\n    S=1<<35; eps=1<<9   # dyadic scale and stored endpoint microdisk radius\n    parent=array('i');size=array('i');degree=bytearray();kind=bytearray()\n    def node(ty):\n        i=len(parent);parent.append(i);size.append(1);degree.append(0);kind.append(ty);return i\n    def root(i):\n        while parent[i]!=i:\n            parent[i]=parent[parent[i]]\n            i=parent[i]\n        return i\n    def edge(i,j):\n        degree[i]+=1;degree[j]+=1\n        i=root(i);j=root(j)\n        if i==j:return\n        if size[i]<size[j]:i,j=j,i\n        size[i]+=size[j];parent[j]=i;kind[i]|=kind[j]\n    def models(z):\n        h={tuple(v):i for i,v in enumerate(z)};assert len(h)==249\n        # Three separate fibers; no quotient-by-two inference for their numbers of circles.\n        conj={i:h[f,x,-y] for i,(f,x,y) in enumerate(z)}\n        R=[i for i,j in conj.items() if i==j];N=[i for i,j in conj.items() if i!=j]\n        assert all(abs(z[i][2])>eps for i in N)\n        ordered={(i,j):node(4) for i in R for j in R if i!=j}\n        twist={i:node(8) for i in N}\n        q={pair:node(1) for pair in itertools.combinations(R,2)}\n        q.update({(i,conj[i]):node(2) for i in N if i<conj[i]})\n        return (conj,R,ordered,twist,q)\n    def all_pairs_disjoint(rows):\n        # Exact tests on fixed dyadic proposals; same-chart bounding boxes and a\n        # radial bound in opposite charts avoid most unnecessary multiplications.\n        charts=[[],[]]\n        for chart,x,y,r,*_ in rows:\n            charts[chart].append((x,y,r,math.isqrt(x*x+y*y)+1))\n        for block in charts:\n            for i,(x,y,r,_) in enumerate(block):\n                for u,v,t,_ in block[:i]:\n                    rr=r+t\n                    if abs(x-u)>rr or abs(y-v)>rr:continue\n                    assert (x-u)**2+(y-v)**2>rr*rr\n        for x,y,r,hm in charts[0]:\n            for u,v,t,kn in charts[1]:\n                if (hm+r)*(kn+t)<S*S:continue\n                a=S*S-x*u+y*v;b=x*v+y*u;bound=hm*t+kn*r+r*t\n                assert abs(a)>bound or abs(b)>bound or a*a+b*b>bound*bound\n        return len(rows)*(len(rows)-1)//2\n    def positive_contains(row,pt):\n        fc,cx,cy,r=row[:4];fm,mx,my=pt\n        if fc==fm:return r>eps and (mx-cx)**2+(my-cy)**2<(r-eps)**2\n        # The same physical pair in the second homogeneous chart; use outward integer bounds.\n        a=S*S-(cx*mx-cy*my);b=cx*my+cy*mx\n        return math.isqrt(a*a+b*b)+1+(math.isqrt(cx*cx+cy*cy)+1)*eps < r*(math.isqrt(mx*mx+my*my)-eps)\n    def sortedpair(i,j):return (i,j) if i<j else (j,i)\n    separation_pairs=0;start=None;previous=None;last=Fraction(0);ordinary=critical=0; bindings=0;micro_count=0;moving_count=0\n    for rawline in lines:\n        interval,X,Y,rows=json.loads(rawline)\n        lo,hi=Fraction(*interval[:2]),Fraction(*interval[2:4]);assert lo==last<hi<=4;last=hi\n        if start is None:start=X;atstart=left=models(X)\n        else:assert previous==X\n        if hi==4:\n            assert Y==start;right=atstart\n        else:right=models(Y)\n        cX,rx,c_order,c_twist,c_q=left\n        cY,ry,n_order,n_twist,n_q=right\n        mp={};doubles=[];lused=set();rused=set();micro_count+=len(X);moving_count+=len(rows)\n        separation_pairs+=all_pairs_disjoint([pt+[eps] for pt in X])+all_pairs_disjoint(rows)\n        for row in rows:\n            m,ix,iy=row[4:]\n            assert m==len(ix)==len(iy) and m in (1,2)\n            assert not set(ix)&lused and not set(iy)&rused;lused.update(ix);rused.update(iy)\n            for ii in ix:assert positive_contains(row,X[ii]);bindings+=1\n            for jj in iy:assert positive_contains(row,Y[jj]);bindings+=1\n            if m==1:mp[ix[0]]=iy[0]\n            else:doubles.append((tuple(ix),tuple(iy)))\n        assert lused==rused==set(range(249)) and len(doubles)==int(interval[4] is not None)\n        for i,j in mp.items():assert cY[j]==mp[cX[i]]\n        for (i,j),v in c_order.items():\n            if i in mp and j in mp:edge(v,n_order[mp[i],mp[j]])\n        for i,v in c_twist.items():\n            if i in mp:edge(v,n_twist[mp[i]])\n        for (i,j),v in c_q.items():\n            if i in mp and j in mp:edge(v,n_q[sortedpair(mp[i],mp[j])])\n        if doubles:\n            critical+=1\n            (li,lj),(ri,rj)=doubles[0]\n            Lreal=li==cX[li];Rreal=ri==cY[ri];assert Lreal!=Rreal\n            if Lreal:\n                i,j=li,lj;k,vv=ri,rj;r_all=rx;o=c_order;qt=c_q;tw=n_twist\n            else:\n                i,j=ri,rj;k,vv=li,lj;r_all=ry;o=n_order;qt=n_q;tw=c_twist\n            # The local square fold identifies the two colliding sheets on their own\n            # real side in the ordered curve and on their nonreal side in its twist.\n            edge(o[i,j],o[j,i]);edge(tw[k],tw[vv])\n            edge(c_q[sortedpair(li,lj)],n_q[sortedpair(ri,rj)])\n            for u in r_all:\n                if u==i or u==j:continue\n                edge(o[i,u],o[j,u]);edge(o[u,i],o[u,j]);edge(qt[sortedpair(i,u)],qt[sortedpair(j,u)])\n        else:ordinary+=1\n        previous=Y;left=right\n    assert last==4 and all(k==2 for k in degree)\n    counts=collections.Counter(kind[i] for i,p in enumerate(parent) if p==i)\n    assert set(counts)=={1,2,3,4,8}\n    return dict(intervals=ordinary+critical,ordinary_intervals=ordinary,simple_fold_intervals=critical,\n                endpoint_microdisks=micro_count,moving_disks=moving_count,checked_endpoint_incidences=bindings,\n                q_realpair_only=counts[1],q_conjugate_only=counts[2],q_mixed=counts[3],\n                unordered_real_circles=counts[1]+counts[2]+counts[3],\n                ordered_real_circles=counts[4],ordered_exchanged_real_circles=counts[8],\n                all_three_graph_vertices_degree_two=True,certified_disk_disjointness_pair_count=separation_pairs,\n                scope='Independent connectivity/fold/endpoint-attachment replay on all given root-disk records. Assumes each moving disk has its stated number of roots; no Rouché arithmetic recomputation for every polynomial/disk.')\n\ndef root_disk_identity():\n    import lzma\n    mpath='evidence/given-routes/fixed-native-three-form-net/fixed-root-disk-blobs.json'\n    M=json.loads(raw(mpath,'594888f605475623fe4a598d0f40d1ad76afefa9')); meta={};incidence={}\n    def verify(b,m):\n        assert len(b)==m['bytes'] and gitid(b)==m['git_blob'] and hashlib.sha256(b).hexdigest()==m['sha256']\n    for label,z in M.items():\n        data=[]\n        for part in z['parts']:\n            file=Path(mpath).parent/'root-disk-parts'/part['file']\n            b=raw(file,part['git_blob']);verify(b,part);data.append(b)\n        xz=b''.join(data);verify(xz,z['xz'])\n        s=lzma.decompress(xz);verify(s,z['canonical_jsonl']);ls=s.splitlines()\n        assert all(isinstance((q:=json.loads(line)),list) and len(q)==4 for line in ls)\n        meta[label]={'parts':len(data),'xz_bytes':len(xz),'jsonl_bytes':len(s),'canonical_records':len(ls)}\n        incidence[label]=root_incidence_graph(ls)\n    return meta,incidence\ndef fixed_C441_prefix_witnesses():\n    \"\"\"Read only four archived source payloads and the C441 proof; no candidate generation.\"\"\"\n    import collections, gzip\n    p='evidence/given-routes/'\n    def unpack(path,sha):\n        return tarfile.open(fileobj=io.BytesIO(raw(p+path,sha)),mode='r:gz')\n    def take(t, name):\n        return t.extractfile(name).read()\n    with unpack('C441-frozen-24-indecomposable-prefixes.tar.gz','c490637f6eb4647951d0b8760e5fc52411a21c9a') as t:\n        panel=json.loads(gzip.decompress(take(t,'frozen-projection.json.gz')))\n        cert=json.loads(take(t,'certificates.json'))\n        upstream=json.loads(take(t,'upstream.json'))\n    with unpack('endpoint-recurrence/far-priority-fee-ledger.tar.gz','202cf18ef4b50e2ab341b9697b6ac02dad2760c5') as t:\n        original={'native-jobs.json.gz':take(t,'native-jobs.json.gz'),\n                  'frozen-endpoints.tar.gz':take(t,'fixed/frozen-endpoints.tar.gz')}\n    with unpack('fixed-24-integral-forget-inclusion.tar.gz','b87aa3c78c2033270570d6393a7b41b6df0b63cc') as t:\n        for f in ['native-dags.json.gz','fixed-windows-24.json.gz']:\n            original[f]=take(t,'integral-forget-24/data/'+f)\n    H=lambda b:hashlib.sha256(b).hexdigest()\n    assert {k:H(v) for k,v in original.items()}==upstream\n    jobs,dags,wins=[json.loads(gzip.decompress(original[k])) for k in ['native-jobs.json.gz','native-dags.json.gz','fixed-windows-24.json.gz']]\n    hist=collections.Counter(); exmat={}; four_chain=[]; words=0; entered=0; maxK=0; nrange=[];checked_cuts=0;before=0;after=0; move_records=0\n    with tarfile.open(fileobj=io.BytesIO(original['frozen-endpoints.tar.gz']),mode='r:gz') as t:\n        regs=json.loads(take(t,'replay/inputs.json'))\n        assert len(panel)==len(regs)==len(wins)==len(jobs)==len(dags)==len(cert['graph_certificates'])==24\n        for idx,(d,c,j,g,w,r) in enumerate(zip(panel,cert['graph_certificates'],jobs,dags,wins,regs)):\n            assert d['idx']==c['graph']==j['i']==g['i']==w['i']==r['index']==idx\n            assert d['input_sha']==j['sha']==g['sha256']==w['input_sha']==r['sha256']==c['input_sha']\n            n=d['n'];nrange.append(n);assert n==j['n']==g['n']==w['n']==r['n']>20\n            assert d['jobs']==j['jobs'] and d['B']==j['B'] and d['L0']==j['L0'] and d['windows']==w['windows']\n            assert d['arcs1']==[[a+1,b+1] for a,b in g['native_dag']]\n            assert d['C']==j['costs'] and d['word_sha']==j['order_sha']\n            arcs=d['arcs1'];win=d['windows'];fees=d['jobs'];words4=d['words'];cl0=sum(d['L0']*p+o*q for o,p,q in fees)\n            def validate(word):\n                assert len(word)==n and set(word)==set(range(1,n+1))\n                pos={a:i for i,a in enumerate(word,1)}\n                assert all(lo<=pos[a]<=hi for a,(lo,hi) in enumerate(win,1))\n                assert all(pos[a]<pos[b] for a,b in arcs)\n                # Sum O_i * total p of its successors, i.e. the native order cost,\n                # using a reverse sweep independent of the old forward accumulator.\n                total=cl0;later=0\n                for a in reversed(word):\n                    oo,pp,_=fees[a-1];total+=oo*later;later+=pp\n                assert total<=d['B']\n                return total\n            bitprefix=[]\n            for tag,word in words4.items():\n                bd=take(t,'replay/outputs/%02d-%s.out'%(idx,tag));assert H(bd)==d['word_sha'][tag] and list(map(int,bd.split()))==word\n                assert validate(word)==d['C'][tag];words+=1\n                bits=0; seq=[]\n                for a in word:\n                    bits|=1<<(a-1);seq.append(bits)\n                bitprefix.append(seq)\n            # Match summaries computed on exactly the same already-legal historic words.\n            if idx in (1,3):\n                seen=set();cert_tot=0;max_at=collections.Counter();used=0\n                for a,b in arcs:\n                    both=(1<<(a-1))|(1<<(b-1));ok=False\n                    for ci,masks in enumerate(zip(*bitprefix)):\n                        if ci==n-1:break\n                        if any((q&both)==both for q in masks) and any((q&both)==0 for q in masks):\n                            seen.add(ci+1);cert_tot+=1;max_at[ci+1]+=1;ok=True\n                    used+=int(ok)\n                exmat[idx]={'native_arcs':len(arcs),'used_arcs':used,'arc_cut_certificates':cert_tot,\n                            'distinct_proven_cuts':len(seen),'maximum_witness_arcs_at_one_cut':max(max_at.values())}\n            # For the fixed four-word dominance relation, forward/backward levels are antichains.\n            # Exhaust its DAG edges on already archived positions; no new feasible word is produced.\n            import itertools,bisect\n            aa=words4['A']; rows=list(words4.values())\n            ranks=[[w0.index(a) for a in aa] for w0 in rows]\n            def level_bound(reverse=False):\n                ix=range(n-1,-1,-1) if reverse else range(n); levels=[0]*n;cnt=collections.Counter()\n                for y in ix:\n                    r=0\n                    for z in (range(y+1,n) if reverse else range(y)):\n                        if levels[z]<=r:continue\n                        if (all(row[z]>row[y] for row in ranks) if reverse else all(row[z]<row[y] for row in ranks)):\n                            r=levels[z]\n                    levels[y]=r+1;cnt[r+1]+=1\n                return sum(max(c-4,0) for c in cnt.values())\n            bounds=[level_bound(),level_bound(True)]\n            for w0,w1 in itertools.combinations(rows,2):\n                pos={a:j for j,a in enumerate(w1)};table=[[] for _ in range(4)]\n                # Only the first four rows of the standard row-insertion tableau are needed;\n                # a letter leaving row four can never modify an earlier row again.\n                for a in w0:\n                    x=pos[a]\n                    for rr in table:\n                        ix=bisect.bisect_left(rr,x)\n                        if ix==len(rr):rr.append(x);break\n                        rr[ix],x=x,rr[ix]\n                bounds.append(n-sum(map(len,table)))\n            four_chain.append(max(bounds))\n            rb=[0]+[h for lo,h in win];succ=[[] for i in range(n+1)]\n            for a,b in arcs:succ[a].append(b)\n            def closed(rights):\n                ordered=sorted(rights[1:])\n                return [t for t in range(1,n) if ordered[t-1]<=t]\n            raw_internal=closed(rb);before+=len(raw_internal)\n            desc=[0]*(n+1)\n            for a in reversed(words4['A']):\n                for b in succ[a]:\n                    desc[a]|=desc[b]|(1<<b);rb[a]=min(rb[a],rb[b]-1)\n                rb[a]=min(rb[a],n-desc[a].bit_count())\n            propagated_internal=closed(rb);after+=len(propagated_internal)\n            assert not raw_internal and not propagated_internal and c['raw_read_cuts']==[0,n]\n            agreement={t0 for t0 in range(1,n) if len({s[t0-1] for s in bitprefix})==1}\n            assert sorted(agreement)==c['four_word_unanimous_proper_cuts']\n            checked_cuts+=n-1;hist[0]+=n-1-len(agreement);listed=set()\n            for u in c['witnesses_for_unanimous_cuts']:\n                cut=u['t'];assert cut in agreement and cut not in listed;listed.add(cut)\n                original_word=words4[u['tag']];lo=min(u['origin'],u['dest'])-1;hi=max(u['origin'],u['dest'])\n                old,new=u['old_local'],u['new_local'];assert original_word[lo:hi]==old and sorted(old)==sorted(new)\n                # Reconstruct only the supplied archived witness, never search for one.\n                given=original_word[:lo]+new+original_word[hi:]\n                cost=validate(given);assert cost-d['C'][u['tag']]==u['dC'] and d['B']-cost==u['slack']\n                assert set(original_word[:cut])!=set(given[:cut])\n                rank={a:i for i,a in enumerate(old)}\n                k=sum(rank[a]>rank[b] for i,a in enumerate(new) for b in new[i+1:])\n                assert u['K']==k;hist[k]+=1;maxK=max(maxK,k);move_records+=1\n            assert listed==agreement\n    assert dict(sorted(hist.items()))=={0:10822,1:87,2:6,3:4,5:1}\n    assert (exmat[1]['used_arcs'],exmat[1]['arc_cut_certificates'],exmat[1]['distinct_proven_cuts'])==(480,9213,492)\n    assert (exmat[3]['used_arcs'],exmat[3]['arc_cut_certificates'],exmat[3]['distinct_proven_cuts'])==(45,766,352)\n    assert len(four_chain)==24 and sum(four_chain)==2678\n    return {'fixed_prefix_nonmatroid':exmat,'four_chain_lower_bounds_by_graph':four_chain,'graphs':len(nrange),'tasks_min_max':[min(nrange),max(nrange)],'old_words_checked':words,\n            'source_payload_hashes_matched':len(original),'internal_cuts_checked':checked_cuts,\n            'closed_internal_cuts_raw_propagated':[before,after],'archived_patch_records_checked':move_records,\n            'independent_witness_histogram':dict(sorted(hist.items())),'maximum_witness_Kendall_distance':maxK,\n            'scope':'Upper witnesses only for K>1; no new candidate was sought. Tight lower bounds and gn proof are not independently rederived by this routine.'}\n\nif __name__=='__main__':\n    j,g,w=input_originals();root_meta,root_incidence=root_disk_identity()\n    print(json.dumps({'matrix':check_matrix(j),'planes':check_planes(j),'trees':check_trees(w),'other':small_invariants(g),'root_disks':root_meta,'root_disk_incidence':root_incidence,'fixed_physical_prefixes':fixed_C441_prefix_witnesses()},ensure_ascii=False,sort_keys=True))\n"
+}

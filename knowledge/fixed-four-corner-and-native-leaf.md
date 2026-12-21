@@ -4,20 +4,20 @@
 
 设 U 为固定两父本排列在同一批原槽翻转下的物理抽插距离（任务数减最长公共子序列）。两组不相交翻转的四角交错差并不等同于单个翻转分量。固定共同锚点、允许任意固定外部背景时，500 项模型的负向锐界是 −228，正向锐界是 +91，分别由不同的完整原生实例取等。格路泡分解先推出 +114；计入有向流的跨段归还后降到 +92；再分析 n=500、差=92 的面积取等条件，两种整数分支均不可能。正端构造在真实费用预算与目标门槛下留下 8 个高角和 3 个真实同步类。这些是固定排列几何结论，不是线上分差。
 
-- [正端锐界原稿和两次独审](/evidence/interpolation/sync-class-dynamics/sharp-positive-signed-runs.tar.gz)：先证 +92，再独立排除 +92。
-- [构造与早期证明](/evidence/interpolation/sync-class-dynamics/positive-macro-bounds.tar.gz)：+91 原生构造、点盖、孔流、端点排除与格路泡。
-- [冻结四词及原生价格敏感性](/evidence/price-loss/finite-price-portfolio/native-price-sensitivity.tar.gz)：四词固定表内，独立定价乃至任意实数费险系数也不可见的一份真优词，在 1,385 个合法 Q 千分格上唯一最优。四词正价遗憾最大约 .00872218，不可外推到未知候选菜单。
+- [正端锐界原稿和两次独审](../evidence/interpolation/sync-class-dynamics/sharp-positive-signed-runs.tar.gz)：先证 +92，再独立排除 +92。
+- [构造与早期证明](../evidence/interpolation/sync-class-dynamics/positive-macro-bounds.tar.gz)：+91 原生构造、点盖、孔流、端点排除与格路泡。
+- [冻结四词及原生价格敏感性](../evidence/price-loss/finite-price-portfolio/native-price-sensitivity.tar.gz)：四词固定表内，独立定价乃至任意实数费险系数也不可见的一份真优词，在 1,385 个合法 Q 千分格上唯一最优。四词正价遗憾最大约 .00872218，不可外推到未知候选菜单。
 
 ## 已有代码的终层和日志
 
-- [真实子入口的末组反例](/evidence/validation/final-leaf/terminal-leaf-witness.tar.gz)：按既有码序先以代理取单一代表，再作硬预算过滤，可以把仍在同一末组的恰好可付、真实分更好的词一同拒绝。正反向固定四任务见证都复现。不是正常五秒主程序的出现频率。
-- [原生轨迹复盘](/evidence/given-routes/native-rank-replay/)：先还原 base，再加载 window overlay；rank-cost-and-finalcut 后可加载 distance；literal-prefix 与后两层无关。六个固定旧词在对应完整评分处都能压过实际直写词，五例的旧词尾任务相同、必须在更早层找原因。最强风险例在反向 36–53 层之间，已知日志无法区分代表压缩和层内截断。需要“同剩余集、同下一项、指定顺序”的实际成员事件，不能拿终值或完整词日志充当队列快照。
+- [真实子入口的末组反例](../evidence/validation/final-leaf/terminal-leaf-witness.tar.gz)：按既有码序先以代理取单一代表，再作硬预算过滤，可以把仍在同一末组的恰好可付、真实分更好的词一同拒绝。正反向固定四任务见证都复现。不是正常五秒主程序的出现频率。
+- [原生轨迹复盘](../evidence/given-routes/native-rank-replay/)：先还原 base，再加载 window overlay；rank-cost-and-finalcut 后可加载 distance；literal-prefix 与后两层无关。六个固定旧词在对应完整评分处都能压过实际直写词，五例的旧词尾任务相同、必须在更早层找原因。最强风险例在反向 36–53 层之间，已知日志无法区分代表压缩和层内截断。需要“同剩余集、同下一项、指定顺序”的实际成员事件，不能拿终值或完整词日志充当队列快照。
 - 超预算代表在另一组链实例中仅为条件分支：若其确实覆盖在硬预算内的 i996，相对 i996 必须至少改变 12 条有向邻边、8 个槽位、357 对先后，且需 5 次抽插；记录范围外的代表不能据此排除。
 
 ## 归因边界
 
 - 24 张冻图的一次名义 9.04 秒对两次名义 4.52 秒取优是 12 胜 12 负，累计 +.258754、中位 +.000881 原分。两张只有 A 的墙时超过五秒的图贡献了大部分净增益；排除它们只是敏感性检查，并非可判定 CPU 超时。没有 96 份逐进程 CPU 收据。8× 胜既有两次不等于胜八次重启。
-- [匹配负对照](/evidence/given-routes/endpoint-recurrence/matched-precedence-negative-control.tar.gz)：固定的远反转中仅 16/3,936 对能单靠两父旧弧混合证明先后；同图同距离对照 245/3,936。它不衡量五秒内改进概率。
+- [匹配负对照](../evidence/given-routes/endpoint-recurrence/matched-precedence-negative-control.tar.gz)：固定的远反转中仅 16/3,936 对能单靠两父旧弧混合证明先后；同图同距离对照 245/3,936。它不衡量五秒内改进概率。
 
 ## 正式测试
 

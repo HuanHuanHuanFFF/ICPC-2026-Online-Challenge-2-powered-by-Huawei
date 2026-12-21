@@ -1,0 +1,343 @@
+{
+  "schema": "engineering-archive-census/v1",
+  "as_of_beijing": "2026-12-21T14:00:00+08:00",
+  "repository": "HuanHuanHuanFFF/ICPC-2026-Online-Challenge-2-powered-by-Huawei",
+  "anchors": {
+    "C": {
+      "commit": "35e610152b5eba99b04094a976f1a09455f84a55",
+      "tree": "79660743613b0fca4f20f6a177a1de9cd62259e4"
+    },
+    "H": {
+      "commit": "13952a25aa9d5c284e3cb578506b81bcdb2252ad",
+      "tree": "c95b7388f0fcee1b818f4cd8dc0b1a95aaa83cc7"
+    }
+  },
+  "scope": "Frozen self-owned files and aggregate competition receipts. Identity census, not semantic equivalence. No contestant programs run, competition submissions, live site check, or hidden input inference in this review.",
+  "raw_source_census": {
+    "manifest_definition": "For each selected Git blob, read the stored bytes (not checked-out or pasted source); compute lowercase SHA-256. Render repo-relative UTF-8 path + TAB + lowercase Git blob object ID + TAB + decimal byte length + TAB + lowercase SHA-256 + LF. Sort rows bytewise by path (all selected paths ASCII, without tabs/newlines); SHA-256 their concatenation. Use git ls-tree -r and git cat-file blob against the specified commit. Count each path; deduplicate only for explicit distinct fields.",
+    "selections": [
+      {
+        "id": "C/solvers",
+        "selector": "C: solvers/**/*.cpp (including immediate files)",
+        "paths": 357,
+        "unique_git_blobs": 357,
+        "sum_bytes_including_repeated_paths": 21748332,
+        "sorted_manifest_sha256": "262595a44ec136d5c062dd1d9a1006dc135621a14c16fec0ea92827b1ed86b65",
+        "provider_blob_id_and_byte_length_match_for_all_paths": true
+      },
+      {
+        "id": "C/evidence",
+        "selector": "C: evidence/**/*.cpp",
+        "paths": 181,
+        "unique_git_blobs": 181,
+        "sum_bytes_including_repeated_paths": 6214805,
+        "sorted_manifest_sha256": "33cc3a232478bb26c6f0141f63a2ad2a19b589a045f4bc222c7fc59e30e027e9",
+        "provider_blob_id_and_byte_length_match_for_all_paths": true
+      },
+      {
+        "id": "H/named",
+        "selector": "H: research/solvers/**/*.{cpp,rs} (288 C++, one Rust)",
+        "paths": 289,
+        "unique_git_blobs": 289,
+        "sum_bytes_including_repeated_paths": 15550351,
+        "sorted_manifest_sha256": "6f51f70487519306c33d9a7e495106f181971db62471ef98586f9105a5c4a4bd",
+        "provider_blob_id_and_byte_length_match_for_all_paths": true
+      },
+      {
+        "id": "H/other",
+        "selector": "H: all other research/**/*.{cpp,rs}; includes experimental, helper and evidence code (537 C++, one Rust)",
+        "paths": 538,
+        "unique_git_blobs": 469,
+        "sum_bytes_including_repeated_paths": 21389653,
+        "sorted_manifest_sha256": "4a79beb104874a5ad7b5bfce42f409f1240c723995805d1f4517bf4ca88c9acb",
+        "provider_blob_id_and_byte_length_match_for_all_paths": true
+      }
+    ],
+    "subcheck_not_additive": {
+      "id": "H/Combo10h-85",
+      "selector": "H: research/experiments/dot-48h/Combo10h/H10-final/submit/*.cpp",
+      "paths": 85,
+      "unique_git_blobs": 85,
+      "sum_bytes_including_repeated_paths": 5318931,
+      "sorted_manifest_sha256": "a31852f8866789a0f6a9fe42bd3981c34e2445de9f6df7e60d927c526b7fc81e",
+      "provider_blob_id_and_byte_length_match_for_all_paths": true
+    },
+    "across_four_disjoint_path_selections": {
+      "paths_including_across_commits": 1365,
+      "distinct_sha256": 1286,
+      "path_bytes_sum": 64903141,
+      "current_loose_cpp": 538,
+      "historical_loose_cpp": 825,
+      "historical_loose_rs": 2,
+      "outside_these_selections_cpp_or_rs": 0
+    },
+    "loose_nontranslation_artifacts_not_part_of_identity_denominator": {
+      "C": {
+        "hpp": 64,
+        "inc": 37
+      },
+      "H_research": {
+        "hpp": 322,
+        "inc": 109,
+        "h": 1,
+        "cu": 1
+      },
+      "note": "Compressed packages, fragment/include files, Python, Lean, data and binaries are not independent solver source counts. Some packages/representative headers and evidence scripts were read separately; no exhaustive semantic review or test rerun claimed."
+    },
+    "identity_cross_checks": {
+      "H_versions_csv_rows": 289,
+      "H_versions_csv_matching_path_sha256": 289,
+      "C_solvers_catalog_tsv_rows": 234,
+      "C_solvers_catalog_matching_path_sha256": 234,
+      "C_solver_cpp_not_in_frozen_catalog": 123,
+      "C_dec19_exact_source_locations": {
+        "solvers": 23,
+        "evidence": 10
+      },
+      "C_submitted_dir_cpp": 35,
+      "C_submitted_dir_scope": "26 H6 including queued/compile failures + 9 Dec20; not a complete official submission directory"
+    }
+  },
+  "literal_projection": {
+    "method": "For named solver populations only: replace CRLF with LF. Split on LF; remove entire physical lines matching ^\\s*#\\s*pragma\\s+GCC\\s+(?:optimize|target)\\b; join remaining lines with LF. Compare complete bytes, including all other directives, names, whitespace and comments. No removed continuation line and no __LINE__/__FILE__/__COUNTER__/__DATE__/__TIME__/__TIMESTAMP__ detected. Not evidence for compiler- or wall-clock equivalence.",
+    "C_solvers": {
+      "original_unique": 357,
+      "LF_unique": 357,
+      "with_matching_pragma": 343,
+      "post_projection_unique": 309,
+      "group_size_to_number_of_groups": {
+        "1": 268,
+        "2": 37,
+        "3": 2,
+        "4": 1,
+        "5": 1
+      },
+      "files_in_nonsingleton_groups": 89
+    },
+    "H_named": {
+      "original_unique": 289,
+      "LF_unique": 289,
+      "with_matching_pragma": 178,
+      "post_projection_unique": 287,
+      "group_size_to_number_of_groups": {
+        "1": 286,
+        "3": 1
+      },
+      "files_in_nonsingleton_groups": 3
+    }
+  },
+  "official_receipt_source_binding": {
+    "pair_seal_definition": "For each stated source cohort, pair the distinct official numeric ID with source SHA-256 actually read in this review; sort ascending numeric ID, render ID as decimal + TAB + lowercase raw source SHA-256 + LF, then hash concatenation with SHA-256. This tests archival binding, not independent authentication of the source bytes as rendered by the live judge. Display-source / CRLF fingerprints remain distinct.",
+    "selected_cohorts": [
+      {
+        "name": "CF2291A_online.csv",
+        "anchor": "H",
+        "path": "research/CF2291A_online.csv",
+        "rule": "submission,local_sha256; 500 per-test rows deduplicated on ID",
+        "ids": 20,
+        "source_sha256s": 20,
+        "positive": 20,
+        "pairs_sha256": "1436b3d8ed79db26d534f9c44328e676138a0d2c2be09c117b788a823a1635d5"
+      },
+      {
+        "name": "experiments/round14/submissions.csv",
+        "anchor": "H",
+        "path": "research/experiments/round14/submissions.csv",
+        "rule": "submission,sha256; includes two V22.1 controls preceding the round",
+        "ids": 47,
+        "source_sha256s": 46,
+        "positive": 47,
+        "pairs_sha256": "13b76b1a4b68e0237d8c68e839da18a4acabc1b7065f2695e53344bf9af58d25"
+      },
+      {
+        "name": "experiments/follow14/queue.csv",
+        "anchor": "H",
+        "path": "research/experiments/follow14/queue.csv",
+        "rule": "submission,sha256; rows having a submission ID",
+        "ids": 21,
+        "source_sha256s": 21,
+        "positive": 21,
+        "pairs_sha256": "dc73c8e8e2c4a5ec12028876164efeb75955dadda2be4a44e2b8f5a45c5e8287"
+      },
+      {
+        "name": "experiments/evo15/online.csv",
+        "anchor": "H",
+        "path": "research/experiments/evo15/online.csv",
+        "rule": "submission,sha256; V68 compilation timeout, not a score of zero",
+        "ids": 41,
+        "source_sha256s": 41,
+        "positive": 40,
+        "pairs_sha256": "a60910739d940e32af3651e923521e2c21e5d2c103ee72c0a1240e676bc554d0"
+      },
+      {
+        "name": "experiments/r16/online.csv",
+        "anchor": "H",
+        "path": "research/experiments/r16/online.csv",
+        "rule": "submission,sha256",
+        "ids": 53,
+        "source_sha256s": 53,
+        "positive": 53,
+        "pairs_sha256": "b49e11370c27af99d11d2fd324ea30ad7754a03402efa9c1f4350f8296da76b6"
+      },
+      {
+        "name": "experiments/r17/online.csv",
+        "anchor": "H",
+        "path": "research/experiments/r17/online.csv",
+        "rule": "submission,sha256",
+        "ids": 44,
+        "source_sha256s": 44,
+        "positive": 44,
+        "pairs_sha256": "1f073b04dc3155827a2990984d22656aa0699ee4c37a81f817f43606e62f8544"
+      },
+      {
+        "name": "dot-r01/persistent",
+        "anchor": "H",
+        "path": "research/experiments/dot-r01/persistent/online-ledger.csv",
+        "rule": "CSV without header; one-based columns 5 and 3; use completed verdict rows; D157 compilation timeout",
+        "ids": 26,
+        "source_sha256s": 26,
+        "positive": 25,
+        "pairs_sha256": "ba7030d39676310b6ae5e72307770395073543c3850c456208f52cc626b6ade1"
+      },
+      {
+        "name": "dot-r01/max",
+        "anchor": "H",
+        "path": "research/experiments/dot-r01/max/online-ledger.csv",
+        "rule": "CSV without header; one-based columns 5 and 3; use completed verdict rows",
+        "ids": 3,
+        "source_sha256s": 3,
+        "positive": 3,
+        "pairs_sha256": "883d11a91ece379bd716902c47374fed5498e0f7ed1ad0fbebcd6afffcec2d79"
+      },
+      {
+        "name": "Combo10h",
+        "anchor": "H",
+        "path": "research/experiments/dot-48h/Combo10h/H10-final/submit/index.json",
+        "rule": "submission_id,source_sha256; file interpreted below H10-final",
+        "ids": 85,
+        "source_sha256s": 85,
+        "positive": 85,
+        "pairs_sha256": "abaf68de31c23c18000ac99d85df91b1e67e629ec320cbed346ef9ba5b177ce5"
+      },
+      {
+        "name": "H6",
+        "anchor": "C",
+        "path": "solvers/official-receipts.tsv",
+        "rule": "id,sha256 (TSV columns 3 and 2); retain the snapshot's 2 queued, 3 compilation timeouts",
+        "ids": 26,
+        "source_sha256s": 26,
+        "positive": 21,
+        "pairs_sha256": "dbde9d8f4abcef19dcccce973f9a26245e34b7afb49ae8958a198d76c4bac8f5"
+      },
+      {
+        "name": "Dec19",
+        "anchor": "C",
+        "path": "evidence/validation/official-receipts/submissions-dec19-final-0200.json",
+        "rule": "final 33; do not add through-0040; use source,sha256,id from submissions",
+        "ids": 33,
+        "source_sha256s": 33,
+        "positive": 33,
+        "pairs_sha256": "abc2115c4a02685356e0bd36747ae98c5ceb62be2a7d4ef40a8d54bdd812301c"
+      },
+      {
+        "name": "Dec20",
+        "anchor": "C",
+        "path": "evidence/validation/official-receipts/402*.json",
+        "rule": "group numeric submission ID; use returned score record when both stub and result exist",
+        "ids": 9,
+        "source_sha256s": 9,
+        "positive": 9,
+        "pairs_sha256": "035d018c4b68631e252eb042eb9c92f1a9f3479ec096598b5bdfbb64a3a75c94"
+      },
+      {
+        "name": "Dec21",
+        "anchor": "C",
+        "path": "evidence/validation/official-submissions/dec21-sprint-handoff.json",
+        "rule": "submissions map key and Git blob; resolve exact raw current solver content to SHA-256; 23 queued_unsubmitted are not submissions",
+        "ids": 8,
+        "source_sha256s": 8,
+        "positive": 8,
+        "pairs_sha256": "2f90c7e32f4c5b43868884d5df5578e38a11ea8c75eb703954ef73c44169561c"
+      }
+    ],
+    "total_13_nonoverlapping_cohorts": {
+      "ids": 416,
+      "source_sha256s": 415,
+      "positive": 409,
+      "pairs_sha256": "373ff5864b73ad35424cfd17c435ce2e1b6de56739d240f10688effbee03b429",
+      "overlap_ids": 0,
+      "official_compilation_timeouts": 5,
+      "pending_in_respective_snapshot": 2,
+      "unique_repeated_source": "V22.1, #401982984 and #401983746; 910.191 and 909.695 with different compilers."
+    },
+    "additional_partial_provenance": {
+      "note": "A and B records for coverage that do not meet the same inclusion rule as the 13 fully bound cohorts. Not independent authentication by the live judge.",
+      "A": {
+        "paths": [
+          "research/experiments/dot-48h/A/H35-after/A-lead/candidates.csv",
+          "research/experiments/dot-48h/A/H42-before/A-lead/SOURCE-H42.md",
+          "research/experiments/dot-48h/A/H42-after/A-lead/REVIEW-H42.md",
+          "research/experiments/dot-48h/A/H48-after/H42-H48-RECEIPTS.md",
+          "research/experiments/dot-48h/A/H48-after/REVIEW-H48.md"
+        ],
+        "count_by_nonoverlapping_stage": [
+          161,
+          15,
+          26
+        ],
+        "source_bytes_matched_in_C_H_loose_corpus_by_stage": [
+          16,
+          8,
+          26
+        ],
+        "archived_unique_ids": 202,
+        "archived_indicated_source_sha256s": 202,
+        "positive_scores_in_final_archived_views": 202,
+        "claimed_pairs_sha256": "5e0f72e80b3ff77c1a09af8d57dd2d6d30a94249985089e475fbf0093b9bdfc3",
+        "qualification": "152 claimed source hashes absent from the two anchors' loose .cpp/.rs corpus; not a deletion claim. AB321 is scored in H48 as an older ID, not a new ID."
+      },
+      "B": {
+        "path": "research/experiments/dot-48h/B/H28-before/research/experiments/dot-b48/CANDIDATES.tsv",
+        "numeric_ids": 47,
+        "rows_with_numeric_positive_score": 46,
+        "without_numeric_score_in_this_snapshot": 402400979,
+        "qualification": "Frozen table has variant names but no source SHA column; named file or positive score is not a byte binding."
+      },
+      "union_of_main13_A_and_B": {
+        "unique_ids": 665,
+        "id_collisions": 0,
+        "id_only_seal": "551aebf9463a4452a578ca5cf49b522ae4b030b850782ed989f0dc04ae78d995",
+        "id_only_seal_format": "Hash sorted ascending decimal IDs, each followed by LF.",
+        "not_claimed": "Not 665 fully raw-source-bound IDs and not an account/contest total."
+      }
+    },
+    "not_claimed": "Not the entire contest, all account IDs, all final verdicts, or final system tests. Do not sum cumulative records or per-test rows. The separate A/B layer uses weaker provenance."
+  },
+  "dec21_transport_count": {
+    "ready_unsubmitted": 23,
+    "all_stored_LF_files_at_most_65536": true,
+    "strictly_over_65536_if_all_newlines_become_CRLF": 10,
+    "excess_bytes_min": 19,
+    "excess_bytes_max": 332,
+    "accepted_cohort_over_same_simulated_bound": [
+      "CaravanPhaseOverlay (65762)",
+      "CaravanPacketQuota (65727)"
+    ],
+    "qualification": "Synthetic byte-count comparison only; not a statement of online transport or rejection."
+  },
+  "dec21_pass_count_coverage": {
+    "explicit_passed_25_ids": [
+      402975171,
+      402975715
+    ],
+    "positive_aggregate_without_passed_field": [
+      402992961,
+      402993396,
+      402994091,
+      402995367,
+      402995989,
+      402996565
+    ],
+    "note": "No per-test count inferred from score. See individual receipts for the first two and resumed-aggregate for the final six."
+  }
+}

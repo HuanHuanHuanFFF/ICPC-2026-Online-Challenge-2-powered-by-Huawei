@@ -2,6 +2,31 @@
 
 先读[题意和评分](../problem/MODEL.md)。下面区分给定两份答卷后能证明的结构、原图全部合法排列的结论、固定自造记录的测量，以及真正的同预算线上比较。后面的入口保留原始反例和复核方式。
 
+## 接续入口：先定事实与证据，再选研究问题
+
+截至 [12 月 21 日 14:00 冻结基线](https://github.com/HuanHuanHuanFFF/ICPC-2026-Online-Challenge-2-powered-by-Huawei/tree/35e610152b5eba99b04094a976f1a09455f84a55)，本仓已核历史最高 912.247、本轮最高 912.016；末次已核正分与最高不同，详见[封存记录](../evidence/validation/official-submissions/dec21-sprint-handoff.json)。这是历史快照，不是实时榜单或终测判断。
+
+|开始前想回答的问题|唯一主题入口|
+|---|---|
+|为什么从 883 到 912、当前资源用在哪、哪些归因失效？|[研究决策与证据](research-evidence-decisions.md)|
+|哪些数学结论直接约束赛题、已入码、尚未兑现？|[竞赛数学的证据边界](contest-mathematics-evidence.md)|
+|已有源码如何演化、哪份是真实提交、已知实现风险在哪里？|[工程路线与谱系](engineering-lineage.md)|
+|历史实验与线上回执的可信度、测量偏差和复现边界？|[实验方法与证据审计](experimental-evidence-and-method.md)|
+|固定几何、代数、拓扑对象的完整研究链和证书？|[固定对象几何与代数](fixed-object-geometry.md)|
+|论文结论、反例、Lean 认证依赖与复现范围？|[文献与形式化证明](literature-and-formal-proof.md)|
+
+接续优先顺序：① 核清真实末次提交、完整合法性与源码身份（冻结证据已有整稿超预算反例）；② 把直接关联赛题的已证结论、实际触发以及整程收益分层，未建立桥接的定理不当作提分证据；③ 优先审阅仍未解释的已有异常与明确数学缺口，避免重复已否证的研究；④ 固定对象的深入结构定理单独维护，不因学术深度推定评测收益。具体证据和未解边界在上表各页，不用重复建立看板。
+
+注意：[历史评分审计](score-audit.md)中的「没有整稿可达反例」是受 SHA 清单保护的旧快照。后续 [60311 整稿原进程审计](../evidence/validation/cold-fallback/current-60311-process-audit.tar.gz)已证实该源码能在自有图上正常退出并输出超预算词，否定无条件合法保证；未证明进程曾保留可付词，也未估计线上发生率。旧原证保持不变，后续解释以[竞赛数学证据](contest-mathematics-evidence.md)和[工程谱系](engineering-lineage.md)为准。
+
+原始历史留在不可变 [13952a2](https://github.com/HuanHuanHuanFFF/ICPC-2026-Online-Challenge-2-powered-by-Huawei/tree/13952a25aa9d5c284e3cb578506b81bcdb2252ad) 与当前原证路径，早期任务书只作历史材料。旧资料没有移到当前树就从锚点读取；不要按旧授权执行。各主题链接均是入口，不代表已经独立重证每个归档。
+
+## 后续补充主题（原证仍按其所在主题维护）
+
+- [预算背景稳定性](budget-background-stability.md)、[固定票据交叉核对](fixed-ledger-crosschecks.md)、[固定菜单胜关系](fixed-menu-win-relations.md)。
+- [固定双亲四角精确距离](four-corner-sharp-distance.md)与[四角和终层原生证据](fixed-four-corner-and-native-leaf.md)来自同源证明链，不重复计作独立结果。
+- [固定槽位和 incumbent 证据](fixed-slot-and-incumbent-evidence.md)、[回滚后固定结构和共识](recovery-fixed-structure-and-consensus.md)。
+
 ## 为什么两个好终点之间会跌分
 
 - [任意异质加性开关的同步步幅](visibility.md)用两个方向的投影宽度给出锐界。250 位要同时翻至少 125 位时，任意模式都可扩展的宽度至多 63。[两群的整条观测曲线](../evidence/interpolation/visibility-cohorts/two.md)和[星形舍入断裂](../evidence/interpolation/visibility-star/README.md)另有更细的条件。
