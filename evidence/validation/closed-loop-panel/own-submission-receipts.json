@@ -2,8 +2,8 @@
   "contest": 2291,
   "problem": "A",
   "handle": "HuanF",
-  "observedBeijing": "2026-12-21 22:32",
-  "source": "Official own My Submissions; public official API at 22:32 confirmed recent creation seconds, D184 25/25 and current queue/testing.",
+  "observedBeijing": "2026-12-21 22:40",
+  "source": "Official own My Submissions; public official API 22:40 latest two queued, DTBaseReference and D184 25/25.",
   "submissions": [
     {
       "name": "CaravanRepeatSeal",
@@ -442,15 +442,15 @@
       "gitBlob": "55f3a928643e735319181394322e25dd045605bb",
       "sourcePath": "solvers/search-dynamics/caravan-quay/CaravanDTBaseReference.cpp",
       "compiler": "GNU G++23 14.2 (64 bit, msys2)",
-      "state": "Running on test 16",
-      "observedBeijing": "2026-12-21 22:31",
+      "state": "Partial result",
+      "observedBeijing": "2026-12-21 22:40",
       "timeBeijing": "2026-12-21 22:17:10",
       "timestampKind": "official API creationTimeSeconds",
-      "score": null,
-      "timeMs": 0,
-      "memoryKB": 0,
+      "score": 911.381,
+      "timeMs": 4468,
+      "memoryKB": 57868,
       "creationTimeSeconds": 1797862630,
-      "passedTestCount": 0
+      "passedTestCount": 25
     },
     {
       "name": "CaravanSplitTide",
@@ -488,7 +488,7 @@
     }
   ],
   "publicApiLatestCheck": {
-    "observedBeijing": "2026-12-21 22:32",
+    "observedBeijing": "2026-12-21 22:40",
     "latest": [
       {
         "id": 403077937,
@@ -506,17 +506,17 @@
       },
       {
         "id": 403076185,
-        "creationTimeSeconds": 1797862630,
-        "points": null,
-        "verdict": "TESTING"
+        "passedTestCount": 25,
+        "points": 911.381,
+        "verdict": "PARTIAL",
+        "timeConsumedMillis": 4468,
+        "memoryConsumedBytes": 59256832
       },
       {
         "id": 403076104,
         "passedTestCount": 25,
         "points": 910.588,
-        "verdict": "PARTIAL",
-        "timeConsumedMillis": 4406,
-        "memoryConsumedBytes": 18878464
+        "verdict": "PARTIAL"
       }
     ],
     "best": [
