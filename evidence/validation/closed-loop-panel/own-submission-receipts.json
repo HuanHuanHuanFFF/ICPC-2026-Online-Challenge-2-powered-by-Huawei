@@ -2,7 +2,7 @@
   "contest": 2291,
   "problem": "A",
   "handle": "HuanF",
-  "observedBeijing": "2026-12-21 17:20",
+  "observedBeijing": "2026-12-21 17:29",
   "source": "official own My Submissions; compiler timeout verified in own submission details, individual tests not retrieved",
   "submissions": [
     {
@@ -183,8 +183,11 @@
       "gitBlob": "78f423a339235257e9ea6f615d3e88fb8855a57b",
       "compiler": "GNU G++23 14.2 (64 bit, msys2)",
       "sourcePath": "solvers/search-dynamics/RefitPinnedLedger.cpp",
-      "state": "Running on test 25",
-      "timeBeijing": "2026-12-21 17:11:48"
+      "state": "Partial result",
+      "timeBeijing": "2026-12-21 17:11:48",
+      "score": 911.918,
+      "timeMs": 4468,
+      "memoryKB": 59508
     },
     {
       "name": "CaravanTerminalGuard",
@@ -193,8 +196,21 @@
       "gitBlob": "b0da41e0f9fd8eb5c4e95b3bdc746bd2bcd6d54e",
       "compiler": "GNU G++23 14.2 (64 bit, msys2)",
       "sourcePath": "solvers/search-dynamics/caravan-quay/CaravanTerminalGuard.cpp",
+      "state": "Partial result",
+      "timeBeijing": "2026-12-21 17:18:22",
+      "score": 911.646,
+      "timeMs": 4390,
+      "memoryKB": 57736
+    },
+    {
+      "name": "RefitSupportLedger",
+      "id": 403043977,
+      "sourceSHA256": "7f4a1c7c2e31eedca9037761d925173ff1dfc15fe89957ba68eb4e6e9b03ca96",
+      "gitBlob": "71649d2c093cd3961128228955aba13d266df9b1",
+      "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+      "sourcePath": "solvers/search-dynamics/RefitSupportLedger.cpp",
       "state": "In queue",
-      "timeBeijing": "2026-12-21 17:18:22"
+      "timeBeijing": "2026-12-21 17:29:38"
     }
   ]
 }

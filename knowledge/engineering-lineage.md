@@ -1,5 +1,14 @@
 # 工程谱系：哪些版本改变了结果，哪些只是改变了实现
 
+## 最终冲刺首阶段工程与合法性
+
+- R 旧 V213Header 上线编译超时，调整既有编译 scope（未改变原业务 token）后的 [RefitScope 原证](../evidence/validation/closed-loop-panel/refit-scope-proof-final.tar.gz) #403039526 912.081，本轮暂最高；精确原 60311 等以固定域实证修复，并未证明通用可付。
+- [严格同域合法性反例及原件](../evidence/validation/closed-loop-panel/pinned-domain-checkpoint-1721.tar.gz)：旧 H10 原 p8 同连续定日区间向右放宽窗口而保持末日固定，倒推强制原日占满，所有合法词与原费用、目标完全不变；原 C441、Scope 均可失付。已实交 [RefitPinnedLedger](../solvers/search-dynamics/RefitPinnedLedger.cpp) #403042168 911.918，修复左右一日扩窗但嵌套同域反例仍能归零。全支持位集沿用原 Frame 传入早期 Sweep 的 RefitSupportLedger #403043977 已实交，左右嵌套均付到精确 B，仍无通用保证。RefitDock 已确认相较原 C441 在自有 mini184-24-6913 上新增 981,794,825 超支（原 i1 可付，接枝移除）；撤出待交。其源保留作负证。
+- AL262 独立旧谱系 [HeaderBoundary](../evidence/validation/closed-loop-panel/al262-header-boundary-receipts.tar.gz) #403038685 912.038；旧头文件前 pragma 范围导致静态比较调用，边界移动保持三个固定时钟轨迹，真实链控制扫描数 +37.5%。[FeeFirst 与其他阴性](../evidence/validation/closed-loop-panel/al262-stage-equivalence-and-cold.tar.gz) #403040702 911.707：紧费固定控制确实避免 232,692,778 次源级 W 读取，真实紧图扫描 +4.6%，但线上较低；PackedBoundary、SwapShift、FeeDet 只证等价、未证稳定提速。AL 与 A335 的 60311/60317 仍失付，原 Fray 六臂完成后亦失付；不能把它归结成时间切断或算术错。
+- [TerminalGuard](../evidence/validation/closed-loop-panel/existing-native-terminal-guard-evidence.tar.gz) #403042799 911.646（4390ms、57736KB）；同一严格真分门先于纯合法检查，实际可写词仍完整验证。固定时钟 336→6 次检查，三自然控制全合法，两个整盘观测未证提速。CardIncident #403040099 911.934：实际删边后的旧访问数 204,782，新 7,401；旧原图 m 的 231,727 不是实际访问，行为逐字段核对仍等同。
+- [当前官方回执](../evidence/validation/closed-loop-panel/own-submission-receipts.json) 与源码指纹才是分数事实；旧 14:00 段保持原样。首阶段没有刷新 912.247。
+- [RefitDock 的相对回归证明](../evidence/validation/closed-loop-panel/refit-dock-relative-risk-checkpoint-1725.tar.gz) 双重实跑；[CardIncident 删后计数勘误](../evidence/validation/closed-loop-panel/existing-native-card-incidence-post-reduction-ERRATUM.tar.gz) 实付 2,961,169→123,482–123,668，旧原图计数只作原始证据。[AL Fray 固定前缀丢失](../evidence/validation/closed-loop-panel/al262-fray-prefix-loss.tar.gz)：两图十二个容量/方向对照都因价格宽度丢失已知可付词的必要剩余集，不是门限或截止；不否定其它可付词。
+
 **结论。** 冻结至北京时间 2026-12-21 14:00。本人可核实交初测最高仍是 **CaravanQuayGale 912.247**；本轮最高 **AnchorPrice 912.016**，最后已核正分是 **PacketQuota 911.121**。三个不同源码、三个不同问题。912.247 能绑定到整稿，不能归给六块搬运；912.016 能绑定到一次报价复用实现，不能归给吞吐。没有终测分或 920 的证据。[当前八稿与待交原表](../evidence/validation/official-submissions/dec21-sprint-handoff.json)｜[六块因果复核](receipt-audit.md)
 
 ## 先选对证据

@@ -1,5 +1,18 @@
 # CF2291A：哪些数学结论真的约束了比赛
 
+## 最终冲刺首阶段固定对象证据
+
+以下全部使用自有冻结实例及真实历史轨迹，原分是一张图内的分，不能与官方总分直接互换。
+
+- **现有完整候选域不够。** [41 个阶段全部旧报价的严格上界](../evidence/validation/closed-loop-panel/fixed-c441-full-quotes-vs-41-real-later-targets.tar.gz)：40,329 个原报价，约 1.9946×10^16 几何词（次数求和），即使撤硬费过滤而保留目标费用，也严格低于对应后来真实词。[4,208 张实际付完的图表](../evidence/validation/closed-loop-panel/fixed-paid-folio-every-chart-true-champion.tar.gz) 各表真最优等于母词与表终态二者择优；32 张需硬预算前缀证明，不把未付/未提名表包含其中。
+- **邻域与跨钉。** [30 个完整邻接单调盆地](../evidence/validation/closed-loop-panel/fixed-c441-unlimited-monotone-adjacent-basin-certificates.tar.gz) 121 付费状态；撤预算增加 37 个不付费状态但无新合法状态，不达任何真实下一高分。六个实际钉图目标仅要求所属室、室内任意次序，[原域六卡容量](../evidence/validation/closed-loop-panel/fixed-c441-pin-band-transport-and-arbitrary-card-capacity.tar.gz) 仍不足，钉位置投影的任意连续有向卡精确最少 30–66（仅钉制约，完整硬约束可能更强）。原未付 #139 真跨钉，超过完整单调邻域 +0.01154555，但仍不及后来 U。
+- **局部组合与隐藏父本。** [实际 1105 三连贴必要性](../evidence/validation/closed-loop-panel/native-two-cluster-exact-maximum.tar.gz)：680,954,475 个两原 cK 非重叠结局均付得起，只有原④⑤胜母；任何最多两块连续簇的联合方案的唯一最高仍为④⑤，实际子词要求三连贴。[链图历史拼接](../evidence/validation/closed-loop-panel/actual-pre-dt-recombined-records.tar.gz) 可事后压成五段，但 [i1034 源级排除](../evidence/validation/closed-loop-panel/true-side-write-hidden-parent.tar.gz) 证明存在未记录的真实工作父本，至少一段 28 连续实名并且距每个过去记录词至少 26 格；全 440 弧均旧并不否定它的新颖性。
+- **固定风险图的上下证。** [风险 441 前八词字典](../evidence/validation/closed-loop-panel/fixed-risk-best-eight-need-new-edges.tar.gz)：相较旧最高 +0.5 必含至少 8 条前八字典外内部弧，前二/四字典下界 52/23，不是全 1948 词字典。对 [441、463 两图的 56 个双源有限字典](../evidence/validation/closed-loop-panel/fixed-441-463-two-donor-exact-native-gain.tar.gz) 完整枚举，风险图获一份可付新词 +0.00249398；链图甚至没有超过自身双母的解。说明小增无须新弧，但未得到一般算法。
+- **窗口成员的限制。** [三张 384 留出图的箱内任意排列上界](../evidence/validation/closed-loop-panel/fixed-three-native-pin-mobility-and-runner-up.tar.gz) 分别 +0.864991515/+0.958293439/+0.933143056（固定原硬钉前成员），+1 必须越至少一个原钉。小箱精确唯一最优及次优，与任意跨钉全域仍不同。
+- **暂时账与局部目标。** [保留未来会复原的账的折扣阈值](../evidence/validation/closed-loop-panel/fixed-native-future-reversion-discount.tar.gz) 要保持 13 个真实正写全为正需 λ>0.98226665；这是有符号归因与插值，不必对应真实物理排列。绝非因果消融或 920 上界。
+
+- [真实副槽写的固定样本](../evidence/validation/closed-loop-panel/true-side-write-population.tar.gz)：四运行 400 个后期保护事件中 182 次真全局新高、167 副槽，164 可排 iw，126 必有此前未入档的工作父；126 笔有 +.524883 原分中段净增（不是消融因果，四次最终皆主槽）。仅两图四轨迹且共享早期历史；不能将计数当独立样本。
+
 **最值得继承的三件事：** 历史最高稿有可定位的真分漏选，也有一份能独立计出超支的完整输出；在若干普通强终点，几类重排已被证书精确排除，但同图确实另有更优词；历史上数学进入过实交代码，却没有证据把 912.247 或本轮 912.016 归给某条定理。以下按与赛题、实际源码的联系排序，而非按论文数量或理论难度。**上界、可达到该界的特制输入、固定档案的覆盖率、限时整稿回执，是四种证据。**
 
 ## 1　先界定什么叫赢：费用、得分与程序真正检查的条件
