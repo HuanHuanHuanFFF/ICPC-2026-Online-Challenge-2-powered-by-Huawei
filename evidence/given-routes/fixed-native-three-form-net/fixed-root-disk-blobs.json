@@ -1,0 +1,126 @@
+{
+ "01": {
+  "canonical_jsonl": {
+   "bytes": 23748817,
+   "git_blob": "2091560d159da994d73d1c4d5e850db4826aa999",
+   "sha256": "be992f1a0cca520bbf957a6dc5f511d4cbb0e4ddff4f66e7d70a92f11e0b1f19"
+  },
+  "parts": [
+   {
+    "bytes": 491520,
+    "file": "01-00.part",
+    "git_blob": "41157acb4e5f51e20582212713feddba28e640b6",
+    "sha256": "7e06e282b2f0641e861cf2bfed1d6872d50ed4f05d32e2f51d8f82b630a6b77f"
+   },
+   {
+    "bytes": 491520,
+    "file": "01-01.part",
+    "git_blob": "ebcd8bbe45a83df2a94965c38bec2ad652ac9644",
+    "sha256": "70235e33144c96832326f99ba7f4dd66fc5193d3fb5b5d820954c90d463e12bb"
+   },
+   {
+    "bytes": 491520,
+    "file": "01-02.part",
+    "git_blob": "8ba5f7882157c949a11258d385b4bf1293fc99db",
+    "sha256": "6bd84d2e7e35f899d575dcf6b9da11f58acbdd7389c0aa7c80e96163dd76eb6d"
+   },
+   {
+    "bytes": 491520,
+    "file": "01-03.part",
+    "git_blob": "1cd724add6ca9ffc3ac5cbd4754c41069ca38161",
+    "sha256": "3dc8c4edfba77b17dc1673bf0f127288a92c00a55c27f837ed017570f7247fd8"
+   },
+   {
+    "bytes": 491520,
+    "file": "01-04.part",
+    "git_blob": "15a27ab8c8dd387edbfd112846bb5cbdea33a170",
+    "sha256": "a676fae9d1f8efe89c2d4b125dddfbbf607f92a7850e90c2ba478ccbca21563f"
+   },
+   {
+    "bytes": 491520,
+    "file": "01-05.part",
+    "git_blob": "c701c539c193ae0be615689ea0f61e514f0a20c7",
+    "sha256": "5a8cc84253753fc06604e3cbe9c4d45bcaa424402128899b26dd1f11aae4f6b5"
+   },
+   {
+    "bytes": 491520,
+    "file": "01-06.part",
+    "git_blob": "958930b9050841f1626cd2f06e32ba5f886aec61",
+    "sha256": "bbfc32655f6b2d2fa0bb89ab55fca22e1d25e6516d164dcb7ccfd6e9ae63db68"
+   },
+   {
+    "bytes": 202380,
+    "file": "01-07.part",
+    "git_blob": "610a6838cc82244fe9b292ee6f4618bbb0fe8c33",
+    "sha256": "b1ab7d8cc91e797aaca659f44c082d76cbc351d055b3da19aaca4fca21b4acb4"
+   }
+  ],
+  "xz": {
+   "bytes": 3643020,
+   "git_blob": "c35e5e115a936e40ba51fce0decd777e247ff4a4",
+   "sha256": "2af71a062d2937f1d07b3f00c8540298d51790d9e0af26175d44c5aa9d1fcaee"
+  }
+ },
+ "03": {
+  "canonical_jsonl": {
+   "bytes": 25624756,
+   "git_blob": "5b9843153aeb1d6563410a005db6848c49d8c03c",
+   "sha256": "c62406ad2a9e2c2efca5a72e1ca7f1cebff19d7e18d32c4524f721cddfba3a30"
+  },
+  "parts": [
+   {
+    "bytes": 491520,
+    "file": "03-00.part",
+    "git_blob": "9c936c334bae7036c4d7e12e48f374941f1c25e0",
+    "sha256": "cb971b8258baf771e366b33358e3d61263a25598a1eab9f6969e4c1e7046e57f"
+   },
+   {
+    "bytes": 491520,
+    "file": "03-01.part",
+    "git_blob": "1f5b6319b55fe81ac9f88435439d8d81a969bdb2",
+    "sha256": "8977d6b57ed048735e377e994d9bf8130015d766bedf6983671dcdd2607e32d3"
+   },
+   {
+    "bytes": 491520,
+    "file": "03-02.part",
+    "git_blob": "d29144accff9885f10d010498f345b4d7ac9e7e6",
+    "sha256": "affd2fa06257bc06427232620ebbd4af2a4f88688e3d5e484c4aab0373345c54"
+   },
+   {
+    "bytes": 491520,
+    "file": "03-03.part",
+    "git_blob": "77972140cde5e8fc048ba4666fec68e7600cc89e",
+    "sha256": "ddee27f364b836775a1cf9e491724394fe6b1c95e71dd6df30328a93ba4e24fa"
+   },
+   {
+    "bytes": 491520,
+    "file": "03-04.part",
+    "git_blob": "4d7773a143226f1945f9446961ae739245626d84",
+    "sha256": "f65ba1cf2157402d00e038f6d46aae66fba8d792f91ed16210a972913f483d2d"
+   },
+   {
+    "bytes": 491520,
+    "file": "03-05.part",
+    "git_blob": "f2fd1746a4bb219582cc750b5d5c31b8aff422c1",
+    "sha256": "bd4a043281b7bb173a17a7a63d9dfa89c32afe70b2c3971121b7d83c68b840e3"
+   },
+   {
+    "bytes": 491520,
+    "file": "03-06.part",
+    "git_blob": "f69890b59b30d1c063167904f8ef187e3e73f5a7",
+    "sha256": "ac993df1ab36cc06e9997afd7abe928f052b3a495658b211ed8093f63b95462c"
+   },
+   {
+    "bytes": 403300,
+    "file": "03-07.part",
+    "git_blob": "996f26a9e8beebd8b0395d0c338bbce15e48e5b5",
+    "sha256": "006a8f5e92c18f1b0a2ef4ae2bc984cb0fe7ae2d3a1cee6b0ac22ddb98e80581"
+   }
+  ],
+  "xz": {
+   "bytes": 3843940,
+   "git_blob": "52bd48a765050b46d71cebedf63d044e8ef4220e",
+   "sha256": "b6e8f618ea9d0adcc52b33c12b9af17e66612c1dfd2bd916511e7713063612c7"
+  }
+ }
+}
