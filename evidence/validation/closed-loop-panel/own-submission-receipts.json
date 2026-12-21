@@ -2,8 +2,8 @@
   "contest": 2291,
   "problem": "A",
   "handle": "HuanF",
-  "observedBeijing": "2026-12-21 22:56:40",
-  "source": "Official own My Submissions accepted D184PairLedger and BAreaHarborJournal; four previous completed partial points verified on browser; API exact dates/tests forthcoming.",
+  "observedBeijing": "2026-12-21 23:00",
+  "source": "Official public contest.status for own handle; two new submissions TESTING, four now verified full 25/25.",
   "submissions": [
     {
       "name": "CaravanRepeatSeal",
@@ -365,11 +365,15 @@
       "gitBlob": "4689025f2768d1c99e8a17880ddd955a0e7d3a86",
       "compiler": "GNU G++23 14.2 (64 bit, msys2)",
       "sourcePath": "solvers/search-dynamics/AL262FluxPaidTail.cpp",
-      "state": "Partial result",
+      "state": "PARTIAL",
       "timeBeijing": "2026-12-21 19:35:43",
       "score": 911.574,
       "timeMs": 4468,
-      "memoryKB": 54668
+      "memoryKB": 54668,
+      "creationTimeSeconds": 1797852943,
+      "timestampKind": "official API creationTimeSeconds",
+      "passedTestCount": 25,
+      "observedBeijing": "2026-12-21 23:00"
     },
     {
       "name": "RefitChainLedger",
@@ -378,11 +382,15 @@
       "gitBlob": "02e882adb26562c6286103b2c8f48b13e6d805bc",
       "compiler": "GNU G++23 14.2 (64 bit, msys2)",
       "sourcePath": "solvers/search-dynamics/RefitChainLedger.cpp",
-      "state": "Partial result",
+      "state": "PARTIAL",
       "timeBeijing": "2026-12-21 19:50:29",
       "score": 911.183,
       "timeMs": 4468,
-      "memoryKB": 59508
+      "memoryKB": 59508,
+      "creationTimeSeconds": 1797853829,
+      "timestampKind": "official API creationTimeSeconds",
+      "passedTestCount": 25,
+      "observedBeijing": "2026-12-21 23:00"
     },
     {
       "name": "RefitQuotientHaven",
@@ -391,8 +399,8 @@
       "gitBlob": "cbab8fc4e36ae31451d9074756d336df3ed48803",
       "sourcePath": "solvers/search-dynamics/RefitQuotientHaven.cpp",
       "compiler": "GNU G++23 14.2 (64 bit, msys2)",
-      "state": "Partial result",
-      "observedBeijing": "2026-12-21 22:20",
+      "state": "PARTIAL",
+      "observedBeijing": "2026-12-21 23:00",
       "timeBeijing": "2026-12-21 22:01:23",
       "timestampKind": "official API creationTimeSeconds",
       "score": 911.544,
@@ -408,8 +416,8 @@
       "gitBlob": "319edc2a7d96204e29ab498fc502a42b2f709d61",
       "sourcePath": "solvers/search-dynamics/AL262FluxShelfGuard.cpp",
       "compiler": "GNU G++23 14.2 (64 bit, msys2)",
-      "state": "Partial result",
-      "observedBeijing": "2026-12-21 22:20",
+      "state": "PARTIAL",
+      "observedBeijing": "2026-12-21 23:00",
       "timeBeijing": "2026-12-21 22:02:44",
       "timestampKind": "official API creationTimeSeconds",
       "score": 911.796,
@@ -425,8 +433,8 @@
       "gitBlob": "520434c5de42f174e7940190a4ef8999b1f0e1e9",
       "sourcePath": "solvers/search-dynamics/D184HarborLedger.cpp",
       "compiler": "GNU G++23 14.2 (64 bit, msys2)",
-      "state": "Partial result",
-      "observedBeijing": "2026-12-21 22:31",
+      "state": "PARTIAL",
+      "observedBeijing": "2026-12-21 23:00",
       "timeBeijing": "2026-12-21 22:16:22",
       "timestampKind": "official API creationTimeSeconds",
       "score": 910.588,
@@ -442,8 +450,8 @@
       "gitBlob": "55f3a928643e735319181394322e25dd045605bb",
       "sourcePath": "solvers/search-dynamics/caravan-quay/CaravanDTBaseReference.cpp",
       "compiler": "GNU G++23 14.2 (64 bit, msys2)",
-      "state": "Partial result",
-      "observedBeijing": "2026-12-21 22:40",
+      "state": "PARTIAL",
+      "observedBeijing": "2026-12-21 23:00",
       "timeBeijing": "2026-12-21 22:17:10",
       "timestampKind": "official API creationTimeSeconds",
       "score": 911.381,
@@ -459,15 +467,15 @@
       "gitBlob": "38965392d5afcc846cd728fa22c5841ce76a7f35",
       "sourcePath": "solvers/search-dynamics/caravan-quay/CaravanSplitTide.cpp",
       "compiler": "GNU G++23 14.2 (64 bit, msys2)",
-      "state": "Partial result (browser; test count pending API)",
-      "observedBeijing": "2026-12-21 22:56:40",
+      "state": "PARTIAL",
+      "observedBeijing": "2026-12-21 23:00",
       "timeBeijing": "2026-12-21 22:30:39",
       "timestampKind": "official API creationTimeSeconds",
       "score": 911.605,
       "timeMs": 4468,
       "memoryKB": 58292,
       "creationTimeSeconds": 1797863439,
-      "passedTestCount": 0
+      "passedTestCount": 25
     },
     {
       "name": "AL262FluxForcedTail",
@@ -476,15 +484,15 @@
       "gitBlob": "11e1b085f3f882bd5005454538d5e8d6aa861c84",
       "sourcePath": "solvers/search-dynamics/AL262FluxForcedTail.cpp",
       "compiler": "GNU G++23 14.2 (64 bit, msys2)",
-      "state": "Partial result (browser; test count pending API)",
-      "observedBeijing": "2026-12-21 22:56:40",
+      "state": "PARTIAL",
+      "observedBeijing": "2026-12-21 23:00",
       "timeBeijing": "2026-12-21 22:31:06",
       "timestampKind": "official API creationTimeSeconds",
       "score": 911.715,
       "timeMs": 4453,
       "memoryKB": 54668,
       "creationTimeSeconds": 1797863466,
-      "passedTestCount": 0
+      "passedTestCount": 25
     },
     {
       "name": "RefitSplitEscrowInc",
@@ -493,13 +501,15 @@
       "gitBlob": "3a69f4e862df8dcda58578eb2a862792a3e1cc8d",
       "sourcePath": "solvers/search-dynamics/RefitSplitEscrowInc.cpp",
       "compiler": "GNU G++23 14.2 (64 bit, msys2)",
-      "state": "Partial result (browser; test count pending API)",
-      "observedBeijing": "2026-12-21 22:56:40",
+      "state": "PARTIAL",
+      "observedBeijing": "2026-12-21 23:00",
       "timeBeijing": "2026-12-21 22:43:05",
-      "timestampKind": "receipt observed, not exact creation time",
+      "timestampKind": "official API creationTimeSeconds",
       "score": 912.048,
       "timeMs": 4484,
-      "memoryKB": 60040
+      "memoryKB": 60040,
+      "creationTimeSeconds": 1797864185,
+      "passedTestCount": 25
     },
     {
       "name": "CaravanDTLearnedGateBaseRank",
@@ -508,13 +518,15 @@
       "gitBlob": "e0caf96bc7ca7e7dc5a9784cd933a576991585c6",
       "sourcePath": "solvers/search-dynamics/caravan-quay/CaravanDTLearnedGateBaseRank.cpp",
       "compiler": "GNU G++23 14.2 (64 bit, msys2)",
-      "state": "Partial result (browser; test count pending API)",
-      "observedBeijing": "2026-12-21 22:56:40",
+      "state": "PARTIAL",
+      "observedBeijing": "2026-12-21 23:00",
       "timeBeijing": "2026-12-21 22:43:32",
-      "timestampKind": "receipt observed, not exact creation time",
+      "timestampKind": "official API creationTimeSeconds",
       "score": 911.58,
       "timeMs": 4500,
-      "memoryKB": 57668
+      "memoryKB": 57668,
+      "creationTimeSeconds": 1797864212,
+      "passedTestCount": 25
     },
     {
       "name": "D184PairLedger",
@@ -523,13 +535,15 @@
       "gitBlob": "9d7289d5e9558cc8f2e06aa725e05f6db0022565",
       "sourcePath": "solvers/search-dynamics/D184PairLedger.cpp",
       "compiler": "GNU G++23 14.2 (64 bit, msys2)",
-      "state": "In queue",
-      "observedBeijing": "2026-12-21 22:56:03",
+      "state": "TESTING",
+      "observedBeijing": "2026-12-21 23:00",
       "timeBeijing": "2026-12-21 22:56:03",
-      "timestampKind": "receipt observed, not exact creation time",
+      "timestampKind": "official API creationTimeSeconds",
       "score": null,
       "timeMs": 0,
-      "memoryKB": 0
+      "memoryKB": 0,
+      "creationTimeSeconds": 1797864963,
+      "passedTestCount": 0
     },
     {
       "name": "BAreaHarborJournal",
@@ -538,65 +552,35 @@
       "gitBlob": "939773ced79a98bc9ebd1e23d23c4974170e260e",
       "sourcePath": "solvers/search-dynamics/BAreaHarborJournal.cpp",
       "compiler": "GNU G++23 14.2 (64 bit, msys2)",
-      "state": "In queue",
-      "observedBeijing": "2026-12-21 22:56:40",
+      "state": "TESTING",
+      "observedBeijing": "2026-12-21 23:00",
       "timeBeijing": "2026-12-21 22:56:40",
-      "timestampKind": "receipt observed, not exact creation time",
+      "timestampKind": "official API creationTimeSeconds",
       "score": null,
       "timeMs": 0,
-      "memoryKB": 0
+      "memoryKB": 0,
+      "creationTimeSeconds": 1797865000,
+      "passedTestCount": 0
     }
   ],
   "publicApiLatestCheck": {
-    "observedBeijing": "2026-12-21 22:40",
-    "latest": [
-      {
-        "id": 403077937,
-        "creationTimeSeconds": 1797863466,
-        "passedTestCount": 0,
-        "points": null,
-        "verdict": null
-      },
-      {
-        "id": 403077875,
-        "creationTimeSeconds": 1797863439,
-        "passedTestCount": 0,
-        "points": null,
-        "verdict": null
-      },
-      {
-        "id": 403076185,
-        "passedTestCount": 25,
-        "points": 911.381,
-        "verdict": "PARTIAL",
-        "timeConsumedMillis": 4468,
-        "memoryConsumedBytes": 59256832
-      },
-      {
-        "id": 403076104,
-        "passedTestCount": 25,
-        "points": 910.588,
-        "verdict": "PARTIAL"
-      }
-    ],
-    "best": [
+    "timeBeijing": "2026-12-21 23:00",
+    "source": "official contest.status API",
+    "top": [
       {
         "id": 402832037,
         "passedTestCount": 25,
-        "points": 912.247,
-        "verdict": "PARTIAL"
+        "points": 912.247
       },
       {
         "id": 403039526,
         "passedTestCount": 25,
-        "points": 912.081,
-        "verdict": "PARTIAL"
+        "points": 912.081
       },
       {
-        "id": 403035344,
+        "id": 403079291,
         "passedTestCount": 25,
-        "points": 912.038,
-        "verdict": "PARTIAL"
+        "points": 912.048
       }
     ]
   }
