@@ -2,7 +2,7 @@
   "contest": 2291,
   "problem": "A",
   "handle": "HuanF",
-  "observedBeijing": "2026-12-21 17:55",
+  "observedBeijing": "2026-12-21 18:46",
   "source": "official own My Submissions; compiler timeout verified in own submission details, individual tests not retrieved",
   "submissions": [
     {
@@ -253,6 +253,55 @@
       "score": 911.801,
       "timeMs": 4468,
       "memoryKB": 54664
+    },
+    {
+      "name": "BPriceHaven",
+      "id": 403049411,
+      "sourceSHA256": "0c1fa9e84bea6a0d4c74a9c357fecb3a762cf4eb033959fdc4916d00c42e5a39",
+      "gitBlob": "de44dcc5e7e05fb3685013c2d8e2831ffabadcf1",
+      "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+      "sourcePath": "solvers/search-dynamics/BPriceHaven.cpp",
+      "state": "Partial result",
+      "timeBeijing": "2026-12-21 18:21:03",
+      "score": 910.902,
+      "timeMs": 4328,
+      "memoryKB": 25552
+    },
+    {
+      "name": "CaravanRangeSeal",
+      "id": 403049593,
+      "sourceSHA256": "4c0573f5e4534902937294f0f1590ad4b3cfa7941ca948243da95572888e7604",
+      "gitBlob": "1e6846c2726715e6a6931167bd030fa3b8b19349",
+      "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+      "sourcePath": "solvers/search-dynamics/caravan-quay/CaravanRangeSeal.cpp",
+      "state": "Partial result",
+      "timeBeijing": "2026-12-21 18:22:24",
+      "score": 911.503,
+      "timeMs": 4453,
+      "memoryKB": 57820
+    },
+    {
+      "name": "AL262ScanFence",
+      "id": 403051608,
+      "sourceSHA256": "c471290a93d9a854991b95a1a5f3f129a5f26e3d6918bdb7fc4939170a5e9bda",
+      "gitBlob": "1c33fc6cfdbff5469c30fae16bd83d30bcec95c7",
+      "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+      "sourcePath": "solvers/search-dynamics/AL262ScanFence.cpp",
+      "state": "Partial result",
+      "timeBeijing": "2026-12-21 18:40:20",
+      "score": 911.783,
+      "timeMs": 4515,
+      "memoryKB": 54664
+    },
+    {
+      "name": "A335MirrorLedger",
+      "id": 403052217,
+      "sourceSHA256": "2cc7220045d3eff6f795a0eb7bead0b4d60ba9d286ae66e647c5d555ba4923b8",
+      "gitBlob": "1f7db1a63aacd8d11f9aa248ece30858ec60dfaf",
+      "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+      "sourcePath": "solvers/search-dynamics/A335MirrorLedger.cpp",
+      "state": "In queue",
+      "timeBeijing": "2026-12-21 18:46:01"
     }
   ]
 }
