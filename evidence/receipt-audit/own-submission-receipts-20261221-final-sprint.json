@@ -1,0 +1,62 @@
+{
+  "contest": 2291,
+  "problem": "A",
+  "handle": "HuanF",
+  "observedBeijing": "2026-12-21 16:10",
+  "source": "official My Submissions UI; aggregate scores and resources; individual test details not retrieved",
+  "submissions": [
+    {
+      "name": "CaravanRepeatSeal",
+      "id": 403033966,
+      "sourceSHA256": "d4b395111f1a726cbd9de08c239562b06d24b4026be77df6b5b9cf4efcebfad9",
+      "gitBlob": "dd0287f0c38410e292b8c2a2eed3f9754dd8c78b",
+      "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+      "sourcePath": "solvers/search-dynamics/caravan-quay/CaravanRepeatSeal.cpp",
+      "state": "Partial result",
+      "timeBeijing": "2026-12-21 15:46:18",
+      "score": 911.69,
+      "timeMs": 4531,
+      "memoryKB": 57804
+    },
+    {
+      "name": "CaravanColdVault",
+      "id": 403034180,
+      "sourceSHA256": "0cab76e0f0cd0ad95d9a477eb5ac961d9071cc98054ae4c22a95a0f3b434136e",
+      "gitBlob": "74dd2785c5d7884ea323535e264a6a4bad527c74",
+      "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+      "sourcePath": "solvers/search-dynamics/caravan-quay/CaravanColdVault.cpp",
+      "state": "Partial result",
+      "timeBeijing": "2026-12-21 15:48:41",
+      "score": 911.578,
+      "timeMs": 4484,
+      "memoryKB": 57996
+    },
+    {
+      "name": "CaravanAnchorRails",
+      "id": 403035344,
+      "sourceSHA256": "f1e5e29cd2e5a1ee519dccae1b5c308db6e3a6eabd0593e574b05ecfecde349f",
+      "gitBlob": "855d62e09f371d1b0ab06babc08a9169e07a0ae1",
+      "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+      "sourcePath": "solvers/search-dynamics/caravan-quay/CaravanAnchorRails.cpp",
+      "state": "Partial result",
+      "timeBeijing": "2026-12-21 16:01:19",
+      "score": 912.038,
+      "timeMs": 4453,
+      "memoryKB": 58300
+    },
+    {
+      "name": "SkiffRankLedger",
+      "id": 403035406,
+      "sourceSHA256": "4d7e44c80d702aed822c7733566572545f5c2acd4b3ca0d73848482922093eb1",
+      "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+      "sourcePath": "solvers/search-dynamics/SkiffRankLedger.cpp",
+      "state": "Partial result",
+      "timeBeijing": "2026-12-21 16:01:59",
+      "knownRisk": "inherited new42x8-pins budget failure also in old SkiffDock, not a universal legality solution",
+      "gitBlob": "89df03bc05bff47b936744ab328ba9f340d2d310",
+      "score": 911.425,
+      "timeMs": 4531,
+      "memoryKB": 27000
+    }
+  ]
+}
