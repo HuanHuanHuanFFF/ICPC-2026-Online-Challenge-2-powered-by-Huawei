@@ -2,7 +2,7 @@
   "contest": 2291,
   "problem": "A",
   "handle": "HuanF",
-  "observedBeijing": "2026-12-21 19:45",
+  "observedBeijing": "2026-12-21 20:00",
   "source": "official own My Submissions; compiler timeout verified in own submission details, individual tests not retrieved",
   "submissions": [
     {
@@ -370,6 +370,19 @@
       "score": 911.574,
       "timeMs": 4468,
       "memoryKB": 54668
+    },
+    {
+      "name": "RefitChainLedger",
+      "id": 403058970,
+      "sourceSHA256": "f777ff7427d503be92bf5f56732e528308c8cc0a6093dc5ce5275979663e7d3b",
+      "gitBlob": "02e882adb26562c6286103b2c8f48b13e6d805bc",
+      "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+      "sourcePath": "solvers/search-dynamics/RefitChainLedger.cpp",
+      "state": "Partial result",
+      "timeBeijing": "2026-12-21 19:50:29",
+      "score": 911.183,
+      "timeMs": 4468,
+      "memoryKB": 59508
     }
   ]
 }
