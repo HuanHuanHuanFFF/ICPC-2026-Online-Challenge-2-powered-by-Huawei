@@ -2,7 +2,7 @@
   "contest": 2291,
   "problem": "A",
   "handle": "HuanF",
-  "observedBeijing": "2026-12-21 19:28",
+  "observedBeijing": "2026-12-21 19:45",
   "source": "official own My Submissions; compiler timeout verified in own submission details, individual tests not retrieved",
   "submissions": [
     {
@@ -357,6 +357,19 @@
       "score": 911.04,
       "timeMs": 4421,
       "memoryKB": 25556
+    },
+    {
+      "name": "AL262FluxPaidTail",
+      "id": 403057446,
+      "sourceSHA256": "b19c821edc5cd60582b08c46954c7be9591106af3586c71507a37c777b09c951",
+      "gitBlob": "4689025f2768d1c99e8a17880ddd955a0e7d3a86",
+      "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+      "sourcePath": "solvers/search-dynamics/AL262FluxPaidTail.cpp",
+      "state": "Partial result",
+      "timeBeijing": "2026-12-21 19:35:43",
+      "score": 911.574,
+      "timeMs": 4468,
+      "memoryKB": 54668
     }
   ]
 }
