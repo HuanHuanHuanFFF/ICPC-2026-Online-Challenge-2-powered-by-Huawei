@@ -1,5 +1,11 @@
 # 工程谱系：哪些版本改变了结果，哪些只是改变了实现
 
+## 12 月 22 日 · AL262 首轮早期参考解
+
+[单文件原型 AL262FluxEarlyGuide](../solvers/search-dynamics/AL262FluxEarlyGuide.cpp) 与[精简复核包](../evidence/validation/closed-loop-panel/al262-flux-early-guide.tar.gz)内的 `Early.cpp` 逐字相同。只在第一次 Flux 搜索用预退火前的合法最佳解替换原参考，之后立即恢复。去记录稿仅编译，实测为同一带记录程序 `PE.cpp` 的两个分支。实交状态以官方回执为准。
+
+八族 48 张新图，每图两轮。早期参考对同程序旧参考的每图终值均差为 −0.001625，族内按图重抽的 95% 区间为 [−0.011202, +0.007639]。对原 AL262HeaderBoundary 为 −0.000089。另有 24 组固定前史诊断，14 组最终排列相同。**不支持首轮无条件更换参考解**。两套验分覆盖 384 次主运行及 72 次诊断，均合法。环境为本机 Windows、MinGW GCC 13.1。包内先读 `RESULT.md`、`PROTOCOL.md` 和 `README.md`，运行 `python -B verify.py` 可重建 48 份输入并核对全部输出。原始大矩阵只在本地冻结，包内保留原档指纹。
+
 ## 最终冲刺第三阶段合法性与候选
 
 21:00 官方接口已核 29 个受理、28 正分、1 CE。新增实交 [真实回执](../evidence/validation/closed-loop-panel/own-submission-receipts.json)：[AL262FluxPaidTail](../solvers/search-dynamics/AL262FluxPaidTail.cpp) #403057446 911.574，4468ms；[RefitChainLedger](../solvers/search-dynamics/RefitChainLedger.cpp) #403058970 911.183，4468ms/59508KB。最高仍 RefitScope 912.081，历史912.247。20:10后浏览器控制失败：可读新标签曾短暂恢复，渲染崩溃，现报告会话清理/结束；研究正常，尚无更新正式受理号。全局验证码授权已经确认，本次不是重复授权阻塞。
