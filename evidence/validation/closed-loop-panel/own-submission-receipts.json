@@ -2,7 +2,7 @@
   "contest": 2291,
   "problem": "A",
   "handle": "HuanF",
-  "observedBeijing": "2026-12-21 17:29",
+  "observedBeijing": "2026-12-21 17:55",
   "source": "official own My Submissions; compiler timeout verified in own submission details, individual tests not retrieved",
   "submissions": [
     {
@@ -209,8 +209,50 @@
       "gitBlob": "71649d2c093cd3961128228955aba13d266df9b1",
       "compiler": "GNU G++23 14.2 (64 bit, msys2)",
       "sourcePath": "solvers/search-dynamics/RefitSupportLedger.cpp",
-      "state": "In queue",
-      "timeBeijing": "2026-12-21 17:29:38"
+      "state": "Partial result",
+      "timeBeijing": "2026-12-21 17:29:38",
+      "score": 911.416,
+      "timeMs": 4562,
+      "memoryKB": 59508
+    },
+    {
+      "name": "BPriceJournal",
+      "id": 403044518,
+      "sourceSHA256": "f08ab6a407971d10446ed3c72d28fee59a51055442672ecbbbf0fa1840396368",
+      "gitBlob": "f4e1c498119b00dee5a6a9e50ecb0ac68bde82d6",
+      "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+      "sourcePath": "solvers/search-dynamics/BPriceJournal.cpp",
+      "state": "Partial result",
+      "timeBeijing": "2026-12-21 17:34:57",
+      "score": 911.003,
+      "timeMs": 4390,
+      "memoryKB": 25532
+    },
+    {
+      "name": "CaravanSparseTerminalWireExact",
+      "id": 403045139,
+      "sourceSHA256": "8aabc7b2df32799754d878a9d47c8e9feffd9489241536fcd7e9f060dfb7f48e",
+      "gitBlob": "f6a770f921b5164cd683394b3579497895dcb54a",
+      "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+      "sourcePath": "solvers/search-dynamics/caravan-quay/CaravanSparseTerminalWireExact.cpp",
+      "state": "Partial result",
+      "timeBeijing": "2026-12-21 17:41:22",
+      "score": 911.805,
+      "timeMs": 4421,
+      "memoryKB": 57836
+    },
+    {
+      "name": "AL262FrayPop",
+      "id": 403045573,
+      "sourceSHA256": "9c09f54e7b691fb04f347239ae47e6d81b7488a47d39da150ecf617e522735dd",
+      "gitBlob": "17e51a91747c880f25abd4329c3390563a4d4b0a",
+      "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+      "sourcePath": "solvers/search-dynamics/AL262FrayPop.cpp",
+      "state": "Partial result",
+      "timeBeijing": "2026-12-21 17:45:32",
+      "score": 911.801,
+      "timeMs": 4468,
+      "memoryKB": 54664
     }
   ]
 }
