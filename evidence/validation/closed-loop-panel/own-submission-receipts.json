@@ -2,8 +2,8 @@
   "contest": 2291,
   "problem": "A",
   "handle": "HuanF",
-  "observedBeijing": "2026-12-21 22:17",
-  "source": "Official own My Submissions accepted new IDs; previous two running (21/18), timestamps of new two observed not exact; API recheck forthcoming.",
+  "observedBeijing": "2026-12-21 22:20",
+  "source": "Official own My Submissions; official public API 22:20 verified four recent IDs, latest two in queue, preceding two PARTIAL on 25 tests, exact creation timestamps and resources.",
   "submissions": [
     {
       "name": "CaravanRepeatSeal",
@@ -391,15 +391,15 @@
       "gitBlob": "cbab8fc4e36ae31451d9074756d336df3ed48803",
       "sourcePath": "solvers/search-dynamics/RefitQuotientHaven.cpp",
       "compiler": "GNU G++23 14.2 (64 bit, msys2)",
-      "state": "Running on test 21",
-      "observedBeijing": "2026-12-21 22:17:10",
+      "state": "Partial result",
+      "observedBeijing": "2026-12-21 22:20",
       "timeBeijing": "2026-12-21 22:01:23",
       "timestampKind": "official API creationTimeSeconds",
-      "score": null,
-      "timeMs": 0,
-      "memoryKB": 0,
+      "score": 911.544,
+      "timeMs": 4484,
+      "memoryKB": 59540,
       "creationTimeSeconds": 1797861683,
-      "passedTestCount": 0
+      "passedTestCount": 25
     },
     {
       "name": "AL262FluxShelfGuard",
@@ -408,15 +408,15 @@
       "gitBlob": "319edc2a7d96204e29ab498fc502a42b2f709d61",
       "sourcePath": "solvers/search-dynamics/AL262FluxShelfGuard.cpp",
       "compiler": "GNU G++23 14.2 (64 bit, msys2)",
-      "state": "Running on test 18",
-      "observedBeijing": "2026-12-21 22:17:10",
+      "state": "Partial result",
+      "observedBeijing": "2026-12-21 22:20",
       "timeBeijing": "2026-12-21 22:02:44",
       "timestampKind": "official API creationTimeSeconds",
-      "score": null,
-      "timeMs": 0,
-      "memoryKB": 0,
+      "score": 911.796,
+      "timeMs": 4453,
+      "memoryKB": 54668,
       "creationTimeSeconds": 1797861764,
-      "passedTestCount": 0
+      "passedTestCount": 25
     },
     {
       "name": "D184HarborLedger",
@@ -428,10 +428,12 @@
       "state": "In queue",
       "observedBeijing": "2026-12-21 22:16:22",
       "timeBeijing": "2026-12-21 22:16:22",
-      "timestampKind": "receipt observed, not exact creation time",
+      "timestampKind": "official API creationTimeSeconds",
       "score": null,
       "timeMs": 0,
-      "memoryKB": 0
+      "memoryKB": 0,
+      "creationTimeSeconds": 1797862582,
+      "passedTestCount": 0
     },
     {
       "name": "CaravanDTBaseReference",
@@ -443,40 +445,46 @@
       "state": "In queue",
       "observedBeijing": "2026-12-21 22:17:10",
       "timeBeijing": "2026-12-21 22:17:10",
-      "timestampKind": "receipt observed, not exact creation time",
+      "timestampKind": "official API creationTimeSeconds",
       "score": null,
       "timeMs": 0,
-      "memoryKB": 0
+      "memoryKB": 0,
+      "creationTimeSeconds": 1797862630,
+      "passedTestCount": 0
     }
   ],
   "publicApiLatestCheck": {
-    "observedBeijing": "2026-12-21 22:03",
+    "observedBeijing": "2026-12-21 22:20",
     "latest": [
       {
-        "id": 403074597,
-        "creationTimeSeconds": 1797861764,
+        "id": 403076185,
+        "creationTimeSeconds": 1797862630,
         "passedTestCount": 0,
-        "verdict": null,
-        "points": null
+        "points": null,
+        "verdict": null
+      },
+      {
+        "id": 403076104,
+        "creationTimeSeconds": 1797862582,
+        "passedTestCount": 0,
+        "points": null,
+        "verdict": null
+      },
+      {
+        "id": 403074597,
+        "passedTestCount": 25,
+        "points": 911.796,
+        "verdict": "PARTIAL",
+        "timeConsumedMillis": 4453,
+        "memoryConsumedBytes": 55980032
       },
       {
         "id": 403074445,
-        "creationTimeSeconds": 1797861683,
-        "passedTestCount": 0,
-        "verdict": null,
-        "points": null
-      },
-      {
-        "id": 403058970,
         "passedTestCount": 25,
-        "points": 911.183,
-        "verdict": "PARTIAL"
-      },
-      {
-        "id": 403057446,
-        "passedTestCount": 25,
-        "points": 911.574,
-        "verdict": "PARTIAL"
+        "points": 911.544,
+        "verdict": "PARTIAL",
+        "timeConsumedMillis": 4484,
+        "memoryConsumedBytes": 60968960
       }
     ],
     "best": [
