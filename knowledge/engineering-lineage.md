@@ -1,5 +1,21 @@
 # 工程谱系：哪些版本改变了结果，哪些只是改变了实现
 
+## 最终冲刺第三阶段合法性与候选
+
+21:00 官方接口已核 29 个受理、28 正分、1 CE。新增实交 [真实回执](../evidence/validation/closed-loop-panel/own-submission-receipts.json)：[AL262FluxPaidTail](../solvers/search-dynamics/AL262FluxPaidTail.cpp) #403057446 911.574，4468ms；[RefitChainLedger](../solvers/search-dynamics/RefitChainLedger.cpp) #403058970 911.183，4468ms/59508KB。最高仍 RefitScope 912.081，历史912.247。20:10后浏览器控制失败：可读新标签曾短暂恢复，渲染崩溃，现报告会话清理/结束；研究正常，尚无更新正式受理号。全局验证码授权已经确认，本次不是重复授权阻塞。
+
+**独立工程。** [D184HarborLedger](../solvers/search-dynamics/D184HarborLedger.cpp) [原始11条整程复验证据](../evidence/validation/closed-loop-panel/D184-harbor-first3.tar.gz) 严格60311 原D超676315，新版4.439141CPU付B−1；另一张500点逆跨箭08-r仍达该固定全集峰34.258747628；普通图合法。 [RefitSplitEscrowInc](../solvers/search-dynamics/RefitSplitEscrowInc.cpp) [整稿15条真记录](../evidence/validation/closed-loop-panel/refit-split-escrow-first3.tar.gz) 旧R+原B在08-r超283281792，新版4.527247CPU刚好付B；严格60311付B−1，普通图合法。皆原模块受限移植，并非通用可付证明。[四线36张固定双箭](../evidence/validation/closed-loop-panel/four-lineage-fixed-rungs-checkpoint-2120.tar.gz) 和 [独立复验补件](../evidence/validation/closed-loop-panel/rungs-2120-verification-addendum.tar.gz) 领先原图的可付性不代表更宽域分数更好，旧C反例为单箭零分、双箭合法，而单箭已有合法词34.2832246593高于双箭全域峰34.0384114893。
+
+**普通真实 AL 双父证据。** [同一次自然运行的真实备份父](../evidence/validation/closed-loop-panel/al262-flux-real-pair-cuts.tar.gz) 三图同一原stage差分别0/−.0014495431/+.0004626294；末两组真付终词集合完全不交但全过另一臂硬距离门，[末菜单原账](../evidence/validation/closed-loop-panel/al262-flux-ordinary-terminal-menus.tar.gz) 证不是最终选错。[跨程原生已归档父](../evidence/validation/closed-loop-panel/al262-flux-archived-pointwise.tar.gz) 较当时真实根低的另一整程父取用后固定stage+.00849571，10/10付末词必须逐日切换参考（单距峰17/14，逐日min10）；此父当时本次进程未见，不能作现实可用的单次整稿增益。压力图同状态实际备用父+2.123232至固定域全局峰28.30976，不保证普通图。[FrameSupportGrid自然运行](../evidence/validation/closed-loop-panel/al262-frame-support-grid-native.tar.gz) 8/8合法、CPU与墙均<5，固定压力状态/边数减约32×，普通整体涨幅尚未证实。
+
+**7份待交，完整源均已同步 main：**
+- [RefitQuotientHaven](../solvers/search-dynamics/RefitQuotientHaven.cpp)：原有 B Xs/Qg 修复特定新跨箭例，仍有反例；
+- [D184HarborLedger](../solvers/search-dynamics/D184HarborLedger.cpp)、[RefitSplitEscrowInc](../solvers/search-dynamics/RefitSplitEscrowInc.cpp)；
+- [AL262FluxForcedTail](../solvers/search-dynamics/AL262FluxForcedTail.cpp)、[AL262FluxShelfGuard](../solvers/search-dynamics/AL262FluxShelfGuard.cpp)：原既存终态付费遮蔽，分别固定双末状态及固定长尾；
+- [CaravanDTBaseReference](../solvers/search-dynamics/caravan-quay/CaravanDTBaseReference.cpp)：既有冷/学价格引用消融，固定16组符号不统一；
+- [AL262FrameSupportGrid](../solvers/search-dynamics/AL262FrameSupportGrid.cpp)：既有Frame精确位支持复用，普通时钟无已证稳定加速。
+不是已提交，不能把本地分或自造峰写进官方成绩。
+
 ## 最终冲刺第二阶段独立谱系和预算风险
 
 - [GaleHarborLedger 源](../solvers/search-dynamics/caravan-quay/GaleHarborLedger.cpp) #403055822 911.773（4500ms/56940KB）；[双原救援保留与48,891帧11字段原时钟等价证](../evidence/validation/closed-loop-panel/gale-full-retention-checkpoint-1920.tar.gz)，普通真五秒、严格60311、H10和D184实付。不宣称全图合法或已超原 GaleBarge 911.967。

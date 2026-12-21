@@ -1,5 +1,13 @@
 # 数学知识库
 
+## 最终冲刺 21:30 同步入口
+
+六席原任务继续至 00:30。21:00 官方公开回执核验：29 份正式受理，28 正分、1 CE；本轮最高 RefitScope 912.081，历史最高 CaravanQuayGale 912.247，最新正分 RefitChainLedger #403058970 911.183（25 点）。自 20:10 浏览器控制故障阻塞正式提交，重试未恢复；已有七份完整候选源码同步，未实交。数学原分与官方总分不可互换。
+
+- [固定数学与真实因果](contest-mathematics-evidence.md#最终冲刺第三阶段固定结构与原生因果)：完整原图上界、联合预算、三母必要性、真实价门和多图覆盖。
+- [工程与候选队列](engineering-lineage.md#最终冲刺第三阶段合法性与候选)：跨谱系历史救援、AL 真实双父、预算反例和实交记录。
+- [研究决策](research-evidence-decisions.md#最终冲刺第三阶段决策)：后见结构、原生生成、整稿结局分别评价；不停研、不设僵硬本地分门槛。
+
 ## 最终冲刺 19:30 同步入口
 
 六席原任务持续，27 个正式受理号（26 正分、1 编译超时）；本轮最高 RefitScope 912.081、历史最高 CaravanQuayGale 912.247，19:28 已核末次正分 BQuotientPrecision 911.040。详见[实际官方回执](../evidence/validation/closed-loop-panel/own-submission-receipts.json)，不是终测成绩。
