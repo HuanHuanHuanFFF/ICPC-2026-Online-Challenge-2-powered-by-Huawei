@@ -1,5 +1,13 @@
 # 数学知识库
 
+## 最终冲刺 19:30 同步入口
+
+六席原任务持续，27 个正式受理号（26 正分、1 编译超时）；本轮最高 RefitScope 912.081、历史最高 CaravanQuayGale 912.247，19:28 已核末次正分 BQuotientPrecision 911.040。详见[实际官方回执](../evidence/validation/closed-loop-panel/own-submission-receipts.json)，不是终测成绩。
+
+- [固定对象数学进展](contest-mathematics-evidence.md#最终冲刺第二阶段固定数学与实际轨迹)：八母共识域的精确极值、真实拼接的有向评分障碍、旧原核及双寄存器实证。
+- [工程与合法性](engineering-lineage.md#最终冲刺第二阶段独立谱系和预算风险)：Gale/B 独立实交、R 跨谱系固定合法性补洞、AL 原终态预算遮蔽。
+- [研究决策](research-evidence-decisions.md#最终冲刺第二阶段决策)：已解释的选择/表示边界与真实生成、成本和整程因果的区别；继续投入而不提前收尾。
+
 ## 12 月 21 日最终冲刺：首两小时证据入口（17:29 北京）
 
 本轮与下方 14:00 冻结基线不同；历史最高仍为 912.247，本轮已核最高 912.081，16 个受理号，其中 14 正分、1 编译超时、1 评测中。实时状态只以新[官方回执](../evidence/validation/closed-loop-panel/own-submission-receipts.json)为准。

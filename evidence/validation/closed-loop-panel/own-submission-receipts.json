@@ -2,7 +2,7 @@
   "contest": 2291,
   "problem": "A",
   "handle": "HuanF",
-  "observedBeijing": "2026-12-21 19:10",
+  "observedBeijing": "2026-12-21 19:28",
   "source": "official own My Submissions; compiler timeout verified in own submission details, individual tests not retrieved",
   "submissions": [
     {
@@ -331,6 +331,32 @@
       "score": 911.415,
       "timeMs": 4531,
       "memoryKB": 54668
+    },
+    {
+      "name": "GaleHarborLedger",
+      "id": 403055822,
+      "sourceSHA256": "66c41bb37762c813ffd3d753baa236964a19d6896183080ff87a16bd233c3b9c",
+      "gitBlob": "ae3c38177a51f53efcbe466e0e395387e5f5207a",
+      "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+      "sourcePath": "solvers/search-dynamics/caravan-quay/GaleHarborLedger.cpp",
+      "state": "Partial result",
+      "timeBeijing": "2026-12-21 19:20:24",
+      "score": 911.773,
+      "timeMs": 4500,
+      "memoryKB": 56940
+    },
+    {
+      "name": "BQuotientPrecision",
+      "id": 403055877,
+      "sourceSHA256": "9c9e7bc9de801cda2f27ec3b232ed1d7075abbf3f36af83d8c6d84d042c149c1",
+      "gitBlob": "b91d9c0a00b6b3ad1e543b7ead03547e8705aef4",
+      "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+      "sourcePath": "solvers/search-dynamics/BQuotientPrecision.cpp",
+      "state": "Partial result",
+      "timeBeijing": "2026-12-21 19:20:55",
+      "score": 911.04,
+      "timeMs": 4421,
+      "memoryKB": 25556
     }
   ]
 }

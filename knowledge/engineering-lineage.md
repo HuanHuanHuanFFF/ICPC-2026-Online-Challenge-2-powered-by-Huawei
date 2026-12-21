@@ -1,5 +1,13 @@
 # 工程谱系：哪些版本改变了结果，哪些只是改变了实现
 
+## 最终冲刺第二阶段独立谱系和预算风险
+
+- [GaleHarborLedger 源](../solvers/search-dynamics/caravan-quay/GaleHarborLedger.cpp) #403055822 911.773（4500ms/56940KB）；[双原救援保留与48,891帧11字段原时钟等价证](../evidence/validation/closed-loop-panel/gale-full-retention-checkpoint-1920.tar.gz)，普通真五秒、严格60311、H10和D184实付。不宣称全图合法或已超原 GaleBarge 911.967。
+- [BQuotientPrecision 源](../solvers/search-dynamics/BQuotientPrecision.cpp) #403055877 911.040（4421ms/25556KB），[独立旧B有界提前模块与精确同分子比较](../evidence/validation/closed-loop-panel/b-quotient-precision-checkpoint-1920.tar.gz)。三个约500物理任务固定高分域已证峰毫秒达到，旧B也可能到；旧BPriceJournal 911.003、BPriceHaven 910.902。真实线上非冠军提升；[固定大图认证](../evidence/validation/closed-loop-panel/b-late-global-lifted-certificate.tar.gz) 显示 RScope 在两个34分n495/n500正常退出超费，而旧B的受限证书能覆盖前者。R跨谱系复用原型首次使n495从0到已证唯一34.248849513，仍未完成源限和普通验证，n500仍超费。不能替换全域合法性证明。
+- [AL262LateParityScope](../evidence/validation/closed-loop-panel/al262-late-parity-scope-official.tar.gz) #403054263 911.415；两严图 C=B−1，原5秒/边界和编译对照有证；A335 两实交905.930/905.936，不归因于单模块。新[AL原末态硬约束遮蔽](../evidence/validation/closed-loop-panel/al262-terminal-hard-core.tar.gz) 原C++ Loom不同末名、Flux同一末名两个既存h，原代理最高C=B+30000覆盖真付C=B−10000；固定证据已在自然初始至末态复现，新的FluxPaidTail仍待生产整稿编译与合法验证。不是新的通用求解器。
+- [RangeSeal 八完整普通钟](../evidence/validation/closed-loop-panel/existing-native-range-seal-eight-all-query-readbacks.tar.gz) 16187038次原非零查询、逐扫25357043条关联边，各1,325,508核对字段及终词一致；线上911.503，不报涨分。
+- 截至北京时间19:28 [官方受理清单](../evidence/validation/closed-loop-panel/own-submission-receipts.json)为27号，26个正分、1编译超时，最高912.081未超过912.247；最新两次均正常完成评测。
+
 ## 最终冲刺首阶段工程与合法性
 
 - R 旧 V213Header 上线编译超时，调整既有编译 scope（未改变原业务 token）后的 [RefitScope 原证](../evidence/validation/closed-loop-panel/refit-scope-proof-final.tar.gz) #403039526 912.081，本轮暂最高；精确原 60311 等以固定域实证修复，并未证明通用可付。

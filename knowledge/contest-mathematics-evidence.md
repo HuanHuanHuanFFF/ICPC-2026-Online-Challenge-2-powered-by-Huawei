@@ -1,5 +1,15 @@
 # CF2291A：哪些数学结论真的约束了比赛
 
+## 最终冲刺第二阶段固定数学与实际轨迹
+
+以下皆为自有原输入、冻档或明确自造固定域，原分不是官方总分。
+
+- **两普通原图八母一致顺序的全域精确峰。** [双向原整数证明](../evidence/validation/closed-loop-panel/fixed-eight-native-order-hulls-exact-283-244-digits.tar.gz) 对风险441 / 链463 保全八母全体一致实名先后并满足原窗/DAG的全部约 7.573×10^282 / 1.198×10^243 日程，全部真付；费用精确范围分别 [9925095391944,10102271772928] / [8629571817691,8817910937337]；各唯一峰 20.25125602149 / 30.83198018641。允许任意新日期/弧、多区重组。超这两峰必改某个旧共识先后。[风险441半点必要158对](../evidence/validation/closed-loop-panel/fixed-158-consensus-flips-and-1903837950-physical-words.tar.gz) (相对旧八字典峰，非充分条件)；[原图全费10951原对](../evidence/validation/closed-loop-panel/fixed-441-whole-all-10951-native-orders.tar.gz) 无旧父限制上界20.863880450。另[56对共识第四域](../evidence/validation/closed-loop-panel/fixed-56-consensus-fourth-domain-five-strict-separations.tar.gz)有5个严格超过双日/弧/单段域的固定实例，最大+.002674；不外推新图。
+- **真实父本与拼接方向。** [同一935六叶五付拼接](../evidence/validation/closed-loop-panel/true-six-leaves-five-paid-directional-splices.tar.gz)，全部中间真付：左→右任意步数必掉至少 .0980869852434，反向5次原物理拼接严格上涨；必须6份真实弱工作叶，原时序不允许该五次方案直接实施。[原核重选日期模式](../evidence/validation/closed-loop-panel/true-native-retarget-7-4-3-and-knockout.tar.gz) 对935/982/1040冻结掩码水位最少38/21/16 vs 原真来源时间+内生副水位自由重选7/4/3；935全时钟 147051 调用仍七次。删982某真实写在最终反得+.007460688，说明精确还原和求高分不同。实际两次新自然运行最终副槽边际为0，不能宣称线上收益。
+- **真实时间路径的双亲保留。** [原先实际费前01的两寄存器证书](../evidence/validation/closed-loop-panel/fixed-native-actual-Folio-donor-two-registers.tar.gz) 从第一付到最终真实 stdout，最少10086个不同原q，9832逐个必需，48,543,213,551,616,000最少序号集合。[实名槽占用](../evidence/validation/closed-loop-panel/fixed-native-actual-resident-donor-occupation.tar.gz)：生成D2后主保护持有，33327 held捕获而主仍为D；34812主更新U后仅held持D直到34836付桥。此为实际固定轨迹，不是任意运行下的普遍下界。
+- **整程干预非后见归因。** [64份真实整程序复跑](../evidence/validation/closed-loop-panel/fixed-native-full-cpu-16-four-clones-Folio-pay.tar.gz) 首付均正，终端对照7胜9负；[早付×原DT嵌套两组](../evidence/validation/closed-loop-panel/fixed-native-nested-Folio-DT-first-two.tar.gz) 链01进入差−.005865、开DT末端+.1286441，等成本晚空转与释放时间皆不产生相同增益；其他组方向反。不能推广原DT整体总是有利。
+- **既有 HN 与付费结构的硬边界。** [固定500的 cK 孤点、Folio、HN 价格障碍](../evidence/validation/closed-loop-panel/fixed-c441-full-ck-isolation-folio-plateau-hn-obstructions.tar.gz)，完整旧 C441 有时由既存 HN 一次命中唯一靶，实际 cK/Folio 均0；因此局部邻域障碍并非整稿障碍。真实六图原不可变代表极小锚 8/43/274/11/42/15，独立实际最小链盖9/80/318/34/93/42，42旧U均不能通过两原四链闸。参见术语与真源[更正](../evidence/validation/closed-loop-panel/fixed-c441-hn-immutable-minimal-entry-correction.tar.gz)，不是可变贪心链尾算法。[原报价半径及HN超费实证](../evidence/validation/closed-loop-panel/fixed-c441-native-local-nomination-and-hn-debt-terminal.tar.gz) 39父对2214张表，固定下降台阶原代理赢家超费23670；另一固定图任何单价均不可见硬付独峰。原生选择与静态付峰必须分开。
+
 ## 最终冲刺首阶段固定对象证据
 
 以下全部使用自有冻结实例及真实历史轨迹，原分是一张图内的分，不能与官方总分直接互换。
