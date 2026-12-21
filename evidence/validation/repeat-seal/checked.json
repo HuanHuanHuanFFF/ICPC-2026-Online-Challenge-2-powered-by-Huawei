@@ -1,0 +1,144 @@
+[
+  {
+    "stage": "compile-release",
+    "argv": [
+      "g++",
+      "-std=gnu++23",
+      "-O2",
+      "-pipe",
+      "-c",
+      "/workspace/shared/cf-final-1221/astra_synthesis/repeat-seal/CaravanRepeatSeal.cpp",
+      "-o",
+      "/tmp/cf-repeat-seal/release.o"
+    ],
+    "exit": 0,
+    "user": 7.539907,
+    "sys": 0.435048,
+    "wall": 8.031794556009118,
+    "rss": 334388,
+    "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "core": 0
+  },
+  {
+    "stage": "link-release",
+    "argv": [
+      "g++",
+      "/tmp/cf-repeat-seal/release.o",
+      "/workspace/shared/cf-sprint-1221/engine_math/score-reuse/state.o",
+      "-Wl,--wrap=clock",
+      "-o",
+      "/tmp/cf-repeat-seal/release-tape"
+    ],
+    "exit": 0,
+    "user": 0.029273999999999998,
+    "sys": 0.021012,
+    "wall": 0.05100482900161296,
+    "rss": 19648,
+    "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "core": 0
+  },
+  {
+    "stage": "link-native-release",
+    "argv": [
+      "g++",
+      "/tmp/cf-repeat-seal/release.o",
+      "-o",
+      "/tmp/cf-repeat-seal/release"
+    ],
+    "exit": 0,
+    "user": 0.0281,
+    "sys": 0.022244999999999997,
+    "wall": 0.051050075999228284,
+    "rss": 19588,
+    "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "core": 0
+  },
+  {
+    "stage": "fixed-ordinary01-release",
+    "argv": [
+      "/tmp/cf-repeat-seal/release-tape"
+    ],
+    "exit": 0,
+    "user": 4.311345,
+    "sys": 0.056091999999999996,
+    "wall": 4.423213339992799,
+    "rss": 30412,
+    "stdout": "85a3d7fee5585ca699a3c2445e6bd955cc560540feac363cf09b7acd544ae7ed",
+    "stderr": "9f3159ac9cabdbcbc9adc83856750160f21b48704e99512bcd3634eac0f8de5b",
+    "core": 0,
+    "state_sha": "1fd41dda95e1646b278717b2ebd0b5e76e3ab125741f42b69ed0903021540f20",
+    "state_fields": 197744,
+    "fixed_receipt": [
+      "calls=49436 final_rng=17436218385131850393 packets=29232 eval=47425377"
+    ],
+    "cpp_sha": "d4b395111f1a726cbd9de08c239562b06d24b4026be77df6b5b9cf4efcebfad9",
+    "object_sha": "755b3c3c1794c34f690f82e2993f28d1d518d90b1e9d09ee725635f36f8cc025",
+    "elf_sha": "0f9d2aa3dd37aa23f5c7a737b0c1bfbfdd113fa0a4a68e5ac19e26af05879a78"
+  },
+  {
+    "stage": "compile-observer",
+    "argv": [
+      "g++",
+      "-std=gnu++23",
+      "-O2",
+      "-pipe",
+      "-c",
+      "/tmp/cf-repeat-seal/observed.cpp",
+      "-o",
+      "/tmp/cf-repeat-seal/observer.o"
+    ],
+    "exit": 0,
+    "user": 8.055285,
+    "sys": 0.82528,
+    "wall": 8.91628346600919,
+    "rss": 333776,
+    "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "core": 0
+  },
+  {
+    "stage": "link-observer",
+    "argv": [
+      "g++",
+      "/tmp/cf-repeat-seal/observer.o",
+      "/workspace/shared/cf-sprint-1221/engine_math/score-reuse/state.o",
+      "-Wl,--wrap=clock",
+      "-o",
+      "/tmp/cf-repeat-seal/observer-tape"
+    ],
+    "exit": 0,
+    "user": 0.043258,
+    "sys": 0.021925999999999998,
+    "wall": 0.06564355400041677,
+    "rss": 19652,
+    "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "core": 0
+  },
+  {
+    "stage": "fixed-ordinary01-observer",
+    "argv": [
+      "/tmp/cf-repeat-seal/observer-tape"
+    ],
+    "exit": 0,
+    "user": 4.5320979999999995,
+    "sys": 0.041153999999999996,
+    "wall": 4.6049941850069445,
+    "rss": 30336,
+    "stdout": "85a3d7fee5585ca699a3c2445e6bd955cc560540feac363cf09b7acd544ae7ed",
+    "stderr": "8f60b0d114482b94ba0dbdbad12a3a0c52a5d331681ace3a3d138d769308d054",
+    "core": 0,
+    "state_sha": "1fd41dda95e1646b278717b2ebd0b5e76e3ab125741f42b69ed0903021540f20",
+    "state_fields": 197744,
+    "fixed_receipt": [
+      "memo_hits=25 memo_clips=0 memo_states=362256",
+      "calls=49436 final_rng=17436218385131850393 packets=29232 eval=47425377"
+    ],
+    "cpp_sha": "4b7b33397e210901831f15e447dca640930764e734006d1912f396dd55f62915",
+    "object_sha": "ab94608004ea358eb0b8e63168041e97e53240d493f2d44f6b877c5731cc053d",
+    "elf_sha": "c1bec18285d7341b1f88d953691df25f8f973810e6522365650e992b1791909b"
+  }
+]
