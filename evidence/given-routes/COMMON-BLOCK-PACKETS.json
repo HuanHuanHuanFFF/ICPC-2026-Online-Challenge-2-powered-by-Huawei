@@ -1,0 +1,68 @@
+{
+  "frozen_old_archive_sha256": "df2fd66c23ed614b3bd06788bc9910dbf84c05bff3187d045b8102b33ae01b1a",
+  "packets": [
+    {
+      "packet": "fixed-common-blocks-projective-products.tar.gz",
+      "scope": "共同块标准和与所有实际积图表",
+      "bytes": 48220,
+      "sha256": "5720638c0a46fd0b9d46704bd5c4652f8eecadfdc927945c04e069750c9e0273",
+      "git_blob": "12e4c877b6c30e1fa29f3c898e5378168441b41c"
+    },
+    {
+      "packet": "fixed-common-block-free-minkowski-moduli.tar.gz",
+      "scope": "自由变形锥、整格唯一分解和固定扇形状模",
+      "bytes": 30761,
+      "sha256": "49e0c6ee92fefd74b3d36f532db3608a7cf29a88c9248adbd2f36e2537d3a285",
+      "git_blob": "12b1392b6e27e4f1663b728b25999327f2d86696"
+    },
+    {
+      "packet": "fixed-common-block-all-toric-automorphisms.tar.gz",
+      "scope": "完整(未给极化)代数自同构群",
+      "bytes": 16163,
+      "sha256": "4894682baf1192785cf638c83a3dfed3c04e7251a875bb145b2cd01ae6a64250",
+      "git_blob": "3913372d32dd774c8b0fff4f75e5aafda19264b1"
+    },
+    {
+      "packet": "fixed-common-block-small-fano-singularities.tar.gz",
+      "scope": "反典范终端奇分量、普通节点与严格小解消",
+      "bytes": 11660,
+      "sha256": "e990b69475b66a06bbd23bc00faf9d6e6189ab6f6e4833ba49a12a08310fb08f",
+      "git_blob": "b82e8a657f9cf78c7f23a67a8b60f29963cd6556"
+    },
+    {
+      "packet": "fixed-common-block-crepant-detection-depth.tar.gz",
+      "scope": "所有项目小模型的检测深度3至21",
+      "bytes": 11114,
+      "sha256": "571cfbd533d8d85582d71436950018d6889fa1fea9dbb8ac5cd629aef3b81b34",
+      "git_blob": "af73dfffb14de96d6eb25a66f75666abf13c194a"
+    },
+    {
+      "packet": "fixed-common-block-fiber-integral-cohomology.tar.gz",
+      "scope": "整度数粘合余维至多4、普通H²/H³、整IH",
+      "bytes": 6344,
+      "sha256": "4be668a0f4fb4c9e93630349817659971e839c5c26cb8b2f8e1347cadb1c649b",
+      "git_blob": "d71cfddd752fac2e8292c58915fda75374b84aaa"
+    },
+    {
+      "packet": "fixed-common-block-absolute-resolutions.tar.gz",
+      "scope": "去除Y标记的绝对同构分类与13号区分",
+      "bytes": 5640,
+      "sha256": "6be0bafb96a9e7f1c38b8e330a0f3ca90bced8cea5a1bd400a784242e61eede7",
+      "git_blob": "683e2f1137034f778da57b9f861bf3b4e44eadb7"
+    },
+    {
+      "packet": "fixed-common-block-cup-and-wall-depth.tar.gz",
+      "scope": "首次杯积与轨余维锐等式及普通翻转数值壁交",
+      "bytes": 5217,
+      "sha256": "49f747a2654a0a617dec8c07148510181dff92ef7fa694a69e11f5012a1d6c5a",
+      "git_blob": "3267b918e00207987bfd8e763d972a5cced760d0"
+    }
+  ],
+  "direct_note": {
+    "path": "common-block-numerical-depth/UNIVERSAL.zh.md",
+    "scope": "任意一对相对模型的基底极化补顶交数首差都恰k",
+    "bytes": 2605,
+    "sha256": "70ae3b689d11ade621d1089041d013e279158f9c6cf4c13661cdd06b1aad9e77",
+    "git_blob": "66cf26180750868e48fe9265e7328346bd716374"
+  }
+}
