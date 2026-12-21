@@ -2,8 +2,8 @@
   "contest": 2291,
   "problem": "A",
   "handle": "HuanF",
-  "observedBeijing": "2026-12-21 16:30",
-  "source": "official own My Submissions; compiler timeout verified in own submission details, no individual test details retrieved",
+  "observedBeijing": "2026-12-21 16:51",
+  "source": "official own My Submissions; compiler timeout verified in own submission details, individual tests not retrieved",
   "submissions": [
     {
       "name": "CaravanRepeatSeal",
@@ -108,7 +108,57 @@
       "timeBeijing": "2026-12-21 16:23:56",
       "score": 911.955,
       "timeMs": 4453,
-      "memoryKB": 58000
+      "memoryKB": 58024
+    },
+    {
+      "name": "CaravanAnchorDualWire-final",
+      "id": 403038461,
+      "sourceSHA256": "d5ae3729105e9a0ed6ac5c1ad951359a43aa92db2eb3fb1a9f81f3e1004d0af3",
+      "gitBlob": "89bbfdd5b2a6c60b48a2172a74f444b461b02082",
+      "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+      "sourcePath": "solvers/search-dynamics/caravan-quay/CaravanAnchorDualWire-final.cpp",
+      "state": "Partial result",
+      "timeBeijing": "2026-12-21 16:35:11",
+      "score": 911.64,
+      "timeMs": 4515,
+      "memoryKB": 57476
+    },
+    {
+      "name": "AL262HeaderBoundary",
+      "id": 403038685,
+      "sourceSHA256": "88cf6f6eea00dce7def42ccda41da1a90630974da2cda9547e72f725ae57ca57",
+      "gitBlob": "f5873f0ba997040fbb6b5a2451ff786ca0383a01",
+      "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+      "sourcePath": "solvers/search-dynamics/AL262HeaderBoundary.cpp",
+      "state": "Partial result",
+      "timeBeijing": "2026-12-21 16:37:15",
+      "compileRisk": "GNU14 Linux clean compile 11.254s; V213Header 13.36s local timed out on CF, outcome not assumed.",
+      "score": 912.038,
+      "timeMs": 4515,
+      "memoryKB": 54664
+    },
+    {
+      "name": "RefitScope",
+      "id": 403039526,
+      "sourceSHA256": "f62ec406809820b4b540a9a1791c43cc62d13161459d0639f342fd8ac37c7ffa",
+      "gitBlob": "4ede404d7a729405f49f54462901c8ae3c8e6ac4",
+      "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+      "sourcePath": "solvers/search-dynamics/RefitScope.cpp",
+      "state": "Partial result",
+      "timeBeijing": "2026-12-21 16:45:39",
+      "score": 912.081,
+      "timeMs": 4562,
+      "memoryKB": 59504
+    },
+    {
+      "name": "CaravanCardIncident",
+      "id": 403040099,
+      "sourceSHA256": "2fa18e747dd2c9118e0fe294be6055fabf564360162c7e932744796c4e7f6cbe",
+      "gitBlob": "8a59f2529f18254139b54616ec88a7839f49d2fd",
+      "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+      "sourcePath": "solvers/search-dynamics/caravan-quay/CaravanCardIncident.cpp",
+      "state": "In queue",
+      "timeBeijing": "2026-12-21 16:51:01"
     }
   ]
 }
