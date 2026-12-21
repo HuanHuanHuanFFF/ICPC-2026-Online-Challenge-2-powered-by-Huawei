@@ -2,8 +2,8 @@
   "contest": 2291,
   "problem": "A",
   "handle": "HuanF",
-  "observedBeijing": "2026-12-21 20:00",
-  "source": "official own My Submissions; compiler timeout verified in own submission details, individual tests not retrieved",
+  "observedBeijing": "2026-12-21 21:30",
+  "source": "Official own My Submissions (source, compiler, time, memory, scores observed earlier); public official contest.status recheck 21:30 Beijing of latest four and three best; 25 tests, PARTIAL verified for these IDs",
   "submissions": [
     {
       "name": "CaravanRepeatSeal",
@@ -384,5 +384,54 @@
       "timeMs": 4468,
       "memoryKB": 59508
     }
-  ]
+  ],
+  "publicApiLatestCheck": {
+    "observedBeijing": "2026-12-21 21:30",
+    "latest": [
+      {
+        "id": 403058970,
+        "passedTestCount": 25,
+        "points": 911.183,
+        "verdict": "PARTIAL"
+      },
+      {
+        "id": 403057446,
+        "passedTestCount": 25,
+        "points": 911.574,
+        "verdict": "PARTIAL"
+      },
+      {
+        "id": 403055877,
+        "passedTestCount": 25,
+        "points": 911.04,
+        "verdict": "PARTIAL"
+      },
+      {
+        "id": 403055822,
+        "passedTestCount": 25,
+        "points": 911.773,
+        "verdict": "PARTIAL"
+      }
+    ],
+    "best": [
+      {
+        "id": 402832037,
+        "passedTestCount": 25,
+        "points": 912.247,
+        "verdict": "PARTIAL"
+      },
+      {
+        "id": 403039526,
+        "passedTestCount": 25,
+        "points": 912.081,
+        "verdict": "PARTIAL"
+      },
+      {
+        "id": 403035344,
+        "passedTestCount": 25,
+        "points": 912.038,
+        "verdict": "PARTIAL"
+      }
+    ]
+  }
 }
