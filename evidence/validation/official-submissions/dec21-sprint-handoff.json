@@ -1,0 +1,253 @@
+{
+  "scope": "CF2291A Dec21 sprint, final archive status; mathematical certificates are fixed-object results, not evidence of a new general solver or score gains.",
+  "sprint": "2026-12-21 01:24–14:00 Asia/Shanghai",
+  "official_last_checked": "2026-12-21 05:45:59 Asia/Shanghai",
+  "historical_best": {
+    "name": "CaravanQuayGale",
+    "points": 912.247,
+    "id": 402832037
+  },
+  "sprint_best": {
+    "name": "CaravanAnchorPrice",
+    "points": 912.016,
+    "id": 402995367
+  },
+  "last_verified_positive": {
+    "name": "CaravanPacketQuota",
+    "points": 911.121,
+    "id": 402996565
+  },
+  "submissions": {
+    "402975171": {
+      "name": "CaravanArenaRelease",
+      "sha": "f6d1ab3248df72342574be68fe3f6b221df61a29",
+      "status": "PARTIAL",
+      "points": 911.032,
+      "passed": 25,
+      "ms": 4453,
+      "kb": 57844,
+      "time": "2026-12-20T17:33:48Z"
+    },
+    "402975715": {
+      "name": "CaravanPhaseOverlay",
+      "sha": "6e746dc91a216f063787949b06b88ef34a85821d",
+      "status": "PARTIAL",
+      "points": 911.381,
+      "passed": 25,
+      "ms": 4406,
+      "kb": 49468,
+      "time": "2026-12-20T17:39:49Z"
+    },
+    "402992961": {
+      "name": "CaravanPacketSnapshot",
+      "sha": "58f66c53d23baa7c2297f5ad7438ef6f2f378bc5",
+      "status": "PARTIAL",
+      "time": "2026-12-20T20:39:47Z",
+      "item": "324003131962ba37281ddfd1d555e2582538fbba8fb232bb57aa799cd0e391c7~TaskItem_30014c93241481909b961abd5793d669",
+      "points": 911.166,
+      "ms": 4406,
+      "kb": 57632,
+      "checked": "2026-12-20T20:46:15Z"
+    },
+    "402993396": {
+      "name": "CaravanLiveBounds",
+      "sha": "04f8d64a4a02e68666ee551099925e10e0d5f126",
+      "status": "PARTIAL",
+      "time": "2026-12-20T20:46:15Z",
+      "item": "324003131962ba37281ddfd1d555e2582538fbba8fb232bb57aa799cd0e391c7~TaskItem_33ed6e606ba08190a05b62b674760529",
+      "points": 911.815,
+      "ms": 4531,
+      "kb": 57856,
+      "checked": "2026-12-20T20:56:23Z"
+    },
+    "402994091": {
+      "name": "CaravanAnchorBounds",
+      "sha": "57286dc4f58a3c3778b8250eaf5cb7e1545fa298",
+      "status": "PARTIAL",
+      "time": "2026-12-20T20:56:23Z",
+      "item": "324003131962ba37281ddfd1d555e2582538fbba8fb232bb57aa799cd0e391c7~TaskItem_5b16ddaac2cc819093e4b0239e5fe53b",
+      "points": 911.596,
+      "ms": 4437,
+      "kb": 57836,
+      "checked": "2026-12-20T21:16:13Z"
+    },
+    "402995367": {
+      "name": "CaravanAnchorPrice",
+      "sha": "b9f7b8cf69597ba74d2c43bb3bdc4f0ac1fb0142",
+      "status": "PARTIAL",
+      "time": "2026-12-20T21:16:13Z",
+      "item": "324003131962ba37281ddfd1d555e2582538fbba8fb232bb57aa799cd0e391c7~TaskItem_55fcae9a8f308190ad62bbc568094aef",
+      "points": 912.016,
+      "ms": 4484,
+      "kb": 57876,
+      "checked": "2026-12-20T21:26:08Z"
+    },
+    "402995989": {
+      "name": "CaravanLiveQuota",
+      "sha": "8c5e154483d5637a4a0f6dd085b7cbacd8e6f58f",
+      "status": "PARTIAL",
+      "time": "2026-12-20T21:26:08Z",
+      "item": "324003131962ba37281ddfd1d555e2582538fbba8fb232bb57aa799cd0e391c7~TaskItem_44793a9ac69081908dcf8fbab6aa4662",
+      "points": 911.882,
+      "ms": 4500,
+      "kb": 57696,
+      "checked": "2026-12-20T21:35:39Z"
+    },
+    "402996565": {
+      "name": "CaravanPacketQuota",
+      "sha": "63024f0bec3badee4ea89fd90af8194c0660c9e6",
+      "status": "PARTIAL",
+      "time": "2026-12-20T21:35:39Z",
+      "item": "324003131962ba37281ddfd1d555e2582538fbba8fb232bb57aa799cd0e391c7~TaskItem_9e862011c048819099491da5ca4d0dc5",
+      "points": 911.121,
+      "ms": 4468,
+      "kb": 57848,
+      "checked": "2026-12-20T21:45:59Z"
+    }
+  },
+  "queued_unsubmitted": [
+    {
+      "name": "CaravanFolioPacket",
+      "sha": "946dab7435788195a65674fa21ae1267dd03b074",
+      "status": "ready",
+      "evidence": "agent verified production compile and fixed legality/equivalence, LaneRecords only directed graph + small checks"
+    },
+    {
+      "name": "CaravanGaugePair",
+      "sha": "a93f6d5cfe410077123ca4a334539d140cade831",
+      "status": "ready",
+      "evidence": "actual compile/old-clock replay/output legality"
+    },
+    {
+      "name": "CaravanFolioMask",
+      "sha": "d29a5dba7e11063b36a2172b9c278f7087fbb14f",
+      "status": "ready",
+      "evidence": "agent verified production compile and fixed legality/equivalence, LaneRecords only directed graph + small checks"
+    },
+    {
+      "name": "CaravanFolioCell",
+      "sha": "989d49137627ef2faf31fde06a0220dec18bc921",
+      "status": "ready",
+      "evidence": "agent verified production compile and fixed legality/equivalence, LaneRecords only directed graph + small checks"
+    },
+    {
+      "name": "CaravanSparseGauge",
+      "sha": "e61ecc8c57192d180bce6ee39333160096e86b38",
+      "status": "ready",
+      "evidence": "actual compile/old-clock replay/output legality"
+    },
+    {
+      "name": "CaravanGaugeRecover",
+      "sha": "79615b620ed8450a7d617590e8d686c845ae8878",
+      "status": "ready",
+      "evidence": "actual compile/old-clock replay/output legality"
+    },
+    {
+      "name": "CaravanGaugeFold",
+      "sha": "f3e4c134fe4f46d6edd60066e61f673e6e761c46",
+      "status": "ready",
+      "evidence": "actual compile/old-clock replay/output legality"
+    },
+    {
+      "name": "CaravanChainCells",
+      "sha": "c760f7537b8c290ca558af59a26ceb9921809137",
+      "status": "ready",
+      "evidence": "agent verified production compile and fixed legality/equivalence, LaneRecords only directed graph + small checks"
+    },
+    {
+      "name": "CaravanLaneRecords",
+      "sha": "91e3058c81d1a7e52c09e5e35b82a9d65a28c000",
+      "status": "ready",
+      "evidence": "agent verified production compile and fixed legality/equivalence, LaneRecords only directed graph + small checks"
+    },
+    {
+      "name": "CaravanOwnTables",
+      "sha": "8485cc3ef696d6892dc6bb15cbf5153d7131801c",
+      "status": "ready",
+      "evidence": "agent verified production compile and fixed legality/equivalence, LaneRecords only directed graph + small checks"
+    },
+    {
+      "name": "CaravanSingleRotate",
+      "sha": "c3a5d2168ac17f00efa5f474b2dd7b495c4ea5b6",
+      "status": "ready",
+      "evidence": "agent verified production compile and fixed legality/equivalence, LaneRecords only directed graph + small checks"
+    },
+    {
+      "name": "CaravanTailLedger",
+      "sha": "36c6e7d21e27f8d8824cc721f455ed6e90f4794b",
+      "status": "ready",
+      "evidence": "agent verified production compile and fixed legality/equivalence, LaneRecords only directed graph + small checks"
+    },
+    {
+      "name": "CaravanParentRows",
+      "sha": "e2c2838a090ee23a9bd2ea2da6b5bff1bdf1a32a",
+      "status": "ready",
+      "evidence": "agent verified production compile and fixed legality/equivalence, LaneRecords only directed graph + small checks"
+    },
+    {
+      "name": "CaravanSentinelRead",
+      "sha": "3c7d17f5bd473e0e66a61a04996d825b097fec51",
+      "status": "ready",
+      "evidence": "production compile and fixed correctness/equivalence"
+    },
+    {
+      "name": "CaravanInlineJitter",
+      "sha": "4c1c37128fa972cd98e2e5f758ef1b7164e01558",
+      "status": "ready",
+      "evidence": "production compile and fixed correctness/equivalence"
+    },
+    {
+      "name": "CaravanScoreOnce",
+      "sha": "109bc7522ae1bcbf40ac1229e5c25d9659ddf436",
+      "status": "ready",
+      "evidence": "production compile and fixed correctness/equivalence"
+    },
+    {
+      "name": "CaravanLazySnapshot",
+      "sha": "dff9c461886734457b56b96da45de071c4cabeb9",
+      "status": "ready",
+      "evidence": "production compile and fixed correctness/equivalence"
+    },
+    {
+      "name": "CaravanEdgeWords",
+      "sha": "5d94a54e17738398fb1f2168aa2af99b424cf2d1",
+      "status": "ready",
+      "evidence": "production compile and fixed correctness/equivalence"
+    },
+    {
+      "name": "CaravanTilePrice",
+      "sha": "9ccf28b7f8f7948edf9dd48b3d3a99aa830d0fb3",
+      "status": "ready",
+      "evidence": "production compile and fixed correctness/equivalence"
+    },
+    {
+      "name": "CaravanSwapDet",
+      "sha": "7f0fa383af50e3d6b84d954f99526c6a18fa11db",
+      "status": "ready",
+      "evidence": "production compile and fixed correctness/equivalence"
+    },
+    {
+      "name": "CaravanOverlapCharge",
+      "sha": "af9feb73d1b26f8e77341d8d6407dea6baf328de",
+      "status": "ready",
+      "evidence": "production compile and fixed correctness/equivalence"
+    },
+    {
+      "name": "CaravanOccupiedPrice",
+      "sha": "2f44100e5ea316c4501cbc880705a11d2e6286fb",
+      "status": "ready",
+      "evidence": "production compile and fixed correctness/equivalence"
+    },
+    {
+      "name": "CaravanUnifiedArm",
+      "sha": "d3761b10a41094827f76393a6e9296cf748c4b0f",
+      "status": "ready",
+      "evidence": "production compile and fixed correctness/equivalence"
+    }
+  ],
+  "block": "Human verification remained pending; no further official submission verified.",
+  "team": "Six GPT-6.2 Astra Max workers (one lead and five specialist seats), root coordination model not switchable; no reliable total token or compute billing receipt.",
+  "engineering": "LiveBounds fixed 269304776 query checks equivalent; AnchorPrice highest sprint score. Fixed-work evidence is not a leaderboard causal effect.",
+  "math": "Paper theorem 10 counterexample, corrected relation filtration; fixed-object algebra, topology, incidence and exact extremal proofs and negative results. No new champion-level implementation.",
+  "unfinished": "Fixed Euclidean through-F pencils, higher integral homotopy at 2/3 and source-side kernels, nonprojective common-block resolution counts and unmarked cup-ring classification; no competitive score improvement."
+}
