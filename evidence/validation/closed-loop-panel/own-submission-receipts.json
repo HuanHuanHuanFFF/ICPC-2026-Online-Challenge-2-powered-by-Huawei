@@ -2,8 +2,8 @@
   "contest": 2291,
   "problem": "A",
   "handle": "HuanF",
-  "observedBeijing": "2026-12-21 22:20",
-  "source": "Official own My Submissions; official public API 22:20 verified four recent IDs, latest two in queue, preceding two PARTIAL on 25 tests, exact creation timestamps and resources.",
+  "observedBeijing": "2026-12-21 22:32",
+  "source": "Official own My Submissions; public official API at 22:32 confirmed recent creation seconds, D184 25/25 and current queue/testing.",
   "submissions": [
     {
       "name": "CaravanRepeatSeal",
@@ -425,15 +425,15 @@
       "gitBlob": "520434c5de42f174e7940190a4ef8999b1f0e1e9",
       "sourcePath": "solvers/search-dynamics/D184HarborLedger.cpp",
       "compiler": "GNU G++23 14.2 (64 bit, msys2)",
-      "state": "In queue",
-      "observedBeijing": "2026-12-21 22:16:22",
+      "state": "Partial result",
+      "observedBeijing": "2026-12-21 22:31",
       "timeBeijing": "2026-12-21 22:16:22",
       "timestampKind": "official API creationTimeSeconds",
-      "score": null,
-      "timeMs": 0,
-      "memoryKB": 0,
+      "score": 910.588,
+      "timeMs": 4406,
+      "memoryKB": 18436,
       "creationTimeSeconds": 1797862582,
-      "passedTestCount": 0
+      "passedTestCount": 25
     },
     {
       "name": "CaravanDTBaseReference",
@@ -442,8 +442,8 @@
       "gitBlob": "55f3a928643e735319181394322e25dd045605bb",
       "sourcePath": "solvers/search-dynamics/caravan-quay/CaravanDTBaseReference.cpp",
       "compiler": "GNU G++23 14.2 (64 bit, msys2)",
-      "state": "In queue",
-      "observedBeijing": "2026-12-21 22:17:10",
+      "state": "Running on test 16",
+      "observedBeijing": "2026-12-21 22:31",
       "timeBeijing": "2026-12-21 22:17:10",
       "timestampKind": "official API creationTimeSeconds",
       "score": null,
@@ -451,40 +451,72 @@
       "memoryKB": 0,
       "creationTimeSeconds": 1797862630,
       "passedTestCount": 0
+    },
+    {
+      "name": "CaravanSplitTide",
+      "id": 403077875,
+      "sourceSHA256": "da93b75cdf834d4e9d096a5ac9895d509889c3a8548635e372c5e8fefeb4bbf3",
+      "gitBlob": "38965392d5afcc846cd728fa22c5841ce76a7f35",
+      "sourcePath": "solvers/search-dynamics/caravan-quay/CaravanSplitTide.cpp",
+      "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+      "state": "In queue",
+      "observedBeijing": "2026-12-21 22:30:40",
+      "timeBeijing": "2026-12-21 22:30:39",
+      "timestampKind": "official API creationTimeSeconds",
+      "score": null,
+      "timeMs": 0,
+      "memoryKB": 0,
+      "creationTimeSeconds": 1797863439,
+      "passedTestCount": 0
+    },
+    {
+      "name": "AL262FluxForcedTail",
+      "id": 403077937,
+      "sourceSHA256": "3fd7440a4903f9f231c493240029fbb5988602a23c460ce10218dfb15d7470c8",
+      "gitBlob": "11e1b085f3f882bd5005454538d5e8d6aa861c84",
+      "sourcePath": "solvers/search-dynamics/AL262FluxForcedTail.cpp",
+      "compiler": "GNU G++23 14.2 (64 bit, msys2)",
+      "state": "In queue",
+      "observedBeijing": "2026-12-21 22:31:06",
+      "timeBeijing": "2026-12-21 22:31:06",
+      "timestampKind": "official API creationTimeSeconds",
+      "score": null,
+      "timeMs": 0,
+      "memoryKB": 0,
+      "creationTimeSeconds": 1797863466,
+      "passedTestCount": 0
     }
   ],
   "publicApiLatestCheck": {
-    "observedBeijing": "2026-12-21 22:20",
+    "observedBeijing": "2026-12-21 22:32",
     "latest": [
+      {
+        "id": 403077937,
+        "creationTimeSeconds": 1797863466,
+        "passedTestCount": 0,
+        "points": null,
+        "verdict": null
+      },
+      {
+        "id": 403077875,
+        "creationTimeSeconds": 1797863439,
+        "passedTestCount": 0,
+        "points": null,
+        "verdict": null
+      },
       {
         "id": 403076185,
         "creationTimeSeconds": 1797862630,
-        "passedTestCount": 0,
         "points": null,
-        "verdict": null
+        "verdict": "TESTING"
       },
       {
         "id": 403076104,
-        "creationTimeSeconds": 1797862582,
-        "passedTestCount": 0,
-        "points": null,
-        "verdict": null
-      },
-      {
-        "id": 403074597,
         "passedTestCount": 25,
-        "points": 911.796,
+        "points": 910.588,
         "verdict": "PARTIAL",
-        "timeConsumedMillis": 4453,
-        "memoryConsumedBytes": 55980032
-      },
-      {
-        "id": 403074445,
-        "passedTestCount": 25,
-        "points": 911.544,
-        "verdict": "PARTIAL",
-        "timeConsumedMillis": 4484,
-        "memoryConsumedBytes": 60968960
+        "timeConsumedMillis": 4406,
+        "memoryConsumedBytes": 18878464
       }
     ],
     "best": [
