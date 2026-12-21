@@ -1,0 +1,47 @@
+{
+  "scope": "本席共同块结果的服务器裸 Git blob 核对；未调用建树、提交或更新 ref。",
+  "repository": "HuanHuanHuanFFF/ICPC-2026-Online-Challenge-2-powered-by-Huawei",
+  "verified_utc": "2026-12-21T05:47Z",
+  "objects": [
+    {
+      "path": "COMMON-BLOCK-PACKETS.json",
+      "github_returned_blob_sha": "7dffb785eb8fccc01520dc846526749432c52d00"
+    },
+    {
+      "path": "fixed-common-blocks-projective-products.tar.gz",
+      "github_returned_blob_sha": "12e4c877b6c30e1fa29f3c898e5378168441b41c"
+    },
+    {
+      "path": "fixed-common-block-free-minkowski-moduli.tar.gz",
+      "github_returned_blob_sha": "12b1392b6e27e4f1663b728b25999327f2d86696"
+    },
+    {
+      "path": "fixed-common-block-all-toric-automorphisms.tar.gz",
+      "github_returned_blob_sha": "3913372d32dd774c8b0fff4f75e5aafda19264b1"
+    },
+    {
+      "path": "fixed-common-block-small-fano-singularities.tar.gz",
+      "github_returned_blob_sha": "b82e8a657f9cf78c7f23a67a8b60f29963cd6556"
+    },
+    {
+      "path": "fixed-common-block-crepant-detection-depth.tar.gz",
+      "github_returned_blob_sha": "af73dfffb14de96d6eb25a66f75666abf13c194a"
+    },
+    {
+      "path": "fixed-common-block-fiber-integral-cohomology.tar.gz",
+      "github_returned_blob_sha": "d71cfddd752fac2e8292c58915fda75374b84aaa"
+    },
+    {
+      "path": "fixed-common-block-absolute-resolutions.tar.gz",
+      "github_returned_blob_sha": "683e2f1137034f778da57b9f861bf3b4e44eadb7"
+    },
+    {
+      "path": "fixed-common-block-cup-and-wall-depth.tar.gz",
+      "github_returned_blob_sha": "3267b918e00207987bfd8e763d972a5cced760d0"
+    },
+    {
+      "path": "common-block-numerical-depth/UNIVERSAL.zh.md",
+      "github_returned_blob_sha": "66cf26180750868e48fe9265e7328346bd716374"
+    }
+  ]
+}
