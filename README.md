@@ -1,9 +1,10 @@
-# CF2291A · 排列、约束与搜索 / A research archive
+# 排列、约束与可复现实验 / Permutations, constraints & reproducible experiments
 
-这份档案起于一道竞赛排程题，但不只为读题解的人而留。如果你在别的问题里也遇到相同的数学对象、实验陷阱或工程权衡，可以从自己的问题出发，找到我们得到的结论、推导、反例和可复核的原始材料。
+这里保存一组可以独立引用和检验的数学、工程成果。你不必知道它们起于哪道题：从自己的数学对象或工程问题进入，找到结论、适用条件、推导、反例和原始证据。
 
-A question-first archive for people and AI researchers: find a result by its mathematical object, assumptions or failure mode, even if you have never seen the contest.
+- **[数学 / Mathematics](mathematics/README.md)**：排列重构、线性标量化、序多面体、整数提升、等变拓扑等。
+- **[工程 / Engineering](engineering/README.md)**：比较实验、预算正确性、浮点证书、实现等价和证据追溯。
+- **[检索 / Search & cite](catalog/README.md)**：按中英文术语查具体章节，供人和程序读取。
+- [研究起源与完整历史快照](archive/README.md) · [许可与署名](LICENSE.md)
 
-- [按问题或中英文术语找成果 / Find a result](knowledge/topics.md) · [完整专题索引](knowledge/README.md)
-- [题目模型](problem/MODEL.md) · [程序与实交源码](solvers/README.md) · [实验与复现](evidence/README.md) · [Lean 工程](proofs/lean-cf2291a/README.md)
-- [复用与署名 / Licensing](LICENSE.md)
+The primary collection is organized by research problem, not by contest submission. A fixed-instance theorem, an empirical observation and a property of an implementation are labeled separately.
