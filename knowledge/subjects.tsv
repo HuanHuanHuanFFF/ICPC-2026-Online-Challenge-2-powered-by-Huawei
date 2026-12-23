@@ -1,0 +1,50 @@
+topic	terms_en	terms_zh
+braid	adjacent transposition; permutation reconfiguration; legal paths	相邻换位；沿途合法；辫关系
+budget-background-stability	parametric sensitivity; four-corner certificate; finite-menu winners	预算扰动；四角证书；赢家稳定性
+chord-inertia	chord diagrams; independent block transpositions; budget sublevels	弦图；块换位；费用惯性
+connectivity	reconfiguration graph; recombination; connectivity	连通性；重连；骨架
+contest-mathematics-evidence	mechanism evidence; physical feasibility; fixed-domain theorem	赛题约束；适用范围；原生因果
+cut-law	circular permutations; cut and reversal; cyclic rotations	环断口；反转；分层旋转
+dual-support	adjacency support; positional support; two-parent recombination	邻接支撑；原槽支撑；双亲
+edge-observability	edge marginals; identifiability; transitions; observability	边频率；可辨识性；临界跳
+engineering-lineage	solver lineage; source identity; budget repair; competition receipts	源码谱系；合法性修补；初测回执
+experimental-evidence-and-method	paired comparison; attribution; measurement bias; replication	配对对照；错误归因；抽样偏差
+feasibility	precedence constraints; position windows; hard budget; scheduling	先后约束；位置窗；硬预算
+finite-prices	finite price grids; scalarization; asymptotic loss	价格网格；标量化；首项渐近
+fixed-four-corner-and-native-leaf	insertion distance; mixed differences; endpoint dependence	抽插距离；四角差；终层证据
+fixed-ledger-crosschecks	fixed observations; ledger cross-checks; study provenance	固定观测；账本；交叉核查
+fixed-menu-win-relations	pairwise comparison; majority cycles; Condorcet cycles	两两胜率；多数环；有限菜单
+fixed-object-geometry	fixed-object geometry; invariant subspace; integral lifting; Grassmannian; centralizer; zeta curves	固定对象；不变子空间；整数提升；中心化群；ζ曲线
+fixed-slot-and-incumbent-evidence	fixed slots; incumbent; synchronization; historical trajectories	固定槽域；在位解；同步；轨迹
+four-corner-sharp-distance	longest common subsequence; insertion distance; extremal mixed difference	最长公共子序列；抽插距离；四角极值
+full-domain-barriers	legal reconfiguration; energy barriers; joint histograms	完整合法域；低谷；联合直方图
+global-pricing	positional prices; duality; additive surrogate	位置定价；对偶；代理目标
+interleaving-law	chain interleaving; inversion count; orthogonal decomposition; binary words	链交织；逆序数；正交分解
+interpolation	endpoint interpolation; recombination; joint feasibility	端点插值；联合合法性；重组
+literature-and-formal-proof	order polytope; chain polytope; facets; analog category; equivariant topology; Lean	序多面体；链多面体；余维一面；等变拓扑；形式化证明
+mosaic	higher-order synergy; independent block flips; collective improvement	协同增益；独立块；全翻才赢
+nested-barriers	nested intervals; simultaneous moves; barrier height	嵌套窗；同时移动；坏缝低谷
+nested-budget	nested windows; hard budget; peak separation	嵌套窗；预算截断；峰间屏障
+orbit-statistics	relative cycles; orbit statistics; conditional randomization	相对环；短环；条件随机化
+parent-circles	interlacement graph; cycle recombination; successor permutations	交错图；后继环；单路拼接
+parent-prices	tangent scalarization; supported solution; parent-dependent price	切线定价；父本；支撑解
+path-selection	Kendall distance; rank displacement; permutation variance; move scale	逆序距离；名次位移；费用方差；路径尺度
+peak-count	local maxima; peak sets; extremal counts; stability gap	局部极大；极值峰集；稳定缺口
+prefix-transport	prefix transport; sharp cost bound; order-dependent cost	前缀搬运；费用锐界；顺序成本
+price-loss	weighted-sum scalarization; supported Pareto points; worst-case loss	加权和；正线性定价；帕累托支撑；最坏损失
+receipt-audit	submission identity; receipt provenance; fixed-block witnesses	受理号；源码同一性；异长块见证
+recovery-fixed-structure-and-consensus	consensus constraints; recovered evidence; reproducibility	共识约束；恢复证据；复现
+research-evidence-decisions	research decisions; evidential scope; causal attribution	研究决策；证据边界；因果归因
+route-gauge	identifiability; gauge equivalence; order preservation; path costs	可辨识性；规范等价；保序；邻边费用
+route-moments	permutation statistics; variance projection; adjacency indicators	排列统计；方差投影；邻接指示
+route-spectrum	perturbation correlation; decorrelation; permutation spectra	扰动相关；衰减；排列谱
+route-stability	ranking robustness; perturbation radius; score reversal	排名稳定性；扰动半径；真假分翻转
+score-audit	integer budget; floating-point boundary; complete-process audit	整数预算；浮点边界；整程序审计
+scoring-dominance	objective dominance; boundary effects; certificates	真分支配；接缝效应；证书
+seam-amplitude	interaction amplitude; adjacent block flips; strict winner	相邻块；混缝振幅；严格独赢
+search-history	search trajectories; weak starts; equal-budget comparison	搜索轨迹；弱起点；同预算对照
+slot-barriers	fixed-slot transitions; bottleneck certificate; endpoint interpolation	固定槽位；低谷证书；端点插值
+synchronous-moves	synchronized moves; Hamming distance; projection width	同步步幅；汉明距离；投影宽度
+visibility-seams	pair interactions; seams; higher-order observability	混缝；二阶交互；高阶可见性
+visibility	additive binary switches; reconfiguration; extendability	异质加性开关；可扩展性；同步上界
+window-rigidity	position windows; linear extensions; interval rigidity	位置窗；线性扩张；中间排列

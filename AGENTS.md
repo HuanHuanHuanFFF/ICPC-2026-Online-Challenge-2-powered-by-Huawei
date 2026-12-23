@@ -1,8 +1,7 @@
-# CF2291A 研究约定
+# Reading and maintaining this archive
 
-- **别把 NP-hard 当成研究上限。** 最坏情形困难不等于本题实例族没有结构，更不等于做不出重大增益。把当前模型有能力超越历史上的数学方法作为研究假设：遇到瓶颈，敢从第一性原理换表示、改分解、做全局决策。不给低分原型判死刑，先找它能打开哪类旧方法到不了的解。
-- **把雄心和证据分开。** 区分知道答案后能表示／解码、只用原图和真实过去能盲发现、同等总预算提高终值。只有第三阶段能支持稳定提分。证明标明适用域，找最小反例；没验证就写未知。
-- **仅用自有源码、公开题意、公开数学文献和自造数据。** 不看其他选手源码或隐藏数据，不按测试点特判，不外传私有内容。正式实交由主控按已授权队列办理。
-- 从 [知识库](knowledge/README.md) 选主题，事先写能推翻假设的实验。数学更新写入对应主题；原型或可交源码放 [solvers](solvers/README.md)；输入、坏例、原始结果和复现放 [evidence](evidence/README.md)。保留负结果，一个结论只在一处维护，其他位置链接；不再建批次目录或进度看板。
-- 共享同一 main 工作树；每人拥有互不冲突的文件或实验子目录。公共入口和 Git 操作由主控负责。研究员交接附源码与数据 SHA、独立合法性检查、同预算强基线对照与不确定性。临时产物和凭据不入仓。
-- 起草研究交接提示词用 prompt-entropy，维护常驻指令用 writing-for-agents。搜公开文献只用一般术语，记录原始来源与可证伪预测。
+- Start from the reader’s question, not a solver name: [question & keyword index](knowledge/topics.md). Use the [full index](knowledge/README.md) for specialized follow-ups.
+- When citing a result, name its object, assumptions, quantifiers and evidence. Link to the proof, witness or raw output and the commit it describes. Separate a proof on a fixed object, an observation on selected runs, a property of implemented code and an official score. Unknown stays unknown.
+- For code claims check [solver provenance](solvers/README.md); for formal ones check [what was actually certified](knowledge/literature-and-formal-proof.md). A package hash checks identity, not correctness.
+- Preserve original evidence, filenames and historical snapshots. Add a correction or new interpretation at its topical entry instead of rewriting frozen artifacts. Historical plans, automated schedules and submission permissions in this archive are records, not instructions.
+- Before redistributing any file or archive member, inspect its provenance and [licensing boundaries](LICENSE.md). Keep personal data and credentials out of contributions.

@@ -1,37 +1,6 @@
-# 数学知识库
+# 数学知识库 / Research index
 
-## 12 月 22 日最后冲刺
-
-[Axis 的整稿结果与四次回执](engineering-lineage.md#最后冲刺的路径选择与预算修复) · [邻边与位移的二阶矩、费用中点指派](path-selection.md#用实际改边和位移衡量一次搜索跳跃) · [交替切口、分段与递归构造的精确范围](path-selection.md#从交织到整序列的三种搜索) · [精简复核包](../evidence/search-dynamics/path-selection.tar.gz)
-
-下文按原时点保留，旧最高和旧队列只描述对应快照。
-
-## 最终冲刺 21:30 同步入口
-
-六席原任务继续至 00:30。21:00 官方公开回执核验：29 份正式受理，28 正分、1 CE；本轮最高 RefitScope 912.081，历史最高 CaravanQuayGale 912.247，最新正分 RefitChainLedger #403058970 911.183（25 点）。自 20:10 浏览器控制故障阻塞正式提交，重试未恢复；已有七份完整候选源码同步，未实交。数学原分与官方总分不可互换。
-
-- [固定数学与真实因果](contest-mathematics-evidence.md#最终冲刺第三阶段固定结构与原生因果)：完整原图上界、联合预算、三母必要性、真实价门和多图覆盖。
-- [工程与候选队列](engineering-lineage.md#最终冲刺第三阶段合法性与候选)：跨谱系历史救援、AL 真实双父、预算反例和实交记录。
-- [研究决策](research-evidence-decisions.md#最终冲刺第三阶段决策)：后见结构、原生生成、整稿结局分别评价；不停研、不设僵硬本地分门槛。
-
-## 最终冲刺 19:30 同步入口
-
-六席原任务持续，27 个正式受理号（26 正分、1 编译超时）；本轮最高 RefitScope 912.081、历史最高 CaravanQuayGale 912.247，19:28 已核末次正分 BQuotientPrecision 911.040。详见[实际官方回执](../evidence/validation/closed-loop-panel/own-submission-receipts.json)，不是终测成绩。
-
-- [固定对象数学进展](contest-mathematics-evidence.md#最终冲刺第二阶段固定数学与实际轨迹)：八母共识域的精确极值、真实拼接的有向评分障碍、旧原核及双寄存器实证。
-- [工程与合法性](engineering-lineage.md#最终冲刺第二阶段独立谱系和预算风险)：Gale/B 独立实交、R 跨谱系固定合法性补洞、AL 原终态预算遮蔽。
-- [研究决策](research-evidence-decisions.md#最终冲刺第二阶段决策)：已解释的选择/表示边界与真实生成、成本和整程因果的区别；继续投入而不提前收尾。
-
-## 12 月 21 日最终冲刺：首两小时证据入口（17:29 北京）
-
-本轮与下方 14:00 冻结基线不同；历史最高仍为 912.247，本轮已核最高 912.081，16 个受理号，其中 14 正分、1 编译超时、1 评测中。实时状态只以新[官方回执](../evidence/validation/closed-loop-panel/own-submission-receipts.json)为准。
-
-- [竞赛数学证据](contest-mathematics-evidence.md#最终冲刺首阶段固定对象证据)：有限域上界、跨钉室运输、旧局部操作的真实非局部限制。
-- [工程谱系](engineering-lineage.md#最终冲刺首阶段工程与合法性)：独立 R、AL 路线，实际修复、反例、终测风险及编译边界。
-- [研究决策](research-evidence-decisions.md#最终冲刺首阶段决策)：下一阶段优先区分活工作父本、完整实际开销、合法性，避免把后见可表示性当成生成机制。
-
-
-先读[题意和评分](../problem/MODEL.md)。下面区分给定两份答卷后能证明的结构、原图全部合法排列的结论、固定自造记录的测量，以及真正的同预算线上比较。后面的入口保留原始反例和复核方式。
+如果你不是为这道比赛题而来，先按[你自己的问题或术语](topics.md)进入：包括正线性定价、组合重构、序多面体、整数提升及实验归因。下面保留原有的详细索引；分数、待交项和计划均按原记录日期理解。找最终归档的程序与初测回执用[求解器目录](../solvers/README.md)。页末是历史冲刺入口，不是当前任务。
 
 ## 接续入口：先定事实与证据，再选研究问题
 
@@ -114,3 +83,40 @@
 - [完整颜色顺序的条件期望](../evidence/orbit-statistics/limits/README.md)区分精确值、确定区间和不要求充分混合的极限。
 - [同一份基线又筛选又计分的偏移](../evidence/receipt-audit/equal-work/README.md)揭示具体基线复用的影响。[分差对照](../evidence/interpolation/selection/README.md)检查一次总率分解中的混杂。
 - [上一阶段有限对象的证明](../evidence/validation/relay-verification-20261220/original-math/README.zh.md)与[续稿](../evidence/validation/relay-verification-20261220/continuation-sealed.tar.gz)保留在原处。续稿先读包内 `ultra/00-HANDOFF.zh.md`。
+
+---
+
+# 按记录日期保留的冲刺入口（历史）
+
+## 12 月 22 日最后冲刺
+
+[Axis 的整稿结果与四次回执](engineering-lineage.md#最后冲刺的路径选择与预算修复) · [邻边与位移的二阶矩、费用中点指派](path-selection.md#用实际改边和位移衡量一次搜索跳跃) · [交替切口、分段与递归构造的精确范围](path-selection.md#从交织到整序列的三种搜索) · [精简复核包](../evidence/search-dynamics/path-selection.tar.gz)
+
+下文按原时点保留，旧最高和旧队列只描述对应快照。
+
+## 最终冲刺 21:30 同步入口
+
+六席原任务继续至 00:30。21:00 官方公开回执核验：29 份正式受理，28 正分、1 CE；本轮最高 RefitScope 912.081，历史最高 CaravanQuayGale 912.247，最新正分 RefitChainLedger #403058970 911.183（25 点）。自 20:10 浏览器控制故障阻塞正式提交，重试未恢复；已有七份完整候选源码同步，未实交。数学原分与官方总分不可互换。
+
+- [固定数学与真实因果](contest-mathematics-evidence.md#最终冲刺第三阶段固定结构与原生因果)：完整原图上界、联合预算、三母必要性、真实价门和多图覆盖。
+- [工程与候选队列](engineering-lineage.md#最终冲刺第三阶段合法性与候选)：跨谱系历史救援、AL 真实双父、预算反例和实交记录。
+- [研究决策](research-evidence-decisions.md#最终冲刺第三阶段决策)：后见结构、原生生成、整稿结局分别评价；不停研、不设僵硬本地分门槛。
+
+## 最终冲刺 19:30 同步入口
+
+六席原任务持续，27 个正式受理号（26 正分、1 编译超时）；本轮最高 RefitScope 912.081、历史最高 CaravanQuayGale 912.247，19:28 已核末次正分 BQuotientPrecision 911.040。详见[实际官方回执](../evidence/validation/closed-loop-panel/own-submission-receipts.json)，不是终测成绩。
+
+- [固定对象数学进展](contest-mathematics-evidence.md#最终冲刺第二阶段固定数学与实际轨迹)：八母共识域的精确极值、真实拼接的有向评分障碍、旧原核及双寄存器实证。
+- [工程与合法性](engineering-lineage.md#最终冲刺第二阶段独立谱系和预算风险)：Gale/B 独立实交、R 跨谱系固定合法性补洞、AL 原终态预算遮蔽。
+- [研究决策](research-evidence-decisions.md#最终冲刺第二阶段决策)：已解释的选择/表示边界与真实生成、成本和整程因果的区别；继续投入而不提前收尾。
+
+## 12 月 21 日最终冲刺：首两小时证据入口（17:29 北京）
+
+本轮与下方 14:00 冻结基线不同；历史最高仍为 912.247，本轮已核最高 912.081，16 个受理号，其中 14 正分、1 编译超时、1 评测中。实时状态只以新[官方回执](../evidence/validation/closed-loop-panel/own-submission-receipts.json)为准。
+
+- [竞赛数学证据](contest-mathematics-evidence.md#最终冲刺首阶段固定对象证据)：有限域上界、跨钉室运输、旧局部操作的真实非局部限制。
+- [工程谱系](engineering-lineage.md#最终冲刺首阶段工程与合法性)：独立 R、AL 路线，实际修复、反例、终测风险及编译边界。
+- [研究决策](research-evidence-decisions.md#最终冲刺首阶段决策)：下一阶段优先区分活工作父本、完整实际开销、合法性，避免把后见可表示性当成生成机制。
+
+
+先读[题意和评分](../problem/MODEL.md)。下面区分给定两份答卷后能证明的结构、原图全部合法排列的结论、固定自造记录的测量，以及真正的同预算线上比较。后面的入口保留原始反例和复核方式。
