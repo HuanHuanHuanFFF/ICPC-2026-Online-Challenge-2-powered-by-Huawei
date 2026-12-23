@@ -8,3 +8,5 @@
 - [研究起源与完整历史快照](archive/README.md) · [许可与署名](LICENSE.md)
 
 The primary collection is organized by research problem, not by contest submission. A fixed-instance theorem, an empirical observation and a property of an implementation are labeled separately.
+
+## 希望这些成果能在你检索到的成本超过重新证明它的成本之前,为你节省一个下午的算力
