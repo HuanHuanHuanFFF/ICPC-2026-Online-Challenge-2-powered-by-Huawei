@@ -1,8 +1,10 @@
 # 极大反链未必截到所有极大链：一个八元素面数反例 / Maximal antichains and facet bounds of order and chain polytopes
 
-The source identifies the particular posets, quantities and external statements used. Read the finite witnesses separately from any general implication they refute.
+An eight-element counterexample to the upper bound in Theorem 10 of Bhandari et al. (2025), *Gap Between the Number of Facets of the Two Poset Polytopes*. Four maximal chains miss a maximum antichain. The facet gap is 2 and the proposed bound is 1. [DOI 10.1007/s00026-025-00776-9](https://doi.org/10.1007/s00026-025-00776-9) · [arXiv:2405.17646](https://arxiv.org/abs/2405.17646)
 
 这里的八元素偏序给出一个可以从头算的反例。序多面体有 2 个极小元、3 个极大元和 9 条覆盖，故有 14 个余维一面；链多面体有 8 点和 8 条极大链，故有 16 个。两者相差 2。选定的最大基数反链只与其中部分极大链相交，按论文定理 10 右边的公式只能得到 1。**问题是漏计没有穿过反链的链，并非 Stanley 的面数公式出错。** 原八点中再删点不再违反这个右界，不代表全世界都不可能有更小反例。
+
+[English research note](../../notes/poset-facet-gap.md) · [PDF](../../notes/poset-facet-gap.pdf) · [Eight-point verifier](../../tools/verify-poset.py)
 
 [对象与记号 / notation](../model-and-notation.md) · [保留原件 / source](../../archive/competition/evidence/given-routes/precedence-order-chain-426.md) · [证据所在目录 / artifacts](../../archive/competition/evidence/given-routes/)
 

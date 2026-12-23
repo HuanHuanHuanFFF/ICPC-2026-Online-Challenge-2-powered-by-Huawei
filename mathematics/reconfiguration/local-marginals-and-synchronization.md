@@ -2,6 +2,8 @@
 
 Some fixed endpoint constructions admit all patterns on small coordinate sets yet require a large simultaneous Hamming move to stay above the endpoint threshold. Coordinates are switches, not individual tasks or edges.
 
+[Reproduce the 63 / 64 / 65 transition](../../tools/verify-projections.py) · [English explanation](../../notes/synchronized-moves.md)
+
 [对象与记号 / notation](../model-and-notation.md) · [保留原件 / source](../../archive/competition/knowledge/synchronous-moves.md) · [证据所在目录 / artifacts](../../archive/competition/knowledge/)
 
 给定两个已知端点，采用[原槽分量](fixed-slot-seam-certificates.md)的二元开关。取整个高分集合 \({\cal H}\)，即满足全部约束且原分不低于两个端点较低分的角。设 \(r\) 为连接两端、保持在 \({\cal H}\) 内的路径中，最小的最大单步翻位数，允许绕路。这里的邻接关系按开关计，不预设每一步可以用固定个数的任务对调实现。

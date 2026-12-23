@@ -4,6 +4,8 @@ The group action, the target skeleton and the quantifier on the source space are
 
 C₁₂₀ 正则作用于 120 个标签；目标骨架允许最多 m 个标签。问“首次有等变映射”必须先说从什么空间映到骨架。这里是标准自由可缩源 EG，最小 m 为 16，即所用约定下 acat(C₁₂₀)=15。如果要求存在一个有限维可缩源，门槛是 24；如果再要求胞总数有限，只有全单形 m=120 可行。有限骨架上各有映射，并不会自动给出相容的极限映射；下文说明相容性如何处理。这是仓内纸证，不作 Lean 或同行认证声明。
 
+[Proof dependencies and review status](../../notes/analog-category-c120.md) · [Integral Tate argument](../../notes/c120-integral-tate.zh.md)
+
 [对象与记号 / notation](../model-and-notation.md) · [保留原件 / source](../../archive/competition/evidence/given-routes/fixed-window120-homotopy-fixed-threshold.zh.md) · [证据所在目录 / artifacts](../../archive/competition/evidence/given-routes/)
 
 上一篇证了：原 $K_m$ 接受某一**有限维可缩** $C_{120}$-CW源的首阈是24；另一方面每一个给定有限维自由源均能映入 $K_{16}$。后一事实不等于相容地给出一个 $EG$ 的映射。本页补上所缺、且与Smith下界不同的一步：**有限群的截断截面集合逐阶有限**。两种首阈因此真能区分。

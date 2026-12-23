@@ -1,5 +1,7 @@
 # 数学成果 / Mathematics
 
+[论文反例 · Theorem 10](../notes/poset-facet-gap.md) · [局部投影与汉明连通性](../notes/synchronized-moves.md) · [C120](../notes/analog-category-c120.md) · [全部条目](../catalog/topics.md)
+
 先选择一个问题。各主题内的正文含原始推导或逐步反例，不必先读历史时间线。[共同记号](model-and-notation.md)只定义用到排列模型的符号，纯代数与拓扑主题可以直接阅读。
 
 | 学科 / field | 典型问题 / question |

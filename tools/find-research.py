@@ -1,74 +1,160 @@
-"""Discover bilingual research results by section without indexing competition history by default."""
-import argparse,csv,io,json,re,sys,unicodedata
+"""Search the bilingual research index using just Python 3.9+."""
+import argparse
+import csv
+import io
+import json
+import re
+import unicodedata
 from pathlib import Path
-root=Path(__file__).resolve().parents[1];catalog=root/'catalog'; fields=['path','line','depth','field','evidence','title','section','context','terms','primary_evidence']
-def linesof(p):return p.read_text(encoding='utf-8').splitlines()
-def fold(s):return unicodedata.normalize('NFKC',s).casefold().replace('-',' ')
-def clean(s):return re.sub(r'\s+',' ',re.sub(r'\[([^\]]*)\]\([^)]*\)',r'\1',s)).strip()
+from urllib.parse import unquote
+
+ROOT = Path(__file__).resolve().parents[1]
+CAT = ROOT / 'catalog'
+FIELDS = 'path line depth field evidence title section context terms primary_evidence'.split()
+LINK = re.compile(r'\[([^\]]*)\]\(([^)\s]+)\)')
+RULES = [
+    ('反例|证伪|counterexample', 'counterexample / explicit scope'),
+    ('证书|核对|核验|复算|certificate', 'certificate or verification record'),
+    ('猜想|问题仍|尚未|开放问题|未解决', 'conjecture or open question'),
+    ('证明|引理|推导|proof', 'proof or derivation'),
+    ('取等|锐界|上下界|极值|上界|下界', 'bound or equality conditions'),
+    ('实验|观察|测量', 'finite empirical or archive observation'),
+    ('定义|记号|假设', 'definition or assumptions'),
+]
+
+
+def fold(s):
+    s = unicodedata.normalize('NFKC', unquote(s)).casefold()
+    return ' '.join(re.sub(r'[^\w\u3400-\u9fff]+|_', ' ', s).split())
+
+
+def clean(s):
+    return ' '.join(LINK.sub(r'\1', s).split())
+
+
+def parts(path):
+    """Yield heading and prose blocks while excluding fenced listings."""
+    current, fence = None, ''
+    for number, line in enumerate(path.read_text(encoding='utf-8').splitlines(), 1):
+        marker = re.match(r'^\s*(`{3,}|~{3,})', line)
+        if marker:
+            if not fence:
+                fence = marker[1]
+            elif marker[1].startswith(fence):
+                fence = ''
+        elif not fence:
+            m = re.match(r'^(#{1,6})\s+(.+?)\s*#*\s*$', line)
+            if m:
+                if current:
+                    yield current
+                current = (number, len(m[1]), clean(m[2]), [])
+            elif current and line.strip():
+                current[3].append(line.strip())
+    if current:
+        yield current
+
+
 def entries():
- out=[]
- for branch in ('engineering','mathematics'):
-  for p in sorted((root/branch).rglob('*.md')):
-   rel=p.relative_to(root).as_posix()
-   if '/formal/lean/' in rel or (p.name=='README.md' and '/formal/' not in rel):continue
-   lines=linesof(p); heads=[]; fence=False
-   for n,s in enumerate(lines):
-    if re.match(r'^\s*(\x60{3,}|~{3,})',s):fence=not fence;continue
-    m=re.match(r'^(#{1,6})\s+(.+?)\s*#*\s*$',s)
-    if m and not fence:heads.append((n,len(m[1]),clean(m[2])))
-   if not heads:continue
-   title=heads[0][2]; field=p.parent.name if p.parent.name not in ('mathematics','engineering') else 'foundations'
-   evidence=('implementation case / source & measured evidence' if branch=='engineering' else 'formal project / declared theorems' if '/formal/' in rel else 'definition / model' if field=='foundations' else 'existing derivation / explicit hypotheses, construction or finite observations; inspect section')
-   terms=' '.join(p.stem.split('-'))+' '+' '.join(field.split('-'))
-   # Synonyms only for the article concerned; broad field aliases should not drown out a specific section.
-   aliases={'rounding-cell-certificates':'binary64 double IEEE 754 ULP rounding interval 浮点 舍入 有理证书','monotone-calibration-counterexample':'monotone calibration rank reversal domain transfer 单调性 校准 加权 排序反转','ablation-baseline-drift':'paired control ablation causal attribution 消融 基线 漂移','replay-clock-versus-wall-clock':'replay clock fixed work wall clock CPU timing 截止时间 时钟回放','static-footprint-versus-peak-rss':'bss ELF resident set size memory footprint 峰值内存 工作区','snapshot-validity-and-scope':'cache invalidation semantics snapshot 缓存 失效 快照','variance-of-fixed-order-differences':'Kendall inversions rank displacement variance 方差 排列 位移','identity-and-replay':'fingerprint provenance source identity 证据溯源 指纹'}
-   terms+=' '+aliases.get(p.stem,'')
-   for k,(n,depth,section) in enumerate(heads):
-    end=heads[k+1][0] if k+1<len(heads) else len(lines)
-    body=[clean(s) for s in lines[n+1:end] if s.strip() and not s.startswith(('|','[','>','#','---','$$','\\','\x60\x60\x60'))]
-    context=' '.join(body)
-    typ=evidence
-    if branch=='mathematics':
-     for pat,label in [(r'反例|证伪|counterexample','counterexample / explicit scope'),(r'证书|核对|核验|复算|certificate','certificate or verification record'),(r'猜想|问题仍|尚未|开放问题|未解决','conjecture or open question'),(r'证明|引理|推导|proof','proof or derivation'),(r'取等|锐界|上下界|极值|上界|下界','bound or equality conditions'),(r'实验|观察|观测|档案','finite empirical or archive observation'),(r'定义|记号|假设','definition or assumptions')]:
-      if re.search(pat,section,re.I):typ=label;break
-     else:
-      if '/formal/' in rel:typ='formal source / declared hypotheses'
-      elif rel.endswith('model-and-notation.md'):typ='notation and definitions'
-      elif field in ('algebraic-geometry','affine-semigroups','integral-linear-algebra','equivariant-topology','arrangement-topology','poset-polytopes'):typ='fixed mathematical object / see stated hypotheses'
-    sectionrefs=[]
-    for line in lines[n+1:end]:
-     sectionrefs+=re.findall(r'\\]\\(([^)\\s]+)\\)',line)
-    refs=list(dict.fromkeys(x for x in sectionrefs if '/archive/competition/' in x or x.startswith(('https://doi.org/','https://arxiv.org/'))))
-    out.append(dict(zip(fields,(rel,n+1,depth,field,typ,title,section,context[:260],terms.strip(),'; '.join(refs[:3])))))
- return out
-def serial(rows):
- s=io.StringIO();w=csv.DictWriter(s,fields,delimiter='\t',lineterminator='\n');w.writeheader();w.writerows(rows);return s.getvalue()
-def ranking(row,terms):
- scores=[]
- for t in terms:
-  if not t:continue
-  section=fold(row['section']);title=fold(row['title']);ctx=fold(row['context']);field=fold(row['field']);k=fold(row['terms'])
-  v=15*(t in section)+7*(t in title)+5*(t in k)+3*(t in ctx)+2*(t in field)
-  if not v:return 0
-  scores.append(v)
- return sum(scores)+2*(row['depth']=='1')
+    aliases = json.loads((CAT/'keywords.json').read_text(encoding='utf-8'))
+    seen = set()
+    for branch in ('engineering', 'mathematics', 'notes'):
+        for p in sorted((ROOT/branch).rglob('*.md')):
+            rel = p.relative_to(ROOT).as_posix()
+            if '/formal/lean/' in rel or (p.name == 'README.md' and '/formal/' not in rel):
+                continue
+            blocks = list(parts(p))
+            if not blocks:
+                continue
+            seen.add(rel)
+            title = blocks[0][2]
+            field = p.parent.name if p.parent.name != branch else ('notes' if branch == 'notes' else 'foundations')
+            default = ('implementation case / source & measured evidence' if branch == 'engineering'
+                       else 'formal project / declared hypotheses' if '/formal/' in rel
+                       else 'research note / consult assumptions and verification scope')
+            for line, depth, heading, body in blocks:
+                typ = next((label for pat, label in RULES if re.search(pat, heading, re.I)), default)
+                text = ' '.join(body)
+                # URLs must come from the original Markdown, before cleaning and truncation.
+                refs = list(dict.fromkeys(url for _, url in LINK.findall(text)
+                            if '/archive/' in url or url.startswith(('http://', 'https://'))
+                            or url.endswith(('.py','.lean','.pdf','.json','.csv','.txt','.svg'))))
+                ctx = ' '.join(clean(b) for b in body if not b.startswith(('|','---','$$','[对象与记号')))
+                terms = ' '.join((p.stem.replace('-', ' '), field.replace('-', ' '), aliases.get(rel,'')))
+                yield dict(zip(FIELDS, (rel,line,depth,field,typ,title,heading,ctx[:280],terms.strip(),'; '.join(refs))))
+    if aliases.keys() - seen:
+        raise ValueError(f'Unresolved aliases: {sorted(aliases.keys() - seen)}')
+
+
+def serialize():
+    out = io.StringIO()
+    w = csv.DictWriter(out, FIELDS, delimiter='\t', lineterminator='\n')
+    w.writeheader()
+    w.writerows(entries())
+    return out.getvalue().encode('utf-8')
+
+
+def search(query, archive=False):
+    words = fold(query).split()
+    # Require intact identifiers (e.g. a DOI), not just digits scattered in a proof.
+    ids = [fold(i) for i in re.findall(r'10\.\d{4,9}/[^\s]+|\b\d{4}\.\d{4,5}\b', unquote(query))]
+    path = CAT / ('archive-documents.tsv' if archive else 'sections.tsv')
+    rated = []
+    cache = {}
+    if not words:
+        return []
+    with path.open(encoding='utf-8', newline='') as f:
+        for row in csv.DictReader(f, delimiter='\t'):
+            if archive:
+                if all(t in fold(' '.join(row.values())) for t in words):
+                    rated.append((0,row))
+                continue
+            fields = [(fold(row[k]), w) for k,w in [('section',15), ('title',8),
+                      ('terms',6), ('field',2), ('context',4), ('primary_evidence',5), ('evidence',1)]]
+            line = int(row['line'])
+            name = row['path']
+            if name not in cache:
+                cache[name] = {n:fold(clean(' '.join(b))) for n,_,_,b in parts(ROOT/name)}
+            fields.append((cache[name].get(line,''),1))
+            if not all(any(i in s for s,_ in fields) for i in ids):
+                continue
+            scores = [sum(w for s,w in fields if t in s) for t in words]
+            if min(scores):
+                score = sum(scores) + 4*(row['depth']=='1') + 3*('notes/' in name)
+                rated.append((-score,row))
+    rated.sort(key=lambda x:(x[0],x[1]['path'],int(x[1].get('line',0))))
+    return [r for _,r in rated]
+
+
 def main():
- ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('query',nargs='?',default='');ap.add_argument('--json',action='store_true');ap.add_argument('--archive',action='store_true');ap.add_argument('--limit',type=int,default=10);op=ap.add_mutually_exclusive_group();op.add_argument('--build',action='store_true');op.add_argument('--check',action='store_true');a=ap.parse_args()
- if a.build or a.check:
-  result=serial(entries());p=catalog/'sections.tsv'
-  if a.build:p.write_text(result,encoding='utf-8');return
-  if result.encode()!=p.read_bytes():raise SystemExit('catalog differs; rebuild it')
-  print('Section index is current.');return
- if not a.query.strip() or a.limit<1:ap.error('provide a query and positive limit')
- q=fold(a.query).split()
- if a.archive:
-  with (catalog/'archive-documents.tsv').open(encoding='utf-8') as f: rows=[r for r in csv.DictReader(f,delimiter='\t') if all(t in fold(' '.join(r.values())) for t in q)]
-  rows=rows[:a.limit]
- else:
-  with (catalog/'sections.tsv').open(encoding='utf-8') as f: rated=[(ranking(r,q),r) for r in csv.DictReader(f,delimiter='\t')]
-  rows=[r for v,r in sorted(rated,key=lambda x:(-x[0],x[1]['path'],int(x[1]['line']))) if v][:a.limit]
- if a.json:print(json.dumps(rows,ensure_ascii=False,indent=2))
- else:
-  for r in rows:print((r['path']+':'+r['line']+'  '+r['section']) if 'line' in r else r['path'])
- if not rows:raise SystemExit(1)
-if __name__=='__main__':main()
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument('query', nargs='?', default='')
+    ap.add_argument('--json', action='store_true')
+    ap.add_argument('--archive', action='store_true')
+    ap.add_argument('--limit', type=int, default=10)
+    op = ap.add_mutually_exclusive_group()
+    op.add_argument('--build', action='store_true')
+    op.add_argument('--check', action='store_true')
+    a = ap.parse_args()
+    target = CAT/'sections.tsv'
+    if a.build:
+        target.write_bytes(serialize())
+        return
+    if a.check:
+        if serialize() != target.read_bytes():
+            raise SystemExit('Section index differs. Run --build.')
+        print('Section index is current.')
+        return
+    if not a.query.strip() or a.limit < 1:
+        ap.error('Provide a query and a positive limit.')
+    rows = search(a.query,a.archive)[:a.limit]
+    if a.json:
+        print(json.dumps(rows, ensure_ascii=False, indent=2))
+    else:
+        for r in rows:
+            print(f"{r['path']}:{r['line']}  {r['section']}" if 'line' in r else r['path'])
+    if not rows:
+        raise SystemExit(1)
+
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,12 @@
+<svg viewBox="0 0 660 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d">
+<title id="t">An eight-element graded poset</title>
+<desc id="d">Covers go upwards. Teal marks the antichain 3, 11, 7. A dashed chain from 144 via 1 to 110 misses it.</desc>
+<rect width="660" height="300" rx="14" fill="#f8f6f0"/>
+<path d="M162 245 L112 147 112 49 M498 245 L548 147 548 49 M498 245 L330 147 548 49 M330 147 V49" stroke="#718183" stroke-width="2.4" fill="none"/>
+<path d="M162 245 L330 147 112 49" stroke="#b34221" stroke-width="3.5" stroke-dasharray="8 5" fill="none"/>
+<g stroke="#19343a" stroke-width="2" fill="#fff">
+<circle cx="162" cy="245" r="24"/><circle cx="498" cy="245" r="24"/><circle cx="330" cy="147" r="24"/><circle cx="112" cy="49" r="24"/><circle cx="548" cy="49" r="24"/></g>
+<g fill="#046c65"><circle cx="112" cy="147" r="25"/><circle cx="548" cy="147" r="25"/><circle cx="330" cy="49" r="25"/></g>
+<g text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#19343a">
+<text x="162" y="251">144</text><text x="498" y="251">8</text><text x="330" y="153">1</text><text x="112" y="55">110</text><text x="548" y="55">86</text>
+<g fill="white"><text x="112" y="153">3</text><text x="548" y="153">7</text><text x="330" y="55">11</text></g></g></svg>
