@@ -1,0 +1,151 @@
+\section{A structural list at eight points}\label{sec:templates}
+
+The following classification gives a second way to obtain the size-eight
+count. Its finite verification compares only an explicit list of diagrams,
+not the $16\,999$ eight-element orders. Here and below, lists of edges
+specify the Hasse diagram; there are no unlisted edges. Repetition of a
+letter on the left or right abbreviates a set of covers: e.g.,
+$p,q\to x$ means $p\lessdot x$ and $q\lessdot x$.
+
+\begin{thm}\label{thm:templates}
+Every eight-point counterexample with its violating antichain belongs to
+one of the following families, up to relabelling and duality.
+\begin{description}
+\item[A.] $A=\{a,b,c\}$: start with
+$p,q\to x$, $x\to a,y,z$, $b\to y$, $c\to z$.
+Optionally give each of $b,c$ a single predecessor in $\{p,q\}$:
+there are four choices up to symmetry (none, one, both with the same
+predecessor, both with different predecessors).
+\item[B.] $A=\{a,b\}$: start with $p,q,s\to t$, $t\to a,y,z$,
+$b\to y,z$. Optionally add $p\to b$.
+\item[C.] $A=\{a,b\}$: start with $p,q\to t$, $t\to s,y$,
+$s\to a,z$, $b\to y$, $y\to z$. Optionally add $p\to b$.
+\item[D.] $A=\{a,b\}$: take the common core
+\[
+    p,q\to x,\quad x\to a,\quad b\to y,\quad y\to r,s.
+\]
+Add $x\to y$; each of $p\to b$ and $a\to r$ is independently optional.
+\item[E.] Use the same common core. Instead of $x\to y$, add
+$x\to r,s$ and $p\to y$. Then either add $q\to y$, or leave this
+edge absent and optionally add $q\to b$.
+\end{description}
+Including duals, these give $25$ nonisomorphic unmarked orders. Each has
+exactly one violating antichain.
+\end{thm}
+
+\begin{proof}
+By duality arrange that some bypass has $d(x)>1$. Thus $i\ge3$, $j\ge1$,
+and $|A|\ge2$. For $j=1$, the only case not covered by
+\eqref{eq:small-ideal} is $i=5$ and $|A|=2$. Let $S$ be the lower
+endpoints of the bypasses into the unique upper point. By the recursion,
+$W>b_-$ requires some $t$ with $\epsilon(t)>0$ having at least two
+paths to $S$. There are two points below $t$ and at most two above.
+Two distinct paths to the same point require at least three points
+strictly above $t$ (two incomparable intermediate points and the endpoint).
+Hence there are two incomparable endpoints above $t$, both covering it.
+This uses all five points of $I$: two minima feed $t$, which feeds both
+endpoints. Those endpoints, being covered by the unique point of $J$,
+must lie below the same member of $A$ (and cannot lie below the member
+dominated by that upper point). They are both lower covers of that member.
+Now $W=2$ whereas $b_-\ge2$, impossible. Thus neither $i$ nor $j$ is one.
+
+\emph{Three-element antichains.}
+If $|A|\ge3$ we necessarily have $(i,j,|A|)=(3,2,3)$. As in the proof
+of Proposition~\ref{prop:three-trees}, the seven backbone edges of A are
+forced. This argument did not use treeness: $W=2$ forces $b_-=1,b_+=0$.
+The only additional edges possible run from $p$ or $q$ to $b$ or $c$,
+at most one per recipient by $b_-=1$. Indeed the two lower minima
+already lie below $x$ and hence below $a,y,z$; and no further edge
+out of $\{a,b,c\}$ is possible without breaking a bypass or increasing
+$b_+$. This proves A.
+
+\emph{Two-element antichains; four lower points, two upper.}
+For $|A|=2$ it remains, up to duality, to consider $(i,j)=(4,2)$ and
+$(3,3)$. In the first case all upper path counts equal one.
+For each $y\in J$ its bypass predecessors are an antichain. As in the
+proof of \eqref{eq:small-ideal}, each $t$ with $\epsilon(t)>0$ has at
+most one saturated path in $I$ to this antichain. Say that $t$ is
+\emph{duplicated} if there is exactly one such path for \emph{each} of the two upper points. The
+recursion gives
+\[
+ W-b_-\ \le\ \sum_{t\text{ duplicated}}\epsilon(t)
+ -\sum_{a'\in A}\max\{\deg^-(a')-1,0\}.
+\]
+Some merge $t$ is duplicated. The two lower endpoints it reaches are
+comparable (they are $t$ or the only other point of $I$ that can be
+strictly above $t$). Each is below exactly one member of $A$, and
+comparability forces the same member $a$. Both upper points must
+therefore be above the other member $b$.
+
+If those upper points are incomparable, both cover $b$, so $b_+\ge1$.
+The duplicated merge weight must be at least two. If there are two
+distinct duplicated merges, they must be incomparable: the two
+predecessors of a lower merge would prevent the higher merge having
+two lower covers on four points. Thus the two merges both cover the
+other two, and both are themselves covered by both upper points.
+They must then both be covered by $a$. This gives $W=4$ but
+$b_-\ge3$ and $b_+\ge1$. The remaining possibility is one merge with
+$\epsilon(t)=2$, above all three other lower points, which are incomparable.
+Its two bypasses, the edge to $a$ and both covers of $b$ give B.
+Here $W=4$, $b_+=1$: $b$ may accept at most one lower cover.
+
+If instead $y<z$ are the two upper points, the two endpoints reached
+from a duplicated $t$ must differ: the higher upper point cannot cover
+a common predecessor with the lower one. The endpoints are $t$ and
+$s>t$; necessarily $t\lessdot y$ and $s\lessdot z$, since the opposite
+assignment would break the cover to $z$. This forces both the lower
+shape $p,q\to t\to s$ and the remaining backbone of C. No member of
+$J$ can be above $a$, since $s\lessdot z$. Now $W=2$ and the merge at
+$t$ already costs one unit, so $b$ may accept at most one lower cover.
+All possible extra edges are thereby accounted for.
+
+\emph{Two-element antichains; three points on each side.}
+Here the unique possible lower merge has shape $p,q\to x$, with
+$d(x)=2$; the dual upper split has shape $y\to r,s$, $u(y)=2$.
+A violation needs both shapes, with a bypass out of $x$ and a bypass
+into $y$. To see why, suppose all positive contributions to $W$ come
+only from $x$ with upper factor one. Its $k$ bypass heads are
+incomparable, are all above the member $b$ of $A$ not lying over $x$,
+and give $W=k$. The union of upward paths from $b$ to these $k$ heads
+contains a rooted directed tree with all $k$ heads as leaves: choose
+one predecessor per non-root vertex reachable in this union, and prune
+branches not leading to the heads. The sum of outdegree excess in that
+tree is $k-1$, hence $b_+\ge k-1$. Since $b_-\ge1$, no violation is
+possible. The dual argument rules out contributions from $y$ alone.
+
+The members $a>x$ and $b<y$ are unique, by coverhood and the bypasses
+just established. They must be distinct: if they coincided, all of $J$
+would be above that member, precluding any bypass out of $x$. We obtain
+the common core of D and E. Incidences at the antichain that are not
+already determined are covers from some of $p,q$ to $b$ and from $a$
+to some of $r,s$; denote their numbers by $k,v$. If $x<y$, this is a
+cover: no point of $I$, $A$, or $J$ can lie between them. It accounts
+for all bypasses, $W=3$, and
+\[
+ b_-=1+\max\{k-1,0\},\qquad b_+=1+\max\{v-1,0\}.
+\]
+Therefore $k,v\le1$, giving D.
+
+If $x\not<y$, let $j_x$ count the covers from $x$ to $\{r,s\}$, and
+$i_y$ the covers from $\{p,q\}$ to $y$. We have $W=j_x+i_y\ge3$,
+$j_x\le2-v$ and $i_y\le2-k$. One of $j_x,i_y$ equals two; by duality
+take $j_x=2$. Then both upper maxima lie above $x$, so no direct
+bypass from the lower minima to the upper maxima is possible, and
+$v=0$. If $i_y=2$ then $k=0$. If $i_y=1$, only the unused lower
+minimum can be placed below $b$. These are precisely E. This
+establishes exhaustiveness without enumerating general orders.
+
+For clarity about the finite isomorphism check, A gives four marked
+forms and four duals; B and C each give two and their duals; D gives
+four (duality swaps the optional edges); E gives the two $i_y=1$ forms
+and their duals, and one self-dual $i_y=2$ form. To certify the
+unmarked count and uniqueness assertion, the accompanying
+\texttt{check\_templates.py} compares all these $25$ directed cover
+graphs. It sorts vertices by the invariant pair (indegree, outdegree),
+takes all permutations within each tie block, and minimizes the full
+adjacency matrix; two such minima coincide exactly for isomorphic
+graphs. All $25$ differ. Direct listing of the maximal chains and of
+all $2^8$ subsets for each template gives exactly the specified
+violating antichain in each case. No poset from a database or a general
+census is used in this last check.
+\end{proof}

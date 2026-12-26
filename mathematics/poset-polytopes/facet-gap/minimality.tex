@@ -1,0 +1,80 @@
+\section{Why eight points are necessary}\label{sec:minimality}
+
+Write $i=|I|$ and $j=|J|$. A bypass $x\lessdot y$ requires
+two distinct members of $A$: one above $x$, and another below $y$.
+They cannot coincide, since the edge is a cover.
+
+We use one observation about a small lower ideal. Let
+$\epsilon(t)=\max\{\deg^-(t)-1,0\}$ for $t\in I$, and let $p(t,x)$ count
+saturated paths from $t$ to $x$, with $p(t,t)=1$. Recursion at the last
+edge of a path gives
+\[
+ d(x)-1=\sum_{t\le x}\epsilon(t)p(t,x)\qquad (x\in I).
+\]
+In particular, if $|I|\le4$ and $S\subseteq I$ is an antichain, then
+\begin{equation}\label{eq:small-ideal}
+ \sum_{x\in S}(d(x)-1)\le b_-.
+\end{equation}
+Indeed, if $\epsilon(t)>0$, at least two points of $I$ lie strictly
+below $t$. At most one point of $I$ can then lie strictly above $t$.
+At most one path from $t$ ends in $S$, counting the trivial path if
+$t\in S$. Sum the recursion over $x\in S$ and note that
+$\sum_{t\in I}\epsilon(t)\le b_-$.
+
+\begin{thm}\label{thm:minimality}
+A violation of the published upper bound requires at least eight points
+and at least seven ordinary covers. Both minima are attained simultaneously.
+\end{thm}
+\begin{proof}
+Suppose $D>0$ on at most seven points. The identity
+$D=W-b_--b_+$ requires a bypass $x\lessdot y$ with $d(x)u(y)>1$.
+By duality take $d(x)>1$. Then $i\ge3$, $j\ge1$, and $|A|\ge2$.
+If $j=1$, the lower endpoints of all bypasses form an antichain:
+they are covered by the same point. This point has $u=1$, and $i\le4$,
+so \eqref{eq:small-ideal} gives $W\le b_-$.
+
+The only case left is $(i,j,|A|)=(3,2,2)$. All upper path counts in $J$
+are one. In $I$ the only possible point with $d>1$ is $x$ above two
+incomparable minima, with $d(x)=2$; hence $b_-\ge1$. A violation would
+require both $y_1,y_2\in J$ to cover $x$. They are then incomparable.
+Choose $a_0\in A$ above $x$. Neither $y_i$ can be above $a_0$, as this
+would break the cover. Both must therefore be above the other member
+of $A$. They cover it, because $J$ consists of just these two incomparable
+points. Thus $b_+\ge1$, giving $D\le2-1-1=0$.
+
+Both the facet gap and the proposed upper bound add across connected
+components of the undirected cover graph, and maximality of $A$ restricts
+to each component. A violating component therefore needs at least eight
+points, hence at least seven edges. The seven-cover example attains both bounds.
+\end{proof}
+
+\begin{prop}\label{prop:three-trees}
+Exactly three eight-point, seven-cover posets violate the bound up to
+isomorphism, with duals counted separately when nonisomorphic.
+\end{prop}
+\begin{proof}
+The cover graph is necessarily a tree. Suppose first $|A|=2$, say
+$A=\{a,b\}$. A bypass yields a simple path between $a$ and $b$:
+descend from one member to $x\in I$, cross the bypass to $y\in J$, then
+descend to the other member. Internal points of the two descending pieces
+belong to $I$ and $J$, respectively. The bypass is therefore the only
+$I$--$J$ edge of the unique $a$--$b$ path. In particular there is at most
+one bypass. On a tree $p(t,x)\le1$, so the recursion above gives
+$d(x)-1\le b_-$ without a size restriction; dually $u(y)-1\le b_+$.
+A single bypass can give $D>0$ only when $d(x),u(y)\ge2$. This forces
+$i=j=3$. Two minima are covered by $x$, and $y$ is covered by two maxima.
+The remaining covers are $x\lessdot y$, $x\lessdot a$, $b\lessdot y$.
+This self-dual example has $\Delta=3$ and $U_A=2$.
+
+If $|A|\ge3$, again arrange $d(x)>1$ by duality. The case $j=1$ is
+excluded by \eqref{eq:small-ideal}. Thus $(i,j,|A|)=(3,2,3)$.
+As above, $x$ covers two minima and is covered by both incomparable
+$y_1,y_2$. Now $W=2$ and $b_-\ge1$, so $D>0$ forces $b_+=0$.
+There is $a_0\in A$ above $x$, and neither $y_i$ lies above $a_0$.
+Each $y_i$ covers some $a_i\in A$; they must cover distinct members
+because $b_+=0$. The edge $x\lessdot a_0$ and these six other edges
+exhaust the tree. This is the seven-cover example with $\Delta=2$ and
+$U_A=1$, or its dual. The three posets are distinguished by their
+numbers of minimal and maximal elements, respectively $(3,3)$, $(4,3)$
+and $(3,4)$.
+\end{proof}

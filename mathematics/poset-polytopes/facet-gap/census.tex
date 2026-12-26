@@ -1,0 +1,122 @@
+\section{Small orders, sharp size bounds and induced subposets}
+\label{sec:census}
+
+Call a poset \emph{failing} if at least one inclusion-maximal antichain
+violates the proposed upper bound, and call it \emph{pure} if all
+its maximal chains have the same cardinality. We do not identify duals
+unless they are isomorphic. Table~\ref{tab:census} counts isomorphism
+classes of posets, not classes of marked pairs $(P,A)$.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{r r r r r r r}
+\toprule
+$n$&Posets&Antichains tested&Failing&Maximum&Pure&Both\\
+\midrule
+1&1&1&0&0&0&0\\
+2&2&3&0&0&0&0\\
+3&5&10&0&0&0&0\\
+4&16&42&0&0&0&0\\
+5&63&210&0&0&0&0\\
+6&318&1,337&0&0&0&0\\
+7&2,045&10,677&0&0&0&0\\
+8&16,999&109,169&25&9&12&7\\
+9&183,231&1,433,770&901&293&203&64\\
+\bottomrule
+\end{tabular}
+\caption{One representative per poset type. The third column counts actual
+maximal antichains on those representatives, not automorphism orbits.
+The last three columns restrict failing posets to those admitting a
+maximum-cardinality witness, those that are pure, and their intersection.}
+\label{tab:census}
+\end{table}
+
+\paragraph{How the finite check works.}
+We start with McKay's public catalogue of directed Hasse diagrams
+\cite{mckaydata}; see also Brinkmann--McKay \cite{brinkmannmckay}.
+The Python verifier first checks that the arcs really are covers of a
+partial order. It then lists the maximal cliques of the comparability
+graph and of its complement: these are precisely the maximal chains
+and the maximal antichains, respectively. For each vertex the distinct
+lower and upper segments of the listed chains through it give $d$ and
+$u$. Thus counting missed chains directly cross-checks the product
+formula, without a recurrence for saturated paths.
+
+A separate C++ certificate checks the input census rather than just
+matching published totals. Within each $n$, each directed Hasse graph is
+encoded by its lexicographically least full adjacency code over vertex
+orders respecting isomorphism-invariant tiers. The first tier key is
+height above the minima, so all candidate orders are topological.
+Only permutations of distinct vertices with identical in- and
+out-neighborhoods are pruned as redundant. Equality of codes is therefore
+equivalent to isomorphism. The certificate rejects duplicates. Starting
+from the empty poset, take every antichain of every representative of the
+previous size, including the empty antichain, as the immediate
+predecessors of a new maximal vertex. Every poset arises in this way by
+deleting a maximal element. At each size the set of extension codes is
+checked for exact equality with the catalogue. At $n=9$ this compares
+550,338 extensions with 183,231 distinct types. Source, test cases and
+per-class witnesses accompany the note. Explicit vertex bijections match each of the 25 marked witnesses to its counterpart in the earlier enumeration and to one structural template. This is a computer-assisted
+finite argument, not a formal proof checked by a proof assistant.
+
+\begin{prop}[Smallest upper-bound failures, by computation]
+Eight is the minimum number of elements, even when one asks that the
+violating antichain have maximum cardinality and the poset be pure.
+At order eight each of the 25 failing posets has exactly one violating
+antichain on its representative. In order of cover counts $7,8,9,10$,
+the frequencies are $3,8,11,3$. The positive defect equals $1$ in
+24 cases and $2$ in one. The seven failures satisfying both extra
+requirements all have nine covers.
+\end{prop}
+
+At order nine there are 975 failing antichains across 901 posets;
+the \emph{largest} defect in a poset is $1,2,3,4$ with respective
+frequencies $798,93,8,2$. No maximal antichain violates the lower bound
+through order nine; this last observation does not by itself prove that bound.
+
+\begin{cor}[Fewest covers, over \emph{all} orders]
+The minimum number of covers in a failing poset is seven; the minimizers
+are the three eight-element, seven-cover types and their disjoint unions
+with isolated points. Requiring a maximum-cardinality witness raises the
+minimum to eight. Requiring purity, with or without a maximum-cardinality
+witness, raises it to nine.
+\end{cor}
+\begin{proof}
+On a disjoint union, $\Delta$ and $U(A)$ add over components. A maximal
+(respectively maximum) antichain restricts to a maximal (respectively
+maximum) antichain in each component. Hence a violation requires a
+violating connected component. Such a component has at least eight
+vertices by Theorem~\ref{thm:minimality} and at least its vertex count minus one
+covers. With exactly seven covers it must be one of the three listed
+trees, and no edges remain outside it; isolated vertices contribute zero
+defect. None of the three has a maximum witness; an eight-cover example
+does. For the pure case, a connected component with at most eight
+covers has at most nine vertices. The least cover count of a pure
+failing representative is nine at \emph{both} orders eight and nine, and
+nine is attained with a maximum witness at order eight.
+\end{proof}
+
+\paragraph{What the minimal examples do not characterize.}
+Of the 901 failing nine-element posets, 105 have no failing
+eight-element induced subposet, so they too are minimal under taking
+proper induced subposets. For this check one restricts the \emph{order
+relation} after deleting a point and computes covers anew; simply
+deleting it from the Hasse graph is not equivalent.
+
+In fact, the property of satisfying the proposed upper bound for
+\emph{every} maximal antichain is not hereditary for induced subposets.
+Start with the tree having covers $a,b\lessdot v$, $v\lessdot x,y,z$,
+$s\lessdot y$, $t\lessdot z$. Adjoin a new maximal $w$ with sole cover
+$s\lessdot w$. There are now nine maximal chains and $K=7$, so
+$\Delta=2$. In the notation that concatenated letters denote sets, all
+maximal antichains and their $U$-values are
+\[
+\begin{array}{c|rrrrrrrr}
+A&abst&abtw&stv&stx&sxz&tvw&twxy&wxyz\\
+\hline
+U(A)&5&4&6&2&4&5&3&5 .
+\end{array}
+\]
+Thus the larger poset passes; deleting $w$ restores the violation at
+$\{s,t,x\}$. In particular, the posets which pass cannot be classified
+by forbidding any family of induced subposets.

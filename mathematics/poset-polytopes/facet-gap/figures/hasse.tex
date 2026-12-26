@@ -1,0 +1,20 @@
+\begin{tikzpicture}[x=.79cm,y=.72cm,every node/.style={font=\small},
+ pt/.style={circle,draw=black!75,fill=white,inner sep=1.8pt,minimum size=5.9mm},
+ ac/.style={pt,double=white,double distance=.7pt,draw=MidnightBlue,fill=blue!8,thick},
+ bypass/.style={dashed,draw=BrickRed,thick}]
+\begin{scope}
+\node[pt](s1) at(-1.45,0){144};\node[pt](s2) at(1.45,0){8};
+\node[ac](l) at(-2.05,1.5){3};\node[pt](v) at(0,1.5){1};\node[ac](r) at(2.05,1.5){7};
+\node[pt](tl) at(-2.05,3){110};\node[ac](tm) at(0,3){11};\node[pt](tr) at(2.05,3){86};
+\draw (s1)--(v)--(s2) (s1)--(l)--(tl) (s2)--(r)--(tr) (v)--(tm);
+\draw[bypass](v)--(tl) (v)--(tr);
+\node at(0,-.7){(a)};
+\end{scope}
+\begin{scope}[xshift=6.55cm]
+\node[pt](aa) at(-.6,0){$a$};\node[pt](bb) at(.6,0){$b$};\node[pt](vv) at(0,1.5){$v$};
+\node[ac](ss) at(-2,1.5){$s$};\node[ac](tt) at(2,1.5){$t$};
+\node[pt](yy) at(-2,3){$y$};\node[ac](xx) at(0,3){$x$};\node[pt](zz) at(2,3){$z$};
+\draw (aa)--(vv)--(bb) (ss)--(yy) (tt)--(zz) (vv)--(xx);
+\draw[bypass](vv)--(yy) (vv)--(zz);\node at(0,-.7){(b)};
+\end{scope}
+\end{tikzpicture}

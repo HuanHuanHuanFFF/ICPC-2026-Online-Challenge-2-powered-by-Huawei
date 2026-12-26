@@ -1,0 +1,99 @@
+\section{How far can the upper bound fail?}
+Write $D=\Delta-U_A$. The failure is not controlled by the
+cardinality of $A$ and the marked path counts alone. In fact the first
+nonzero value of $U_A$ already admits a sharp size theorem.
+
+\begin{thm}\label{thm:one}
+Let $A$ be a maximal antichain. If $U_A=0$, then $\Delta=0$.
+For every integer $T\ge1$, the least cardinality of a poset admitting
+$U_A=1$ and $D=T-1$ is
+\[
+                        T+\lceil 2\sqrt T\rceil+3 .
+\]
+\end{thm}
+\begin{proof}
+When $U_A=0$, every $a\in A$ has $d(a)=u(a)=1$. Extending any
+lower-side prefix up to $A$ shows that each lower-side vertex has
+$d=1$; dually the upper side has $u=1$. Thus every bypass has path multiplicity
+one, all downward and upward branching excesses vanish, and
+$D=W-b_--b_+=0$.
+
+When $U_A=1$, exactly one marked element $x$ has $d(x)u(x)=2$.
+Dualize if necessary so that $d(x)=2$ and $u(x)=1$. Every vertex
+of $I\cup A$ with $d=2$ lies at or below $x$; it belongs to both
+minimal-to-$x$ paths, since its two distinct prefixes extend to two
+such paths. These vertices therefore lie on one chain. Its first
+vertex has two lower covers with distinct, unique prefixes. Every
+subsequent vertex of the chain has precisely one lower cover:
+one lower cover already inherits both prefixes, and an additional
+one would create a third. Thus $b_-=1$. All vertices of $J\cup A$
+have $u=1$, so $b_+=0$. The bypass formula now reads
+$D=T-1$, where $T$ is the number of bypass edges with $d=2$ at the
+lower endpoint.
+
+Suppose $T\ge1$. Write $t$ for the number of distinct sources of
+these edges and $r=|A|-1$. Distinct edges have distinct targets:
+two comparable sources cannot both be covered by one target.
+No target lies above $x$, as $x$ would intervene between source and
+target. Each target is therefore above some $a\in A\setminus\{x\}$.
+Each such $a$ has just one path up to a maximal element, and a given
+source can be covered by at most one point on that path. Consequently
+$T\le tr$. Besides the $T$ targets, $t$ sources and $r+1$ marked
+elements, the two lower covers of the first $d=2$ vertex are distinct
+additional elements. Hence
+\[
+                 n\ge T+t+r+3\ge T+\lceil 2\sqrt T\rceil+3.
+\]
+
+For sharpness put $m=\lceil2\sqrt T\rceil$, $t=\lfloor m/2\rfloor$,
+$r=\lceil m/2\rceil$. Since $t+r-1\le T\le tr$, take integers
+$1\le w_j\le t$ with $w_1=t$ and $\sum_{j=1}^r w_j=T$.
+Take two minima $p,q$ covered by $l_1$, a chain
+$l_1<\cdots<l_t<x$, and disjoint chains
+$b_j<h_{1j}<\cdots<h_{w_j,j}$. Add $l_i<h_{ij}$ for each existing
+cell $(i,j)$ and take the transitive closure. All successive edges
+listed are covers: assign $p,q$ level zero, $l_i$ level $i$, $x$ level
+$t+1$, $b_j$ level one, and $h_{ij}$ level $i+1$.
+The set $A=\{x,b_1,\ldots,b_r\}$ is a maximal antichain; all other
+elements lie strictly on one of its two sides.
+Only $x$ is exceptional, and all $T$ cell edges are precisely the
+bypasses with two prefixes. This realizes equality. If a maximum (rather
+than merely maximal) witness is desired, also add $p\lessdot b_j$ for
+all $j$, without changing the marked data or $T$. A partition into
+$r+1$ chains is provided by $q,l_1,\ldots,l_t,x$, each private column
+starting at $b_j$, and $p$ prepended to the first column.
+\end{proof}
+
+Even the full multiset of marked pairs $(d(a),u(a))$ does not
+bound the gap on pure posets when the antichain is maximum.
+Take the rectangle in the proof with $r=1$, $w_1=t$ and add
+$p<b_1$. All maximal chains now have $t+2$ elements.
+The chains $q<l_1<\cdots<l_t<x$ and
+$p<b_1<h_{11}<\cdots<h_{t1}$ partition the poset, so
+$\{x,b_1\}$ is maximum and the width is two. The marked pairs stay
+$(2,1),(1,1)$ for all $t$, while $\Delta=t$.
+
+\begin{prop}\label{prop:exp}
+Among $n$-element pure posets of width three with a maximum marked
+antichain, the maximum of $D$ has order $\Theta(3^{n/3})$ as
+$n\to\infty$. The same asymptotic order holds without these restrictions.
+\end{prop}
+\begin{proof}
+Use the eight-element pure witness in Figure~\ref{fig:examples}(a)
+as a seed. Prepend $k\ge1$ successive levels of three incomparable
+points each, by ordinal sum: each entire new level lies below the next
+and all lie below the seed. Width three and purity are preserved, and
+the original $A$ is still maximum. Each old maximal chain has
+$3^k$ extensions downward, so $M(A)=4\cdot3^k$.
+The new poset has $8+3k$ elements, three minima, three maxima, and
+$9+9(k-1)+6$ covers. Hence $K=6k+4$ and
+\[
+                   D=4\cdot3^k-6k-1.
+\]
+Adjoining zero, one or two successive singleton levels above the
+whole poset leaves $K$, $M(A)$ and $|A|$ unchanged, and covers the two
+remaining residue classes of $n$. For the upper estimate,
+$D\le c$, and the maximal chains are the maximal cliques of the
+comparability graph. The Moon--Moser bound~\cite{moon} gives
+$c\le3^{n/3}$.
+\end{proof}

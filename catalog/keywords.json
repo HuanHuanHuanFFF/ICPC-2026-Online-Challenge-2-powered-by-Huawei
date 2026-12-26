@@ -69,6 +69,8 @@
   "mathematics/permutation-statistics/two-chain-interleavings.md": "two chain interleavings binary words inversions descents 逆序 下降数",
   "mathematics/permutation-statistics/variance-of-fixed-order-differences.md": "Kendall inversions rank displacement variance cost difference random weights 排列位移 方差",
   "mathematics/poset-polytopes/ehrhart-counts-and-simple-vertices.md": "Ehrhart equivalence simple vertices order and chain polytopes Hibi Li 格点计数 简单顶点",
+  "mathematics/poset-polytopes/facet-gap/literature-zh.md": "literature priority erratum Bhandari Fourier Fang Hibi Li Stanley Theorem 10 face numbers order polytope chain polytope antichain cutset mentioned proof 优先权 文献",
+  "mathematics/poset-polytopes/facet-gap/research-zh.md": "smallest counterexample Bhandari Theorem 10 order polytope chain polytope facet gap antichain cutset bypass cover minimality 25 posets 901 posets unlabelled census maximal chain transversal 五模板 八元素 极大反链 旁路覆盖 最小反例",
   "mathematics/poset-polytopes/maximal-antichains-and-facet-bounds.md": "Bhandari Cunningham Morrell Oh Smith 2025 Gap Between the Number of Facets of the Two Poset Polytopes Theorem 10 upper bound counterexample correction facet gap order polytope chain polytope maximum maximal antichain missed maximal chains 10.1007/s00026-025-00776-9 arXiv:2405.17646 eight-element graded poset 论文错误 反例 勘误 定理10 定理 10 偏序 上界 极大反链 最大反链 面数差",
   "mathematics/reconfiguration/budget-constrained-peak-separation.md": "hard budget peak separation transition barriers nested windows 硬预算 屏障",
   "mathematics/reconfiguration/energy-barriers-beyond-fixed-slots.md": "energy barriers full feasible domain fixed slots histogram path bottleneck 能垒",

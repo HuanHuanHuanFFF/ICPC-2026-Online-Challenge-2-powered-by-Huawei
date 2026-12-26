@@ -1,0 +1,3 @@
+literal-subset crosschecks: 488 (including relabelings, duals, and a passing nine-point extension); malformed graph tests: 4
+catalogue fault injection: tiny good instance passes; omitted type, relabeled duplicate, redundant cover, and cycle rejected
+one-deletion distribution: {0: 105, 1: 391, 2: 346, 3: 36, 4: 22, 6: 1}

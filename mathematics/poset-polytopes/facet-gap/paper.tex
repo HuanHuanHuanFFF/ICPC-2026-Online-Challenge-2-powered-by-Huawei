@@ -1,0 +1,75 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx}
+\usepackage[margin=1.04in]{geometry}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[colorlinks=true,linkcolor=MidnightBlue,citecolor=MidnightBlue,urlcolor=MidnightBlue]{hyperref}
+\hypersetup{pdftitle={Smallest counterexamples to a facet-gap bound for order and chain polytopes},pdfauthor={HuanF},pdfsubject={Maximal antichains, bypass correction and minimality},pdfkeywords={finite poset, order polytope, chain polytope, facet gap, antichain cutset}}
+\usepackage{tikz}
+\newtheorem{thm}{Theorem}
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{cor}[thm]{Corollary}
+\newtheorem{lem}[thm]{Lemma}
+\DeclareMathOperator{\indeg}{indeg}
+\DeclareMathOperator{\outdeg}{outdeg}
+\newcommand{\gap}{\Delta}
+\newcommand{\cO}{\mathcal O}
+\newcommand{\cC}{\mathcal C}
+\newcommand{\cB}{\mathcal B}
+\newcommand{\eps}{\varepsilon}
+\title{Smallest counterexamples to a facet-gap bound\\ for order and chain polytopes}
+\author{HuanF}
+\date{26 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A maximal antichain need not meet every maximal chain. This invalidates the upper, but not the lower, inequality of Theorem~10 of Bhandari, Cunningham, Morrell, Oh and Smith on the difference between the facet counts of the chain and order polytopes. We prove without enumeration that a counterexample needs at least eight elements and seven covers; both minima are attained together. Cutting the Hasse diagram at the antichain gives an exact formula for the signed error and a corrected two-sided bound. Five structural templates, allowing optional edges and duality, describe all 25 smallest orders; three use only seven covers. The additive error can grow exponentially even at width three, with a maximum antichain and equicardinal maximal chains. At width two it is unbounded even with all marked path counts fixed. Two independent finite censuses agree: precisely 25 of the 16,999 unlabelled eight-element posets, and 901 of the 183,231 nine-element posets, admit a violation.
+\end{abstract}
+
+\section{The statement at issue}
+For a finite nonempty poset $P$, write $n=|P|$, let $e$ be its number of covers, let $m_0,m_1$ count its minimal and maximal elements, respectively, and let $c$ count its maximal chains. Covers are oriented upward. All chains counted here are vertex sets. The order polytope $\cO(P)$ consists of the order-preserving maps $P\to[0,1]$; the chain polytope $\cC(P)$ consists of nonnegative real vectors indexed by $P$ whose sum along any chain is at most one. Their respective facet counts are $e+m_0+m_1$ and $n+c$ \cite{stanley,hibili}. Hence
+\[
+ K=e+m_0+m_1-n,\qquad
+ \Delta=f_{n-1}(\cC(P))-f_{n-1}(\cO(P))=c-K .
+\]
+Let $d(x)$ count saturated paths from a minimum to $x$, and $u(x)$ those from $x$ to a maximum; trivial paths count. Thus exactly $d(x)u(x)$ maximal chains contain $x$. Write
+\[
+ L_A=\sum_{a\in A}(d(a)-1)(u(a)-1),\qquad
+ U_A=\sum_{a\in A}(d(a)u(a)-1).
+\]
+Theorem~10 of \cite{bcmos} asserts $L_A\le\Delta\le U_A$ for every inclusion-maximal antichain $A$. This is not the same as a maximum antichain (one of largest cardinality). The chain count preceding the theorem replaces $\sum_{a\in A}d(a)u(a)$ by $c$; the same replacement in its proof turns the proposed right side into $c-|A|$. An antichain meets each chain at most once, not necessarily at least once. An \emph{antichain cutset}, in contrast, meets every maximal chain \cite{foldes}. If $M$ maximal chains miss $A$, then, even without maximality of $A$,
+\begin{equation}
+ U_A=c-M-|A|,\qquad D:=\Delta-U_A=M+|A|-K . \label{eq:basic}
+\end{equation}
+Thus $M\le K-|A|$ is necessary and sufficient for the published upper bound. A proof gap alone would not refute the statement. The examples below do. Sections~\ref{sec:cut}--\ref{sec:minimality} explain the missing term and the threshold of eight. Appendix~\ref{sec:templates} gives a structural list; Section~\ref{sec:census} checks it independently.
+
+\section{Two witnesses}
+In Figure~\ref{fig:examples}(a) the cover relations are
+$144,8\lessdot1\lessdot11,110,86$, together with $144\lessdot3\lessdot110$ and $8\lessdot7\lessdot86$.
+The comma convention gives every indicated edge on that side. Three disjoint chains
+$(144,3,110),(1,11),(8,7,86)$ partition the vertices, so
+$A=\{3,11,7\}$ has maximum cardinality three. Every maximal chain contains three elements. Of the six through $1$, four avoid $A$; two other maximal chains go through $3$ and $7$.
+In (b) the covers are $a,b\lessdot v\lessdot x,y,z$, $s\lessdot y$ and $t\lessdot z$, and $A=\{x,s,t\}$. The four minima form a larger antichain. Table~\ref{tab:w} can be checked in the diagrams. Example (a) is pure, meaning that all maximal chains have the same cardinality, and exhibits a maximum antichain; (b) minimizes both vertex and cover counts.
+\begin{figure}[ht]
+\centering\input{figures/hasse.tex}
+\caption{Hasse diagrams, read upwards. Double circles mark $A$; dashed edges bypass it. Left: the inherited labels of the original witness. Right: a seven-cover tree.}\label{fig:examples}
+\end{figure}
+\begin{table}[ht]\centering
+\begin{tabular}{lrrrrrrrrrr}\toprule
+ & $n$ & $e$ & $m_0$ & $m_1$ & $c$ & $K$ & $M$ & $L_A$ & $U_A$ & $\Delta$\\\midrule
+(a) original &8&9&2&3&8&6&4&0&1&2\\
+(b) tree &8&7&4&3&8&6&4&0&1&2\\\bottomrule
+\end{tabular}
+\caption{Both upper bounds fail by one.}\label{tab:w}
+\end{table}
+
+\input{correction.tex}
+\input{minimality.tex}
+\input{extremal.tex}
+\input{census.tex}
+\input{discussion.tex}
+
+\appendix
+\input{templates.tex}
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

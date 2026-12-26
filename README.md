@@ -4,7 +4,13 @@
 
 [Research notes](notes/review.md) · [数学 / Mathematics](mathematics/README.md) · [工程 / Engineering](engineering/README.md) · [Search & cite](catalog/README.md) · [An Afternoon of Compute](https://github.com/HuanHuanHuanFFF/An-Afternoon-of-Compute)
 
-## A counterexample in eight elements
+## Smallest counterexamples: order and chain polytope facet gap
+
+[**New paper: Smallest counterexamples to a facet-gap bound for order and chain polytopes**](mathematics/poset-polytopes/facet-gap/paper.pdf) · [Proofs, data and reproduction](mathematics/poset-polytopes/facet-gap/README.md) · [25 Hasse diagrams](mathematics/poset-polytopes/facet-gap/figures/eight-point-atlas.pdf) · [中文导读](mathematics/poset-polytopes/facet-gap/research-zh.md)
+
+Eight vertices are necessary, not just sufficient. Five structural template families describe all 25 smallest failing orders; an independent census finds 901 at nine vertices. The published lower inequality remains valid.
+
+**Original witness and short note**
 
 [**An eight-element counterexample to the upper bound in Theorem 10 of Bhandari et al. (2025)**](notes/poset-facet-gap.md) · [Two-page PDF](notes/poset-facet-gap.pdf) · [Python verifier](tools/verify-poset.py) · [中文证明](mathematics/poset-polytopes/maximal-antichains-and-facet-bounds.md)
 

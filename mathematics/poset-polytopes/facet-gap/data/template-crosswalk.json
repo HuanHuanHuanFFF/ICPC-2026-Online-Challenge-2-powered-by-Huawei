@@ -1,0 +1,352 @@
+[
+  {
+    "template": "A0",
+    "mckay_line": 2050,
+    "vertex_images": [
+      2,
+      3,
+      4,
+      7,
+      0,
+      1,
+      5,
+      6
+    ]
+  },
+  {
+    "template": "A0*",
+    "mckay_line": 1966,
+    "vertex_images": [
+      6,
+      7,
+      5,
+      0,
+      3,
+      4,
+      1,
+      2
+    ]
+  },
+  {
+    "template": "A1",
+    "mckay_line": 5869,
+    "vertex_images": [
+      1,
+      2,
+      3,
+      7,
+      4,
+      0,
+      5,
+      6
+    ]
+  },
+  {
+    "template": "A1*",
+    "mckay_line": 4925,
+    "vertex_images": [
+      6,
+      7,
+      4,
+      1,
+      5,
+      3,
+      0,
+      2
+    ]
+  },
+  {
+    "template": "A2s",
+    "mckay_line": 7521,
+    "vertex_images": [
+      0,
+      1,
+      2,
+      7,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  {
+    "template": "A2s*",
+    "mckay_line": 8793,
+    "vertex_images": [
+      6,
+      7,
+      3,
+      2,
+      4,
+      5,
+      0,
+      1
+    ]
+  },
+  {
+    "template": "A2d",
+    "mckay_line": 7759,
+    "vertex_images": [
+      0,
+      1,
+      2,
+      7,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  {
+    "template": "A2d*",
+    "mckay_line": 8794,
+    "vertex_images": [
+      6,
+      7,
+      3,
+      2,
+      4,
+      5,
+      0,
+      1
+    ]
+  },
+  {
+    "template": "B0",
+    "mckay_line": 5379,
+    "vertex_images": [
+      1,
+      2,
+      3,
+      4,
+      7,
+      0,
+      5,
+      6
+    ]
+  },
+  {
+    "template": "B0*",
+    "mckay_line": 5211,
+    "vertex_images": [
+      5,
+      6,
+      7,
+      4,
+      0,
+      3,
+      1,
+      2
+    ]
+  },
+  {
+    "template": "B1",
+    "mckay_line": 8814,
+    "vertex_images": [
+      0,
+      1,
+      2,
+      3,
+      7,
+      4,
+      5,
+      6
+    ]
+  },
+  {
+    "template": "B1*",
+    "mckay_line": 8762,
+    "vertex_images": [
+      5,
+      6,
+      7,
+      3,
+      2,
+      4,
+      0,
+      1
+    ]
+  },
+  {
+    "template": "C0",
+    "mckay_line": 5598,
+    "vertex_images": [
+      1,
+      2,
+      3,
+      4,
+      7,
+      0,
+      5,
+      6
+    ]
+  },
+  {
+    "template": "C0*",
+    "mckay_line": 3544,
+    "vertex_images": [
+      6,
+      7,
+      5,
+      2,
+      1,
+      4,
+      3,
+      0
+    ]
+  },
+  {
+    "template": "C1",
+    "mckay_line": 7813,
+    "vertex_images": [
+      0,
+      1,
+      2,
+      4,
+      7,
+      3,
+      5,
+      6
+    ]
+  },
+  {
+    "template": "C1*",
+    "mckay_line": 7858,
+    "vertex_images": [
+      6,
+      7,
+      4,
+      3,
+      1,
+      5,
+      2,
+      0
+    ]
+  },
+  {
+    "template": "D00",
+    "mckay_line": 1978,
+    "vertex_images": [
+      1,
+      2,
+      3,
+      4,
+      0,
+      5,
+      6,
+      7
+    ]
+  },
+  {
+    "template": "D01",
+    "mckay_line": 5232,
+    "vertex_images": [
+      1,
+      2,
+      3,
+      5,
+      0,
+      4,
+      6,
+      7
+    ]
+  },
+  {
+    "template": "D10",
+    "mckay_line": 3567,
+    "vertex_images": [
+      0,
+      1,
+      3,
+      4,
+      2,
+      5,
+      6,
+      7
+    ]
+  },
+  {
+    "template": "D11",
+    "mckay_line": 7811,
+    "vertex_images": [
+      0,
+      1,
+      2,
+      5,
+      3,
+      4,
+      6,
+      7
+    ]
+  },
+  {
+    "template": "E21-0",
+    "mckay_line": 8824,
+    "vertex_images": [
+      0,
+      1,
+      3,
+      7,
+      2,
+      4,
+      5,
+      6
+    ]
+  },
+  {
+    "template": "E21-0*",
+    "mckay_line": 8763,
+    "vertex_images": [
+      5,
+      6,
+      3,
+      2,
+      7,
+      4,
+      0,
+      1
+    ]
+  },
+  {
+    "template": "E21-1",
+    "mckay_line": 12547,
+    "vertex_images": [
+      0,
+      1,
+      2,
+      4,
+      3,
+      5,
+      6,
+      7
+    ]
+  },
+  {
+    "template": "E21-1*",
+    "mckay_line": 13446,
+    "vertex_images": [
+      5,
+      7,
+      3,
+      0,
+      6,
+      4,
+      1,
+      2
+    ]
+  },
+  {
+    "template": "E22",
+    "mckay_line": 13046,
+    "vertex_images": [
+      0,
+      1,
+      3,
+      7,
+      2,
+      4,
+      5,
+      6
+    ]
+  }
+]

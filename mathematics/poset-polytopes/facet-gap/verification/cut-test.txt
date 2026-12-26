@@ -1,0 +1,7 @@
+1 {'orders': 1, 'antichains': 1}
+2 {'orders': 2, 'antichains': 3}
+3 {'orders': 7, 'antichains': 14}
+4 {'orders': 40, 'antichains': 105}
+5 {'orders': 357, 'antichains': 1209}
+6 {'orders': 4824, 'antichains': 20714}
+Passed all cut and equality identities; 200 sharp-size example checks.

@@ -1,0 +1,79 @@
+\section{The antichain cut and its correction}\label{sec:cut}
+
+Fix an inclusion-maximal antichain \(A\) in a nonempty finite poset \(P\).
+Then \(I=\downarrow A\setminus A\), \(A\), and \(J=\uparrow A\setminus A\)
+partition \(P\). Call a cover \(x\lessdot y\) with \(x\in I\), \(y\in J\) a
+\emph{bypass}; let \(B\) be their set. Write
+\[
+ W=\sum_{(x,y)\in B}\bigl(d(x)u(y)-1\bigr).
+\]
+In the lower ideal \(I\cup A\) put
+\(b_-=\sum_v\max\{\deg^-(v)-1,0\}\), where \(\deg^-\) is the number of
+lower covers. In the upper filter \(A\cup J\) define \(b_+\) dually using
+upper covers. Recall that
+\(L_A=\sum_{a\in A}(d(a)-1)(u(a)-1)\) and
+\(U_A=\sum_{a\in A}(d(a)u(a)-1)\).
+
+\begin{thm}\label{thm:cut}
+Let \(M\) count the maximal chains disjoint from \(A\). Then
+\[
+ M=\sum_{(x,y)\in B}d(x)u(y),\qquad
+ D:=\Delta(P)-U_A=W-b_--b_+,\qquad
+ L_A+W\ \le\ \Delta(P)\ \le\ U_A+W .
+\]
+In particular \(W=M-|B|\); the published upper bound holds precisely when
+\(W\le b_-+b_+\).
+\end{thm}
+
+\begin{proof}
+Every maximal chain that misses \(A\) runs from the ideal \(I\) to the
+filter \(J\) over exactly one bypass. A specified bypass \(x\lessdot y\)
+can occur in \(d(x)u(y)\) such chains, by independent choice of the prefix
+and suffix. All other maximal chains meet \(A\) exactly once, whence
+\(U_A=c-M-|A|\).
+
+The ideal \(I\cup A\) has the same minimal elements as \(P\) and
+\(|I|+|A|-m_0+b_-\) covers, by summing indegrees. Dually the filter
+\(A\cup J\) has \(|A|+|J|-m_1+b_+\) covers. These cover sets are
+disjoint and together omit exactly \(B\), so
+\(K=e+m_0+m_1-n=|A|+|B|+b_-+b_+\). Subtract \(U_A\) from
+\(\Delta=c-K\) to get the asserted identity and upper inequality.
+
+For the lower inequality let
+\(\epsilon(v)=\max\{\deg^-(v)-1,0\}\) in \(I\cup A\) and let \(p(v,z)\)
+count saturated paths from \(v\) to \(z\), with \(p(z,z)=1\).
+Summing the recurrence for \(d(z)-1\) over predecessors, or inducting on
+\(z\), gives
+\[
+ d(z)-1=\sum_{v\le z}\epsilon(v)p(v,z).
+\]
+Summing over \(z\in A\) counts each \(\epsilon(v)\) at least once:
+every vertex of the ideal has a path to \(A\).
+Thus \(b_-\le\sum_{a\in A}(d(a)-1)\), and dually
+\(b_+\le\sum_{a\in A}(u(a)-1)\).
+The sum of these two right-hand sides is \(U_A-L_A\).
+\end{proof}
+
+The upper inequality in Theorem~\ref{thm:cut} is an equality exactly
+when there is no lower merge (\(\deg^-\ge2\)) in the ideal and no
+upper split (\(\deg^+\ge2\)) in the filter.
+The lower inequality is an equality exactly when each lower merge has
+just one saturated path to \(A\), and each upper split just one saturated
+path from \(A\). These criteria follow from the two slack computations
+in the proof. Since \(W\ge0\), the published lower bound survives; indeed
+\(L_S\le\Delta(P)\) for \emph{any} antichain \(S\), by extending \(S\)
+to an inclusion-maximal one and using the nonnegativity of its summands.
+
+There is a poset interpretation of \(W\). Delete all bypasses from the
+cover graph and take transitive closure to obtain \(Q\). Its covers are
+exactly the surviving edges: no surviving cover acquires an intermediate
+vertex, and any comparable pair not itself an edge still has an intermediate vertex.
+No new minimal or maximal element appears: all lower vertices still reach
+\(A\), all upper vertices are still reached from \(A\), and their opposite
+incidences are unaffected. Thus \(Q\) loses precisely \(M\) maximal
+chains and \(|B|\) covers, giving \(\Delta(P)=\Delta(Q)+W\).
+Every maximal chain of \(Q\) meets \(A\); the marked values \(d(a),u(a)\)
+are unchanged. In particular if \(U_A=0\), all marked multiplicities are
+one. Each bypass tail lies below some marked element and each head
+above one, so all bypasses have multiplicity one too. The sandwich
+therefore gives \(\Delta=0\).

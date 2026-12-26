@@ -1,5 +1,7 @@
 # An eight-element counterexample to the upper bound in Theorem 10 of Bhandari et al. (2025)
 
+**Follow-up (26 December 2026):** [Smallest counterexamples to a facet-gap bound for order and chain polytopes](../mathematics/poset-polytopes/facet-gap/README.md). This earlier note demonstrated only deletion-minimality. The new paper proves global eight-point minimality, gives structural templates and independently checks all unlabelled orders through nine points; priority is still not claimed.
+
 **Order and chain polytopes · Maximal antichains · Facet gap**  
 HuanF (HuanHuanHuanFFF) with AI agents · Independent research note · 24 December 2026
 
