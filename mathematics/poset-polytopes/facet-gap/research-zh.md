@@ -1,6 +1,6 @@
 # 为什么八个点才够：order polytope 与 chain polytope 的 facet gap
 
-**HuanF，2026-12-26。** [英文论文](paper.pdf) · [逐类图谱](figures/eight-point-atlas.pdf) · [可复核数据](data/summary.json) · [文献与发表评估](literature-zh.md)
+**HuanF & ChatGPT，2026-12-26。** [英文论文](paper.pdf) · [逐类图谱](figures/eight-point-atlas.pdf) · [可复核数据](data/summary.json) · [文献与发表评估](literature-zh.md)
 
 ## 错在哪里，哪些结论不受影响？
 
